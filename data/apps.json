@@ -328,7 +328,11 @@
           "Console, files and remote desktop"
         ]
       },
-      "screenshots": [],
+      "screenshots": [
+        "docs/screenshots/overview.png",
+        "docs/screenshots/services.png",
+        "docs/screenshots/commands.png"
+      ],
       "platform": "windows"
     },
     {
