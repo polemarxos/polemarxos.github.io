@@ -4,6 +4,7 @@ Runs in GitHub Actions (see .github/workflows/update.yml) with GITHUB_TOKEN, so 
 GitHub's API rate limit in visitors' browsers.
 """
 import json
+import re
 import os
 import sys
 import urllib.error
@@ -12,7 +13,7 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 IMAGE_EXT = (".png", ".jpg", ".jpeg", ".gif", ".webp")
-SHOT_DIRS = ("docs/screenshots", "store/screenshots", "screenshots", "hub/screens")
+SHOT_DIRS = ("docs/screenshots", "store/screenshots", "screenshots", "hub/screens", "hub/shots")
 MAX_SHOTS = 8
 
 
@@ -29,6 +30,11 @@ def api(path):
         if e.code == 404:
             return None
         raise
+
+
+def natural(path):
+    """1.png, 2.png, 10.png instead of 1.png, 10.png, 2.png."""
+    return [int(p) if p.isdigit() else p.lower() for p in re.split(r"(\d+)", path)]
 
 
 def pick_asset(assets, platform):
@@ -76,13 +82,13 @@ def main():
                 info["file"] = a["name"]
                 info["size"] = a["size"]
         shots = []
-        for d in ([] if app.get("screenshots") else SHOT_DIRS):  # listed screenshots win
+        for d in SHOT_DIRS:  # the first folder that has pictures wins
             if shots:
                 break
             items = api(f"/repos/{owner}/{repo}/contents/{d}")
             if isinstance(items, list):
                 shots += [i["path"] for i in items if i["name"].lower().endswith(IMAGE_EXT)]
-        info["screenshots"] = sorted(shots)[:MAX_SHOTS]
+        info["screenshots"] = sorted(shots, key=natural)[:MAX_SHOTS]
         out[app["id"]] = info
         print(repo, info.get("version"), info.get("file"), len(shots), "screenshots")
 

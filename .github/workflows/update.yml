@@ -3,7 +3,7 @@ name: Update app info
 # Refreshes versions, download links and screenshots from every app's GitHub releases.
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

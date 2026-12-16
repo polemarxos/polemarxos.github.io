@@ -73,7 +73,8 @@
   const raw = (repo, path) => `https://raw.githubusercontent.com/${cfg.owner}/${repo}/HEAD/${path.split("/").map(encodeURIComponent).join("/")}`;
   const repoUrl = app => `https://github.com/${cfg.owner}/${app.repo}`;
   const shotsOf = app => {
-    const list = app.screenshots && app.screenshots.length ? app.screenshots : ((live[app.id] || {}).screenshots || []);
+    const found = (live[app.id] || {}).screenshots || [];
+    const list = found.length ? found : (app.screenshots || []);
     return list.map(p => /^https?:/.test(p) ? p : raw(app.repo, p));
   };
   const fmtSize = b => b > 1e9 ? (b / 1e9).toFixed(1) + " GB" : b > 1e6 ? (b / 1e6).toFixed(1) + " MB" : Math.max(1, Math.round(b / 1e3)) + " KB";
@@ -211,7 +212,7 @@
       </section>
       <section class="gallery">
         ${shots.length
-          ? `<div class="shots ${app.platform === "android" ? "phone" : ""}">${shots.map((s, i) => `<button type="button" class="shot ${shots.length === 1 ? "one" : ""}" data-i="${i}"><img src="${esc(s)}" alt="" loading="lazy" onerror="this.parentNode.remove()"></button>`).join("")}</div>`
+          ? `<div class="shots ${app.platform === "android" ? "phone" : ""} n${Math.min(shots.length, 4)}">${shots.map((s, i) => `<button type="button" class="shot ${shots.length === 1 ? "one" : ""}" data-i="${i}"><img src="${esc(s)}" alt="" loading="lazy" onerror="this.parentNode.remove()"></button>`).join("")}</div>`
           : `<div class="noshots">${iconHtml(app)}<span>${esc(t("noShots"))}</span></div>`}
       </section>
       <section class="cols">
@@ -223,13 +224,14 @@
     view.querySelectorAll(".shot").forEach(b => b.addEventListener("click", () => openLightbox(shotsOf(app), +b.dataset.i)));
     document.title = `${app.name} · polemarxos`;
 
-    if (live[app.id] === undefined) {
-      fetchLive(app).then(info => {
-        live[app.id] = info;
+    fetchLive(app).then(info => {
+      if (!info.version && live[app.id] && live[app.id].version) return; // rate-limited: keep cached info
+      live[app.id] = Object.assign({}, live[app.id], info);
+      {
         const dl = $("#dl");
         if (dl && location.hash === "#/app/" + app.id) dl.innerHTML = downloadBlock(app);
-      });
-    }
+      }
+    });
   }
 
   /* ---------- Lightbox ---------- */
