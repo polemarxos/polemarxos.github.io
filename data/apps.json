@@ -298,7 +298,10 @@
           "Command line mode"
         ]
       },
-      "screenshots": [],
+      "screenshots": [
+        "docs/screenshots/results.png",
+        "docs/screenshots/start-screen.png"
+      ],
       "platform": "windows"
     },
     {
