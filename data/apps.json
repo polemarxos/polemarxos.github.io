@@ -61,7 +61,8 @@
         ]
       },
       "screenshots": [
-        "docs/brand/social-preview.png"
+        "docs/screenshots/chat.png",
+        "docs/screenshots/model-manager.png"
       ],
       "platform": "windows"
     },
