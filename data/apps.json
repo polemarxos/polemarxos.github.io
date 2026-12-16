@@ -232,7 +232,11 @@
           "Batch folder conversion"
         ]
       },
-      "screenshots": [],
+      "screenshots": [
+        "docs/screenshots/image-to-sound.png",
+        "docs/screenshots/live-input.png",
+        "docs/screenshots/sound-to-image.png"
+      ],
       "platform": "windows"
     },
     {
