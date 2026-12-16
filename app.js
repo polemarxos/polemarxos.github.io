@@ -23,6 +23,8 @@
       noResults: "Δεν βρέθηκε εφαρμογή.",
       footer: "Όλες οι εφαρμογές είναι δωρεάν και ο κώδικάς τους είναι στο GitHub.",
       prerelease: "δοκιμαστική",
+      alphaHint: "Έκδοση alpha: σε πρώιμη ανάπτυξη",
+      alphaNote: "Έκδοση alpha: το παιχνίδι είναι σε πρώιμη ανάπτυξη, οπότε μπορεί να έχει bugs και να λείπουν πράγματα.",
       noteWin: "Οι εφαρμογές δεν έχουν ψηφιακή υπογραφή, οπότε τα Windows μπορεί να δείξουν «Τα Windows προστάτευσαν τον υπολογιστή σας». Πάτα «Περισσότερες πληροφορίες» → «Εκτέλεση οπωσδήποτε».",
       noteAndroid: "Για να εγκαταστήσεις το APK, άνοιξέ το από το κινητό και επίτρεψε την εγκατάσταση από αυτή την πηγή όταν σου το ζητήσει.",
       count: n => n === 1 ? "1 εφαρμογή" : `${n} εφαρμογές`
@@ -45,6 +47,8 @@
       noResults: "No app found.",
       footer: "All apps are free and their source code is on GitHub.",
       prerelease: "pre-release",
+      alphaHint: "Alpha version: early development",
+      alphaNote: "Alpha version: the game is in early development, so expect bugs and missing content.",
       noteWin: "The apps aren't code-signed, so Windows may say \"Windows protected your PC\". Click \"More info\" → \"Run anyway\".",
       noteAndroid: "To install the APK, open it on your phone and allow installs from that source when asked.",
       count: n => n === 1 ? "1 app" : `${n} apps`
@@ -97,11 +101,13 @@
     return term.toLowerCase().split(/\s+/).every(w => hay.includes(w));
   }
 
+  const badgeHtml = app => app.badge ? ` <span class="badge" title="${esc(t("alphaHint"))}">${esc(app.badge)}</span>` : "";
+
   function tile(app) {
     const v = (live[app.id] || {}).version;
     return `<button class="tile" type="button" data-id="${esc(app.id)}">
       ${iconHtml(app)}
-      <div><h3>${esc(app.name)}</h3><p>${esc(L(app.tagline))}</p></div>
+      <div><h3>${esc(app.name)}${badgeHtml(app)}</h3><p>${esc(L(app.tagline))}</p></div>
       ${v ? `<span class="ver">${esc(v)}</span>` : ""}
     </button>`;
   }
@@ -194,7 +200,7 @@
       <section class="app-head">
         ${iconHtml(app)}
         <div class="titles">
-          <h1>${esc(app.name)}</h1>
+          <h1>${esc(app.name)}${badgeHtml(app)}</h1>
           <p class="tag">${esc(L(app.tagline))}</p>
           <span class="cat">${esc(L(plat))}${cat ? " · " + esc(L(cat)) : ""}</span>
         </div>
@@ -212,6 +218,7 @@
         <div><h2>${esc(t("about"))}</h2><p>${esc(L(app.description))}</p></div>
         <div>${feats.length ? `<h2>${esc(t("features"))}</h2><ul class="features">${feats.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}</div>
       </section>
+      ${app.badge === "alpha" ? `<p class="note alpha-note">${esc(t("alphaNote"))}</p>` : ""}
       <p class="note">${esc(t(app.platform === "android" ? "noteAndroid" : "noteWin"))}</p>`;
     view.querySelectorAll(".shot").forEach(b => b.addEventListener("click", () => openLightbox(shotsOf(app), +b.dataset.i)));
     document.title = `${app.name} · polemarxos`;

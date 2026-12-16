@@ -358,7 +358,8 @@
         ]
       },
       "screenshots": [],
-      "platform": "windows"
+      "platform": "windows",
+      "badge": "alpha"
     },
     {
       "id": "evolution",
@@ -387,34 +388,8 @@
         ]
       },
       "screenshots": [],
-      "platform": "windows"
-    },
-    {
-      "id": "azs-editor-builder",
-      "repo": "Azeroth-Survivors-Save-Editor-Builder",
-      "name": "Azeroth Survivors Save Editor Builder",
-      "category": "games",
-      "icon": "",
-      "tagline": {
-        "el": "Ενημερώνει τον Save Editor του Azeroth Survivors από το exe του παιχνιδιού.",
-        "en": "Updates the Azeroth Survivors Save Editor from the game's exe."
-      },
-      "description": {
-        "el": "Όταν βγαίνει ενημέρωση του παιχνιδιού, σκανάρει το νέο AzerothSurvivors.exe, δείχνει τι άλλαξε και φτιάχνει νέο editor. Δουλεύει offline, χωρίς AI.",
-        "en": "When the game updates, it scans the new AzerothSurvivors.exe, shows what changed and builds a fresh editor. Works offline, no AI."
-      },
-      "features": {
-        "el": [
-          "Βρίσκει νέα achievements, ζώνες, pets, talents και εξοπλισμό",
-          "Εικονίδια εξοπλισμού χωρίς WoW client"
-        ],
-        "en": [
-          "Finds new achievements, zones, pets, talents and gear",
-          "Gear icons without a WoW client"
-        ]
-      },
-      "screenshots": [],
-      "platform": "windows"
+      "platform": "windows",
+      "badge": "alpha"
     },
     {
       "id": "aspida",
