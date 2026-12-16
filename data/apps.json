@@ -1,0 +1,879 @@
+{
+  "owner": "polemarxos",
+  "categories": [
+    {
+      "id": "ai",
+      "el": "Τεχνητή νοημοσύνη",
+      "en": "AI"
+    },
+    {
+      "id": "media",
+      "el": "Ήχος & βίντεο",
+      "en": "Audio & video"
+    },
+    {
+      "id": "system",
+      "el": "Ασφάλεια & σύστημα",
+      "en": "Security & system"
+    },
+    {
+      "id": "tools",
+      "el": "Χρήσιμα εργαλεία",
+      "en": "Utilities"
+    },
+    {
+      "id": "games",
+      "el": "Παιχνίδια",
+      "en": "Games"
+    }
+  ],
+  "apps": [
+    {
+      "id": "localmind",
+      "repo": "LocalMind",
+      "name": "LocalMind",
+      "category": "ai",
+      "icon": "icons/localmind.png",
+      "tagline": {
+        "el": "Τεχνητή νοημοσύνη στο δικό σου PC: συνομιλία, εικόνες, βίντεο, μουσική και φωνή.",
+        "en": "AI on your own PC: chat, pictures, video, music and voice."
+      },
+      "description": {
+        "el": "Τρέχει μοντέλα AI τοπικά, χωρίς λογαριασμό και χωρίς cloud. Κατεβάζεις ένα exe, διαλέγεις έτοιμο setup για την κάρτα γραφικών σου και είσαι έτοιμος. Μετά τη λήψη των μοντέλων δουλεύει και χωρίς internet.",
+        "en": "Runs AI models locally, with no account and no cloud. Download one exe, pick a ready-made setup for your graphics card, and you're done. Once the models are downloaded it works offline."
+      },
+      "features": {
+        "el": [
+          "Συνομιλία με μοντέλα GGUF (llama.cpp), συνημμένα, έγγραφα με παραπομπές, αναζήτηση στο web",
+          "Εικόνες και βίντεο με stable-diffusion.cpp (FLUX, Krea, Wan κ.ά.), LoRA, upscale",
+          "Τραγούδια με φωνή, ομιλία σε πολλές γλώσσες και κλωνοποίηση φωνής",
+          "«Φτιάξε μου μια εικόνα και μετά βίντεο» μέσα από τη συνομιλία",
+          "Ο Model Manager δείχνει μόνο ό,τι χωράει στη VRAM σου",
+          "Χρήση και από άλλες συσκευές του τοπικού δικτύου"
+        ],
+        "en": [
+          "Chat with GGUF models (llama.cpp), attachments, documents with citations, web search",
+          "Pictures and video with stable-diffusion.cpp (FLUX, Krea, Wan and more), LoRAs, upscaling",
+          "Songs with vocals, speech in many languages and voice cloning",
+          "\"Make me a picture, then a video\" straight from the chat",
+          "The Model Manager shows only what fits your VRAM",
+          "Usable from other devices on your local network"
+        ]
+      },
+      "screenshots": [
+        "docs/brand/social-preview.png"
+      ],
+      "platform": "windows"
+    },
+    {
+      "id": "board-game-studio",
+      "repo": "AI-board-game-creator",
+      "name": "Board Game Studio",
+      "category": "ai",
+      "icon": "icons/board-game-studio.png",
+      "tagline": {
+        "el": "Από το εγχειρίδιο ενός επιτραπέζιου σε παιχνίδι για Android, χωρίς προγραμματισμό.",
+        "en": "From a board game rulebook to an Android game, without programming."
+      },
+      "description": {
+        "el": "Ρίχνεις μέσα το PDF με τους κανόνες και τις εικόνες των καρτών και πατάς «Φτιάξε το παιχνίδι». Ένα ενσωματωμένο AI διαβάζει το εγχειρίδιο, κόβει τις κάρτες, γράφει τους κανόνες, τους δοκιμάζει με παίκτες-υπολογιστή και φτιάχνει την εφαρμογή. Όλα τρέχουν offline στο PC σου.",
+        "en": "Drop in the rulebook PDF and the card pictures, press Build my game. A built-in AI reads the manual, cuts out the cards, writes the rules, tests them with computer players and builds the app. Everything runs offline on your PC."
+      },
+      "features": {
+        "el": [
+          "Παιχνίδι με τον υπολογιστή, μέσω internet ή στο ίδιο Wi-Fi",
+          "Offline AI που επιλέγεται ανάλογα με τη VRAM/RAM σου",
+          "Φορητή έκδοση: τίποτα δεν εγκαθίσταται στα Windows",
+          "Γκαλερί με όλα τα παιχνίδια που έχεις φτιάξει"
+        ],
+        "en": [
+          "Play against the computer, over the internet or on the same Wi-Fi",
+          "Offline AI chosen by your VRAM/RAM",
+          "Portable: nothing is installed in Windows",
+          "Gallery of every game you've made"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/home.png",
+        "docs/screenshots/phone-games.png",
+        "docs/screenshots/settings.png"
+      ],
+      "platform": "windows"
+    },
+    {
+      "id": "subtitle-machine",
+      "repo": "Subtitle-Machine",
+      "name": "Subtitle Machine",
+      "category": "ai",
+      "icon": "icons/subtitle-machine.png",
+      "tagline": {
+        "el": "Μεταφρασμένοι υπότιτλοι για τα βίντεό σου, εντελώς offline.",
+        "en": "Translated subtitles for your videos, fully offline."
+      },
+      "description": {
+        "el": "Βγάζει υπότιτλους από το βίντεο, διαβάζει υπότιτλους-εικόνες (PGS/VobSub) με OCR ή κάνει απομαγνητοφώνηση του ήχου με whisper.cpp, και μεταφράζει τοπικά με το TranslateGemma. Τα εργαλεία κατεβαίνουν αυτόματα και η εφαρμογή ενημερώνεται μόνη της.",
+        "en": "Extracts subtitles from the video, reads image subtitles (PGS/VobSub) with OCR or transcribes the audio with whisper.cpp, then translates locally with TranslateGemma. Tools download automatically and the app updates itself."
+      },
+      "features": {
+        "el": [
+          "Συγχρονισμός κατεβασμένων υποτίτλων με το βίντεο",
+          "Επεξεργαστής υποτίτλων, ορθογραφικός έλεγχος, σύγκριση",
+          "Καθαρισμός υποτίτλων για άτομα με προβλήματα ακοής",
+          "Ελληνικό περιβάλλον"
+        ],
+        "en": [
+          "Sync downloaded subtitles to the video",
+          "Subtitle editor, spell check, comparison",
+          "Hearing-impaired cleanup",
+          "Greek and English interface"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/main-window.png",
+        "docs/screenshots/components-and-settings.png"
+      ],
+      "platform": "windows"
+    },
+    {
+      "id": "music-downloader",
+      "repo": "Music-Downloader",
+      "name": "Music Downloader",
+      "category": "media",
+      "icon": "icons/music-downloader.png",
+      "tagline": {
+        "el": "Κατεβάζει μουσική από YouTube, SoundCloud, Bandcamp και Spotify λίστες.",
+        "en": "Downloads music from YouTube, SoundCloud, Bandcamp and Spotify playlists."
+      },
+      "description": {
+        "el": "Αναζήτηση, ακρόαση πριν τη λήψη και καθαρά αρχεία ήχου με tags και εξώφυλλο. Βασίζεται στο yt-dlp και στο ffmpeg, που τα κατεβάζει και τα ενημερώνει μόνη της.",
+        "en": "Search, listen first, and get clean audio files with tags and cover art. Built on yt-dlp and ffmpeg, which it downloads and keeps up to date by itself."
+      },
+      "features": {
+        "el": [
+          "Αναζήτηση στο YouTube μέσα από την εφαρμογή",
+          "Λίστες, άλμπουμ και τραγούδια του Spotify",
+          "mp3, m4a, opus, flac, wav ή το αρχικό αρχείο",
+          "Αυτόματη λήψη νέων τραγουδιών από λίστες/κανάλια που ακολουθείς",
+          "Παραλείπει τραγούδια που έχεις ήδη"
+        ],
+        "en": [
+          "YouTube search inside the app",
+          "Spotify playlists, albums and songs",
+          "mp3, m4a, opus, flac, wav or original audio",
+          "Follows playlists/channels and grabs new songs",
+          "Skips songs you already have"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/main-window.png",
+        "docs/screenshots/search.png"
+      ],
+      "platform": "windows"
+    },
+    {
+      "id": "fotogramma",
+      "repo": "Fotogramma",
+      "name": "Fotogramma",
+      "category": "media",
+      "icon": "icons/fotogramma.png",
+      "tagline": {
+        "el": "Απλός video editor και μαζική μετατροπή βίντεο.",
+        "en": "Simple video editor and batch video converter."
+      },
+      "description": {
+        "el": "Κόψιμο, ένωση κλιπ, περιστροφή, crop και ήχος, με προεπισκόπηση και γραμμή χρόνου. Μετατρέπει πολλά βίντεο μαζί με έτοιμα presets. Το ffmpeg το κατεβάζει μόνη της.",
+        "en": "Trim, join clips, rotate, crop and adjust audio, with a preview and timeline. Converts many videos at once with ready-made presets. Downloads ffmpeg by itself."
+      },
+      "features": {
+        "el": [
+          "Γρήγορο κόψιμο χωρίς re-encode",
+          "Ένωση κλιπ με διαφορετική ανάλυση",
+          "Αυτόματη εύρεση μαύρων λωρίδων για crop",
+          "Εγκατάσταση χωρίς δικαιώματα διαχειριστή ή φορητή έκδοση"
+        ],
+        "en": [
+          "Instant lossless trim",
+          "Join clips of different resolutions",
+          "Automatic black-bar crop detection",
+          "Installer without admin rights, or portable"
+        ]
+      },
+      "screenshots": [],
+      "platform": "windows"
+    },
+    {
+      "id": "spectrogram",
+      "repo": "Spectrogram",
+      "name": "Spectrogram",
+      "category": "media",
+      "icon": "icons/spectrogram.png",
+      "tagline": {
+        "el": "Μετατρέπει εικόνες σε ήχο και ήχο σε εικόνες.",
+        "en": "Turns images into sound and sound into images."
+      },
+      "description": {
+        "el": "Μια εικόνα γίνεται ήχος σαν φασματογράφημα: άνοιξε το WAV σε αναλυτή φάσματος και θα εμφανιστεί η εικόνα. Δείχνει επίσης ζωντανό φασματογράφημα από το μικρόφωνο ή από τον ήχο του υπολογιστή.",
+        "en": "A picture becomes sound as a spectrogram: open the WAV in a spectrum analyzer and the picture appears. It also shows a live spectrogram of your microphone or your computer's sound."
+      },
+      "features": {
+        "el": [
+          "Εικόνα ή κείμενο σε WAV, και κρύψιμο εικόνας μέσα σε τραγούδι",
+          "Ήχος σε εικόνα με άξονες και υπόμνημα χρωμάτων",
+          "Επεξεργαστής φασματογραφήματος",
+          "Live Input με εγγραφή",
+          "Μαζική μετατροπή φακέλων"
+        ],
+        "en": [
+          "Image or text to WAV, and hide a picture inside a song",
+          "Sound to image with axes and colour legend",
+          "Spectrogram editor",
+          "Live Input with recording",
+          "Batch folder conversion"
+        ]
+      },
+      "screenshots": [],
+      "platform": "windows"
+    },
+    {
+      "id": "simple-firewall",
+      "repo": "Simple-Firewall",
+      "name": "Simple Firewall",
+      "category": "system",
+      "icon": "icons/simple-firewall.png",
+      "tagline": {
+        "el": "Το τείχος προστασίας των Windows, πιο εύκολο.",
+        "en": "Windows Firewall, made easy."
+      },
+      "description": {
+        "el": "Αποφασίζεις ανά πρόγραμμα τι βγαίνει στο internet, παίρνεις ειδοποίηση όταν κάτι καινούριο προσπαθεί να συνδεθεί και βλέπεις ποιες εφαρμογές χρησιμοποιούν τη σύνδεσή σου και πόσο.",
+        "en": "Decide per program what may go online, get a popup when something new tries to connect, and see which apps use your connection and how much."
+      },
+      "features": {
+        "el": [
+          "Κανόνες εισερχόμενης/εξερχόμενης κίνησης με διπλό κλικ",
+          "Προσωρινοί κανόνες (15 λεπτά, 1 ώρα, 24 ώρες)",
+          "Κατανάλωση δεδομένων ανά εφαρμογή",
+          "Εξαγωγή/εισαγωγή κανόνων"
+        ],
+        "en": [
+          "Inbound/outbound rules with a double-click",
+          "Temporary rules (15 min, 1 h, 24 h)",
+          "Data usage per app",
+          "Export/import rules"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/rules.png",
+        "docs/screenshots/data-usage.png",
+        "docs/screenshots/settings.png"
+      ],
+      "platform": "windows"
+    },
+    {
+      "id": "security-test",
+      "repo": "Security-Test",
+      "name": "Security Test",
+      "category": "system",
+      "icon": "icons/security-test.png",
+      "tagline": {
+        "el": "Ελέγχει αν το antivirus και το firewall σου αντιδρούν.",
+        "en": "Checks whether your antivirus and firewall react."
+      },
+      "description": {
+        "el": "Δοκιμάζει το antivirus με το αβλαβές αρχείο EICAR, ελέγχει το firewall, τις προστασίες των Windows και την έκθεση σε ransomware, και βγάζει βαθμολογία 0-100.",
+        "en": "Tests your antivirus with the harmless EICAR file, checks the firewall, Windows protections and ransomware exposure, and gives a 0-100 score."
+      },
+      "features": {
+        "el": [
+          "UAC, SmartScreen, Secure Boot, BitLocker, TPM",
+          "Κουμπιά διόρθωσης που ανοίγουν τη σωστή σελίδα των Windows",
+          "Αναφορά σε TXT / HTML / JSON και ιστορικό",
+          "Λειτουργία γραμμής εντολών"
+        ],
+        "en": [
+          "UAC, SmartScreen, Secure Boot, BitLocker, TPM",
+          "Fix buttons that open the right Windows page",
+          "TXT / HTML / JSON reports and history",
+          "Command line mode"
+        ]
+      },
+      "screenshots": [],
+      "platform": "windows"
+    },
+    {
+      "id": "oracle-server-dashboard",
+      "repo": "Oracle-Server-Dashboard",
+      "name": "Oracle Server Dashboard",
+      "category": "system",
+      "icon": "icons/oracle-server-dashboard.png",
+      "tagline": {
+        "el": "Παρακολούθηση Linux server μέσω SSH.",
+        "en": "Monitor a Linux server over SSH."
+      },
+      "description": {
+        "el": "Φτιαγμένο για VM στο Oracle Cloud, αλλά δουλεύει με κάθε Linux server με SSH. Δεν χρειάζεται εγκατάσταση τίποτα στον server.",
+        "en": "Made for an Oracle Cloud VM, but works with any Linux server over SSH. Nothing needs to be installed on the server."
+      },
+      "features": {
+        "el": [
+          "CPU, μνήμη, δίσκοι, δίκτυο και uptime με γραφήματα",
+          "Υπηρεσίες systemd: εκκίνηση, διακοπή, logs",
+          "Ειδοποιήσεις Windows όταν ο server πέφτει ή γεμίζει",
+          "Κονσόλα, αρχεία και απομακρυσμένη επιφάνεια εργασίας"
+        ],
+        "en": [
+          "CPU, memory, disks, network and uptime with charts",
+          "systemd services: start, stop, logs",
+          "Windows notifications when the server goes down or fills up",
+          "Console, files and remote desktop"
+        ]
+      },
+      "screenshots": [],
+      "platform": "windows"
+    },
+    {
+      "id": "ashen-crown",
+      "repo": "Ashen-Crown",
+      "name": "Ashen Crown",
+      "category": "games",
+      "icon": "",
+      "tagline": {
+        "el": "Co-op roguelike RPG τρίτου προσώπου για 1-4 παίκτες.",
+        "en": "Third-person co-op roguelike RPG for 1-4 players."
+      },
+      "description": {
+        "el": "Κατέβα όροφο-όροφο σε ένα καταραμένο κάστρο που φτιάχνεται κάθε φορά διαφορετικά, μέχρι τον θρόνο του Ashen King.",
+        "en": "Descend a procedurally generated cursed castle, floor by floor, to the Ashen King's throne."
+      },
+      "features": {
+        "el": [
+          "Τέσσερις κλάσεις: Knight, Pyromancer, Rogue, Warden",
+          "Dodge roll, ικανότητες και ultimate",
+          "Co-op με προσκλήσεις Steam"
+        ],
+        "en": [
+          "Four classes: Knight, Pyromancer, Rogue, Warden",
+          "Dodge roll, abilities and an ultimate",
+          "Co-op with Steam invites"
+        ]
+      },
+      "screenshots": [],
+      "platform": "windows"
+    },
+    {
+      "id": "evolution",
+      "repo": "Evolution",
+      "name": "Evolution",
+      "category": "games",
+      "icon": "",
+      "tagline": {
+        "el": "Ένα god-game όπου δεν είσαι θεός: απλώς παρακολουθείς.",
+        "en": "A god-game where you don't get to be god: you just watch."
+      },
+      "description": {
+        "el": "Δύο ζευγάρια ξυπνούν σε μια σπηλιά σε ένα νησί χωρίς τίποτα. Τους βλέπεις να ανακαλύπτουν πράγματα, να κάνουν παιδιά, να τσακώνονται και ίσως, μερικές εκατοντάδες χρόνια μετά, να χτίσουν πόλεις και πυραύλους.",
+        "en": "Two couples wake up in a cave on an island with nothing. You watch them figure things out, have kids, fight and maybe, a few hundred years later, build cities and rockets."
+      },
+      "features": {
+        "el": [
+          "Δεν μπορείς να βοηθήσεις, μόνο να παρακολουθείς",
+          "Ενημερώνεται μόνο του",
+          "Ελληνικό περιβάλλον"
+        ],
+        "en": [
+          "You can't help, only watch",
+          "Updates itself",
+          "Greek interface by default"
+        ]
+      },
+      "screenshots": [],
+      "platform": "windows"
+    },
+    {
+      "id": "azs-editor-builder",
+      "repo": "Azeroth-Survivors-Save-Editor-Builder",
+      "name": "Azeroth Survivors Save Editor Builder",
+      "category": "games",
+      "icon": "",
+      "tagline": {
+        "el": "Ενημερώνει τον Save Editor του Azeroth Survivors από το exe του παιχνιδιού.",
+        "en": "Updates the Azeroth Survivors Save Editor from the game's exe."
+      },
+      "description": {
+        "el": "Όταν βγαίνει ενημέρωση του παιχνιδιού, σκανάρει το νέο AzerothSurvivors.exe, δείχνει τι άλλαξε και φτιάχνει νέο editor. Δουλεύει offline, χωρίς AI.",
+        "en": "When the game updates, it scans the new AzerothSurvivors.exe, shows what changed and builds a fresh editor. Works offline, no AI."
+      },
+      "features": {
+        "el": [
+          "Βρίσκει νέα achievements, ζώνες, pets, talents και εξοπλισμό",
+          "Εικονίδια εξοπλισμού χωρίς WoW client"
+        ],
+        "en": [
+          "Finds new achievements, zones, pets, talents and gear",
+          "Gear icons without a WoW client"
+        ]
+      },
+      "screenshots": [],
+      "platform": "windows"
+    },
+    {
+      "id": "aspida",
+      "repo": "Android-Aspida",
+      "name": "Aspida",
+      "platform": "android",
+      "category": "system",
+      "icon": "icons/aspida.png",
+      "tagline": {
+        "el": "Firewall, ad blocker και WireGuard VPN μαζί, χωρίς root.",
+        "en": "Firewall, ad blocker and WireGuard VPN together, no root."
+      },
+      "description": {
+        "el": "Το Android αφήνει μόνο μία εφαρμογή VPN να τρέχει, γι’ αυτό firewall, ad blocker και WireGuard συνήθως δεν δουλεύουν μαζί. Η Aspida τα κάνει και τα τρία σε ένα VPN μέσα στο κινητό.",
+        "en": "Android allows only one VPN app at a time, so a firewall, an ad blocker and WireGuard normally can't run together. Aspida does all three in a single VPN on the phone."
+      },
+      "features": {
+        "el": [
+          "Μπλοκάρισμα εφαρμογών σε Wi-Fi και/ή δεδομένα",
+          "Ad blocker με λίστες AdGuard και EasyList",
+          "Σήραγγα WireGuard",
+          "App Auditor: τι δικαιώματα και trackers έχουν οι εφαρμογές σου"
+        ],
+        "en": [
+          "Block apps on Wi-Fi and/or mobile data",
+          "Ad blocker with AdGuard and EasyList lists",
+          "WireGuard tunnel",
+          "App Auditor: permissions and trackers of your apps"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png"
+      ]
+    },
+    {
+      "id": "phonevitals",
+      "repo": "Android-PhoneVitals",
+      "name": "PhoneVitals",
+      "platform": "android",
+      "category": "system",
+      "icon": "icons/phonevitals.png",
+      "tagline": {
+        "el": "Θερμοκρασία, μπαταρία, benchmark και πληροφορίες συστήματος.",
+        "en": "Temperature, battery, benchmarks and system info."
+      },
+      "description": {
+        "el": "Δείχνει τι ζεσταίνει το κινητό, την υγεία και τη φθορά της μπαταρίας, το ιστορικό φόρτισης και τον χρόνο οθόνης. Όλα μένουν στο κινητό.",
+        "en": "Shows what heats the phone, battery health and wear, charging history and screen time. Everything stays on the phone."
+      },
+      "features": {
+        "el": [
+          "Μπαταρία, ρεύμα (mA), ισχύς (W), θερμοκρασίες CPU/GPU",
+          "Ιστορικό με γραφήματα",
+          "Benchmarks",
+          "Πληροφορίες συστήματος"
+        ],
+        "en": [
+          "Battery, current (mA), power (W), CPU/GPU temperatures",
+          "History with graphs",
+          "Benchmarks",
+          "System info"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png"
+      ]
+    },
+    {
+      "id": "faros",
+      "repo": "Android-Faros",
+      "name": "Φάρος (Faros)",
+      "platform": "android",
+      "category": "tools",
+      "icon": "icons/faros.png",
+      "tagline": {
+        "el": "Εφημερεύοντα φαρμακεία, νοσοκομεία και ειδοποιήσεις για σεισμούς και φωτιές.",
+        "en": "On-duty pharmacies, hospitals and alerts for earthquakes and fires."
+      },
+      "description": {
+        "el": "Όλα τα επείγοντα της Ελλάδας σε μία εφαρμογή, με τα πιο κοντινά πρώτα. Μόνο για Ελλάδα.",
+        "en": "Everything urgent in Greece in one app, nearest first. Greece only."
+      },
+      "features": {
+        "el": [
+          "Εφημερεύοντα φαρμακεία και νοσοκομεία",
+          "Ειδοποιήσεις για σεισμούς, φωτιές, πλημμύρες, χιόνια, καύσωνα και ανέμους",
+          "Χάρτες"
+        ],
+        "en": [
+          "On-duty pharmacies and hospitals",
+          "Alerts for earthquakes, fires, floods, snow, heatwaves and strong winds",
+          "Maps"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png",
+        "store/screenshots/4.png",
+        "store/screenshots/5.png"
+      ]
+    },
+    {
+      "id": "parkpin",
+      "repo": "Android-ParkPin",
+      "name": "ParkPin",
+      "platform": "android",
+      "category": "tools",
+      "icon": "icons/parkpin.png",
+      "tagline": {
+        "el": "Θυμάται πού πάρκαρες.",
+        "en": "Remembers where you parked."
+      },
+      "description": {
+        "el": "Όταν αποσυνδέεται το Bluetooth του αυτοκινήτου, το ParkPin αποθηκεύει μόνο του τη θέση σου. Πατάς «Πήγαινε εκεί» και οι Χάρτες Google σε πάνε πίσω στο αυτοκίνητο.",
+        "en": "When your car's Bluetooth disconnects, ParkPin saves your location by itself. Tap Walk there and Google Maps takes you back to the car."
+      },
+      "features": {
+        "el": [
+          "Αυτόματη αποθήκευση με το Bluetooth του αυτοκινήτου",
+          "Όροφος, σημείωση και φωτογραφία για κάθε θέση",
+          "Ιστορικό θέσεων",
+          "Widgets αρχικής οθόνης"
+        ],
+        "en": [
+          "Auto save when the car's Bluetooth disconnects",
+          "Level, note and photo for each spot",
+          "Parking history",
+          "Home Screen widgets"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png"
+      ]
+    },
+    {
+      "id": "nightframe",
+      "repo": "Android-NightFrame",
+      "name": "NightFrame",
+      "platform": "android",
+      "category": "tools",
+      "icon": "icons/nightframe.png",
+      "tagline": {
+        "el": "Πλάνο νυχτερινού ουρανού για φωτογράφους.",
+        "en": "Night sky planner for photographers."
+      },
+      "description": {
+        "el": "Βρες τον πυρήνα του Γαλαξία, ακολούθησε τη Σελήνη, πρόλαβε τη χρυσή και τη μπλε ώρα και μη χάσεις καμία έκλειψη ή βροχή διαττόντων. Οι υπολογισμοί γίνονται στο κινητό.",
+        "en": "Find the Milky Way core, follow the Moon, catch golden and blue hour, and never miss an eclipse or a meteor shower. Calculations run on the phone."
+      },
+      "features": {
+        "el": [
+          "Βαθμολογία νυχτερινού ουρανού με πρόγνωση νεφών",
+          "Φάσεις Σελήνης, ανατολή και δύση",
+          "Παράθυρο του Γαλαξία",
+          "Εκλείψεις και βροχές διαττόντων"
+        ],
+        "en": [
+          "Night sky score with cloud forecast",
+          "Moon phases, rise and set",
+          "Milky Way window",
+          "Eclipses and meteor showers"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png"
+      ]
+    },
+    {
+      "id": "eortologio",
+      "repo": "Android-Eortologio",
+      "name": "Εορτολόγιο",
+      "platform": "android",
+      "category": "tools",
+      "icon": "icons/eortologio.png",
+      "tagline": {
+        "el": "Ορθόδοξο εορτολόγιο για γιορτές και γενέθλια, με αγιολόγιο.",
+        "en": "Greek Orthodox name days and birthdays, with lives of the saints."
+      },
+      "description": {
+        "el": "Ποιοι γιορτάζουν σήμερα, ο άγιος της ημέρας με σύντομο βίο, νηστεία, και ποιος από τις επαφές σου γιορτάζει ή έχει γενέθλια. Χωρίς διαφημίσεις, και οι επαφές δεν φεύγουν ποτέ από το κινητό.",
+        "en": "Who celebrates today, the saint of the day with a short life, fasting, and which of your contacts has a name day or birthday. No ads, and contacts never leave the phone."
+      },
+      "features": {
+        "el": [
+          "Γιορτές με υποκοριστικά",
+          "Αγιολόγιο με εικόνες",
+          "Υπενθυμίσεις για τις επαφές σου",
+          "Νηστεία, φάση σελήνης, ανατολή και δύση"
+        ],
+        "en": [
+          "Name days with nicknames",
+          "Lives of the saints with icons",
+          "Reminders for your contacts",
+          "Fasting, moon phase, sunrise and sunset"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png"
+      ]
+    },
+    {
+      "id": "media-downloader",
+      "repo": "Android-Media-Downloader",
+      "name": "Media Downloader",
+      "platform": "android",
+      "category": "media",
+      "icon": "icons/media-downloader.png",
+      "tagline": {
+        "el": "Αναζήτηση, αναπαραγωγή και λήψη μουσικής και βίντεο στο κινητό.",
+        "en": "Search, play and download music and videos on your phone."
+      },
+      "description": {
+        "el": "YouTube, YouTube Music, SoundCloud, λίστες Spotify και πολλά άλλα sites. Το μικρό αδελφάκι του Music Downloader για Windows.",
+        "en": "YouTube, YouTube Music, SoundCloud, Spotify links and many more sites. The little brother of Music Downloader for Windows."
+      },
+      "features": {
+        "el": [
+          "Μία αναζήτηση για τραγούδια και βίντεο",
+          "Αναπαραγωγή με ένα άγγιγμα",
+          "Λίστες Spotify",
+          "Ουρά λήψεων"
+        ],
+        "en": [
+          "One search for songs and videos",
+          "Tap to play",
+          "Spotify playlists",
+          "Download queue"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png",
+        "store/screenshots/settings.png"
+      ]
+    },
+    {
+      "id": "spectrogram-android",
+      "repo": "Android-Spectrogram",
+      "name": "Spectrogram for Android",
+      "platform": "android",
+      "category": "media",
+      "icon": "icons/spectrogram-android.png",
+      "tagline": {
+        "el": "Δες τον ήχο και άκου εικόνες.",
+        "en": "See sound and hear pictures."
+      },
+      "description": {
+        "el": "Ζωντανό φασματογράφημα από το μικρόφωνο, εικόνα ή κείμενο σε ήχο και ήχος σε εικόνα. Το αδελφάκι του Spectrogram για Windows.",
+        "en": "Live microphone spectrogram, picture or text to sound, and sound to picture. The sibling of Spectrogram for Windows."
+      },
+      "features": {
+        "el": [
+          "Live φασματογράφημα με νότα και συχνότητα",
+          "Εικόνα/φωτογραφία/κείμενο σε WAV",
+          "Ήχος σε εικόνα",
+          "Εγγραφή σε WAV"
+        ],
+        "en": [
+          "Live spectrogram with note and frequency",
+          "Picture/photo/text to WAV",
+          "Sound to image",
+          "Record to WAV"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png"
+      ]
+    },
+    {
+      "id": "dungeon-draft",
+      "repo": "Android-Dungeon-Draft",
+      "name": "Dungeon Draft",
+      "platform": "android",
+      "category": "games",
+      "icon": "icons/dungeon-draft.png",
+      "tagline": {
+        "el": "Χτίσε το μπουντρούμι και ελπίζεις να επιζήσει ο ήρωας.",
+        "en": "Build the dungeon. Hope your hero survives it."
+      },
+      "description": {
+        "el": "Roguelike deckbuilder: σε κάθε όροφο στήνεις τον δρόμο με κάρτες-δωμάτια και ο ήρωας τον περπατά μόνος του, πολεμώντας, μαζεύοντας λάφυρα και θεραπεύοντας.",
+        "en": "Roguelike deckbuilder: each floor you lay room cards to build the path, then the hero walks it alone, fighting, looting and healing."
+      },
+      "features": {
+        "el": [
+          "3 ήρωες, 10 όροφοι, 2 bosses",
+          "26 κάρτες-δωμάτια και 15 αντικείμενα",
+          "Κατασκήνωση, perks και ξεκλειδώματα"
+        ],
+        "en": [
+          "3 heroes, 10 floors, 2 bosses",
+          "26 room cards and 15 gear items",
+          "Camp, perks and unlocks"
+        ]
+      },
+      "screenshots": [
+        "hub/screens/1.jpg",
+        "hub/screens/2.jpg",
+        "hub/screens/3.jpg",
+        "hub/screens/4.jpg",
+        "hub/screens/5.jpg"
+      ]
+    },
+    {
+      "id": "brickmates",
+      "repo": "Android-Brickmates",
+      "name": "Brickmates",
+      "platform": "android",
+      "category": "games",
+      "icon": "icons/brickmates.png",
+      "tagline": {
+        "el": "Co-op brick breaker για δύο.",
+        "en": "Co-op brick breaker for two."
+      },
+      "description": {
+        "el": "Εσύ και ο φίλος σου ελέγχετε από μια ρακέτα, μία κάτω και μία πάνω, με τα τουβλάκια στη μέση. Μοιράζεστε τις ζωές και στέλνετε δώρα ο ένας στον άλλον.",
+        "en": "You and your mate each control a paddle, one at the bottom and one at the top, with the bricks in the middle. You share lives and pass gifts to each other."
+      },
+      "features": {
+        "el": [
+          "50 πίστες σε 5 κόσμους",
+          "Combo όταν χτυπάτε εναλλάξ",
+          "Δώρα και power-ups",
+          "Θέματα και καλλυντικά"
+        ],
+        "en": [
+          "50 levels in 5 worlds",
+          "Combos for hitting in turns",
+          "Gifts and power-ups",
+          "Themes and cosmetics"
+        ]
+      },
+      "screenshots": [
+        "hub/shots/1.jpg",
+        "hub/shots/2.jpg",
+        "hub/shots/3.jpg",
+        "hub/shots/4.jpg",
+        "hub/shots/5.jpg",
+        "hub/shots/6.jpg"
+      ]
+    },
+    {
+      "id": "highway-dodge",
+      "repo": "Endless-Highway-Dodge",
+      "name": "Endless Highway Dodge",
+      "platform": "android",
+      "category": "games",
+      "icon": "icons/highway-dodge.png",
+      "tagline": {
+        "el": "Σύρε, απόφυγε, μη μείνεις από καύσιμα.",
+        "en": "Swipe. Dodge. Don't run dry."
+      },
+      "description": {
+        "el": "Οδηγείς σε αυτοκινητόδρομο τριών λωρίδων, αλλάζεις λωρίδα για να αποφύγεις την κίνηση και μαζεύεις καύσιμα πριν αδειάσει το ρεζερβουάρ. Η ταχύτητα όλο ανεβαίνει.",
+        "en": "Drive down a 3-lane highway, swipe to dodge the traffic and grab fuel cans before the tank runs dry. The speed keeps going up."
+      },
+      "features": {
+        "el": [
+          "Νομίσματα, near-miss και combos",
+          "Power-ups: ασπίδα, μαγνήτης, nitro",
+          "Γκαράζ με αναβαθμίσεις και 5 αυτοκίνητα"
+        ],
+        "en": [
+          "Coins, near-misses and combos",
+          "Power-ups: shield, magnet, nitro",
+          "Garage with upgrades and 5 cars"
+        ]
+      },
+      "screenshots": [
+        "hub/shots/1.jpg",
+        "hub/shots/2.jpg",
+        "hub/shots/3.jpg",
+        "hub/shots/4.jpg",
+        "hub/shots/5.jpg"
+      ]
+    },
+    {
+      "id": "meadow-snake",
+      "repo": "Snake3D",
+      "name": "Meadow Snake",
+      "platform": "android",
+      "category": "games",
+      "icon": "icons/meadow-snake.png",
+      "tagline": {
+        "el": "Το κλασικό Snake σε 3D.",
+        "en": "Classic Snake in 3D."
+      },
+      "description": {
+        "el": "Οδηγείς ένα low-poly φίδι σε ένα ηλιόλουστο λιβάδι, τρως μήλα, πιάνεις πεταλούδες και μεγαλώνεις όσο αντέχεις, χωρίς να πέσεις σε δέντρα, πέτρες ή στην ουρά σου.",
+        "en": "Steer a low-poly snake around a sunny meadow, eat apples, catch butterflies and grow as long as you can without crashing into trees, rocks or your own tail."
+      },
+      "features": {
+        "el": [
+          "Classic και καθημερινή πρόκληση",
+          "Power-ups, καιρός και μέρα/νύχτα",
+          "Online βαθμολογίες και παιχνίδι με φίλους"
+        ],
+        "en": [
+          "Classic mode and daily challenge",
+          "Power-ups, weather and day/night",
+          "Online leaderboards and play with friends"
+        ]
+      },
+      "screenshots": []
+    },
+    {
+      "id": "balloon-siege",
+      "repo": "Android-Balloon-Siege",
+      "name": "Balloon Siege",
+      "platform": "android",
+      "category": "games",
+      "icon": "",
+      "tagline": {
+        "el": "Arcade σε στιλ Pang: πυροβόλα, σπάσε και σκάσε μπαλόνια σε όλο τον κόσμο.",
+        "en": "Pang-style arcade: shoot, split and pop balloons around the world."
+      },
+      "description": {
+        "el": "Το καμάκι σου ρίχνει ίσια πάνω· τα μεγάλα μπαλόνια σπάνε σε δύο μικρότερα και τα πιο μικρά σκάνε. Καθάρισε την πίστα πριν τελειώσει ο χρόνος.",
+        "en": "Your harpoon shoots straight up; big balloons split into two smaller ones, the smallest just pop. Clear every balloon before time runs out."
+      },
+      "features": {
+        "el": [
+          "World Tour με 50 πίστες",
+          "Ειδικά μπαλόνια: εξάγωνα, πάγος, βόμβες, χρυσά",
+          "Power-ups και chain combo"
+        ],
+        "en": [
+          "World Tour with 50 stages",
+          "Special balloons: hexagons, ice, bombs, gold",
+          "Power-ups and chain combos"
+        ]
+      },
+      "screenshots": []
+    }
+  ],
+  "platforms": [
+    {
+      "id": "windows",
+      "el": "Windows",
+      "en": "Windows"
+    },
+    {
+      "id": "android",
+      "el": "Android",
+      "en": "Android"
+    }
+  ]
+}

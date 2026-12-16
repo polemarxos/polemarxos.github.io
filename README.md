@@ -1,0 +1,33 @@
+# polemarxos · Apps for Windows and Android
+
+A simple launcher page for all my public apps: pick an app, see what it does, its screenshots and download the
+latest version.
+
+**Site:** https://polemarxos.github.io/
+
+## How it works
+
+- `data/apps.json`: the list of apps (name, repo, platform, category, description, features, screenshots), in
+  Greek and English. Add an app here and it shows up on the site.
+- `data/live.json`: latest version, download file and size for every app. The **Update app info** workflow
+  rebuilds it from each repo's GitHub Releases every 6 hours, on every change to `apps.json`, and when run by
+  hand from the Actions tab. If it's missing, the page asks GitHub's API directly.
+- Screenshots are loaded straight from each app's repo, so new screenshots there appear here by themselves.
+  If an app lists none, the workflow looks in `docs/screenshots`, `store/screenshots`, `screenshots` and
+  `hub/screens`.
+- Icons live in `icons/`. Apps without an icon get a coloured tile with their initials.
+
+Only public repos are listed.
+
+## Adding an app
+
+1. Add an entry to `data/apps.json` (copy an existing one; `platform` is `windows` or `android`).
+2. Put its icon in `icons/` as a PNG (256×256 is enough).
+3. Push. The workflow fills in the version and download link.
+
+## Run locally
+
+```
+python -m http.server 8000
+```
+then open http://localhost:8000.
