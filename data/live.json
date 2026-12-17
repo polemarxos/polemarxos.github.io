@@ -182,12 +182,14 @@
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Snake3D/releases/tag/v2.9.1-build49",
   "screenshots": [
-   "docs/screenshots/beach.jpg",
-   "docs/screenshots/candy.jpg",
-   "docs/screenshots/desert.jpg",
-   "docs/screenshots/mushroom.jpg",
-   "docs/screenshots/replay.gif",
-   "docs/screenshots/wardrobe.jpg"
+   "docs/screenshots/1.jpg",
+   "docs/screenshots/2.jpg",
+   "docs/screenshots/3.jpg",
+   "docs/screenshots/4.jpg",
+   "docs/screenshots/5.jpg",
+   "docs/screenshots/6.jpg",
+   "docs/screenshots/7.jpg",
+   "docs/screenshots/replay.gif"
   ],
   "size": 23417253,
   "version": "v2.9.1-build49"
