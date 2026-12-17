@@ -1,11 +1,11 @@
 {
  "ashen-crown": {
-  "date": "2026-12-16T22:29:25Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.46/AshenCrown-Windows.zip",
+  "date": "2026-12-17T03:09:10Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.47/AshenCrown-Windows.zip",
   "file": "AshenCrown-Windows.zip",
   "icon": "",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.46",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.47",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -16,8 +16,8 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 308294143,
-  "version": "v0.3.46"
+  "size": 409757427,
+  "version": "v0.3.47"
  },
  "aspida": {
   "date": "2026-12-15T22:51:21Z",
@@ -116,12 +116,12 @@
   "version": "v1.9.0"
  },
  "evolution": {
-  "date": "2026-12-17T00:31:04Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.54/Evolution-Windows.zip",
+  "date": "2026-12-17T05:09:44Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.55/Evolution-Windows.zip",
   "file": "Evolution-Windows.zip",
   "icon": "",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.54",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.55",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-child-copying.jpg",
@@ -132,8 +132,8 @@
    "docs/screenshots/09-space-station.jpg",
    "docs/screenshots/10-interface.jpg"
   ],
-  "size": 173047892,
-  "version": "v0.1.54"
+  "size": 173053762,
+  "version": "v0.1.55"
  },
  "faros": {
   "date": "2026-12-16T11:50:07Z",
@@ -152,18 +152,18 @@
   "version": "v1.6.0"
  },
  "fotogramma": {
-  "date": "2026-12-17T01:49:17Z",
-  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.1.0/Fotogramma-Setup-2.1.0.exe",
-  "file": "Fotogramma-Setup-2.1.0.exe",
+  "date": "2026-12-17T01:53:47Z",
+  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.1.1/Fotogramma-Setup-2.1.1.exe",
+  "file": "Fotogramma-Setup-2.1.1.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.1.0",
+  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.1.1",
   "screenshots": [
    "docs/screenshots/1-editor.png",
    "docs/screenshots/2-batch.png",
    "docs/screenshots/3-preset.png"
   ],
-  "size": 62801083,
-  "version": "2.1.0"
+  "size": 62799671,
+  "version": "2.1.1"
  },
  "highway-dodge": {
   "date": "2026-12-16T14:43:26Z",
@@ -260,14 +260,14 @@
   "version": "v1.7.1"
  },
  "nipsis": {
-  "date": "2026-12-17T01:41:44Z",
-  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.2.0/Nipsis-Setup-1.2.0.exe",
-  "file": "Nipsis-Setup-1.2.0.exe",
+  "date": "2026-12-17T02:49:06Z",
+  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.4.0/Nipsis-Setup-1.4.0.exe",
+  "file": "Nipsis-Setup-1.4.0.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.2.0",
+  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.4.0",
   "screenshots": [],
-  "size": 46799091,
-  "version": "1.2.0"
+  "size": 46807882,
+  "version": "1.4.0"
  },
  "oracle-server-dashboard": {
   "date": "2026-12-16T23:53:30Z",
