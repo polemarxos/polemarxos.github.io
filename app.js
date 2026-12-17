@@ -177,7 +177,7 @@
       let s;
       if (app.platform === "android") { if (!n.endsWith(".apk")) return -1; s = 50; }
       else {
-        if (/linux|mac|osx/.test(n)) return -1;
+        if (/(^|[-_. ])(linux|mac|macos|osx)([-_. ]|$)/.test(n)) return -1;
         if (n.endsWith(".exe")) s = 50 + (/setup|install/.test(n) ? 30 : 0) + (n.includes("standalone") ? 10 : 0);
         else if (n.endsWith(".msi")) s = 70;
         else if (n.endsWith(".zip")) s = 30 + (n.includes("win") ? 10 : 0);

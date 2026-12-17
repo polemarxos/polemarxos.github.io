@@ -51,7 +51,7 @@ def pick_asset(assets, platform, app_name):
         else:
             if n.endswith((".sha256", ".sig", ".txt", ".json", ".apk", ".aab", ".png", ".jpg")):
                 return -1
-            if "linux" in n or "mac" in n or "osx" in n:
+            if re.search(r"(^|[-_. ])(linux|mac|macos|osx)([-_. ]|$)", n):
                 return -1
             if n.endswith(".exe"):
                 s = 50 + (30 if "setup" in n or "install" in n else 0) + (10 if "standalone" in n else 0)
