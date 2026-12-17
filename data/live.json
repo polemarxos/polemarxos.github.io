@@ -122,7 +122,16 @@
   "icon": "",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.54",
-  "screenshots": [],
+  "screenshots": [
+   "docs/screenshots/01-copper.jpg",
+   "docs/screenshots/02-child-copying.jpg",
+   "docs/screenshots/03-cooking.jpg",
+   "docs/screenshots/04-meadow.jpg",
+   "docs/screenshots/05-snowman.jpg",
+   "docs/screenshots/06-industrial-town.jpg",
+   "docs/screenshots/07-market.jpg",
+   "docs/screenshots/08-future-city.jpg"
+  ],
   "size": 173047892,
   "version": "v0.1.54"
  },
@@ -251,14 +260,14 @@
   "version": "v1.7.1"
  },
  "nipsis": {
-  "date": "2026-12-17T01:11:01Z",
-  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.1.3/Nipsis-Setup-1.1.3.exe",
-  "file": "Nipsis-Setup-1.1.3.exe",
+  "date": "2026-12-17T01:41:44Z",
+  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.2.0/Nipsis-Setup-1.2.0.exe",
+  "file": "Nipsis-Setup-1.2.0.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.1.3",
+  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.2.0",
   "screenshots": [],
-  "size": 46790497,
-  "version": "1.1.3"
+  "size": 46799091,
+  "version": "1.2.0"
  },
  "oracle-server-dashboard": {
   "date": "2026-12-16T23:53:30Z",
