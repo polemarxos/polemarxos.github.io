@@ -165,12 +165,34 @@
       return `<a class="btn primary" href="${esc(info.download)}">${DL_SVG}${esc(t(isApk ? "downloadApk" : "download"))}</a>
         <span class="meta">${esc(meta)}<br>${esc(info.file || "")}</span>`;
     }
-    if (info.releaseUrl) return `<a class="btn primary" href="${esc(info.releaseUrl)}" rel="noopener">${DL_SVG}${esc(t("releases"))}</a>
+    if (info.releaseUrl) return `<a class="btn primary" href="${esc(repoUrl(app))}/releases/latest" rel="noopener">${DL_SVG}${esc(t(isApk ? "downloadApk" : "download"))}</a>
         <span class="meta">${esc([info.version, fmtDate(info.date)].filter(Boolean).join(" · "))}</span>`;
     return `<span class="btn disabled">${esc(t("soon"))}</span>`;
   }
 
+  function pickAsset(assets, app) {
+    const compact = app.name.toLowerCase().replace(/[^a-z0-9]/g, "");
+    const score = a => {
+      const n = a.name.toLowerCase();
+      let s;
+      if (app.platform === "android") { if (!n.endsWith(".apk")) return -1; s = 50; }
+      else {
+        if (/linux|mac|osx/.test(n)) return -1;
+        if (n.endsWith(".exe")) s = 50 + (/setup|install/.test(n) ? 30 : 0) + (n.includes("standalone") ? 10 : 0);
+        else if (n.endsWith(".msi")) s = 70;
+        else if (n.endsWith(".zip")) s = 30 + (n.includes("win") ? 10 : 0);
+        else return -1;
+      }
+      if (/arm64|armeabi|x86|v7a|v8a|test/.test(n)) s -= 20;
+      if (compact && n.startsWith(compact.slice(0, 8))) s += 5;
+      return s;
+    };
+    return assets.filter(a => score(a) > 0).sort((x, y) => score(y) - score(x))[0];
+  }
+
   async function fetchLive(app) {
+    const key = "rel:" + app.repo;
+    try { const c = JSON.parse(sessionStorage.getItem(key) || "null"); if (c && Date.now() - c.t < 600000) return c.info; } catch { /* no storage */ }
     const base = `https://api.github.com/repos/${cfg.owner}/${app.repo}`;
     const info = {};
     try {
@@ -179,15 +201,15 @@
       if (!rel && r.status === 404) { r = await fetch(base + "/releases?per_page=1"); const a = r.ok ? await r.json() : []; rel = a[0] || null; }
       if (rel) {
         Object.assign(info, { version: rel.tag_name || rel.name, date: rel.published_at, releaseUrl: rel.html_url, prerelease: !!rel.prerelease });
-        const assets = rel.assets || [];
-        const pick = app.platform === "android"
-          ? assets.find(a => /\.apk$/i.test(a.name))
-          : assets.find(a => /(setup|install).*\.exe$/i.test(a.name)) || assets.find(a => /\.(exe|msi)$/i.test(a.name)) || assets.find(a => /win.*\.zip$/i.test(a.name)) || assets.find(a => /\.zip$/i.test(a.name) && !/linux|mac/i.test(a.name));
+        const pick = pickAsset(rel.assets || [], app);
         if (pick) Object.assign(info, { download: pick.browser_download_url, file: pick.name, size: pick.size });
+      } else if (r.ok || r.status === 404) {
+        info.none = true; // no release yet
       } else if (!r.ok && r.status !== 404) {
-        info.releaseUrl = repoUrl(app) + "/releases"; // rate-limited: fall back to the releases page
+        return {}; // rate-limited: keep what data/live.json says
       }
-    } catch { info.releaseUrl = repoUrl(app) + "/releases"; }
+    } catch { return {}; }
+    try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), info })); } catch { /* no storage */ }
     return info;
   }
 
@@ -225,7 +247,8 @@
     document.title = `${app.name} · polemarxos`;
 
     fetchLive(app).then(info => {
-      if (!info.version && live[app.id] && live[app.id].version) return; // rate-limited: keep cached info
+      if (info.none) { live[app.id] = {}; const dl = $("#dl"); if (dl) dl.innerHTML = downloadBlock(app); return; }
+      if (!info.version) { if (live[app.id] === undefined) { live[app.id] = { releaseUrl: repoUrl(app) + "/releases/latest" }; const dl = $("#dl"); if (dl) dl.innerHTML = downloadBlock(app); } return; }
       live[app.id] = Object.assign({}, live[app.id], info);
       {
         const dl = $("#dl");

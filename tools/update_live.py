@@ -37,24 +37,36 @@ def natural(path):
     return [int(p) if p.isdigit() else p.lower() for p in re.split(r"(\d+)", path)]
 
 
-def pick_asset(assets, platform):
-    """Android: the APK. Windows: an installer, then a standalone exe, then a Windows zip."""
+def pick_asset(assets, platform, app_name):
+    """The one file a visitor should get: Android the universal APK, Windows an installer, then a
+    standalone exe, then a Windows zip."""
+    compact = re.sub(r"[^a-z0-9]", "", app_name.lower())
+
     def score(a):
         n = a["name"].lower()
         if platform == "android":
-            return 50 if n.endswith(".apk") else -1
-        if n.endswith((".sha256", ".sig", ".txt", ".json", ".apk", ".aab")):
-            return -1
-        if "linux" in n or "mac" in n or "osx" in n:
-            return -1
-        s = 0
-        if n.endswith(".exe"):
-            s = 50 + (30 if "setup" in n or "install" in n else 0)
-        elif n.endswith(".msi"):
-            s = 70
-        elif n.endswith(".zip"):
-            s = 30 + (10 if "win" in n else 0)
+            if not n.endswith(".apk"):
+                return -1
+            s = 50
+        else:
+            if n.endswith((".sha256", ".sig", ".txt", ".json", ".apk", ".aab", ".png", ".jpg")):
+                return -1
+            if "linux" in n or "mac" in n or "osx" in n:
+                return -1
+            if n.endswith(".exe"):
+                s = 50 + (30 if "setup" in n or "install" in n else 0) + (10 if "standalone" in n else 0)
+            elif n.endswith(".msi"):
+                s = 70
+            elif n.endswith(".zip"):
+                s = 30 + (10 if "win" in n else 0)
+            else:
+                return -1
+        if re.search(r"arm64|armeabi|x86|v7a|v8a|test", n):
+            s -= 20  # per-CPU or test builds: the universal one is the safe pick
+        if compact and n.startswith(compact[:8]):
+            s += 5  # e.g. MediaDownloader.apk over the old MusicDownloader.apk
         return s
+
     ranked = sorted((a for a in assets if score(a) > 0), key=score, reverse=True)
     return ranked[0] if ranked else None
 
@@ -76,7 +88,7 @@ def main():
             info["date"] = rel.get("published_at")
             info["releaseUrl"] = rel.get("html_url")
             info["prerelease"] = bool(rel.get("prerelease"))
-            a = pick_asset(rel.get("assets", []), app.get("platform", "windows"))
+            a = pick_asset(rel.get("assets", []), app.get("platform", "windows"), app["name"])
             if a:
                 info["download"] = a["browser_download_url"]
                 info["file"] = a["name"]
