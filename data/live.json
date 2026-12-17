@@ -6,7 +6,16 @@
   "icon": "",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.46",
-  "screenshots": [],
+  "screenshots": [
+   "hub/screens/1.jpg",
+   "hub/screens/2.jpg",
+   "hub/screens/3.jpg",
+   "hub/screens/4.jpg",
+   "hub/screens/5.jpg",
+   "hub/screens/6.jpg",
+   "hub/screens/7.jpg",
+   "hub/screens/8.jpg"
+  ],
   "size": 308294143,
   "version": "v0.3.46"
  },
@@ -134,14 +143,18 @@
   "version": "v1.6.0"
  },
  "fotogramma": {
-  "date": "2026-12-17T00:09:12Z",
-  "download": "https://github.com/polemarxos/Fotogramma/releases/download/1.1.1/Fotogramma-Setup-1.1.1.exe",
-  "file": "Fotogramma-Setup-1.1.1.exe",
+  "date": "2026-12-17T01:17:25Z",
+  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.0.1/Fotogramma-Setup-2.0.1.exe",
+  "file": "Fotogramma-Setup-2.0.1.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/1.1.1",
-  "screenshots": [],
-  "size": 62726708,
-  "version": "1.1.1"
+  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.0.1",
+  "screenshots": [
+   "docs/screenshots/1-editor.png",
+   "docs/screenshots/2-batch.png",
+   "docs/screenshots/3-preset.png"
+  ],
+  "size": 62787689,
+  "version": "2.0.1"
  },
  "highway-dodge": {
   "date": "2026-12-16T14:43:26Z",
@@ -238,14 +251,14 @@
   "version": "v1.7.1"
  },
  "nipsis": {
-  "date": "2026-12-17T00:43:45Z",
-  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.1.1/Nipsis-Setup-1.1.1.exe",
-  "file": "Nipsis-Setup-1.1.1.exe",
+  "date": "2026-12-17T01:11:01Z",
+  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.1.3/Nipsis-Setup-1.1.3.exe",
+  "file": "Nipsis-Setup-1.1.3.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.1.1",
+  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.1.3",
   "screenshots": [],
-  "size": 46789388,
-  "version": "1.1.1"
+  "size": 46790497,
+  "version": "1.1.3"
  },
  "oracle-server-dashboard": {
   "date": "2026-12-16T23:53:30Z",
