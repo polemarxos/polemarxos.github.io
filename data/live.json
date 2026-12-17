@@ -3,6 +3,7 @@
   "date": "2026-12-16T22:29:25Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.46/AshenCrown-Windows.zip",
   "file": "AshenCrown-Windows.zip",
+  "icon": "",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.46",
   "screenshots": [],
@@ -109,6 +110,7 @@
   "date": "2026-12-16T12:14:12Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.53/Evolution-Windows.zip",
   "file": "Evolution-Windows.zip",
+  "icon": "",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.53",
   "screenshots": [],
@@ -132,14 +134,14 @@
   "version": "v1.6.0"
  },
  "fotogramma": {
-  "date": "2026-12-16T23:26:11Z",
-  "download": "https://github.com/polemarxos/Fotogramma/releases/download/1.1.0/Fotogramma-Setup-1.1.0.exe",
-  "file": "Fotogramma-Setup-1.1.0.exe",
+  "date": "2026-12-17T00:09:12Z",
+  "download": "https://github.com/polemarxos/Fotogramma/releases/download/1.1.1/Fotogramma-Setup-1.1.1.exe",
+  "file": "Fotogramma-Setup-1.1.1.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/1.1.0",
+  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/1.1.1",
   "screenshots": [],
-  "size": 62739213,
-  "version": "1.1.0"
+  "size": 62726708,
+  "version": "1.1.1"
  },
  "highway-dodge": {
   "date": "2026-12-16T14:43:26Z",
@@ -174,11 +176,11 @@
   "version": "v2.26.88"
  },
  "meadow-snake": {
-  "date": "2026-12-12T23:03:10Z",
-  "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.9.0-build48/MeadowSnake.apk",
+  "date": "2026-12-17T00:10:50Z",
+  "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.9.1-build49/MeadowSnake.apk",
   "file": "MeadowSnake.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Snake3D/releases/tag/v2.9.0-build48",
+  "releaseUrl": "https://github.com/polemarxos/Snake3D/releases/tag/v2.9.1-build49",
   "screenshots": [
    "docs/screenshots/beach.jpg",
    "docs/screenshots/candy.jpg",
@@ -187,8 +189,8 @@
    "docs/screenshots/replay.gif",
    "docs/screenshots/wardrobe.jpg"
   ],
-  "size": 23262189,
-  "version": "v2.9.0-build48"
+  "size": 23417253,
+  "version": "v2.9.1-build49"
  },
  "media-downloader": {
   "date": "2026-12-14T23:59:11Z",
@@ -234,14 +236,14 @@
   "version": "v1.7.1"
  },
  "nipsis": {
-  "date": "2026-12-16T22:08:19Z",
-  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.0.0/Nipsis-Setup-1.0.0.exe",
-  "file": "Nipsis-Setup-1.0.0.exe",
+  "date": "2026-12-17T00:14:19Z",
+  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.0.1/Nipsis-Setup-1.0.1.exe",
+  "file": "Nipsis-Setup-1.0.1.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.0.0",
+  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.0.1",
   "screenshots": [],
-  "size": 46778743,
-  "version": "1.0.0"
+  "size": 46782363,
+  "version": "1.0.1"
  },
  "oracle-server-dashboard": {
   "date": "2026-12-16T23:53:30Z",
