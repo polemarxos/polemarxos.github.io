@@ -109,8 +109,7 @@
     const v = (live[app.id] || {}).version;
     return `<button class="tile" type="button" data-id="${esc(app.id)}">
       ${iconHtml(app)}
-      <div><h3>${esc(app.name)}${badgeHtml(app)}</h3><p>${esc(L(app.tagline))}</p></div>
-      ${v ? `<span class="ver">${esc(v)}</span>` : ""}
+      <div><h3>${esc(app.name)}${badgeHtml(app)}</h3><p>${esc(L(app.tagline))}</p>${v ? `<span class="ver">${esc(v)}</span>` : ""}</div>
     </button>`;
   }
 
