@@ -19,6 +19,16 @@ latest version.
 
 Only public repos are listed.
 
+## New apps are found automatically
+
+Every hour the workflow also looks through all public `polemarxos` repos. A repo with a release that has a
+Windows file (.exe, .msi, .zip) or an APK, and that isn't in `apps.json`, is added to `data/auto.json` and shows
+up on the site with the repo's description, the start of its README, its icon (`docs/icon.png`,
+`store/icon-512.png`, `assets/icon.png` …) and its screenshots. Writing a proper entry for it in `apps.json`
+(Greek text, features, category) replaces the automatic one.
+
+Repos that must never appear go in the `hidden` list at the top of `apps.json`.
+
 ## Adding an app
 
 1. Add an entry to `data/apps.json` (copy an existing one; `platform` is `windows` or `android`).

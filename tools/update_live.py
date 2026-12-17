@@ -71,12 +71,93 @@ def pick_asset(assets, platform, app_name):
     return ranked[0] if ranked else None
 
 
+ICON_PATHS = ("docs/icon.png", "store/icon-512.png", "assets/icon.png", "assets/icon-256.png", "icon.png")
+GAME_WORDS = ("game", "roguelike", "arcade", "puzzle", "rpg", "shooter", "racing", "deckbuilder", "co-op", "survivors")
+
+
+def readme_intro(owner, repo):
+    """First real paragraph of the README, as plain text."""
+    data = api(f"/repos/{owner}/{repo}/readme")
+    if not data or "content" not in data:
+        return ""
+    import base64
+    text = base64.b64decode(data["content"]).decode("utf-8", "replace")
+    for block in re.split(r"\n\s*\n", text):
+        b = block.strip()
+        if not b or b.startswith(("#", "<", "!", "[!", "|", "```", ">")):
+            continue
+        b = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", b)  # links and images
+        b = re.sub(r"[*_`]", "", b)
+        b = re.sub(r"\s+", " ", b).strip()
+        if len(b) > 40:
+            return b[:600]
+    return ""
+
+
+def discover(owner, known, hidden):
+    """Public repos of the owner that have a release with a Windows or Android download but aren't
+    listed in apps.json yet. They show up on the site until a proper entry is written for them."""
+    found = []
+    page = 1
+    while True:
+        repos = api(f"/users/{owner}/repos?type=owner&per_page=100&page={page}") or []
+        if not repos:
+            break
+        for r in repos:
+            name = r["name"]
+            if r.get("private") or r.get("fork") or r.get("archived") or name in known or name in hidden:
+                continue
+            rel = api(f"/repos/{owner}/{name}/releases/latest")
+            if rel is None:
+                rels = api(f"/repos/{owner}/{name}/releases?per_page=1") or []
+                rel = rels[0] if rels else None
+            if not rel:
+                continue
+            names = [a["name"].lower() for a in rel.get("assets", [])]
+            has_apk = any(n.endswith(".apk") for n in names)
+            has_win = any(n.endswith((".exe", ".msi", ".zip")) for n in names)
+            if not (has_apk or has_win):
+                continue
+            platform = "android" if has_apk and (name.lower().startswith("android") or not has_win) else "windows"
+            desc = (r.get("description") or "").strip()
+            intro = readme_intro(owner, name)
+            words = " ".join([desc, intro, " ".join(r.get("topics") or [])]).lower()
+            icon = ""
+            for path in ICON_PATHS:
+                if api(f"/repos/{owner}/{name}/contents/{path}"):
+                    icon = f"https://raw.githubusercontent.com/{owner}/{name}/HEAD/{path}"
+                    break
+            pretty = re.sub(r"^Android[- ]", "", name).replace("-", " ").replace("_", " ")
+            tagline = desc or (intro.split(". ")[0].rstrip(".") + "." if intro else pretty)
+            found.append({
+                "id": re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"),
+                "repo": name,
+                "name": pretty,
+                "platform": platform,
+                "category": "games" if any(w in words for w in GAME_WORDS) else "tools",
+                "icon": icon,
+                "tagline": {"el": tagline, "en": tagline},
+                "description": {"el": intro or desc, "en": intro or desc},
+                "features": {"el": [], "en": []},
+                "screenshots": [],
+                "auto": True,
+            })
+            print("new app found:", name, platform)
+        page += 1
+    return found
+
+
 def main():
     with open(os.path.join(ROOT, "data", "apps.json"), encoding="utf-8") as f:
         cfg = json.load(f)
     owner = cfg["owner"]
+    known = {a["repo"] for a in cfg["apps"]}
+    auto = discover(owner, known, set(cfg.get("hidden", [])))
+    with open(os.path.join(ROOT, "data", "auto.json"), "w", encoding="utf-8") as f:
+        json.dump(auto, f, ensure_ascii=False, indent=1)
+        f.write("\n")
     out = {}
-    for app in cfg["apps"]:
+    for app in cfg["apps"] + auto:
         repo = app["repo"]
         info = {}
         rel = api(f"/repos/{owner}/{repo}/releases/latest")

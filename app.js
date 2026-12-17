@@ -311,7 +311,12 @@
   applyStatic();
   Promise.all([
     fetch("data/apps.json", { cache: "no-cache" }).then(r => r.json()),
-    fetch("data/live.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
-  ]).then(([c, l]) => { cfg = c; live = l; route(); })
+    fetch("data/live.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+    fetch("data/auto.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : []).catch(() => [])
+  ]).then(([c, l, auto]) => {
+    const known = new Set(c.apps.map(a => a.repo)), hidden = new Set(c.hidden || []);
+    c.apps = c.apps.concat((auto || []).filter(a => !known.has(a.repo) && !hidden.has(a.repo)));
+    cfg = c; live = l; route();
+  })
     .catch(() => { view.innerHTML = `<p class="empty">Could not load data/apps.json</p>`; });
 })();

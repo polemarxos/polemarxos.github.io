@@ -1,5 +1,24 @@
 {
   "owner": "polemarxos",
+  "hidden": [
+    "polemarxos.github.io",
+    "Azeroth-Survivors-Save-Editor-Builder",
+    "Azeroth-Survivors-Save-Editor",
+    "Hords-of-Azeroth-Save-Editor",
+    "AZSTracker"
+  ],
+  "platforms": [
+    {
+      "id": "windows",
+      "el": "Windows",
+      "en": "Windows"
+    },
+    {
+      "id": "android",
+      "el": "Android",
+      "en": "Android"
+    }
+  ],
   "categories": [
     {
       "id": "ai",
@@ -342,6 +361,41 @@
         "docs/screenshots/commands.png"
       ],
       "platform": "windows"
+    },
+    {
+      "id": "nipsis",
+      "repo": "Nipsis",
+      "name": "Nipsis",
+      "platform": "windows",
+      "category": "system",
+      "icon": "icons/nipsis.png",
+      "tagline": {
+        "el": "Καθαρισμός και φροντίδα του PC, χωρίς ρίσκο.",
+        "en": "PC cleaning and care, with nothing risky."
+      },
+      "description": {
+        "el": "Δέκα εργαλεία συντήρησης για Windows 10 και 11 σε ένα παράθυρο, στο πνεύμα του Glary Utilities. Κάθε αλλαγή αναιρείται ή πάει στον Κάδο Ανακύκλωσης, εκτός αν ζητήσεις ρητά οριστική διαγραφή.",
+        "en": "Ten everyday maintenance tools for Windows 10 and 11 in one window, in the spirit of Glary Utilities. Every change can be undone or goes to the Recycle Bin, unless you clearly ask for permanent deletion."
+      },
+      "features": {
+        "el": [
+          "Καθαρισμός δίσκου και cache των browsers (χωρίς ιστορικό, κωδικούς, cookies)",
+          "Διόρθωση χαλασμένων συντομεύσεων",
+          "Διαχείριση εκκίνησης και μενού δεξιού κλικ",
+          "Ενημέρωση προγραμμάτων μέσω winget",
+          "Ασφαλής διαγραφή και κρυπτογράφηση αρχείων (AES-256)",
+          "Ανάλυση χώρου δίσκου και εύρεση διπλότυπων"
+        ],
+        "en": [
+          "Disk and browser cache cleaner (never history, passwords or cookies)",
+          "Broken shortcut fixer",
+          "Startup and right-click menu manager",
+          "Software updates through winget",
+          "File shredder and AES-256 file encrypter",
+          "Disk space analyzer and duplicate finder"
+        ]
+      },
+      "screenshots": []
     },
     {
       "id": "ashen-crown",
@@ -862,18 +916,6 @@
         "hub/screens/7.jpg",
         "hub/screens/8.jpg"
       ]
-    }
-  ],
-  "platforms": [
-    {
-      "id": "windows",
-      "el": "Windows",
-      "en": "Windows"
-    },
-    {
-      "id": "android",
-      "el": "Android",
-      "en": "Android"
     }
   ]
 }
