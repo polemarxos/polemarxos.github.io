@@ -75,6 +75,17 @@ ICON_PATHS = ("docs/icon.png", "store/icon-512.png", "assets/icon.png", "assets/
 GAME_WORDS = ("game", "roguelike", "arcade", "puzzle", "rpg", "shooter", "racing", "deckbuilder", "co-op", "survivors")
 
 
+def find_icon(owner, repo):
+    for path in ICON_PATHS:
+        if api(f"/repos/{owner}/{repo}/contents/{path}"):
+            return f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/{path}"
+    tree = api(f"/repos/{owner}/{repo}/git/trees/HEAD?recursive=1") or {}
+    for item in tree.get("tree", []):
+        if re.fullmatch(r"Assets/[^/]+/Icon/icon\.png", item["path"]):
+            return f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/{item['path']}"
+    return ""
+
+
 def readme_intro(owner, repo):
     """First real paragraph of the README, as plain text."""
     data = api(f"/repos/{owner}/{repo}/readme")
@@ -122,11 +133,7 @@ def discover(owner, known, hidden):
             desc = (r.get("description") or "").strip()
             intro = readme_intro(owner, name)
             words = " ".join([desc, intro, " ".join(r.get("topics") or [])]).lower()
-            icon = ""
-            for path in ICON_PATHS:
-                if api(f"/repos/{owner}/{name}/contents/{path}"):
-                    icon = f"https://raw.githubusercontent.com/{owner}/{name}/HEAD/{path}"
-                    break
+            icon = find_icon(owner, name)
             pretty = re.sub(r"^Android[- ]", "", name).replace("-", " ").replace("_", " ")
             tagline = desc or (intro.split(". ")[0].rstrip(".") + "." if intro else pretty)
             found.append({
@@ -182,6 +189,8 @@ def main():
             if isinstance(items, list):
                 shots += [i["path"] for i in items if i["name"].lower().endswith(IMAGE_EXT)]
         info["screenshots"] = sorted(shots, key=natural)[:MAX_SHOTS]
+        if not app.get("icon"):
+            info["icon"] = find_icon(owner, repo)
         out[app["id"]] = info
         print(repo, info.get("version"), info.get("file"), len(shots), "screenshots")
 

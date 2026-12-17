@@ -82,7 +82,8 @@
 
   function hue(str) { let h = 0; for (const c of str) h = (h * 31 + c.charCodeAt(0)) % 360; return h; }
   function iconHtml(app, cls = "icon") {
-    if (app.icon) return `<img class="${cls}" src="${esc(app.icon)}" alt="" loading="lazy">`;
+    const src = app.icon || (live[app.id] || {}).icon;
+    if (src) return `<img class="${cls}" src="${esc(src)}" alt="" loading="lazy">`;
     const h = hue(app.name), letters = app.name.split(/\s+/).slice(0, 2).map(w => w[0]).join("").toUpperCase();
     return `<div class="${cls} mono" style="background:linear-gradient(135deg,hsl(${h} 65% 48%),hsl(${(h + 50) % 360} 60% 32%))">${esc(letters)}</div>`;
   }
