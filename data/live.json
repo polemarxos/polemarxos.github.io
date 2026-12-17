@@ -323,12 +323,15 @@
  },
  "subtitle-machine": {
   "date": "2026-12-01T19:43:40Z",
+  "download": "https://github.com/polemarxos/Subtitle-Machine/releases/download/v1.9.4/SubtitleMachine-standalone.exe",
+  "file": "SubtitleMachine-standalone.exe",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Subtitle-Machine/releases/tag/v1.9.4",
   "screenshots": [
    "docs/screenshots/components-and-settings.png",
    "docs/screenshots/main-window.png"
   ],
+  "size": 58309921,
   "version": "v1.9.4"
  }
 }
