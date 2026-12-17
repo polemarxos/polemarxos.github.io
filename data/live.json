@@ -1,0 +1,334 @@
+{
+ "ashen-crown": {
+  "date": "2026-12-16T22:29:25Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.46/AshenCrown-Windows.zip",
+  "file": "AshenCrown-Windows.zip",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.46",
+  "screenshots": [],
+  "size": 308294143,
+  "version": "v0.3.46"
+ },
+ "aspida": {
+  "date": "2026-12-15T22:51:21Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.4.8/Aspida.apk",
+  "file": "Aspida.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.4.8",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png"
+  ],
+  "size": 24090173,
+  "version": "v1.4.8"
+ },
+ "balloon-siege": {
+  "date": "2026-12-17T00:00:58Z",
+  "download": "https://github.com/polemarxos/Android-Balloon-Siege/releases/download/v0.4.0-build15/BalloonSiege.apk",
+  "file": "BalloonSiege.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-Balloon-Siege/releases/tag/v0.4.0-build15",
+  "screenshots": [],
+  "size": 29908907,
+  "version": "v0.4.0-build15"
+ },
+ "board-game-studio": {
+  "date": "2026-12-15T11:39:38Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.4.0/BoardGameStudio-portable-win-x64.zip",
+  "file": "BoardGameStudio-portable-win-x64.zip",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.4.0",
+  "screenshots": [
+   "docs/screenshots/home.png",
+   "docs/screenshots/phone-games.png",
+   "docs/screenshots/settings.png"
+  ],
+  "size": 71637596,
+  "version": "1.4.0"
+ },
+ "brickmates": {
+  "date": "2026-12-16T20:44:15Z",
+  "download": "https://github.com/polemarxos/Android-Brickmates/releases/download/v0.4.0-build16/Brickmates.apk",
+  "file": "Brickmates.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-Brickmates/releases/tag/v0.4.0-build16",
+  "screenshots": [
+   "hub/shots/1.jpg",
+   "hub/shots/2.jpg",
+   "hub/shots/3.jpg",
+   "hub/shots/4.jpg",
+   "hub/shots/5.jpg",
+   "hub/shots/6.jpg",
+   "hub/shots/7.jpg",
+   "hub/shots/8.jpg"
+  ],
+  "size": 23550309,
+  "version": "v0.4.0-build16"
+ },
+ "dungeon-draft": {
+  "date": "2026-12-16T23:06:20Z",
+  "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.6.0-build46/DungeonDraft.apk",
+  "file": "DungeonDraft.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/tag/v0.6.0-build46",
+  "screenshots": [
+   "hub/screens/1.jpg",
+   "hub/screens/2.jpg",
+   "hub/screens/3.jpg",
+   "hub/screens/4.jpg",
+   "hub/screens/5.jpg"
+  ],
+  "size": 31530299,
+  "version": "v0.6.0-build46"
+ },
+ "eortologio": {
+  "date": "2026-12-15T21:25:23Z",
+  "download": "https://github.com/polemarxos/Android-Eortologio/releases/download/v1.9.0/Eortologio.apk",
+  "file": "Eortologio.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-Eortologio/releases/tag/v1.9.0",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png"
+  ],
+  "size": 40425332,
+  "version": "v1.9.0"
+ },
+ "evolution": {
+  "date": "2026-12-16T12:14:12Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.53/Evolution-Windows.zip",
+  "file": "Evolution-Windows.zip",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.53",
+  "screenshots": [],
+  "size": 173036145,
+  "version": "v0.1.53"
+ },
+ "faros": {
+  "date": "2026-12-16T11:50:07Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.6.0/Faros.apk",
+  "file": "Faros.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.6.0",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png",
+   "store/screenshots/4.png",
+   "store/screenshots/5.png"
+  ],
+  "size": 4295739,
+  "version": "v1.6.0"
+ },
+ "fotogramma": {
+  "date": "2026-12-16T23:26:11Z",
+  "download": "https://github.com/polemarxos/Fotogramma/releases/download/1.1.0/Fotogramma-Setup-1.1.0.exe",
+  "file": "Fotogramma-Setup-1.1.0.exe",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/1.1.0",
+  "screenshots": [],
+  "size": 62739213,
+  "version": "1.1.0"
+ },
+ "highway-dodge": {
+  "date": "2026-12-16T14:43:26Z",
+  "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.1-build36/HighwayDodge.apk",
+  "file": "HighwayDodge.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/tag/v0.8.1-build36",
+  "screenshots": [
+   "hub/shots/1.jpg",
+   "hub/shots/2.jpg",
+   "hub/shots/3.jpg",
+   "hub/shots/4.jpg",
+   "hub/shots/5.jpg",
+   "hub/shots/combo.jpg",
+   "hub/shots/event.jpg",
+   "hub/shots/fest1.jpg"
+  ],
+  "size": 24675983,
+  "version": "v0.8.1-build36"
+ },
+ "localmind": {
+  "date": "2026-12-16T23:21:56Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.88/LocalMind-win-x64.zip",
+  "file": "LocalMind-win-x64.zip",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.26.88",
+  "screenshots": [
+   "docs/screenshots/chat.png",
+   "docs/screenshots/model-manager.png"
+  ],
+  "size": 76207084,
+  "version": "v2.26.88"
+ },
+ "meadow-snake": {
+  "date": "2026-12-12T23:03:10Z",
+  "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.9.0-build48/MeadowSnake.apk",
+  "file": "MeadowSnake.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Snake3D/releases/tag/v2.9.0-build48",
+  "screenshots": [
+   "docs/screenshots/beach.jpg",
+   "docs/screenshots/candy.jpg",
+   "docs/screenshots/desert.jpg",
+   "docs/screenshots/mushroom.jpg",
+   "docs/screenshots/replay.gif",
+   "docs/screenshots/wardrobe.jpg"
+  ],
+  "size": 23262189,
+  "version": "v2.9.0-build48"
+ },
+ "media-downloader": {
+  "date": "2026-12-14T23:59:11Z",
+  "download": "https://github.com/polemarxos/Android-Media-Downloader/releases/download/v1.8.0/MediaDownloader.apk",
+  "file": "MediaDownloader.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-Media-Downloader/releases/tag/v1.8.0",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png",
+   "store/screenshots/home.png",
+   "store/screenshots/settings.png"
+  ],
+  "size": 168005869,
+  "version": "v1.8.0"
+ },
+ "music-downloader": {
+  "date": "2026-12-12T23:41:05Z",
+  "download": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.7.2/MusicDownloader-standalone.exe",
+  "file": "MusicDownloader-standalone.exe",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Music-Downloader/releases/tag/v2.7.2",
+  "screenshots": [
+   "docs/screenshots/main-window.png",
+   "docs/screenshots/search.png"
+  ],
+  "size": 52283506,
+  "version": "v2.7.2"
+ },
+ "nightframe": {
+  "date": "2026-12-16T19:11:34Z",
+  "download": "https://github.com/polemarxos/Android-NightFrame/releases/download/v1.7.1/NightFrame.apk",
+  "file": "NightFrame.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-NightFrame/releases/tag/v1.7.1",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png"
+  ],
+  "size": 5269127,
+  "version": "v1.7.1"
+ },
+ "oracle-server-dashboard": {
+  "date": "2026-12-16T23:53:30Z",
+  "download": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/download/1.3.1/OracleServerDashboard-standalone.exe",
+  "file": "OracleServerDashboard-standalone.exe",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/tag/1.3.1",
+  "screenshots": [
+   "docs/screenshots/commands.png",
+   "docs/screenshots/overview.png",
+   "docs/screenshots/services.png"
+  ],
+  "size": 54757947,
+  "version": "1.3.1"
+ },
+ "parkpin": {
+  "date": "2026-12-15T21:17:53Z",
+  "download": "https://github.com/polemarxos/Android-ParkPin/releases/download/v1.2.0/ParkPin.apk",
+  "file": "ParkPin.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-ParkPin/releases/tag/v1.2.0",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png"
+  ],
+  "size": 3014981,
+  "version": "v1.2.0"
+ },
+ "phonevitals": {
+  "date": "2026-12-16T14:08:19Z",
+  "download": "https://github.com/polemarxos/Android-PhoneVitals/releases/download/v1.18.0/PhoneVitals.apk",
+  "file": "PhoneVitals.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-PhoneVitals/releases/tag/v1.18.0",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png"
+  ],
+  "size": 2756762,
+  "version": "v1.18.0"
+ },
+ "security-test": {
+  "date": "2026-12-11T21:40:16Z",
+  "download": "https://github.com/polemarxos/Security-Test/releases/download/v2.3.0/SecurityTest-standalone.exe",
+  "file": "SecurityTest-standalone.exe",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Security-Test/releases/tag/v2.3.0",
+  "screenshots": [
+   "docs/screenshots/results.png",
+   "docs/screenshots/start-screen.png"
+  ],
+  "size": 49240955,
+  "version": "v2.3.0"
+ },
+ "simple-firewall": {
+  "date": "2026-12-12T23:28:22Z",
+  "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.13.1/SimpleFirewall-Setup-2.13.1.exe",
+  "file": "SimpleFirewall-Setup-2.13.1.exe",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Simple-Firewall/releases/tag/2.13.1",
+  "screenshots": [
+   "docs/screenshots/data-usage.png",
+   "docs/screenshots/rules.png",
+   "docs/screenshots/settings.png"
+  ],
+  "size": 49436522,
+  "version": "2.13.1"
+ },
+ "spectrogram": {
+  "date": "2026-12-02T05:56:16Z",
+  "download": "https://github.com/polemarxos/Spectrogram/releases/download/v1.2.0/Spectrogram.exe",
+  "file": "Spectrogram.exe",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Spectrogram/releases/tag/v1.2.0",
+  "screenshots": [
+   "docs/screenshots/image-to-sound.png",
+   "docs/screenshots/live-input.png",
+   "docs/screenshots/sound-to-image.png"
+  ],
+  "size": 61574834,
+  "version": "v1.2.0"
+ },
+ "spectrogram-android": {
+  "date": "2026-12-15T00:23:41Z",
+  "download": "https://github.com/polemarxos/Android-Spectrogram/releases/download/v1.1.0/Spectrogram.apk",
+  "file": "Spectrogram.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-Spectrogram/releases/tag/v1.1.0",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png"
+  ],
+  "size": 2489657,
+  "version": "v1.1.0"
+ },
+ "subtitle-machine": {
+  "date": "2026-12-01T19:43:40Z",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Subtitle-Machine/releases/tag/v1.9.4",
+  "screenshots": [
+   "docs/screenshots/components-and-settings.png",
+   "docs/screenshots/main-window.png"
+  ],
+  "version": "v1.9.4"
+ }
+}
