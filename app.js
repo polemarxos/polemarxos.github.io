@@ -245,6 +245,12 @@
       ${app.badge === "alpha" ? `<p class="note alpha-note">${esc(t("alphaNote"))}</p>` : ""}
       <p class="note">${esc(t(app.platform === "android" ? "noteAndroid" : "noteWin"))}</p>`;
     view.querySelectorAll(".shot").forEach(b => b.addEventListener("click", () => openLightbox(shotsOf(app), +b.dataset.i)));
+    // Phone games are often landscape: switch to the wide layout when the first picture is wider than tall.
+    const grid = view.querySelector(".shots.phone"), first = grid && grid.querySelector("img");
+    if (first) {
+      const check = () => { if (first.naturalWidth > first.naturalHeight) grid.classList.add("landscape"); };
+      if (first.complete) check(); else first.addEventListener("load", check);
+    }
     document.title = `${app.name} · polemarxos`;
 
     fetchLive(app).then(info => {
