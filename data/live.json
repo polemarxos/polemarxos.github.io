@@ -29,7 +29,16 @@
   "file": "BalloonSiege.apk",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Balloon-Siege/releases/tag/v0.4.0-build15",
-  "screenshots": [],
+  "screenshots": [
+   "hub/screens/1.jpg",
+   "hub/screens/2.jpg",
+   "hub/screens/3.jpg",
+   "hub/screens/4.jpg",
+   "hub/screens/5.jpg",
+   "hub/screens/6.jpg",
+   "hub/screens/7.jpg",
+   "hub/screens/8.jpg"
+  ],
   "size": 29908907,
   "version": "v0.4.0-build15"
  },
