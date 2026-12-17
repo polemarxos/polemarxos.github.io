@@ -827,7 +827,7 @@
       "name": "Balloon Siege",
       "platform": "android",
       "category": "games",
-      "icon": "",
+      "icon": "icons/balloon-siege.png",
       "tagline": {
         "el": "Arcade σε στιλ Pang: πυροβόλα, σπάσε και σκάσε μπαλόνια σε όλο τον κόσμο.",
         "en": "Pang-style arcade: shoot, split and pop balloons around the world."
@@ -838,17 +838,30 @@
       },
       "features": {
         "el": [
-          "World Tour με 50 πίστες",
-          "Ειδικά μπαλόνια: εξάγωνα, πάγος, βόμβες, χρυσά",
-          "Power-ups και chain combo"
+          "World Tour με 50 πίστες σε 10 μέρη, το καθένα με το δικό του κόλπο",
+          "5 bosses με δικές τους επιθέσεις",
+          "Power-ups και συνδυασμοί όπλων",
+          "Online co-op για 2",
+          "21 ήρωες, αναβαθμίσεις και εορταστικά θέματα"
         ],
         "en": [
-          "World Tour with 50 stages",
-          "Special balloons: hexagons, ice, bombs, gold",
-          "Power-ups and chain combos"
+          "World Tour with 50 stages in 10 places, each with its own trick",
+          "5 bosses with their own attacks",
+          "Power-ups and weapon combos",
+          "Online co-op for 2",
+          "21 heroes, upgrades and seasonal themes"
         ]
       },
-      "screenshots": []
+      "screenshots": [
+        "hub/screens/1.jpg",
+        "hub/screens/2.jpg",
+        "hub/screens/3.jpg",
+        "hub/screens/4.jpg",
+        "hub/screens/5.jpg",
+        "hub/screens/6.jpg",
+        "hub/screens/7.jpg",
+        "hub/screens/8.jpg"
+      ]
     }
   ],
   "platforms": [
