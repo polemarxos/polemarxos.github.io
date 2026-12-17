@@ -205,32 +205,36 @@
       "category": "media",
       "icon": "icons/fotogramma.png",
       "tagline": {
-        "el": "Απλός video editor και μαζική μετατροπή βίντεο.",
-        "en": "Simple video editor and batch video converter."
+        "el": "Video editor με γραμμή χρόνου και μαζική μετατροπή βίντεο.",
+        "en": "Video editor with a multi-track timeline, plus batch video conversion."
       },
       "description": {
-        "el": "Κόψιμο, ένωση κλιπ, περιστροφή, crop, ήχος, υπότιτλοι και ταχύτητα, με προεπισκόπηση και γραμμή χρόνου. Μετατρέπει πολλά βίντεο μαζί με έτοιμα presets ή δικά σου, και διαβάζει presets του HandBrake. Το ffmpeg το κατεβάζει μόνη της.",
-        "en": "Trim, join clips, rotate, crop, audio, subtitles and speed, with a preview and timeline. Converts many videos at once with ready-made or your own presets, and imports HandBrake presets. Downloads ffmpeg by itself."
+        "el": "Μοντάζ με γραμμή χρόνου πολλών καναλιών: κόβεις, μετακινείς και ενώνεις κομμάτια, χωρίζεις τον ήχο από το βίντεο, προσθέτεις μουσική, κείμενα και crossfade, και βλέπεις το αποτέλεσμα με γρήγορη προεπισκόπηση. Μετατρέπει επίσης πολλά βίντεο μαζί με έτοιμα presets ή δικά σου, και διαβάζει presets του HandBrake. Το ffmpeg το κατεβάζει μόνη της.",
+        "en": "Editing on a multi-track timeline: cut, move and join pieces, separate the sound from the video, add music, titles and crossfades, and check the result with a fast preview. It also converts many videos at once with ready-made or your own presets, and imports HandBrake presets. Downloads ffmpeg by itself."
       },
       "features": {
         "el": [
-          "Γρήγορο κόψιμο χωρίς re-encode, χωρίς απώλεια ποιότητας",
-          "Ένωση κλιπ με διαφορετική ανάλυση, αυτόματο crop μαύρων λωρίδων",
-          "Υπότιτλοι μέσα στην εικόνα ή ως ξεχωριστό track, ταχύτητα 0.25×–4×",
-          "Καρέ σε PNG, δημιουργία GIF, δοκιμή 5 δευτερολέπτων πριν την εξαγωγή",
-          "Έτοιμα presets: H.264, H.265, AV1, για κινητό, για WhatsApp, μόνο ήχος",
-          "Εγκατάσταση χωρίς δικαιώματα διαχειριστή ή φορητή έκδοση"
+          "Έως 3 κανάλια βίντεο, 3 ήχου και ένα κειμένου, με μικρογραφίες και κυματομορφές",
+          "Κόψιμο στην κεφαλή, κόψιμο αρχής [✂ και τέλους ✂], σύρσιμο και μετακίνηση κομματιών",
+          "Ήχος χωριστά από το βίντεο (Ctrl+L), ένταση και fade ανά κομμάτι, crossfade",
+          "Κείμενα/τίτλοι, ταχύτητα, περιστροφή, crop, υπότιτλοι, αναίρεση και αποθήκευση έργου",
+          "Μαζική μετατροπή με presets: H.264, H.265 (NVIDIA/AMD/Intel), AV1, WhatsApp, μόνο ήχος",
+          "Εγκατάσταση μόνο για εσένα ή για όλους τους χρήστες, ή φορητή έκδοση"
         ],
         "en": [
-          "Instant lossless trim",
-          "Join clips of different resolutions, automatic black-bar crop",
-          "Burned-in or separate subtitles, speed 0.25×–4×",
-          "Save frames as PNG, make GIFs, 5-second test before exporting",
-          "Presets: H.264, H.265, AV1, for phones, for WhatsApp, audio only",
-          "Installer without admin rights, or portable"
+          "Up to 3 video, 3 audio and 1 text track, with thumbnails and waveforms",
+          "Split at the playhead, trim start [✂ and end ✂], drag and move pieces",
+          "Sound separate from video (Ctrl+L), volume and fades per piece, crossfades",
+          "Titles, speed, rotation, crop, subtitles, undo and project files",
+          "Batch conversion with presets: H.264, H.265 (NVIDIA/AMD/Intel), AV1, WhatsApp, audio only",
+          "Install for yourself or all users, or use the portable version"
         ]
       },
-      "screenshots": [],
+      "screenshots": [
+        "docs/screenshots/1-editor.png",
+        "docs/screenshots/2-batch.png",
+        "docs/screenshots/3-preset.png"
+      ],
       "platform": "windows"
     },
     {
