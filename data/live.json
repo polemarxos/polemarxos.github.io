@@ -152,18 +152,18 @@
   "version": "v1.6.0"
  },
  "fotogramma": {
-  "date": "2026-12-17T01:53:47Z",
-  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.1.1/Fotogramma-Setup-2.1.1.exe",
-  "file": "Fotogramma-Setup-2.1.1.exe",
+  "date": "2026-12-17T08:31:42Z",
+  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.2.0/Fotogramma-Setup-2.2.0.exe",
+  "file": "Fotogramma-Setup-2.2.0.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.1.1",
+  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.2.0",
   "screenshots": [
    "docs/screenshots/1-editor.png",
    "docs/screenshots/2-batch.png",
    "docs/screenshots/3-preset.png"
   ],
-  "size": 62799671,
-  "version": "2.1.1"
+  "size": 62833148,
+  "version": "2.2.0"
  },
  "highway-dodge": {
   "date": "2026-12-16T14:43:26Z",
@@ -260,14 +260,14 @@
   "version": "v1.7.1"
  },
  "nipsis": {
-  "date": "2026-12-17T02:49:06Z",
-  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.4.0/Nipsis-Setup-1.4.0.exe",
-  "file": "Nipsis-Setup-1.4.0.exe",
+  "date": "2026-12-17T08:42:08Z",
+  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.7.0/Nipsis-Setup-1.7.0.exe",
+  "file": "Nipsis-Setup-1.7.0.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.4.0",
+  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.7.0",
   "screenshots": [],
-  "size": 46807882,
-  "version": "1.4.0"
+  "size": 46835052,
+  "version": "1.7.0"
  },
  "oracle-server-dashboard": {
   "date": "2026-12-16T23:53:30Z",
