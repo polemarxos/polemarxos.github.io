@@ -126,11 +126,11 @@
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-child-copying.jpg",
    "docs/screenshots/03-cooking.jpg",
-   "docs/screenshots/04-meadow.jpg",
    "docs/screenshots/05-snowman.jpg",
    "docs/screenshots/06-industrial-town.jpg",
-   "docs/screenshots/07-market.jpg",
-   "docs/screenshots/08-future-city.jpg"
+   "docs/screenshots/08-future-city.jpg",
+   "docs/screenshots/09-space-station.jpg",
+   "docs/screenshots/10-interface.jpg"
   ],
   "size": 173047892,
   "version": "v0.1.54"
@@ -152,18 +152,18 @@
   "version": "v1.6.0"
  },
  "fotogramma": {
-  "date": "2026-12-17T01:17:25Z",
-  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.0.1/Fotogramma-Setup-2.0.1.exe",
-  "file": "Fotogramma-Setup-2.0.1.exe",
+  "date": "2026-12-17T01:49:17Z",
+  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.1.0/Fotogramma-Setup-2.1.0.exe",
+  "file": "Fotogramma-Setup-2.1.0.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.0.1",
+  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.1.0",
   "screenshots": [
    "docs/screenshots/1-editor.png",
    "docs/screenshots/2-batch.png",
    "docs/screenshots/3-preset.png"
   ],
-  "size": 62787689,
-  "version": "2.0.1"
+  "size": 62801083,
+  "version": "2.1.0"
  },
  "highway-dodge": {
   "date": "2026-12-16T14:43:26Z",
