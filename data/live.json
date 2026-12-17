@@ -107,15 +107,15 @@
   "version": "v1.9.0"
  },
  "evolution": {
-  "date": "2026-12-16T12:14:12Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.53/Evolution-Windows.zip",
+  "date": "2026-12-17T00:31:04Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.54/Evolution-Windows.zip",
   "file": "Evolution-Windows.zip",
   "icon": "",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.53",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.54",
   "screenshots": [],
-  "size": 173036145,
-  "version": "v0.1.53"
+  "size": 173047892,
+  "version": "v0.1.54"
  },
  "faros": {
   "date": "2026-12-16T11:50:07Z",
@@ -238,14 +238,14 @@
   "version": "v1.7.1"
  },
  "nipsis": {
-  "date": "2026-12-17T00:14:19Z",
-  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.0.1/Nipsis-Setup-1.0.1.exe",
-  "file": "Nipsis-Setup-1.0.1.exe",
+  "date": "2026-12-17T00:43:45Z",
+  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.1.1/Nipsis-Setup-1.1.1.exe",
+  "file": "Nipsis-Setup-1.1.1.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.0.1",
+  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.1.1",
   "screenshots": [],
-  "size": 46782363,
-  "version": "1.0.1"
+  "size": 46789388,
+  "version": "1.1.1"
  },
  "oracle-server-dashboard": {
   "date": "2026-12-16T23:53:30Z",
