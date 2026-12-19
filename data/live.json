@@ -20,18 +20,18 @@
   "version": "v0.3.47"
  },
  "aspida": {
-  "date": "2026-12-19T06:06:29Z",
-  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.0/Aspida.apk",
+  "date": "2026-12-19T06:28:49Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.1/Aspida.apk",
   "file": "Aspida.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 36897533,
-  "version": "v1.5.0"
+  "size": 36897593,
+  "version": "v1.5.1"
  },
  "balloon-siege": {
   "date": "2026-12-17T00:00:58Z",
@@ -166,11 +166,11 @@
   "version": "2.3.0"
  },
  "highway-dodge": {
-  "date": "2026-12-16T14:43:26Z",
-  "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.1-build36/HighwayDodge.apk",
+  "date": "2026-12-19T06:17:43Z",
+  "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.2-build41/HighwayDodge.apk",
   "file": "HighwayDodge.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/tag/v0.8.1-build36",
+  "releaseUrl": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/tag/v0.8.2-build41",
   "screenshots": [
    "hub/shots/1.jpg",
    "hub/shots/2.jpg",
@@ -181,8 +181,8 @@
    "hub/shots/event.jpg",
    "hub/shots/fest1.jpg"
   ],
-  "size": 24675983,
-  "version": "v0.8.1-build36"
+  "size": 24717423,
+  "version": "v0.8.2-build41"
  },
  "localmind": {
   "date": "2026-12-16T23:21:56Z",
@@ -246,18 +246,18 @@
   "version": "v2.7.2"
  },
  "nightframe": {
-  "date": "2026-12-16T19:11:34Z",
-  "download": "https://github.com/polemarxos/Android-NightFrame/releases/download/v1.7.1/NightFrame.apk",
+  "date": "2026-12-19T06:22:19Z",
+  "download": "https://github.com/polemarxos/Android-NightFrame/releases/download/v1.8.0/NightFrame.apk",
   "file": "NightFrame.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-NightFrame/releases/tag/v1.7.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-NightFrame/releases/tag/v1.8.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 5269127,
-  "version": "v1.7.1"
+  "size": 5419524,
+  "version": "v1.8.0"
  },
  "nipsis": {
   "date": "2026-12-19T05:24:07Z",
