@@ -283,6 +283,7 @@
         "el": [
           "Οι φίλοι σου δεν χρειάζεται να έχουν την ταινία, τη στέλνεις εσύ",
           "Ή την έχουν όλοι και μοιράζεστε μόνο το play και την παύση",
+          "Βλέπεις ποια δωμάτια είναι ανοιχτά στο σπίτι σου ή δημόσια, και μπαίνεις με ένα κλικ",
           "Υπότιτλοι για όλους, και τα ελληνικά σωστά",
           "Φωνή, μηνύματα και emoji πάνω στην ταινία",
           "Κωδικός δωματίου και κρυπτογραφημένη σύνδεση"
@@ -290,12 +291,19 @@
         "en": [
           "Your friends don't need the movie, you send it",
           "Or everyone has it and only play and pause are shared",
+          "See which rooms are open on your network or listed publicly, and join with one click",
           "Subtitles for everyone, Greek shown correctly",
           "Voice, chat and emoji over the movie",
           "Room password and encrypted connection"
         ]
       },
-      "screenshots": []
+      "screenshots": [
+        "docs/screenshots/1-room.png",
+        "docs/screenshots/2-chat.png",
+        "docs/screenshots/3-join.png",
+        "docs/screenshots/4-host.png",
+        "docs/screenshots/5-subtitles.png"
+      ]
     },
     {
       "id": "simple-firewall",
