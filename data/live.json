@@ -20,18 +20,18 @@
   "version": "v0.3.47"
  },
  "aspida": {
-  "date": "2026-12-19T07:15:15Z",
-  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.3/Aspida.apk",
+  "date": "2026-12-19T11:12:38Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.4/Aspida.apk",
   "file": "Aspida.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.3",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.4",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 36897593,
-  "version": "v1.5.3"
+  "size": 37001657,
+  "version": "v1.5.4"
  },
  "balloon-siege": {
   "date": "2026-12-17T00:00:58Z",
@@ -86,11 +86,11 @@
   "version": "v0.4.1-build20"
  },
  "crashscope": {
-  "date": "2026-12-19T07:00:57Z",
-  "download": "https://github.com/polemarxos/CrashScope/releases/download/1.0.0/CrashScope-win-x64.zip",
+  "date": "2026-12-19T10:46:33Z",
+  "download": "https://github.com/polemarxos/CrashScope/releases/download/1.2.0/CrashScope-win-x64.zip",
   "file": "CrashScope-win-x64.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CrashScope/releases/tag/1.0.0",
+  "releaseUrl": "https://github.com/polemarxos/CrashScope/releases/tag/1.2.0",
   "screenshots": [
    "docs/screenshots/1-crashes.png",
    "docs/screenshots/2-event-logs.png",
@@ -98,15 +98,15 @@
    "docs/screenshots/4-live-activity.png",
    "docs/screenshots/5-ask-ai.png"
   ],
-  "size": 48984609,
-  "version": "1.0.0"
+  "size": 48989749,
+  "version": "1.2.0"
  },
  "dungeon-draft": {
-  "date": "2026-12-16T23:06:20Z",
-  "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.6.0-build46/DungeonDraft.apk",
+  "date": "2026-12-19T10:20:26Z",
+  "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.7.0-build52/DungeonDraft.apk",
   "file": "DungeonDraft.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/tag/v0.6.0-build46",
+  "releaseUrl": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/tag/v0.7.0-build52",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -114,8 +114,8 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 31530299,
-  "version": "v0.6.0-build46"
+  "size": 33349037,
+  "version": "v0.7.0-build52"
  },
  "eortologio": {
   "date": "2026-12-15T21:25:23Z",
@@ -181,11 +181,11 @@
   "version": "2.3.0"
  },
  "highway-dodge": {
-  "date": "2026-12-19T06:17:43Z",
-  "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.2-build41/HighwayDodge.apk",
+  "date": "2026-12-19T10:53:39Z",
+  "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.4-build45/HighwayDodge.apk",
   "file": "HighwayDodge.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/tag/v0.8.2-build41",
+  "releaseUrl": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/tag/v0.8.4-build45",
   "screenshots": [
    "hub/shots/1.jpg",
    "hub/shots/2.jpg",
@@ -196,8 +196,8 @@
    "hub/shots/event.jpg",
    "hub/shots/fest1.jpg"
   ],
-  "size": 24717423,
-  "version": "v0.8.2-build41"
+  "size": 24719543,
+  "version": "v0.8.4-build45"
  },
  "localmind": {
   "date": "2026-12-16T23:21:56Z",
@@ -247,16 +247,30 @@
   "size": 168005869,
   "version": "v1.8.0"
  },
+ "metapin": {
+  "date": "2026-12-19T11:16:11Z",
+  "download": "https://github.com/polemarxos/Android-MetaPin/releases/download/v1.0.1/MetaPin.apk",
+  "file": "MetaPin.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-MetaPin/releases/tag/v1.0.1",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png"
+  ],
+  "size": 4601435,
+  "version": "v1.0.1"
+ },
  "movieroom": {
-  "date": "2026-12-19T07:54:14Z",
-  "download": "https://github.com/polemarxos/MovieRoom/releases/download/1.0.0/MovieRoom-win-x64.zip",
+  "date": "2026-12-19T11:19:22Z",
+  "download": "https://github.com/polemarxos/MovieRoom/releases/download/1.1.0/MovieRoom-win-x64.zip",
   "file": "MovieRoom-win-x64.zip",
   "icon": "",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/MovieRoom/releases/tag/1.0.0",
+  "releaseUrl": "https://github.com/polemarxos/MovieRoom/releases/tag/1.1.0",
   "screenshots": [],
-  "size": 46482238,
-  "version": "1.0.0"
+  "size": 46501822,
+  "version": "1.1.0"
  },
  "music-downloader": {
   "date": "2026-12-12T23:41:05Z",
@@ -272,33 +286,33 @@
   "version": "v2.7.2"
  },
  "nightframe": {
-  "date": "2026-12-19T06:22:19Z",
-  "download": "https://github.com/polemarxos/Android-NightFrame/releases/download/v1.8.0/NightFrame.apk",
+  "date": "2026-12-19T10:32:21Z",
+  "download": "https://github.com/polemarxos/Android-NightFrame/releases/download/v1.9.0/NightFrame.apk",
   "file": "NightFrame.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-NightFrame/releases/tag/v1.8.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-NightFrame/releases/tag/v1.9.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
   "size": 5419524,
-  "version": "v1.8.0"
+  "version": "v1.9.0"
  },
  "nipsis": {
-  "date": "2026-12-19T08:13:38Z",
-  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.9.0/Nipsis-Setup-1.9.0.exe",
-  "file": "Nipsis-Setup-1.9.0.exe",
+  "date": "2026-12-19T10:16:23Z",
+  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.9.1/Nipsis-Setup-1.9.1.exe",
+  "file": "Nipsis-Setup-1.9.1.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.9.0",
+  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.9.1",
   "screenshots": [
    "docs/screenshots/1-disk-cleaner.png",
    "docs/screenshots/2-uninstall-manager.png",
    "docs/screenshots/3-drive-health.png",
    "docs/screenshots/4-windows-repair.png"
   ],
-  "size": 46848192,
-  "version": "1.9.0"
+  "size": 46849453,
+  "version": "1.9.1"
  },
  "oracle-server-dashboard": {
   "date": "2026-12-19T05:30:05Z",
