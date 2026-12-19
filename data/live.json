@@ -265,7 +265,12 @@
   "file": "Nipsis-Setup-1.8.0.exe",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.8.0",
-  "screenshots": [],
+  "screenshots": [
+   "docs/screenshots/1-disk-cleaner.png",
+   "docs/screenshots/2-software-update.png",
+   "docs/screenshots/3-drive-health.png",
+   "docs/screenshots/4-windows-repair.png"
+  ],
   "size": 46847586,
   "version": "1.8.0"
  },
