@@ -92,11 +92,11 @@
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/CrashScope/releases/tag/1.0.0",
   "screenshots": [
-   "docs/screenshots/ask-ai.png",
-   "docs/screenshots/crashes.png",
-   "docs/screenshots/event-logs.png",
-   "docs/screenshots/live-activity.png",
-   "docs/screenshots/timeline.png"
+   "docs/screenshots/1-crashes.png",
+   "docs/screenshots/2-event-logs.png",
+   "docs/screenshots/3-timeline.png",
+   "docs/screenshots/4-live-activity.png",
+   "docs/screenshots/5-ask-ai.png"
   ],
   "size": 48984609,
   "version": "1.0.0"
