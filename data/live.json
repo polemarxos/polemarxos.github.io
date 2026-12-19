@@ -262,21 +262,30 @@
   "version": "v1.0.1"
  },
  "movieroom": {
-  "date": "2026-12-19T17:30:32Z",
-  "download": "https://github.com/polemarxos/MovieRoom/releases/download/1.3.1/MovieRoom-win-x64.zip",
+  "date": "2026-12-19T19:39:51Z",
+  "download": "https://github.com/polemarxos/MovieRoom/releases/download/1.3.3/MovieRoom-win-x64.zip",
   "file": "MovieRoom-win-x64.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/MovieRoom/releases/tag/1.3.1",
-  "screenshots": [],
-  "size": 46547655,
-  "version": "1.3.1"
+  "releaseUrl": "https://github.com/polemarxos/MovieRoom/releases/tag/1.3.3",
+  "screenshots": [
+   "docs/screenshots/1-room.png",
+   "docs/screenshots/2-chat.png",
+   "docs/screenshots/3-join.png",
+   "docs/screenshots/4-host.png",
+   "docs/screenshots/5-subtitles.png",
+   "docs/screenshots/6-fullscreen.png",
+   "docs/screenshots/7-servers.png",
+   "docs/screenshots/8-settings.png"
+  ],
+  "size": 46547881,
+  "version": "1.3.3"
  },
  "movieroom-android": {
-  "date": "2026-12-19T18:35:08Z",
-  "download": "https://github.com/polemarxos/Android-MovieRoom/releases/download/v1.0.0/MovieRoom.apk",
+  "date": "2026-12-19T19:46:41Z",
+  "download": "https://github.com/polemarxos/Android-MovieRoom/releases/download/v1.0.2/MovieRoom.apk",
   "file": "MovieRoom.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-MovieRoom/releases/tag/v1.0.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-MovieRoom/releases/tag/v1.0.2",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -284,7 +293,7 @@
    "store/screenshots/4.png"
   ],
   "size": 2334219,
-  "version": "v1.0.0"
+  "version": "v1.0.2"
  },
  "music-downloader": {
   "date": "2026-12-12T23:41:05Z",
