@@ -394,7 +394,7 @@
           "Ενημερώνει τα προγράμματά σου",
           "Ελέγχει την υγεία των δίσκων και επισκευάζει τα Windows",
           "Βρίσκει τι πιάνει χώρο και τα διπλά αρχεία",
-          "Ασφαλής διαγραφή και κλείδωμα αρχείων με κωδικό"
+          "Δείχνει κάθε αρχείο πριν το διαγράψει"
         ],
         "en": [
           "Clears temporary files and fixes broken shortcuts",
@@ -402,10 +402,15 @@
           "Updates your programs",
           "Checks drive health and repairs Windows",
           "Finds what takes up space and duplicate files",
-          "Secure deletion and password-locked files"
+          "Shows every file before it deletes it"
         ]
       },
-      "screenshots": []
+      "screenshots": [
+        "docs/screenshots/1-disk-cleaner.png",
+        "docs/screenshots/2-software-update.png",
+        "docs/screenshots/3-drive-health.png",
+        "docs/screenshots/4-windows-repair.png"
+      ]
     },
     {
       "id": "ashen-crown",
