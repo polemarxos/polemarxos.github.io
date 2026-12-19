@@ -453,29 +453,27 @@
       "category": "system",
       "icon": "icons/crashscope.png",
       "tagline": {
-        "el": "Βρίσκει γιατί κόλλησαν τα Windows ή ένα πρόγραμμα.",
-        "en": "Finds out why Windows or a program crashed."
+        "el": "Σου λέει γιατί κόλλησε ή έπεσε ο υπολογιστής, και τι να κάνεις.",
+        "en": "Tells you why your PC crashed, and what to do about it."
       },
       "description": {
-        "el": "Ψάχνει όλα τα αρχεία που αφήνει πίσω της μια μπλε οθόνη ή ένα πρόγραμμα που έκλεισε απότομα, τα ανοίγει με τον debugger της Microsoft και σου λέει με απλά λόγια τι έγινε, ποιος driver φταίει και τι να κάνεις. Κοιτάζει και τα αρχεία καταγραφής των Windows για προβλήματα σε δίσκους, μνήμη και τροφοδοσία, και σου λέει αν μοιάζει για θέμα υλικού ή λογισμικού.",
-        "en": "It finds every file a blue screen or a crashed program leaves behind, opens them with Microsoft's debugger and tells you in plain words what happened, which driver is to blame and what to do. It also reads the Windows logs for disk, memory and power problems, and tells you whether it looks like hardware or software."
+        "el": "Όταν βγαίνει μπλε οθόνη ή κλείνει ξαφνικά ένα πρόγραμμα, τα Windows κρατάνε ένα αρχείο με το τι έγινε. Το CrashScope τα βρίσκει όλα, τα διαβάζει και σου εξηγεί με απλά λόγια ποιος οδηγός ή ποιο πρόγραμμα φταίει, και αν μοιάζει για πρόβλημα στο υλικό ή στο λογισμικό. Μετά σου δείχνει βήμα βήμα τι να κάνεις.",
+        "en": "When you get a blue screen or a program closes suddenly, Windows keeps a file about what happened. CrashScope finds them all, reads them and explains in plain words which driver or program is to blame, and whether it looks like a hardware or a software problem. Then it shows you what to do, step by step."
       },
       "features": {
         "el": [
-          "Μπλε οθόνες, κολλήματα κάρτας γραφικών και κρασαρίσματα προγραμμάτων",
-          "Κουμπιά για επισκευή: SFC, DISM, έλεγχος δίσκου, τεστ μνήμης",
-          "Χρονολόγιο με τα κρασαρίσματα, τα σφάλματα και τις εγκαταστάσεις",
-          "Βλέπεις ζωντανά ποιο πρόγραμμα γράφει σε ποιο αρχείο",
-          "Φτιάχνει ZIP και έτοιμη ερώτηση για να ρωτήσεις ένα AI",
-          "Αναφορά σε HTML που ανοίγει σε κάθε browser"
+          "Βρίσκει μόνο του κάθε μπλε οθόνη και κάθε κρασάρισμα",
+          "Ψάχνει και στα αρχεία καταγραφής των Windows για προβλήματα σε δίσκους και τροφοδοσία",
+          "Χρονολόγιο με όλα όσα έγιναν πριν από ένα κρασάρισμα",
+          "Δείχνει ζωντανά ποιο πρόγραμμα γράφει σε ποιο αρχείο",
+          "Ετοιμάζει ό,τι χρειάζεται για να ρωτήσεις ένα AI, αν θέλεις"
         ],
         "en": [
-          "Blue screens, graphics driver hangs and program crashes",
-          "Buttons for repairs: SFC, DISM, disk check, memory test",
-          "A timeline of crashes, errors and installs",
-          "See live which program writes to which file",
-          "Makes a ZIP and a ready-made question for an AI",
-          "An HTML report that opens in any browser"
+          "Finds every blue screen and crash by itself",
+          "Also checks Windows' logs for disk and power problems",
+          "Timeline of everything that happened before a crash",
+          "Shows live which program writes to which file",
+          "Gets everything ready to ask an AI, if you want"
         ]
       },
       "screenshots": [
