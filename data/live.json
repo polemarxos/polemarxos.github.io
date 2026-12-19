@@ -53,18 +53,18 @@
   "version": "v0.4.0-build15"
  },
  "board-game-studio": {
-  "date": "2026-12-15T11:39:38Z",
-  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.4.0/BoardGameStudio-portable-win-x64.zip",
+  "date": "2026-12-19T22:42:04Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.5.0/BoardGameStudio-portable-win-x64.zip",
   "file": "BoardGameStudio-portable-win-x64.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.4.0",
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.5.0",
   "screenshots": [
    "docs/screenshots/home.png",
    "docs/screenshots/phone-games.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 71637596,
-  "version": "1.4.0"
+  "size": 72549650,
+  "version": "1.5.0"
  },
  "brickmates": {
   "date": "2026-12-19T06:09:19Z",
@@ -200,17 +200,17 @@
   "version": "v0.8.4-build45"
  },
  "localmind": {
-  "date": "2026-12-16T23:21:56Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.88/LocalMind-win-x64.zip",
+  "date": "2026-12-19T22:42:00Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.89/LocalMind-win-x64.zip",
   "file": "LocalMind-win-x64.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.26.88",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.26.89",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76207084,
-  "version": "v2.26.88"
+  "size": 76224699,
+  "version": "v2.26.89"
  },
  "meadow-snake": {
   "date": "2026-12-17T00:10:50Z",
