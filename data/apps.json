@@ -447,7 +447,7 @@
       "repo": "Evolution",
       "name": "Evolution",
       "category": "games",
-      "icon": "",
+      "icon": "icons/evolution.png",
       "tagline": {
         "el": "Δεν παίζεις τον θεό. Απλώς κοιτάς.",
         "en": "You don't play god. You just watch."
