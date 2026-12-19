@@ -265,6 +265,39 @@
       "platform": "windows"
     },
     {
+      "id": "movieroom",
+      "repo": "MovieRoom",
+      "name": "MovieRoom",
+      "platform": "windows",
+      "category": "media",
+      "icon": "icons/movieroom.png",
+      "tagline": {
+        "el": "Βλέπετε ταινία μαζί, ο καθένας από το σπίτι του.",
+        "en": "Watch a movie together, each from your own home."
+      },
+      "description": {
+        "el": "Ένας ανοίγει ένα δωμάτιο και στέλνει τον κωδικό στους φίλους του. Όλοι βλέπουν την ίδια ταινία την ίδια στιγμή, με τους ίδιους υπότιτλους, και όταν κάποιος πατήσει παύση σταματάει για όλους. Μπορείτε και να μιλάτε ή να γράφετε μεταξύ σας. Δεν χρειάζεται να πειράξεις ρυθμίσεις στο ρούτερ.",
+        "en": "One person opens a room and sends the code to friends. Everyone watches the same movie at the same moment, with the same subtitles, and when someone pauses it stops for all. You can talk or chat too. No router settings to touch."
+      },
+      "features": {
+        "el": [
+          "Οι φίλοι σου δεν χρειάζεται να έχουν την ταινία, τη στέλνεις εσύ",
+          "Ή την έχουν όλοι και μοιράζεστε μόνο το play και την παύση",
+          "Υπότιτλοι για όλους, και τα ελληνικά σωστά",
+          "Φωνή, μηνύματα και emoji πάνω στην ταινία",
+          "Κωδικός δωματίου και κρυπτογραφημένη σύνδεση"
+        ],
+        "en": [
+          "Your friends don't need the movie, you send it",
+          "Or everyone has it and only play and pause are shared",
+          "Subtitles for everyone, Greek shown correctly",
+          "Voice, chat and emoji over the movie",
+          "Room password and encrypted connection"
+        ]
+      },
+      "screenshots": []
+    },
+    {
       "id": "simple-firewall",
       "repo": "Simple-Firewall",
       "name": "Simple Firewall",
@@ -680,29 +713,29 @@
       "category": "tools",
       "icon": "icons/metapin.png",
       "tagline": {
-        "el": "Πού και πότε τραβήχτηκε κάθε φωτογραφία.",
-        "en": "Where and when every photo was taken."
+        "el": "Αλλάζεις πού και πότε τραβήχτηκε μια φωτογραφία.",
+        "en": "Change where and when a photo was taken."
       },
       "description": {
-        "el": "Βλέπεις και αλλάζεις την τοποθεσία, την ημερομηνία και τα στοιχεία των φωτογραφιών και των βίντεό σου. Διαλέγεις το σημείο στον χάρτη, επικολλάς συντεταγμένες ή σύνδεσμο Google Maps, ή παίρνεις την τοποθεσία από άλλη φωτογραφία.",
-        "en": "See and change the location, date and details of your photos and videos. Pick the spot on the map, paste coordinates or a Google Maps link, or take the location from another photo."
+        "el": "Κάθε φωτογραφία και βίντεο κρατάει μέσα της πού και πότε τραβήχτηκε. Με το MetaPin το βλέπεις και το αλλάζεις: βάζεις την πινέζα στον χάρτη, παίρνεις το μέρος από άλλη φωτογραφία ή φτιάχνεις πολλές μαζί. Μπορείς και να σβήσεις την τοποθεσία πριν στείλεις μια φωτογραφία σε κάποιον. Η ίδια η εικόνα δεν αλλάζει καθόλου.",
+        "en": "Every photo and video keeps where and when it was taken. MetaPin lets you see and change it: drop a pin on the map, take the place from another photo, or fix many at once. You can also remove the location before sending a photo to someone. The picture itself doesn't change at all."
       },
       "features": {
         "el": [
-          "Τοποθεσία σε πολλά αρχεία μαζί",
-          "Γεωσήμανση από διαδρομή GPX",
-          "Ημερομηνία, δημιουργός και πνευματικά δικαιώματα",
-          "Αφαίρεση τοποθεσίας πριν τη στείλεις",
+          "Βάζεις τοποθεσία από τον χάρτη, από συντεταγμένες ή από link",
+          "Πολλές φωτογραφίες μαζί",
+          "Διορθώνεις την ώρα όταν το ρολόι της κάμερας ήταν λάθος",
+          "Σβήνεις την τοποθεσία ή στέλνεις καθαρό αντίγραφο",
           "Χάρτης με όλες τις φωτογραφίες σου",
-          "Αναίρεση κάθε αλλαγής"
+          "Αναίρεση για κάθε αλλαγή"
         ],
         "en": [
-          "Location for many files at once",
-          "Geotag from a GPX track",
-          "Date, author and copyright",
-          "Remove the location before you share",
+          "Set a location from the map, coordinates or a link",
+          "Many photos at once",
+          "Fix the time when the camera clock was wrong",
+          "Remove the location or share a clean copy",
           "Map of all your photos",
-          "Undo any change"
+          "Undo for every change"
         ]
       },
       "screenshots": [

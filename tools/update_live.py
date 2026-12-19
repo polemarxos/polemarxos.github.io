@@ -71,7 +71,7 @@ def pick_asset(assets, platform, app_name):
     return ranked[0] if ranked else None
 
 
-ICON_PATHS = ("docs/icon.png", "store/icon-512.png", "assets/icon.png", "assets/icon-256.png", "icon.png")
+ICON_PATHS = ("docs/icon.png", "docs/icon-256.png", "store/icon-512.png", "assets/icon.png", "assets/icon-256.png", "icon.png")
 GAME_WORDS = ("game", "roguelike", "arcade", "puzzle", "rpg", "shooter", "racing", "deckbuilder", "co-op", "survivors")
 
 
