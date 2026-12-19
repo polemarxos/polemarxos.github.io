@@ -20,18 +20,18 @@
   "version": "v0.3.47"
  },
  "aspida": {
-  "date": "2026-12-19T07:01:16Z",
-  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.2/Aspida.apk",
+  "date": "2026-12-19T07:15:15Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.3/Aspida.apk",
   "file": "Aspida.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.2",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.3",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
   "size": 36897593,
-  "version": "v1.5.2"
+  "version": "v1.5.3"
  },
  "balloon-siege": {
   "date": "2026-12-17T00:00:58Z",
@@ -247,6 +247,17 @@
   "size": 168005869,
   "version": "v1.8.0"
  },
+ "movieroom": {
+  "date": "2026-12-19T07:54:14Z",
+  "download": "https://github.com/polemarxos/MovieRoom/releases/download/1.0.0/MovieRoom-win-x64.zip",
+  "file": "MovieRoom-win-x64.zip",
+  "icon": "",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/MovieRoom/releases/tag/1.0.0",
+  "screenshots": [],
+  "size": 46482238,
+  "version": "1.0.0"
+ },
  "music-downloader": {
   "date": "2026-12-12T23:41:05Z",
   "download": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.7.2/MusicDownloader-standalone.exe",
@@ -275,19 +286,19 @@
   "version": "v1.8.0"
  },
  "nipsis": {
-  "date": "2026-12-19T05:24:07Z",
-  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.8.0/Nipsis-Setup-1.8.0.exe",
-  "file": "Nipsis-Setup-1.8.0.exe",
+  "date": "2026-12-19T08:13:38Z",
+  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.9.0/Nipsis-Setup-1.9.0.exe",
+  "file": "Nipsis-Setup-1.9.0.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.8.0",
+  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.9.0",
   "screenshots": [
    "docs/screenshots/1-disk-cleaner.png",
-   "docs/screenshots/2-software-update.png",
+   "docs/screenshots/2-uninstall-manager.png",
    "docs/screenshots/3-drive-health.png",
    "docs/screenshots/4-windows-repair.png"
   ],
-  "size": 46847586,
-  "version": "1.8.0"
+  "size": 46848192,
+  "version": "1.9.0"
  },
  "oracle-server-dashboard": {
   "date": "2026-12-19T05:30:05Z",
