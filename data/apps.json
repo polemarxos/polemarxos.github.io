@@ -673,6 +673,45 @@
       ]
     },
     {
+      "id": "metapin",
+      "repo": "Android-MetaPin",
+      "name": "MetaPin",
+      "platform": "android",
+      "category": "tools",
+      "icon": "icons/metapin.png",
+      "tagline": {
+        "el": "Πού και πότε τραβήχτηκε κάθε φωτογραφία.",
+        "en": "Where and when every photo was taken."
+      },
+      "description": {
+        "el": "Βλέπεις και αλλάζεις την τοποθεσία, την ημερομηνία και τα στοιχεία των φωτογραφιών και των βίντεό σου. Διαλέγεις το σημείο στον χάρτη, επικολλάς συντεταγμένες ή σύνδεσμο Google Maps, ή παίρνεις την τοποθεσία από άλλη φωτογραφία.",
+        "en": "See and change the location, date and details of your photos and videos. Pick the spot on the map, paste coordinates or a Google Maps link, or take the location from another photo."
+      },
+      "features": {
+        "el": [
+          "Τοποθεσία σε πολλά αρχεία μαζί",
+          "Γεωσήμανση από διαδρομή GPX",
+          "Ημερομηνία, δημιουργός και πνευματικά δικαιώματα",
+          "Αφαίρεση τοποθεσίας πριν τη στείλεις",
+          "Χάρτης με όλες τις φωτογραφίες σου",
+          "Αναίρεση κάθε αλλαγής"
+        ],
+        "en": [
+          "Location for many files at once",
+          "Geotag from a GPX track",
+          "Date, author and copyright",
+          "Remove the location before you share",
+          "Map of all your photos",
+          "Undo any change"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png"
+      ]
+    },
+    {
       "id": "nightframe",
       "repo": "Android-NightFrame",
       "name": "NightFrame",
