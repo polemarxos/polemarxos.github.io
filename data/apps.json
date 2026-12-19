@@ -498,6 +498,45 @@
       ]
     },
     {
+      "id": "secure-browsing",
+      "repo": "Secure-Browsing-Releases",
+      "name": "Secure Browsing",
+      "platform": "windows",
+      "category": "system",
+      "icon": "icons/secure-browsing.png",
+      "tagline": {
+        "el": "Browser που δεν φαίνεται σε στιγμιότυπα οθόνης ούτε σε κοινή χρήση οθόνης.",
+        "en": "A browser that doesn't show up in screenshots or screen sharing."
+      },
+      "description": {
+        "el": "Ανοίγεις την τράπεζα ή το email σου χωρίς να μπορεί κανένα πρόγραμμα να τραβήξει εικόνα από το παράθυρο, ούτε σε εγγραφή ή κοινή χρήση οθόνης. Τους κωδικούς τους γράφεις με το πληκτρολόγιο της οθόνης, που μπορεί να ανακατεύει τα πλήκτρα του. Όταν το κλείσεις, δεν μένει τίποτα πίσω: ούτε ιστορικό ούτε cookies.",
+        "en": "Open your bank or your email without any program being able to grab a picture of the window, not even in a screen recording or a screen share. You type passwords on the on-screen keyboard, which can shuffle its keys. When you close it, nothing is left behind: no history, no cookies."
+      },
+      "features": {
+        "el": [
+          "Πληκτρολόγιο οθόνης με ελληνικά και τόνους",
+          "Μπλοκάρει διαφημίσεις και trackers",
+          "Σβήνει ό,τι αντέγραψες μετά από 30 δευτερόλεπτα",
+          "Ρωτάει πριν μια σελίδα πάρει την κάμερα, το μικρόφωνο ή την τοποθεσία σου",
+          "Καρτέλες και σελιδοδείκτες, που αποθηκεύονται κρυπτογραφημένοι"
+        ],
+        "en": [
+          "On-screen keyboard with Greek and accents",
+          "Blocks ads and trackers",
+          "Wipes what you copied after 30 seconds",
+          "Asks before a page gets your camera, microphone or location",
+          "Tabs and bookmarks, saved encrypted"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/1-start-page.png",
+        "docs/screenshots/2-browsing.png",
+        "docs/screenshots/3-find-greek-keyboard.png",
+        "docs/screenshots/4-settings.png",
+        "docs/screenshots/5-bookmarks.png"
+      ]
+    },
+    {
       "id": "ashen-crown",
       "repo": "Ashen-Crown",
       "name": "Ashen Crown",
