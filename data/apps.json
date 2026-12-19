@@ -903,6 +903,48 @@
       ]
     },
     {
+      "id": "movieroom-android",
+      "repo": "Android-MovieRoom",
+      "name": "MovieRoom",
+      "platform": "android",
+      "category": "media",
+      "icon": "icons/movieroom-android.png",
+      "tagline": {
+        "el": "Βλέπετε ταινία μαζί, ο καθένας από το κινητό του.",
+        "en": "Watch a movie together, each on your own phone."
+      },
+      "description": {
+        "el": "Ένας ανοίγει ένα δωμάτιο και στέλνει τον κωδικό στους φίλους του. Όλοι βλέπουν την ίδια ταινία την ίδια στιγμή, με τους ίδιους υπότιτλους, και όταν κάποιος πατήσει παύση σταματάει για όλους. Στο ίδιο δωμάτιο μπορούν να είναι και κινητά και υπολογιστές.",
+        "en": "One person opens a room and sends the code to friends. Everyone watches the same movie at the same moment, with the same subtitles, and when someone pauses it stops for all. Phones and computers can be in the same room."
+      },
+      "features": {
+        "el": [
+          "Οι φίλοι σου δεν χρειάζεται να έχουν την ταινία, τη στέλνεις από το κινητό σου",
+          "Ή την έχουν όλοι και μοιράζεστε μόνο το play και την παύση",
+          "Υπότιτλοι για όλους, ο καθένας με το δικό του μέγεθος και χρώμα",
+          "Μηνύματα, φωνή με το πάτημα ενός κουμπιού και emoji πάνω στην ταινία",
+          "Οριζόντια σε όλη την οθόνη με το chat από πάνω, και σε μικρό παράθυρο όταν βγαίνεις από την εφαρμογή",
+          "Χωρίς ρυθμίσεις στο ρούτερ, με κωδικό δωματίου και κρυπτογραφημένη σύνδεση",
+          "Μπορείς να βάλεις δικό σου server για τη σύνδεση και να τον πάρεις από τους φίλους σου με ένα αρχείο"
+        ],
+        "en": [
+          "Your friends don't need the movie, you send it from your phone",
+          "Or everyone has it and only play and pause are shared",
+          "Subtitles for everyone, each in their own size and colour",
+          "Chat, push-to-talk voice and emoji over the movie",
+          "Landscape full screen with the chat on top, and a small window when you leave the app",
+          "No router settings, room password and encrypted connection",
+          "Use your own server for connecting, and share it with friends in one file"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png",
+        "store/screenshots/4.png"
+      ]
+    },
+    {
       "id": "dungeon-draft",
       "repo": "Android-Dungeon-Draft",
       "name": "Dungeon Draft",
