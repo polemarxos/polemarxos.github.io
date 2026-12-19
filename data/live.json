@@ -1,11 +1,11 @@
 {
  "ashen-crown": {
-  "date": "2026-12-19T14:16:47Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.48/AshenCrown-Windows.zip",
+  "date": "2026-12-19T18:27:29Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.50/AshenCrown-Windows.zip",
   "file": "AshenCrown-Windows.zip",
   "icon": "",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.48",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.50",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -16,8 +16,8 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 535571101,
-  "version": "v0.3.48"
+  "size": 537255369,
+  "version": "v0.3.50"
  },
  "aspida": {
   "date": "2026-12-19T11:22:32Z",
@@ -132,11 +132,11 @@
   "version": "v1.10.0"
  },
  "evolution": {
-  "date": "2026-12-17T05:09:44Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.55/Evolution-Windows.zip",
+  "date": "2026-12-19T18:27:05Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.56/Evolution-Windows.zip",
   "file": "Evolution-Windows.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.55",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.56",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-child-copying.jpg",
@@ -147,8 +147,8 @@
    "docs/screenshots/09-space-station.jpg",
    "docs/screenshots/10-interface.jpg"
   ],
-  "size": 173053762,
-  "version": "v0.1.55"
+  "size": 173094932,
+  "version": "v0.1.56"
  },
  "faros": {
   "date": "2026-12-19T12:55:25Z",
@@ -167,18 +167,18 @@
   "version": "v1.6.1"
  },
  "fotogramma": {
-  "date": "2026-12-19T17:04:57Z",
-  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.6.0/Fotogramma-Setup-2.6.0.exe",
-  "file": "Fotogramma-Setup-2.6.0.exe",
+  "date": "2026-12-19T18:03:32Z",
+  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.7.1/Fotogramma-Setup-2.7.1.exe",
+  "file": "Fotogramma-Setup-2.7.1.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.6.0",
+  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.7.1",
   "screenshots": [
    "docs/screenshots/1-editor.png",
    "docs/screenshots/2-batch.png",
    "docs/screenshots/3-preset.png"
   ],
-  "size": 62852690,
-  "version": "2.6.0"
+  "size": 62868768,
+  "version": "2.7.1"
  },
  "highway-dodge": {
   "date": "2026-12-19T10:53:39Z",
@@ -271,6 +271,21 @@
   "size": 46547655,
   "version": "1.3.1"
  },
+ "movieroom-android": {
+  "date": "2026-12-19T18:35:08Z",
+  "download": "https://github.com/polemarxos/Android-MovieRoom/releases/download/v1.0.0/MovieRoom.apk",
+  "file": "MovieRoom.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-MovieRoom/releases/tag/v1.0.0",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png",
+   "store/screenshots/4.png"
+  ],
+  "size": 2334219,
+  "version": "v1.0.0"
+ },
  "music-downloader": {
   "date": "2026-12-12T23:41:05Z",
   "download": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.7.2/MusicDownloader-standalone.exe",
@@ -314,18 +329,18 @@
   "version": "1.9.1"
  },
  "oracle-server-dashboard": {
-  "date": "2026-12-19T05:30:05Z",
-  "download": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/download/1.4.0/OracleServerDashboard-standalone.exe",
+  "date": "2026-12-19T18:20:43Z",
+  "download": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/download/1.5.0/OracleServerDashboard-standalone.exe",
   "file": "OracleServerDashboard-standalone.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/tag/1.4.0",
+  "releaseUrl": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/tag/1.5.0",
   "screenshots": [
    "docs/screenshots/commands.png",
    "docs/screenshots/overview.png",
    "docs/screenshots/services.png"
   ],
-  "size": 54790631,
-  "version": "1.4.0"
+  "size": 54798975,
+  "version": "1.5.0"
  },
  "parkpin": {
   "date": "2026-12-19T13:00:08Z",
