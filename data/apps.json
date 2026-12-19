@@ -286,7 +286,8 @@
           "Βλέπεις ποια δωμάτια είναι ανοιχτά στο σπίτι σου ή δημόσια, και μπαίνεις με ένα κλικ",
           "Υπότιτλοι για όλους, και τα ελληνικά σωστά",
           "Φωνή, μηνύματα και emoji πάνω στην ταινία",
-          "Κωδικός δωματίου και κρυπτογραφημένη σύνδεση"
+          "Κωδικός δωματίου και κρυπτογραφημένη σύνδεση",
+          "Μπορείς να βάλεις δικό σου server για τη σύνδεση, και να τον δώσεις στους φίλους σου με ένα αρχείο"
         ],
         "en": [
           "Your friends don't need the movie, you send it",
@@ -294,7 +295,8 @@
           "See which rooms are open on your network or listed publicly, and join with one click",
           "Subtitles for everyone, Greek shown correctly",
           "Voice, chat and emoji over the movie",
-          "Room password and encrypted connection"
+          "Room password and encrypted connection",
+          "Use your own server for connecting, and share it with friends in one file"
         ]
       },
       "screenshots": [
@@ -303,7 +305,9 @@
         "docs/screenshots/3-join.png",
         "docs/screenshots/4-host.png",
         "docs/screenshots/5-subtitles.png",
-        "docs/screenshots/6-fullscreen.png"
+        "docs/screenshots/6-fullscreen.png",
+        "docs/screenshots/7-servers.png",
+        "docs/screenshots/8-settings.png"
       ]
     },
     {
