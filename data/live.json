@@ -20,18 +20,18 @@
   "version": "v0.3.47"
  },
  "aspida": {
-  "date": "2026-12-15T22:51:21Z",
-  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.4.8/Aspida.apk",
+  "date": "2026-12-19T06:06:29Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.0/Aspida.apk",
   "file": "Aspida.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.4.8",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 24090173,
-  "version": "v1.4.8"
+  "size": 36897533,
+  "version": "v1.5.0"
  },
  "balloon-siege": {
   "date": "2026-12-17T00:00:58Z",
@@ -67,11 +67,11 @@
   "version": "1.4.0"
  },
  "brickmates": {
-  "date": "2026-12-16T20:44:15Z",
-  "download": "https://github.com/polemarxos/Android-Brickmates/releases/download/v0.4.0-build16/Brickmates.apk",
+  "date": "2026-12-19T06:09:19Z",
+  "download": "https://github.com/polemarxos/Android-Brickmates/releases/download/v0.4.1-build20/Brickmates.apk",
   "file": "Brickmates.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Brickmates/releases/tag/v0.4.0-build16",
+  "releaseUrl": "https://github.com/polemarxos/Android-Brickmates/releases/tag/v0.4.1-build20",
   "screenshots": [
    "hub/shots/1.jpg",
    "hub/shots/2.jpg",
@@ -82,8 +82,8 @@
    "hub/shots/7.jpg",
    "hub/shots/8.jpg"
   ],
-  "size": 23550309,
-  "version": "v0.4.0-build16"
+  "size": 23329533,
+  "version": "v0.4.1-build20"
  },
  "dungeon-draft": {
   "date": "2026-12-16T23:06:20Z",
@@ -152,18 +152,18 @@
   "version": "v1.6.0"
  },
  "fotogramma": {
-  "date": "2026-12-17T08:31:42Z",
-  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.2.0/Fotogramma-Setup-2.2.0.exe",
-  "file": "Fotogramma-Setup-2.2.0.exe",
+  "date": "2026-12-19T05:43:47Z",
+  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.3.0/Fotogramma-Setup-2.3.0.exe",
+  "file": "Fotogramma-Setup-2.3.0.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.2.0",
+  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.3.0",
   "screenshots": [
    "docs/screenshots/1-editor.png",
    "docs/screenshots/2-batch.png",
    "docs/screenshots/3-preset.png"
   ],
-  "size": 62833148,
-  "version": "2.2.0"
+  "size": 62833976,
+  "version": "2.3.0"
  },
  "highway-dodge": {
   "date": "2026-12-16T14:43:26Z",
@@ -260,28 +260,28 @@
   "version": "v1.7.1"
  },
  "nipsis": {
-  "date": "2026-12-17T08:42:08Z",
-  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.7.0/Nipsis-Setup-1.7.0.exe",
-  "file": "Nipsis-Setup-1.7.0.exe",
+  "date": "2026-12-19T05:24:07Z",
+  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.8.0/Nipsis-Setup-1.8.0.exe",
+  "file": "Nipsis-Setup-1.8.0.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.7.0",
+  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.8.0",
   "screenshots": [],
-  "size": 46835052,
-  "version": "1.7.0"
+  "size": 46847586,
+  "version": "1.8.0"
  },
  "oracle-server-dashboard": {
-  "date": "2026-12-16T23:53:30Z",
-  "download": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/download/1.3.1/OracleServerDashboard-standalone.exe",
+  "date": "2026-12-19T05:30:05Z",
+  "download": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/download/1.4.0/OracleServerDashboard-standalone.exe",
   "file": "OracleServerDashboard-standalone.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/tag/1.3.1",
+  "releaseUrl": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/tag/1.4.0",
   "screenshots": [
    "docs/screenshots/commands.png",
    "docs/screenshots/overview.png",
    "docs/screenshots/services.png"
   ],
-  "size": 54757947,
-  "version": "1.3.1"
+  "size": 54790631,
+  "version": "1.4.0"
  },
  "parkpin": {
   "date": "2026-12-15T21:17:53Z",
@@ -325,18 +325,18 @@
   "version": "v2.3.0"
  },
  "simple-firewall": {
-  "date": "2026-12-12T23:28:22Z",
-  "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.13.1/SimpleFirewall-Setup-2.13.1.exe",
-  "file": "SimpleFirewall-Setup-2.13.1.exe",
+  "date": "2026-12-19T05:19:59Z",
+  "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.13.2/SimpleFirewall-Setup-2.13.2.exe",
+  "file": "SimpleFirewall-Setup-2.13.2.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Simple-Firewall/releases/tag/2.13.1",
+  "releaseUrl": "https://github.com/polemarxos/Simple-Firewall/releases/tag/2.13.2",
   "screenshots": [
    "docs/screenshots/data-usage.png",
    "docs/screenshots/rules.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 49436522,
-  "version": "2.13.1"
+  "size": 49435162,
+  "version": "2.13.2"
  },
  "spectrogram": {
   "date": "2026-12-02T05:56:16Z",
