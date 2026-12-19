@@ -20,18 +20,18 @@
   "version": "v0.3.47"
  },
  "aspida": {
-  "date": "2026-12-19T11:12:38Z",
-  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.4/Aspida.apk",
+  "date": "2026-12-19T11:22:32Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.5/Aspida.apk",
   "file": "Aspida.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.4",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.5",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
   "size": 37001657,
-  "version": "v1.5.4"
+  "version": "v1.5.5"
  },
  "balloon-siege": {
   "date": "2026-12-17T00:00:58Z",
@@ -265,7 +265,6 @@
   "date": "2026-12-19T11:19:22Z",
   "download": "https://github.com/polemarxos/MovieRoom/releases/download/1.1.0/MovieRoom-win-x64.zip",
   "file": "MovieRoom-win-x64.zip",
-  "icon": "",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/MovieRoom/releases/tag/1.1.0",
   "screenshots": [],
