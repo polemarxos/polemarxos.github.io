@@ -413,6 +413,46 @@
       ]
     },
     {
+      "id": "crashscope",
+      "repo": "CrashScope",
+      "name": "CrashScope",
+      "platform": "windows",
+      "category": "system",
+      "icon": "icons/crashscope.png",
+      "tagline": {
+        "el": "Βρίσκει γιατί κόλλησαν τα Windows ή ένα πρόγραμμα.",
+        "en": "Finds out why Windows or a program crashed."
+      },
+      "description": {
+        "el": "Ψάχνει όλα τα αρχεία που αφήνει πίσω της μια μπλε οθόνη ή ένα πρόγραμμα που έκλεισε απότομα, τα ανοίγει με τον debugger της Microsoft και σου λέει με απλά λόγια τι έγινε, ποιος driver φταίει και τι να κάνεις. Κοιτάζει και τα αρχεία καταγραφής των Windows για προβλήματα σε δίσκους, μνήμη και τροφοδοσία, και σου λέει αν μοιάζει για θέμα υλικού ή λογισμικού.",
+        "en": "It finds every file a blue screen or a crashed program leaves behind, opens them with Microsoft's debugger and tells you in plain words what happened, which driver is to blame and what to do. It also reads the Windows logs for disk, memory and power problems, and tells you whether it looks like hardware or software."
+      },
+      "features": {
+        "el": [
+          "Μπλε οθόνες, κολλήματα κάρτας γραφικών και κρασαρίσματα προγραμμάτων",
+          "Κουμπιά για επισκευή: SFC, DISM, έλεγχος δίσκου, τεστ μνήμης",
+          "Χρονολόγιο με τα κρασαρίσματα, τα σφάλματα και τις εγκαταστάσεις",
+          "Βλέπεις ζωντανά ποιο πρόγραμμα γράφει σε ποιο αρχείο",
+          "Φτιάχνει ZIP και έτοιμη ερώτηση για να ρωτήσεις ένα AI",
+          "Αναφορά σε HTML που ανοίγει σε κάθε browser"
+        ],
+        "en": [
+          "Blue screens, graphics driver hangs and program crashes",
+          "Buttons for repairs: SFC, DISM, disk check, memory test",
+          "A timeline of crashes, errors and installs",
+          "See live which program writes to which file",
+          "Makes a ZIP and a ready-made question for an AI",
+          "An HTML report that opens in any browser"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/crashes.png",
+        "docs/screenshots/event-logs.png",
+        "docs/screenshots/timeline.png",
+        "docs/screenshots/live-activity.png"
+      ]
+    },
+    {
       "id": "ashen-crown",
       "repo": "Ashen-Crown",
       "name": "Ashen Crown",
