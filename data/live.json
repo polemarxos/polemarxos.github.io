@@ -20,18 +20,18 @@
   "version": "v0.3.47"
  },
  "aspida": {
-  "date": "2026-12-19T06:28:49Z",
-  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.1/Aspida.apk",
+  "date": "2026-12-19T07:01:16Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.2/Aspida.apk",
   "file": "Aspida.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.2",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
   "size": 36897593,
-  "version": "v1.5.1"
+  "version": "v1.5.2"
  },
  "balloon-siege": {
   "date": "2026-12-17T00:00:58Z",
@@ -85,6 +85,22 @@
   "size": 23329533,
   "version": "v0.4.1-build20"
  },
+ "crashscope": {
+  "date": "2026-12-19T07:00:57Z",
+  "download": "https://github.com/polemarxos/CrashScope/releases/download/1.0.0/CrashScope-win-x64.zip",
+  "file": "CrashScope-win-x64.zip",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/CrashScope/releases/tag/1.0.0",
+  "screenshots": [
+   "docs/screenshots/ask-ai.png",
+   "docs/screenshots/crashes.png",
+   "docs/screenshots/event-logs.png",
+   "docs/screenshots/live-activity.png",
+   "docs/screenshots/timeline.png"
+  ],
+  "size": 48984609,
+  "version": "1.0.0"
+ },
  "dungeon-draft": {
   "date": "2026-12-16T23:06:20Z",
   "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.6.0-build46/DungeonDraft.apk",
@@ -119,7 +135,6 @@
   "date": "2026-12-17T05:09:44Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.55/Evolution-Windows.zip",
   "file": "Evolution-Windows.zip",
-  "icon": "",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.55",
   "screenshots": [
