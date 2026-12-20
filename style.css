@@ -270,3 +270,5 @@ section.platform:first-of-type .cat-block:first-of-type .section-title { margin-
   .new-row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
   .new-card { flex: 0 0 78%; scroll-snap-align: start; }
 }
+.new-row { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+@media (max-width: 600px) { .new-row { display: flex; } }

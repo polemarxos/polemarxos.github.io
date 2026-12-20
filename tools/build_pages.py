@@ -235,7 +235,7 @@ def tile(app, live, lang):
             + (f'<span class="ver">{e(v)}</span>' if v else "") + "</div></a>")
 
 
-NEW_COUNT = 4
+NEW_COUNT = 10
 
 
 def added_date(app, live):
