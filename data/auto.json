@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "id": "android-aigialos",
+  "repo": "Android-Aigialos",
+  "name": "Aigialos",
+  "platform": "android",
+  "category": "tools",
+  "icon": "https://raw.githubusercontent.com/polemarxos/Android-Aigialos/HEAD/docs/icon.png",
+  "tagline": {
+   "el": "Όλες οι παραλίες της Ελλάδας με Γαλάζια Σημαία στον χάρτη, με τα μποφόρ που έχει η καθεμία αυτή τη στιγμή, και μια πρόταση για το πού να πας για μπάνιο.",
+   "en": "Όλες οι παραλίες της Ελλάδας με Γαλάζια Σημαία στον χάρτη, με τα μποφόρ που έχει η καθεμία αυτή τη στιγμή, και μια πρόταση για το πού να πας για μπάνιο."
+  },
+  "description": {
+   "el": "Όλες οι παραλίες της Ελλάδας με Γαλάζια Σημαία στον χάρτη, με τα μποφόρ που έχει η καθεμία αυτή τη στιγμή, και μια πρόταση για το πού να πας για μπάνιο.",
+   "en": "Όλες οι παραλίες της Ελλάδας με Γαλάζια Σημαία στον χάρτη, με τα μποφόρ που έχει η καθεμία αυτή τη στιγμή, και μια πρόταση για το πού να πας για μπάνιο."
+  },
+  "features": {
+   "el": [],
+   "en": []
+  },
+  "screenshots": [],
+  "auto": true
+ },
+ {
+  "id": "android-wifiwatch",
+  "repo": "Android-WifiWatch",
+  "name": "WifiWatch",
+  "platform": "android",
+  "category": "tools",
+  "icon": "https://raw.githubusercontent.com/polemarxos/Android-WifiWatch/HEAD/docs/icon.png",
+  "tagline": {
+   "el": "Shows who is on your Wi-Fi.",
+   "en": "Shows who is on your Wi-Fi."
+  },
+  "description": {
+   "el": "Shows who is on your Wi-Fi. WifiWatch finds every device on the network, tells you what each one is, and can let you know when an unknown device joins.",
+   "en": "Shows who is on your Wi-Fi. WifiWatch finds every device on the network, tells you what each one is, and can let you know when an unknown device joins."
+  },
+  "features": {
+   "el": [],
+   "en": []
+  },
+  "screenshots": [],
+  "auto": true
+ }
+]

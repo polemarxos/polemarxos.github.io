@@ -1,10 +1,39 @@
 {
+ "android-aigialos": {
+  "date": "2026-12-20T17:24:40Z",
+  "download": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.0.0/Aigialos.apk",
+  "file": "Aigialos.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-Aigialos/releases/tag/v1.0.0",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png",
+   "store/screenshots/4.png"
+  ],
+  "size": 3265584,
+  "version": "v1.0.0"
+ },
+ "android-wifiwatch": {
+  "date": "2026-12-20T16:56:54Z",
+  "download": "https://github.com/polemarxos/Android-WifiWatch/releases/download/v1.0.0/WifiWatch.apk",
+  "file": "WifiWatch.apk",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-WifiWatch/releases/tag/v1.0.0",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png"
+  ],
+  "size": 3451879,
+  "version": "v1.0.0"
+ },
  "ashen-crown": {
-  "date": "2026-12-20T11:00:36Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.54/AshenCrown-Windows.zip",
+  "date": "2026-12-20T17:27:23Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.55/AshenCrown-Windows.zip",
   "file": "AshenCrown-Windows.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.54",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.55",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -15,8 +44,8 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 537825467,
-  "version": "v0.3.54"
+  "size": 584555707,
+  "version": "v0.3.55"
  },
  "aspida": {
   "date": "2026-12-19T11:22:32Z",
@@ -52,18 +81,18 @@
   "version": "v0.4.0-build15"
  },
  "board-game-studio": {
-  "date": "2026-12-20T14:51:16Z",
-  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.10.0/BoardGameStudio-portable-win-x64.zip",
+  "date": "2026-12-20T15:56:30Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.11.0/BoardGameStudio-portable-win-x64.zip",
   "file": "BoardGameStudio-portable-win-x64.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.10.0",
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.11.0",
   "screenshots": [
    "docs/screenshots/home.png",
    "docs/screenshots/phone-games.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 72904354,
-  "version": "1.10.0"
+  "size": 73302262,
+  "version": "1.11.0"
  },
  "brickmates": {
   "date": "2026-12-19T06:09:19Z",
