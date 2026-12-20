@@ -1,5 +1,6 @@
 {
  "aigialos": {
+  "created": "2026-12-20T16:33:07Z",
   "date": "2026-12-20T21:30:01Z",
   "download": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.2.0/Aigialos.apk",
   "file": "Aigialos.apk",
@@ -15,20 +16,22 @@
   "version": "v1.2.0"
  },
  "android-wifiwatch": {
-  "date": "2026-12-20T21:15:48Z",
-  "download": "https://github.com/polemarxos/Android-WifiWatch/releases/download/v1.0.1/WifiWatch.apk",
+  "created": "2026-12-20T15:50:07Z",
+  "date": "2026-12-20T21:58:46Z",
+  "download": "https://github.com/polemarxos/Android-WifiWatch/releases/download/v1.1.1/WifiWatch.apk",
   "file": "WifiWatch.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-WifiWatch/releases/tag/v1.0.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-WifiWatch/releases/tag/v1.1.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 3451879,
-  "version": "v1.0.1"
+  "size": 3471587,
+  "version": "v1.1.1"
  },
  "ashen-crown": {
+  "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-20T17:27:23Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.55/AshenCrown-Windows.zip",
   "file": "AshenCrown-Windows.zip",
@@ -48,6 +51,7 @@
   "version": "v0.3.55"
  },
  "aspida": {
+  "created": "2026-12-14T23:43:05Z",
   "date": "2026-12-20T21:21:59Z",
   "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.6/Aspida.apk",
   "file": "Aspida.apk",
@@ -62,6 +66,7 @@
   "version": "v1.5.6"
  },
  "balloon-siege": {
+  "created": "2026-12-16T13:54:32Z",
   "date": "2026-12-17T00:00:58Z",
   "download": "https://github.com/polemarxos/Android-Balloon-Siege/releases/download/v0.4.0-build15/BalloonSiege.apk",
   "file": "BalloonSiege.apk",
@@ -81,6 +86,7 @@
   "version": "v0.4.0-build15"
  },
  "board-game-studio": {
+  "created": "2026-12-15T09:23:40Z",
   "date": "2026-12-20T15:56:30Z",
   "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.11.0/BoardGameStudio-portable-win-x64.zip",
   "file": "BoardGameStudio-portable-win-x64.zip",
@@ -95,6 +101,7 @@
   "version": "1.11.0"
  },
  "brickmates": {
+  "created": "2026-12-16T12:22:17Z",
   "date": "2026-12-19T06:09:19Z",
   "download": "https://github.com/polemarxos/Android-Brickmates/releases/download/v0.4.1-build20/Brickmates.apk",
   "file": "Brickmates.apk",
@@ -114,6 +121,7 @@
   "version": "v0.4.1-build20"
  },
  "crashscope": {
+  "created": "2026-12-19T05:29:57Z",
   "date": "2026-12-19T12:09:14Z",
   "download": "https://github.com/polemarxos/CrashScope/releases/download/1.3.1/CrashScope-win-x64.zip",
   "file": "CrashScope-win-x64.zip",
@@ -130,6 +138,7 @@
   "version": "1.3.1"
  },
  "disksentry": {
+  "created": "2026-12-20T01:01:32Z",
   "date": "2026-12-20T12:01:43Z",
   "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.3.0/DiskSentry-win-x64.zip",
   "file": "DiskSentry-win-x64.zip",
@@ -147,6 +156,7 @@
   "version": "1.3.0"
  },
  "dungeon-draft": {
+  "created": "2026-12-15T00:35:28Z",
   "date": "2026-12-19T13:11:32Z",
   "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.8.0-build60/DungeonDraft.apk",
   "file": "DungeonDraft.apk",
@@ -163,6 +173,7 @@
   "version": "v0.8.0-build60"
  },
  "eortologio": {
+  "created": "2026-12-15T10:00:23Z",
   "date": "2026-12-19T12:55:58Z",
   "download": "https://github.com/polemarxos/Android-Eortologio/releases/download/v1.10.0/Eortologio.apk",
   "file": "Eortologio.apk",
@@ -177,6 +188,7 @@
   "version": "v1.10.0"
  },
  "evolution": {
+  "created": "2026-11-23T16:56:16Z",
   "date": "2026-12-20T19:16:07Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.59/Evolution-Windows.zip",
   "file": "Evolution-Windows.zip",
@@ -196,6 +208,7 @@
   "version": "v0.1.59"
  },
  "faros": {
+  "created": "2026-12-15T22:08:48Z",
   "date": "2026-12-20T14:40:26Z",
   "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.7.2/Faros.apk",
   "file": "Faros.apk",
@@ -212,6 +225,7 @@
   "version": "v1.7.2"
  },
  "fotogramma": {
+  "created": "2026-12-16T21:07:20Z",
   "date": "2026-12-19T18:03:32Z",
   "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.7.1/Fotogramma-Setup-2.7.1.exe",
   "file": "Fotogramma-Setup-2.7.1.exe",
@@ -226,6 +240,7 @@
   "version": "2.7.1"
  },
  "highway-dodge": {
+  "created": "2026-12-14T21:49:57Z",
   "date": "2026-12-20T00:02:41Z",
   "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.5-build50/HighwayDodge.apk",
   "file": "HighwayDodge.apk",
@@ -245,6 +260,7 @@
   "version": "v0.8.5-build50"
  },
  "localmind": {
+  "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-20T00:19:06Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.92/LocalMind-win-x64.zip",
   "file": "LocalMind-win-x64.zip",
@@ -258,6 +274,7 @@
   "version": "v2.26.92"
  },
  "meadow-snake": {
+  "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-17T00:10:50Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.9.1-build49/MeadowSnake.apk",
   "file": "MeadowSnake.apk",
@@ -277,6 +294,7 @@
   "version": "v2.9.1-build49"
  },
  "media-downloader": {
+  "created": "2026-12-12T23:01:20Z",
   "date": "2026-12-14T23:59:11Z",
   "download": "https://github.com/polemarxos/Android-Media-Downloader/releases/download/v1.8.0/MediaDownloader.apk",
   "file": "MediaDownloader.apk",
@@ -293,6 +311,7 @@
   "version": "v1.8.0"
  },
  "metapin": {
+  "created": "2026-12-19T06:07:15Z",
   "date": "2026-12-19T11:16:11Z",
   "download": "https://github.com/polemarxos/Android-MetaPin/releases/download/v1.0.1/MetaPin.apk",
   "file": "MetaPin.apk",
@@ -307,6 +326,7 @@
   "version": "v1.0.1"
  },
  "movieroom": {
+  "created": "2026-12-19T06:21:26Z",
   "date": "2026-12-19T19:39:51Z",
   "download": "https://github.com/polemarxos/MovieRoom/releases/download/1.3.3/MovieRoom-win-x64.zip",
   "file": "MovieRoom-win-x64.zip",
@@ -326,6 +346,7 @@
   "version": "1.3.3"
  },
  "movieroom-android": {
+  "created": "2026-12-19T16:50:33Z",
   "date": "2026-12-19T19:46:41Z",
   "download": "https://github.com/polemarxos/Android-MovieRoom/releases/download/v1.0.2/MovieRoom.apk",
   "file": "MovieRoom.apk",
@@ -341,6 +362,7 @@
   "version": "v1.0.2"
  },
  "music-downloader": {
+  "created": "2026-12-01T21:50:38Z",
   "date": "2026-12-12T23:41:05Z",
   "download": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.7.2/MusicDownloader-standalone.exe",
   "file": "MusicDownloader-standalone.exe",
@@ -354,6 +376,7 @@
   "version": "v2.7.2"
  },
  "nightframe": {
+  "created": "2026-12-15T16:17:39Z",
   "date": "2026-12-19T10:32:21Z",
   "download": "https://github.com/polemarxos/Android-NightFrame/releases/download/v1.9.0/NightFrame.apk",
   "file": "NightFrame.apk",
@@ -368,6 +391,7 @@
   "version": "v1.9.0"
  },
  "nipsis": {
+  "created": "2026-12-16T21:43:40Z",
   "date": "2026-12-20T00:23:12Z",
   "download": "https://github.com/polemarxos/Nipsis/releases/download/1.10.0/Nipsis-Setup-1.10.0.exe",
   "file": "Nipsis-Setup-1.10.0.exe",
@@ -383,6 +407,7 @@
   "version": "1.10.0"
  },
  "oracle-server-dashboard": {
+  "created": "2026-12-16T21:32:06Z",
   "date": "2026-12-19T18:20:43Z",
   "download": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/download/1.5.0/OracleServerDashboard-standalone.exe",
   "file": "OracleServerDashboard-standalone.exe",
@@ -397,6 +422,7 @@
   "version": "1.5.0"
  },
  "parkpin": {
+  "created": "2026-12-15T19:32:53Z",
   "date": "2026-12-19T13:00:08Z",
   "download": "https://github.com/polemarxos/Android-ParkPin/releases/download/v1.3.0/ParkPin.apk",
   "file": "ParkPin.apk",
@@ -411,6 +437,7 @@
   "version": "v1.3.0"
  },
  "phonevitals": {
+  "created": "2026-12-15T01:11:50Z",
   "date": "2026-12-16T14:08:19Z",
   "download": "https://github.com/polemarxos/Android-PhoneVitals/releases/download/v1.18.0/PhoneVitals.apk",
   "file": "PhoneVitals.apk",
@@ -425,6 +452,7 @@
   "version": "v1.18.0"
  },
  "secure-browsing": {
+  "created": "2026-12-19T19:42:13Z",
   "date": "2026-12-20T11:50:26Z",
   "download": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/download/1.5.0/SecureBrowsing-standalone.exe",
   "file": "SecureBrowsing-standalone.exe",
@@ -441,6 +469,7 @@
   "version": "1.5.0"
  },
  "security-test": {
+  "created": "2026-12-11T21:34:27Z",
   "date": "2026-12-11T21:40:16Z",
   "download": "https://github.com/polemarxos/Security-Test/releases/download/v2.3.0/SecurityTest-standalone.exe",
   "file": "SecurityTest-standalone.exe",
@@ -454,6 +483,7 @@
   "version": "v2.3.0"
  },
  "simple-firewall": {
+  "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-20T00:54:29Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.1/SimpleFirewall-Setup-2.14.1.exe",
   "file": "SimpleFirewall-Setup-2.14.1.exe",
@@ -469,6 +499,7 @@
   "version": "2.14.1"
  },
  "spectrogram": {
+  "created": "2026-12-01T19:47:05Z",
   "date": "2026-12-02T05:56:16Z",
   "download": "https://github.com/polemarxos/Spectrogram/releases/download/v1.2.0/Spectrogram.exe",
   "file": "Spectrogram.exe",
@@ -483,6 +514,7 @@
   "version": "v1.2.0"
  },
  "spectrogram-android": {
+  "created": "2026-12-14T23:19:02Z",
   "date": "2026-12-15T00:23:41Z",
   "download": "https://github.com/polemarxos/Android-Spectrogram/releases/download/v1.1.0/Spectrogram.apk",
   "file": "Spectrogram.apk",
@@ -497,6 +529,7 @@
   "version": "v1.1.0"
  },
  "subtitle-machine": {
+  "created": "2026-05-29T15:14:53Z",
   "date": "2026-12-01T19:43:40Z",
   "download": "https://github.com/polemarxos/Subtitle-Machine/releases/download/v1.9.4/SubtitleMachine-standalone.exe",
   "file": "SubtitleMachine-standalone.exe",
