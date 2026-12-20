@@ -223,6 +223,9 @@ def main():
         for k_api, k_out in (("stargazers_count", "stars"), ("forks_count", "forks"), ("open_issues_count", "issues")):
             if k_api in meta:
                 info[k_out] = meta[k_api]
+        if info.get("issues"):  # GitHub's count includes pull requests (e.g. Dependabot): keep real issues only
+            items = api(f"/repos/{owner}/{repo}/issues?state=open&per_page=100") or []
+            info["issues"] = sum(1 for i in items if "pull_request" not in i)
         if meta.get("created_at"):
             info["created"] = meta["created_at"]  # when the app first appeared (for "New apps")
         rel = api(f"/repos/{owner}/{repo}/releases/latest")
