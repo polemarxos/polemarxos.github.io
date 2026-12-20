@@ -332,3 +332,19 @@ section.platform:first-of-type .cat-block:first-of-type .section-title { margin-
 .req dt { color: var(--muted); }
 .req dd { margin: 0; }
 .cols2 .req:only-child { grid-column: 1 / -1; }
+
+/* Private stats page */
+.stat-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0 0 22px; }
+.stat-cards div { padding: 14px 16px; border-radius: var(--radius); border: 1px solid var(--line); background: linear-gradient(180deg, var(--card-hi), var(--card)); }
+.stat-cards span { display: block; font-size: 12.5px; color: var(--muted); }
+.stat-cards b { font-size: 26px; font-weight: 650; }
+.stats-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+.stats { width: 100%; border-collapse: collapse; font-size: 14px; }
+.stats th, .stats td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.stats th { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .6px; background: var(--bg2); }
+.stats .n { text-align: right; font-variant-numeric: tabular-nums; }
+.stats td a { display: inline-flex; align-items: center; gap: 10px; color: var(--text); }
+.stats td .icon, .stats td .mono { width: 26px; height: 26px; border-radius: 7px; font-size: 11px; }
+.stats tbody tr:hover { background: var(--soft); }
+.stats tfoot td { font-weight: 650; border-bottom: 0; background: var(--bg2); }
+@media (max-width: 760px) { .stat-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

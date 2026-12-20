@@ -34,7 +34,7 @@ jobs:
           python tools/build_pages.py
       - name: Commit if changed
         run: |
-          git add -A data index.html app en sitemap.xml robots.txt feed.xml
+          git add -A data index.html app en stats sitemap.xml robots.txt feed.xml
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

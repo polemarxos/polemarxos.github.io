@@ -582,6 +582,67 @@ def build_feed(cfg, live, lang):
     return "\n".join(xml) + "\n"
 
 
+def build_stats(cfg, live):
+    """Private stats page: not linked anywhere, not in the sitemap, noindex. Greek only."""
+    from datetime import date, timedelta
+    try:
+        with open(os.path.join(ROOT, "data", "stats-history.json"), encoding="utf-8") as f:
+            hist = json.load(f)
+    except (FileNotFoundError, ValueError):
+        hist = {}
+    days = sorted(hist)
+
+    def ago(n):
+        """Totals of the newest snapshot that is at least n days old, if history reaches that far."""
+        if not days:
+            return None
+        limit = (date.fromisoformat(days[-1]) - timedelta(days=n)).isoformat()
+        older = [d for d in days if d <= limit]
+        return hist[older[-1]] if older else None
+    h7, h30 = ago(7), ago(30)
+    fmt = lambda n: "—" if n is None else f"{n:,}".replace(",", ".")
+    rows, sums = [], [0, 0, 0, 0]
+    apps = [a for a in cfg["apps"] if "downloads" in (live.get(a["id"]) or {})]
+    apps.sort(key=lambda a: live[a["id"]]["downloads"], reverse=True)
+    for a in apps:
+        info = live[a["id"]]
+        tot = info["downloads"]
+        d7 = tot - h7[a["id"]] if h7 and a["id"] in h7 else None
+        d30 = tot - h30[a["id"]] if h30 and a["id"] in h30 else None
+        for i, v in enumerate([tot, info.get("downloadsLatest", 0), d7, d30]):
+            sums[i] += v or 0
+        plat = "Windows" if a["platform"] == "windows" else "Android"
+        rows.append(f'<tr><td><a href="{app_url(a, "el")}">{icon_html(a, live)}{e(a["name"])}</a></td><td>{plat}</td>'
+                    f'<td>{e(info.get("version", ""))}</td><td class="n"><b>{fmt(tot)}</b></td>'
+                    f'<td class="n">{fmt(info.get("downloadsLatest"))}</td><td class="n">{fmt(d7)}</td><td class="n">{fmt(d30)}</td></tr>')
+    s7 = fmt(sums[2]) if h7 else "—"
+    s30 = fmt(sums[3]) if h30 else "—"
+    since = fmt_date(days[0] + "T00:00:00Z", "el") if days else ""
+    upd = max((live[a["id"]].get("date") or "" for a in apps), default="")
+    out = [head("el", "Στατιστικά λήψεων", "", "/stats/", "/stats/",
+                extra='<meta name="robots" content="noindex, nofollow">\n'),
+           header("el", "/stats/")]
+    out.append(f'''<main id="view" class="stats-page">
+<a class="back" href="/">← {e(T["el"]["back"])}</a>
+<section class="hero"><h1>Στατιστικά λήψεων</h1>
+<p>Όλα τα αρχεία, σε όλες τις εκδόσεις, από το GitHub. Ενημερώνεται κάθε ώρα. Μετράει κάθε κατέβασμα, και τις αυτόματες ενημερώσεις μέσα από τις εφαρμογές, οπότε είναι περισσότερα από τους ανθρώπους που τις έχουν.</p></section>
+<div class="stat-cards">
+  <div><span>Σύνολο λήψεων</span><b>{fmt(sums[0])}</b></div>
+  <div><span>Τελευταίες 7 μέρες</span><b>{s7}</b></div>
+  <div><span>Τελευταίες 30 μέρες</span><b>{s30}</b></div>
+  <div><span>Εφαρμογές</span><b>{len(apps)}</b></div>
+</div>
+<div class="stats-wrap"><table class="stats">
+<thead><tr><th>Εφαρμογή</th><th>Πλατφόρμα</th><th>Έκδοση</th><th class="n">Σύνολο</th><th class="n">Τελευταία έκδοση</th><th class="n">7 μέρες</th><th class="n">30 μέρες</th></tr></thead>
+<tbody>{"".join(rows)}</tbody>
+<tfoot><tr><td>Σύνολο</td><td></td><td></td><td class="n"><b>{fmt(sums[0])}</b></td><td class="n">{fmt(sums[1])}</td><td class="n">{s7}</td><td class="n">{s30}</td></tr></tfoot>
+</table></div>
+<p class="note">Οι στήλες 7 και 30 μέρες γεμίζουν όσο μαζεύεται ιστορικό (από {e(since)}). «Τελευταία έκδοση» είναι οι λήψεις όλων των αρχείων της τρέχουσας έκδοσης.</p>
+</main>''')
+    out.append(FOOT)
+    return "\n".join(out)
+
+
 def write(path, text):
     full = os.path.join(ROOT, path.lstrip("/"))
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -614,6 +675,7 @@ def main():
                   f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{en}"/></url>')
     sm.append("</urlset>")
     write("/sitemap.xml", "\n".join(sm) + "\n")
+    write("/stats/index.html", build_stats(cfg, live))
     write("/feed.xml", build_feed(cfg, live, "el"))
     write("/en/feed.xml", build_feed(cfg, live, "en"))
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")

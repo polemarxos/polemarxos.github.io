@@ -135,6 +135,17 @@ def min_sdk(owner, repo):
     return int(m.group(1)) if m else None
 
 
+def total_downloads(owner, repo):
+    """Every download of every file in every release (GitHub keeps one counter per file)."""
+    total, page = 0, 1
+    while True:
+        rels = api(f"/repos/{owner}/{repo}/releases?per_page=100&page={page}") or []
+        total += sum(a.get("download_count", 0) for r in rels for a in r.get("assets", []))
+        if len(rels) < 100:
+            return total
+        page += 1
+
+
 def discover(owner, known, hidden):
     """Public repos of the owner that have a release with a Windows or Android download but aren't
     listed in apps.json yet. They show up on the site until a proper entry is written for them."""
@@ -212,6 +223,8 @@ def main():
             notes = clean_notes(rel.get("body"))
             if notes:
                 info["notes"] = notes
+            info["downloadsLatest"] = sum(x.get("download_count", 0) for x in rel.get("assets", []))
+            info["downloads"] = total_downloads(owner, repo)
             a = pick_asset(rel.get("assets", []), app.get("platform", "windows"), app["name"])
             if a:
                 info["download"] = a["browser_download_url"]
@@ -233,6 +246,22 @@ def main():
                 info["minSdk"] = sdk
         out[app["id"]] = info
         print(repo, info.get("version"), info.get("file"), len(shots), "screenshots")
+
+    # One snapshot of the totals per day, so the stats page can show the last 7 / 30 days.
+    from datetime import datetime, timezone, timedelta
+    hist_path = os.path.join(ROOT, "data", "stats-history.json")
+    try:
+        with open(hist_path, encoding="utf-8") as f:
+            hist = json.load(f)
+    except (FileNotFoundError, ValueError):
+        hist = {}
+    today = datetime.now(timezone.utc).date()
+    hist[today.isoformat()] = {k: v["downloads"] for k, v in out.items() if "downloads" in v}
+    oldest = (today - timedelta(days=120)).isoformat()
+    hist = {d: v for d, v in sorted(hist.items()) if d >= oldest}
+    with open(hist_path, "w", encoding="utf-8") as f:
+        json.dump(hist, f, indent=1, sort_keys=True)
+        f.write("\n")
 
     path = os.path.join(ROOT, "data", "live.json")
     with open(path, "w", encoding="utf-8") as f:
