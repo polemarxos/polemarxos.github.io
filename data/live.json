@@ -52,18 +52,18 @@
   "version": "v0.4.0-build15"
  },
  "board-game-studio": {
-  "date": "2026-12-20T14:24:59Z",
-  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.9.0/BoardGameStudio-portable-win-x64.zip",
+  "date": "2026-12-20T14:51:16Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.10.0/BoardGameStudio-portable-win-x64.zip",
   "file": "BoardGameStudio-portable-win-x64.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.9.0",
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.10.0",
   "screenshots": [
    "docs/screenshots/home.png",
    "docs/screenshots/phone-games.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 72879247,
-  "version": "1.9.0"
+  "size": 72904354,
+  "version": "1.10.0"
  },
  "brickmates": {
   "date": "2026-12-19T06:09:19Z",
@@ -148,30 +148,30 @@
   "version": "v1.10.0"
  },
  "evolution": {
-  "date": "2026-12-20T03:55:52Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.57/Evolution-Windows.zip",
+  "date": "2026-12-20T15:22:47Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.58/Evolution-Windows.zip",
   "file": "Evolution-Windows.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.57",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.58",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-child-copying.jpg",
-   "docs/screenshots/03-cooking.jpg",
+   "docs/screenshots/03-smith.jpg",
+   "docs/screenshots/04-steam-train.jpg",
    "docs/screenshots/05-snowman.jpg",
-   "docs/screenshots/06-industrial-town.jpg",
-   "docs/screenshots/08-future-city.jpg",
-   "docs/screenshots/09-space-station.jpg",
-   "docs/screenshots/10-interface.jpg"
+   "docs/screenshots/06-tram.jpg",
+   "docs/screenshots/07-harbour.jpg",
+   "docs/screenshots/08-space-station.jpg"
   ],
-  "size": 173104160,
-  "version": "v0.1.57"
+  "size": 173106535,
+  "version": "v0.1.58"
  },
  "faros": {
-  "date": "2026-12-20T14:29:38Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.7.1/Faros.apk",
+  "date": "2026-12-20T14:40:26Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.7.2/Faros.apk",
   "file": "Faros.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.7.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.7.2",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -180,7 +180,7 @@
    "store/screenshots/5.png"
   ],
   "size": 4303295,
-  "version": "v1.7.1"
+  "version": "v1.7.2"
  },
  "fotogramma": {
   "date": "2026-12-19T18:03:32Z",
