@@ -756,7 +756,11 @@
           "Several networks, e.g. home and office"
         ]
       },
-      "screenshots": []
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png"
+      ]
     },
     {
       "id": "faros",
