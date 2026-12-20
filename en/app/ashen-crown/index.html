@@ -17,8 +17,12 @@
 <meta property="og:image" content="https://polemarxos.github.io/icons/ashen-crown.png">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#0d1117">
+<meta name="theme-color" content="#0b0f15" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
 <meta name="google-site-verification" content="glbnHVYrClGuuJJnKZdQuSlWOegWVsXhx7QUwN4JB5E">
+<meta name="color-scheme" content="dark light">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.className=t}catch(e){}</script>
+<link rel="alternate" type="application/rss+xml" title="polemarxos · new apps and releases" href="/en/feed.xml">
 <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Ashen Crown", "description": "You go down through a cursed castle, floor by floor, to the Ashen King's throne. The castle is different every time. Play alone or with friends.", "url": "https://polemarxos.github.io/en/app/ashen-crown/", "applicationCategory": "GameApplication", "operatingSystem": "Windows 10, Windows 11", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "polemarxos", "url": "https://github.com/polemarxos"}, "inLanguage": ["el", "en"], "isAccessibleForFree": true, "codeRepository": "https://github.com/polemarxos/Ashen-Crown", "gamePlatform": "PC", "image": "https://polemarxos.github.io/icons/ashen-crown.png", "screenshot": ["https://raw.githubusercontent.com/polemarxos/Ashen-Crown/HEAD/hub/screens/1.jpg", "https://raw.githubusercontent.com/polemarxos/Ashen-Crown/HEAD/hub/screens/2.jpg", "https://raw.githubusercontent.com/polemarxos/Ashen-Crown/HEAD/hub/screens/3.jpg", "https://raw.githubusercontent.com/polemarxos/Ashen-Crown/HEAD/hub/screens/4.jpg", "https://raw.githubusercontent.com/polemarxos/Ashen-Crown/HEAD/hub/screens/5.jpg", "https://raw.githubusercontent.com/polemarxos/Ashen-Crown/HEAD/hub/screens/6.jpg", "https://raw.githubusercontent.com/polemarxos/Ashen-Crown/HEAD/hub/screens/7.jpg", "https://raw.githubusercontent.com/polemarxos/Ashen-Crown/HEAD/hub/screens/8.jpg"], "softwareVersion": "v0.3.55", "downloadUrl": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.55/AshenCrown-Windows.zip", "fileSize": "584.6 MB", "dateModified": "2026-12-20T17:27:23Z", "featureList": ["Four classes: Knight, Pyromancer, Rogue, Warden", "Dodge rolls, abilities and an ultimate", "Co-op over the internet or on the same network"]}</script>
@@ -35,6 +39,7 @@
       <input id="q" type="search" autocomplete="off" placeholder="Search…" aria-label="Search…">
     </label>
     <a class="sponsor" href="https://github.com/sponsors/polemarxos" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg><span>Support</span></a>
+    <button id="theme" class="lang theme-btn" type="button" title="Switch theme" aria-label="Switch theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z"/></svg></button>
     <a id="lang" class="lang" href="/app/ashen-crown/" hreflang="el">ΕΛ</a>
   </div>
 </header>
@@ -50,6 +55,7 @@
   </div>
   <div class="actions">
     <div id="dl" class="actions"><a class="btn primary" href="https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.55/AshenCrown-Windows.zip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Download</a><span class="meta">v0.3.55 · 584.6 MB · 20 Dec 2026<br>AshenCrown-Windows.zip</span></div>
+    
     <div class="row-actions"><a class="btn ghost" href="https://github.com/polemarxos/Ashen-Crown" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.5 9.5 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2"/></svg>Source on GitHub</a><a class="btn ghost sponsor-btn" href="https://github.com/sponsors/polemarxos" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg>Support</a></div>
   </div>
 </section>
@@ -58,6 +64,7 @@
   <div><h2>What it does</h2><p>You go down through a cursed castle, floor by floor, to the Ashen King&#x27;s throne. The castle is different every time. Play alone or with friends.</p></div>
   <div><h2>Features</h2><ul class="features"><li>Four classes: Knight, Pyromancer, Rogue, Warden</li><li>Dodge rolls, abilities and an ultimate</li><li>Co-op over the internet or on the same network</li></ul></div>
 </section>
+<div class="cols cols2"><section class="req"><h2>Requirements</h2><dl><dt>System</dt><dd>Windows 10 or 11 (64-bit)</dd><dt>Download size</dt><dd>584.6 MB</dd><dt>Install</dt><dd>Not needed, unzip the folder and run it</dd><dt>Also needs</dt><dd>Internet or the same network for co-op</dd></dl></section></div>
 <p class="note alpha-note">Alpha version: the game is in early development, so expect bugs and missing content.</p>
 <p class="note">The apps aren&#x27;t code-signed, so Windows may say &quot;Windows protected your PC&quot;. Click &quot;More info&quot; → &quot;Run anyway&quot;.</p>
 </main>

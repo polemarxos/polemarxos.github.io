@@ -81,7 +81,17 @@
         "docs/screenshots/chat.png",
         "docs/screenshots/model-manager.png"
       ],
-      "platform": "windows"
+      "platform": "windows",
+      "requires": {
+        "el": [
+          "Κάρτα γραφικών (το έτοιμο setup διαλέγεται ανάλογα με αυτήν)",
+          "Internet την πρώτη φορά, για να κατέβουν τα μοντέλα"
+        ],
+        "en": [
+          "A graphics card (the ready setup is picked to match it)",
+          "Internet the first time, to download the models"
+        ]
+      }
     },
     {
       "id": "board-game-studio",
@@ -152,7 +162,15 @@
         "docs/screenshots/main-window.png",
         "docs/screenshots/components-and-settings.png"
       ],
-      "platform": "windows"
+      "platform": "windows",
+      "requires": {
+        "el": [
+          "Internet την πρώτη φορά, για όσα κατεβάζει μόνο του"
+        ],
+        "en": [
+          "Internet the first time, for what it downloads by itself"
+        ]
+      }
     },
     {
       "id": "music-downloader",
@@ -188,7 +206,15 @@
         "docs/screenshots/main-window.png",
         "docs/screenshots/search.png"
       ],
-      "platform": "windows"
+      "platform": "windows",
+      "requires": {
+        "el": [
+          "Internet"
+        ],
+        "en": [
+          "Internet"
+        ]
+      }
     },
     {
       "id": "fotogramma",
@@ -308,7 +334,15 @@
         "docs/screenshots/6-fullscreen.png",
         "docs/screenshots/7-servers.png",
         "docs/screenshots/8-settings.png"
-      ]
+      ],
+      "requires": {
+        "el": [
+          "Internet ή ίδιο δίκτυο με τους φίλους σου"
+        ],
+        "en": [
+          "Internet, or the same network as your friends"
+        ]
+      }
     },
     {
       "id": "simple-firewall",
@@ -416,7 +450,15 @@
         "docs/screenshots/services.png",
         "docs/screenshots/commands.png"
       ],
-      "platform": "windows"
+      "platform": "windows",
+      "requires": {
+        "el": [
+          "Έναν Linux server με SSH"
+        ],
+        "en": [
+          "A Linux server with SSH"
+        ]
+      }
     },
     {
       "id": "nipsis",
@@ -606,7 +648,15 @@
       },
       "screenshots": [],
       "platform": "windows",
-      "badge": "alpha"
+      "badge": "alpha",
+      "requires": {
+        "el": [
+          "Internet ή ίδιο δίκτυο για co-op"
+        ],
+        "en": [
+          "Internet or the same network for co-op"
+        ]
+      }
     },
     {
       "id": "evolution",
@@ -799,7 +849,15 @@
         "store/screenshots/3.png",
         "store/screenshots/4.png",
         "store/screenshots/5.png"
-      ]
+      ],
+      "requires": {
+        "el": [
+          "Internet"
+        ],
+        "en": [
+          "Internet"
+        ]
+      }
     },
     {
       "id": "parkpin",
@@ -834,7 +892,15 @@
         "store/screenshots/1.png",
         "store/screenshots/2.png",
         "store/screenshots/3.png"
-      ]
+      ],
+      "requires": {
+        "el": [
+          "Bluetooth στο αυτοκίνητο και τοποθεσία (GPS)"
+        ],
+        "en": [
+          "Bluetooth in the car and location (GPS)"
+        ]
+      }
     },
     {
       "id": "metapin",
@@ -985,7 +1051,15 @@
         "store/screenshots/2.png",
         "store/screenshots/3.png",
         "store/screenshots/4.png"
-      ]
+      ],
+      "requires": {
+        "el": [
+          "Internet"
+        ],
+        "en": [
+          "Internet"
+        ]
+      }
     },
     {
       "id": "media-downloader",
@@ -1023,7 +1097,15 @@
         "store/screenshots/2.png",
         "store/screenshots/3.png",
         "store/screenshots/settings.png"
-      ]
+      ],
+      "requires": {
+        "el": [
+          "Internet"
+        ],
+        "en": [
+          "Internet"
+        ]
+      }
     },
     {
       "id": "spectrogram-android",
@@ -1100,7 +1182,15 @@
         "store/screenshots/2.png",
         "store/screenshots/3.png",
         "store/screenshots/4.png"
-      ]
+      ],
+      "requires": {
+        "el": [
+          "Internet ή ίδιο δίκτυο με τους φίλους σου"
+        ],
+        "en": [
+          "Internet, or the same network as your friends"
+        ]
+      }
     },
     {
       "id": "dungeon-draft",
@@ -1175,7 +1265,15 @@
         "hub/shots/4.jpg",
         "hub/shots/5.jpg",
         "hub/shots/6.jpg"
-      ]
+      ],
+      "requires": {
+        "el": [
+          "Internet για παιχνίδι με δύο κινητά"
+        ],
+        "en": [
+          "Internet to play on two phones"
+        ]
+      }
     },
     {
       "id": "highway-dodge",

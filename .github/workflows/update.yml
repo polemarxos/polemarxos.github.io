@@ -28,11 +28,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python tools/update_live.py
-      - name: Build the pages (index, app pages, sitemap)
-        run: python tools/build_pages.py
+      - name: Build the pages (index, app pages, sitemap, RSS)
+        run: |
+          pip install -q segno
+          python tools/build_pages.py
       - name: Commit if changed
         run: |
-          git add -A data index.html app en sitemap.xml robots.txt
+          git add -A data index.html app en sitemap.xml robots.txt feed.xml
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

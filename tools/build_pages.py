@@ -11,6 +11,7 @@ without running JavaScript. app.js only adds search, filters, the lightbox and l
 import html
 import json
 import os
+import re
 import shutil
 from datetime import datetime, timezone
 
@@ -46,6 +47,24 @@ T = {
         "new_apps": "Νέες εφαρμογές",
         "support": "Υποστήριξε",
         "support_long": "Σου φάνηκε χρήσιμη; Υποστήριξέ με",
+        "whats_new": "Τι νέο στην έκδοση",
+        "qr": "Σκάναρε με το κινητό για να κατεβάσεις το APK",
+        "req": "Απαιτήσεις",
+        "req_os": "Σύστημα",
+        "req_size": "Μέγεθος λήψης",
+        "req_install": "Εγκατάσταση",
+        "req_other": "Χρειάζεται επίσης",
+        "win_os": "Windows 10 ή 11 (64-bit)",
+        "android_os": "Android {v} ή νεότερο",
+        "android_any": "Android",
+        "inst_setup": "Με πρόγραμμα εγκατάστασης",
+        "inst_exe": "Δεν χρειάζεται, ένα αρχείο που το ανοίγεις",
+        "inst_zip": "Δεν χρειάζεται, αποσυμπιέζεις τον φάκελο και το ανοίγεις",
+        "inst_apk": "Ανοίγεις το APK στο κινητό",
+        "theme": "Αλλαγή θέματος",
+        "rss_title": "polemarxos · νέες εφαρμογές και εκδόσεις",
+        "rss_desc": "Νέες εφαρμογές και νέες εκδόσεις για Windows και Android.",
+        "rss_new": "Νέα εφαρμογή",
         "months": ["Ιαν", "Φεβ", "Μαρ", "Απρ", "Μαΐ", "Ιουν", "Ιουλ", "Αυγ", "Σεπ", "Οκτ", "Νοε", "Δεκ"],
     },
     "en": {
@@ -75,6 +94,24 @@ T = {
         "new_apps": "New apps",
         "support": "Support",
         "support_long": "Found it useful? Support me",
+        "whats_new": "What's new in",
+        "qr": "Scan with your phone to download the APK",
+        "req": "Requirements",
+        "req_os": "System",
+        "req_size": "Download size",
+        "req_install": "Install",
+        "req_other": "Also needs",
+        "win_os": "Windows 10 or 11 (64-bit)",
+        "android_os": "Android {v} or newer",
+        "android_any": "Android",
+        "inst_setup": "Setup program",
+        "inst_exe": "Not needed, a single file you run",
+        "inst_zip": "Not needed, unzip the folder and run it",
+        "inst_apk": "Open the APK on your phone",
+        "theme": "Switch theme",
+        "rss_title": "polemarxos · new apps and releases",
+        "rss_desc": "New apps and new releases for Windows and Android.",
+        "rss_new": "New app",
         "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
     },
 }
@@ -85,6 +122,8 @@ SCHEMA_CATEGORY = {"games": "GameApplication", "media": "MultimediaApplication",
 WIN_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zm8.5-1.2L21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zm8.5 0H21V21l-9.5-1.3z"/></svg>'
 DROID_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10h12v7a1 1 0 0 1-1 1h-1v3h-2v-3h-4v3H8v-3H7a1 1 0 0 1-1-1zm-3 0h2v6H3zm16 0h2v6h-2zM7.2 9a4.9 4.9 0 0 1 2.3-3.7L8.4 3.6l.6-.4 1.2 1.8a5.7 5.7 0 0 1 3.6 0l1.2-1.8.6.4-1.1 1.7A4.9 4.9 0 0 1 16.8 9zm2.6-2a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4m4.4 0a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4"/></svg>'
 DL_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>'
+THEME_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z"/></svg>'
+RSS_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>'
 SPONSOR_URL = "https://github.com/sponsors/polemarxos"
 HEART_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg>'
 GH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.5 9.5 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2"/></svg>'
@@ -183,8 +222,12 @@ def head(lang, title, desc, path_el, path_en, image="", extra=""):
 <meta property="og:image" content="{e(img)}">
 <meta property="og:locale" content="{'el_GR' if lang == 'el' else 'en_US'}">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#0d1117">
+<meta name="theme-color" content="#0b0f15" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
 <meta name="google-site-verification" content="glbnHVYrClGuuJJnKZdQuSlWOegWVsXhx7QUwN4JB5E">
+<meta name="color-scheme" content="dark light">
+<script>try{{var t=localStorage.getItem("theme");if(t)document.documentElement.className=t}}catch(e){{}}</script>
+<link rel="alternate" type="application/rss+xml" title="{e(T[lang]['rss_title'])}" href="{'/feed.xml' if lang == 'el' else '/en/feed.xml'}">
 <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 {extra}</head>"""
@@ -204,6 +247,7 @@ def header(lang, other_url):
       <input id="q" type="search" autocomplete="off" placeholder="{e(t['search'])}" aria-label="{e(t['search'])}">
     </label>
     <a class="sponsor" href="{SPONSOR_URL}" rel="noopener">{HEART_SVG}<span>{e(t['support'])}</span></a>
+    <button id="theme" class="lang theme-btn" type="button" title="{e(t['theme'])}" aria-label="{e(t['theme'])}">{THEME_SVG}</button>
     <a id="lang" class="lang" href="{other_url}" hreflang="{'en' if lang == 'el' else 'el'}">{t['other_lang']}</a>
   </div>
 </header>
@@ -256,7 +300,9 @@ def new_apps_block(cfg, live, lang):
             f'<a class="new-card" href="{app_url(a, lang)}">{icon_html(a, live)}'
             f'<div><span class="new-date">{e(fmt_date(added_date(a, live), lang))} · {e(L(plat, lang))}</span>'
             f'<h3>{e(a["name"])}</h3><p>{e(L(a["tagline"], lang))}</p></div></a>')
-    return (f'<section class="new-apps" id="new"><h2 class="section-title">{e(t["new_apps"])}</h2>'
+    rss = "/feed.xml" if lang == "el" else "/en/feed.xml"
+    return (f'<section class="new-apps" id="new"><h2 class="section-title">{e(t["new_apps"])}'
+            f'<a class="rss" href="{rss}" title="RSS">{RSS_SVG}RSS</a></h2>'
             f'<div class="new-row">{"".join(cards)}</div></section>')
 
 
@@ -309,6 +355,114 @@ def download_block(app, live, lang):
     if info.get("version") or info.get("releaseUrl"):
         return f'<a class="btn primary" href="{repo_url}/releases/latest" rel="noopener">{DL_SVG}{e(label)}</a>'
     return f'<span class="btn disabled">{e(t["soon"])}</span>'
+
+
+ANDROID_VERSION = {21: "5", 22: "5.1", 23: "6", 24: "7", 25: "7.1", 26: "8", 27: "8.1", 28: "9", 29: "10",
+                   30: "11", 31: "12", 32: "12L", 33: "13", 34: "14", 35: "15", 36: "16"}
+
+
+def inline_md(s):
+    s = e(s)
+    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2" rel="noopener">\1</a>', s)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+    s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
+    return s
+
+
+def notes_html(md):
+    """The small part of Markdown that release notes use: headings, lists, bold, code, links."""
+    out, items, para = [], [], []
+
+    def flush():
+        if items:
+            out.append("<ul>" + "".join(f"<li>{i}</li>" for i in items) + "</ul>")
+            items.clear()
+        if para:
+            out.append("<p>" + " ".join(para) + "</p>")
+            para.clear()
+    for line in md.split("\n"):
+        st = line.strip()
+        if not st or st.startswith(("```", "<!--")) or re.fullmatch(r"[-*_=]{3,}", st):
+            flush()
+            continue
+        m = re.match(r"#{1,6}\s+(.*)", st)
+        if m:
+            flush()
+            out.append(f"<h3>{inline_md(m.group(1))}</h3>")
+            continue
+        m = re.match(r"(?:[-*+]|\d+[.)])\s+(.*)", st)
+        if m:
+            if para:
+                flush()
+            items.append(inline_md(m.group(1)))
+        elif items and line.startswith(("  ", "\t")):
+            items[-1] += " " + inline_md(st)
+        else:
+            if items:
+                flush()
+            para.append(inline_md(st))
+    flush()
+    return "".join(out)
+
+
+def requirements_block(app, live, lang):
+    t = T[lang]
+    info = live.get(app["id"]) or {}
+    rows = []
+    if app["platform"] == "windows":
+        rows.append((t["req_os"], t["win_os"]))
+    else:
+        v = ANDROID_VERSION.get(info.get("minSdk"))
+        rows.append((t["req_os"], t["android_os"].format(v=v) if v else t["android_any"]))
+    if info.get("size"):
+        rows.append((t["req_size"], fmt_size(info["size"])))
+    f = (info.get("file") or "").lower()
+    if f:
+        if f.endswith(".apk"):
+            inst = t["inst_apk"]
+        elif f.endswith(".msi") or "setup" in f or "install" in f:
+            inst = t["inst_setup"]
+        elif f.endswith(".zip"):
+            inst = t["inst_zip"]
+        else:
+            inst = t["inst_exe"]
+        rows.append((t["req_install"], inst))
+    other = (app.get("requires") or {}).get(lang) or []
+    if other:
+        rows.append((t["req_other"], "<br>".join(e(o) for o in other)))
+    body = "".join(f"<dt>{e(k)}</dt><dd>{v if k == t['req_other'] else e(v)}</dd>" for k, v in rows)
+    return f'<section class="req"><h2>{e(t["req"])}</h2><dl>{body}</dl></section>'
+
+
+def notes_block(app, live, lang):
+    info = live.get(app["id"]) or {}
+    if not info.get("notes"):
+        return ""
+    html_notes = notes_html(info["notes"])
+    if not html_notes:
+        return ""
+    tail = " · ".join(x for x in [info.get("version", ""), fmt_date(info.get("date"), lang)] if x)
+    return (f'<section class="notes"><h2>{e(T[lang]["whats_new"])}{f" <span>{e(tail)}</span>" if tail else ""}</h2>'
+            f'<div class="notes-body">{html_notes}</div></section>')
+
+
+def qr_block(app, live, lang):
+    info = live.get(app["id"]) or {}
+    if app["platform"] != "android" or not info.get("download"):
+        return ""
+    url = info["download"]
+    if not info.get("prerelease") and info.get("file"):
+        url = f"https://github.com/{CFG_OWNER}/{app['repo']}/releases/latest/download/{info['file']}"
+    try:
+        import io
+        import segno
+    except ImportError:
+        return ""
+    buf = io.BytesIO()
+    segno.make(url, error="m").save(buf, kind="svg", scale=4, border=2, dark="#000", light="#fff", xmldecl=False,
+                                     svgns=True, title=None, omitsize=True)
+    svg = buf.getvalue().decode()
+    return f'<div class="qr" title="{e(url)}">{svg}<span>{e(T[lang]["qr"])}</span></div>'
 
 
 def build_app(cfg, live, app, lang):
@@ -368,6 +522,7 @@ def build_app(cfg, live, app, lang):
   </div>
   <div class="actions">
     <div id="dl" class="actions">{download_block(app, live, lang)}</div>
+    {qr_block(app, live, lang)}
     <div class="row-actions"><a class="btn ghost" href="{repo_url}" rel="noopener">{GH_SVG}{e(t["source"])}</a><a class="btn ghost sponsor-btn" href="{SPONSOR_URL}" rel="noopener">{HEART_SVG}{e(t["support"])}</a></div>
   </div>
 </section>''')
@@ -385,11 +540,44 @@ def build_app(cfg, live, app, lang):
   <div><h2>{e(t["about"])}</h2><p>{e(desc)}</p></div>
   <div>{f'<h2>{e(t["features"])}</h2><ul class="features">{fl}</ul>' if feats else ""}</div>
 </section>''')
+    out.append(f'<div class="cols cols2">{notes_block(app, live, lang)}{requirements_block(app, live, lang)}</div>')
     if app.get("badge") == "alpha":
         out.append(f'<p class="note alpha-note">{e(t["alpha_note"])}</p>')
     out.append(f'<p class="note">{e(t["note_android"] if app["platform"] == "android" else t["note_win"])}</p>\n</main>')
     out.append(FOOT)
     return "\n".join(out)
+
+
+def rfc822(s):
+    d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+    return d.strftime("%a, %d %b %Y %H:%M:%S +0000")
+
+
+def build_feed(cfg, live, lang):
+    t = T[lang]
+    items = []
+    for a in cfg["apps"]:
+        info = live.get(a["id"]) or {}
+        link = SITE + app_url(a, lang)
+        if info.get("version") and info.get("date"):
+            desc = (f"<p>{e(L(a['tagline'], lang))}</p>" + notes_html(info.get("notes", "")))
+            items.append((info["date"], f"{a['name']} {info['version']}", link + "#" + info["version"], link, desc))
+        if info.get("version") and added_date(a, live):
+            items.append((added_date(a, live), f"{t['rss_new']}: {a['name']}", link + "#new", link,
+                          f"<p>{e(L(a['tagline'], lang))}</p><p>{e(L(a['description'], lang))}</p>"))
+    items.sort(key=lambda i: i[0], reverse=True)
+    home = SITE + home_url(lang)
+    self_url = SITE + ("/feed.xml" if lang == "el" else "/en/feed.xml")
+    xml = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>',
+           f"<title>{e(t['rss_title'])}</title><link>{home}</link><description>{e(t['rss_desc'])}</description>",
+           f"<language>{lang}</language>",
+           f'<atom:link href="{self_url}" rel="self" type="application/rss+xml"/>']
+    for date, title, guid, link, desc in items[:50]:
+        xml.append(f"<item><title>{e(title)}</title><link>{link}</link><guid isPermaLink=\"false\">{e(guid)}</guid>"
+                   f"<pubDate>{rfc822(date)}</pubDate><description>{e(desc)}</description></item>")
+    xml.append("</channel></rss>")
+    return "\n".join(xml) + "\n"
 
 
 def write(path, text):
@@ -424,6 +612,8 @@ def main():
                   f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{en}"/></url>')
     sm.append("</urlset>")
     write("/sitemap.xml", "\n".join(sm) + "\n")
+    write("/feed.xml", build_feed(cfg, live, "el"))
+    write("/en/feed.xml", build_feed(cfg, live, "en"))
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     print(f"built {len(urls)} pages")
 

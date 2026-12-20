@@ -105,6 +105,36 @@ def readme_intro(owner, repo):
     return ""
 
 
+def clean_notes(body):
+    """Release notes as written on GitHub, minus boilerplate lines."""
+    keep = []
+    for line in (body or "").replace("\r", "").split("\n"):
+        low = line.lower()
+        if re.search(r"claude|anthropic|full changelog|generated with|co-authored-by", low):
+            continue
+        keep.append(line.rstrip())
+    text = re.sub(r"\n{3,}", "\n\n", "\n".join(keep)).strip()
+    return text[:4000]
+
+
+def b64file(owner, repo, path):
+    import base64
+    data = api(f"/repos/{owner}/{repo}/contents/{path}")
+    if isinstance(data, dict) and data.get("content"):
+        return base64.b64decode(data["content"]).decode("utf-8", "replace")
+    return ""
+
+
+def min_sdk(owner, repo):
+    """Lowest Android API level the app installs on, from its Gradle or Unity project."""
+    for path in ("app/build.gradle.kts", "app/build.gradle", "build.gradle.kts", "build.gradle"):
+        m = re.search(r"minSdk(?:Version)?\s*(?:=\s*|\s+)(\d{2})\b", b64file(owner, repo, path))
+        if m:
+            return int(m.group(1))
+    m = re.search(r"AndroidMinSdkVersion:\s*(\d{2})", b64file(owner, repo, "ProjectSettings/ProjectSettings.asset"))
+    return int(m.group(1)) if m else None
+
+
 def discover(owner, known, hidden):
     """Public repos of the owner that have a release with a Windows or Android download but aren't
     listed in apps.json yet. They show up on the site until a proper entry is written for them."""
@@ -179,6 +209,9 @@ def main():
             info["date"] = rel.get("published_at")
             info["releaseUrl"] = rel.get("html_url")
             info["prerelease"] = bool(rel.get("prerelease"))
+            notes = clean_notes(rel.get("body"))
+            if notes:
+                info["notes"] = notes
             a = pick_asset(rel.get("assets", []), app.get("platform", "windows"), app["name"])
             if a:
                 info["download"] = a["browser_download_url"]
@@ -194,6 +227,10 @@ def main():
         info["screenshots"] = sorted(shots, key=natural)[:MAX_SHOTS]
         if not app.get("icon"):
             info["icon"] = find_icon(owner, repo)
+        if app.get("platform") == "android":
+            sdk = min_sdk(owner, repo)
+            if sdk:
+                info["minSdk"] = sdk
         out[app["id"]] = info
         print(repo, info.get("version"), info.get("file"), len(shots), "screenshots")
 

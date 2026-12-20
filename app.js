@@ -19,6 +19,17 @@
     history.replaceState(null, "", location.pathname);
   }
 
+  /* ---------- Light / dark theme: follows the device until the button is pressed ---------- */
+  const themeBtn = $("#theme");
+  if (themeBtn) themeBtn.addEventListener("click", () => {
+    const root = document.documentElement;
+    const dark = root.classList.contains("dark") ||
+      (!root.classList.contains("light") && !matchMedia("(prefers-color-scheme: light)").matches);
+    const next = dark ? "light" : "dark";
+    root.className = next;
+    store.set("theme", next);
+  });
+
   /* ---------- Home: search, platform switch, categories ---------- */
   const home = $("main.home");
   const q = $("#q");
