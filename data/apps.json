@@ -541,7 +541,7 @@
       "repo": "Ashen-Crown",
       "name": "Ashen Crown",
       "category": "games",
-      "icon": "",
+      "icon": "icons/ashen-crown.png",
       "tagline": {
         "el": "Roguelike RPG για έναν έως τέσσερις παίκτες.",
         "en": "Roguelike RPG for one to four players."
