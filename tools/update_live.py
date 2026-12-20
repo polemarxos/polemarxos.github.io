@@ -167,6 +167,9 @@ def main():
     for app in cfg["apps"] + auto:
         repo = app["repo"]
         info = {}
+        meta = api(f"/repos/{owner}/{repo}") or {}
+        if meta.get("created_at"):
+            info["created"] = meta["created_at"]  # when the app first appeared (for "New apps")
         rel = api(f"/repos/{owner}/{repo}/releases/latest")
         if rel is None:  # only pre-releases, or none at all
             rels = api(f"/repos/{owner}/{repo}/releases?per_page=1") or []

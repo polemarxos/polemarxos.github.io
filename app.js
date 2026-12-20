@@ -49,6 +49,7 @@
         c.setAttribute("aria-pressed", String(c.dataset.cat === category));
       });
       $("#noresults").hidden = shown > 0;
+      const fresh = $("#new"); if (fresh) fresh.hidden = !!term;
     };
     home.addEventListener("click", ev => {
       const seg = ev.target.closest(".seg-btn");

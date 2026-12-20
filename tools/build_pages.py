@@ -43,6 +43,7 @@ T = {
         "alpha_note": "Έκδοση alpha: το παιχνίδι είναι σε πρώιμη ανάπτυξη, οπότε μπορεί να έχει bugs και να λείπουν πράγματα.",
         "screenshot_of": "Screenshot του",
         "other_lang": "EN",
+        "new_apps": "Νέες εφαρμογές",
         "support": "Υποστήριξε",
         "support_long": "Σου φάνηκε χρήσιμη; Υποστήριξέ με",
         "months": ["Ιαν", "Φεβ", "Μαρ", "Απρ", "Μαΐ", "Ιουν", "Ιουλ", "Αυγ", "Σεπ", "Οκτ", "Νοε", "Δεκ"],
@@ -71,6 +72,7 @@ T = {
         "alpha_note": "Alpha version: the game is in early development, so expect bugs and missing content.",
         "screenshot_of": "Screenshot of",
         "other_lang": "ΕΛ",
+        "new_apps": "New apps",
         "support": "Support",
         "support_long": "Found it useful? Support me",
         "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
@@ -233,6 +235,31 @@ def tile(app, live, lang):
             + (f'<span class="ver">{e(v)}</span>' if v else "") + "</div></a>")
 
 
+NEW_COUNT = 4
+
+
+def added_date(app, live):
+    """When an app first appeared: "added" in apps.json if set, else when its repo was created."""
+    return app.get("added") or (live.get(app["id"]) or {}).get("created") or ""
+
+
+def new_apps_block(cfg, live, lang):
+    t = T[lang]
+    have_release = [a for a in cfg["apps"] if (live.get(a["id"]) or {}).get("version") and added_date(a, live)]
+    newest = sorted(have_release, key=lambda a: added_date(a, live), reverse=True)[:NEW_COUNT]
+    if not newest:
+        return ""
+    cards = []
+    for a in newest:
+        plat = next(p for p in cfg["platforms"] if p["id"] == a["platform"])
+        cards.append(
+            f'<a class="new-card" href="{app_url(a, lang)}">{icon_html(a, live)}'
+            f'<div><span class="new-date">{e(fmt_date(added_date(a, live), lang))} · {e(L(plat, lang))}</span>'
+            f'<h3>{e(a["name"])}</h3><p>{e(L(a["tagline"], lang))}</p></div></a>')
+    return (f'<section class="new-apps" id="new"><h2 class="section-title">{e(t["new_apps"])}</h2>'
+            f'<div class="new-row">{"".join(cards)}</div></section>')
+
+
 def build_home(cfg, live, lang):
     t = T[lang]
     apps = cfg["apps"]
@@ -250,6 +277,7 @@ def build_home(cfg, live, lang):
         f'<button type="button" class="seg-btn" data-platform="{p["id"]}" aria-pressed="{str(p["id"] == "windows").lower()}">'
         f'{WIN_SVG if p["id"] == "windows" else DROID_SVG}<span>{e(L(p, lang))}</span>'
         f'<small>{sum(1 for a in apps if a["platform"] == p["id"])}</small></button>' for p in cfg["platforms"])
+    out.append(new_apps_block(cfg, live, lang))
     out.append(f'<div class="seg" role="group">{seg}</div>')
     chips = [f'<button class="chip" type="button" data-cat="all" aria-pressed="true">{e(t["all"])}</button>']
     chips += [f'<button class="chip" type="button" data-cat="{c["id"]}" aria-pressed="false">{e(L(c, lang))}</button>'

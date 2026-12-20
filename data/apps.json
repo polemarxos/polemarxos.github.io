@@ -724,6 +724,41 @@
       ]
     },
     {
+      "id": "android-wifiwatch",
+      "repo": "Android-WifiWatch",
+      "name": "WifiWatch",
+      "platform": "android",
+      "category": "system",
+      "icon": "icons/wifiwatch.png",
+      "tagline": {
+        "el": "Ποιος είναι συνδεδεμένος στο Wi-Fi σου.",
+        "en": "Who is on your Wi-Fi."
+      },
+      "description": {
+        "el": "Βρίσκει κάθε συσκευή στο δίκτυό σου και σου λέει τι είναι: κινητό, υπολογιστής, τηλεόραση, κάμερα ή οτιδήποτε άλλο. Αν θέλεις, σε ειδοποιεί όταν μπει κάποια άγνωστη συσκευή. Όσο οι ειδοποιήσεις είναι κλειστές, δεν τρέχει καθόλου στο παρασκήνιο.",
+        "en": "It finds every device on your network and tells you what it is: a phone, a computer, a TV, a camera or anything else. If you like, it lets you know when an unknown device joins. With notifications off, it never runs in the background."
+      },
+      "features": {
+        "el": [
+          "Όνομα, κατασκευαστής και είδος για κάθε συσκευή",
+          "Δίνεις δικά σου ονόματα και σημειώνεις ποιες εμπιστεύεσαι",
+          "Χάρτης του δικτύου, με τις άγνωστες συσκευές με πορτοκαλί",
+          "Έλεγχος του ρούτερ για επικίνδυνες ανοιχτές θύρες",
+          "Ειδοποίηση για καινούριες συσκευές, με ώρες ησυχίας",
+          "Πολλά δίκτυα, π.χ. σπίτι και γραφείο"
+        ],
+        "en": [
+          "Name, maker and type for every device",
+          "Give devices your own names and mark the ones you trust",
+          "Network map, with unknown devices in orange",
+          "Router check for risky open ports",
+          "Alerts for new devices, with quiet hours",
+          "Several networks, e.g. home and office"
+        ]
+      },
+      "screenshots": []
+    },
+    {
       "id": "faros",
       "repo": "Android-Faros",
       "name": "Φάρος (Faros)",
