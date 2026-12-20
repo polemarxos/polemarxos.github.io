@@ -78,6 +78,22 @@
     q.addEventListener("keydown", ev => { if (ev.key === "Enter" && q.value.trim()) location.href = base + "?q=" + encodeURIComponent(q.value.trim()); });
   }
 
+  /* ---------- New apps row: arrows for mouse users ---------- */
+  const row = $(".new-row");
+  if (row) {
+    const mk = (cls, txt, dir) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "new-nav " + cls; b.textContent = txt; b.setAttribute("aria-label", cls);
+      b.addEventListener("click", () => row.scrollBy({ left: dir * row.clientWidth * 0.8 }));
+      row.parentNode.appendChild(b); return b;
+    };
+    const prev = mk("prev", "‹", -1), next = mk("next", "›", 1);
+    const upd = () => { prev.hidden = row.scrollLeft < 4; next.hidden = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4; };
+    row.addEventListener("scroll", upd, { passive: true });
+    addEventListener("resize", upd);
+    upd();
+  }
+
   /* ---------- Lightbox ---------- */
   const lb = $("#lightbox"), lbImg = lb.querySelector("img"), lbCount = lb.querySelector(".lb-count");
   let list = [], idx = 0;
