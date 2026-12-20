@@ -176,6 +176,7 @@ def head(lang, title, desc, path_el, path_en, image="", extra=""):
 <meta property="og:locale" content="{'el_GR' if lang == 'el' else 'en_US'}">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0d1117">
+<meta name="google-site-verification" content="glbnHVYrClGuuJJnKZdQuSlWOegWVsXhx7QUwN4JB5E">
 <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 {extra}</head>"""
