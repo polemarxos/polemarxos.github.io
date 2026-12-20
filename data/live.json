@@ -1,10 +1,10 @@
 {
  "ashen-crown": {
-  "date": "2026-12-20T09:18:41Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.53/AshenCrown-Windows.zip",
+  "date": "2026-12-20T11:00:36Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.54/AshenCrown-Windows.zip",
   "file": "AshenCrown-Windows.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.53",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.54",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -15,8 +15,8 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 537801239,
-  "version": "v0.3.53"
+  "size": 537825467,
+  "version": "v0.3.54"
  },
  "aspida": {
   "date": "2026-12-19T11:22:32Z",
@@ -52,18 +52,18 @@
   "version": "v0.4.0-build15"
  },
  "board-game-studio": {
-  "date": "2026-12-19T23:46:46Z",
-  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.5.1/BoardGameStudio-portable-win-x64.zip",
+  "date": "2026-12-20T11:12:01Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.6.1/BoardGameStudio-portable-win-x64.zip",
   "file": "BoardGameStudio-portable-win-x64.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.5.1",
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.6.1",
   "screenshots": [
    "docs/screenshots/home.png",
    "docs/screenshots/phone-games.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 72812718,
-  "version": "1.5.1"
+  "size": 72827799,
+  "version": "1.6.1"
  },
  "brickmates": {
   "date": "2026-12-19T06:09:19Z",
@@ -101,11 +101,11 @@
   "version": "1.3.1"
  },
  "disksentry": {
-  "date": "2026-12-20T09:57:17Z",
-  "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.1.0/DiskSentry-win-x64.zip",
+  "date": "2026-12-20T11:00:26Z",
+  "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.2.3/DiskSentry-win-x64.zip",
   "file": "DiskSentry-win-x64.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/DiskSentry/releases/tag/1.1.0",
+  "releaseUrl": "https://github.com/polemarxos/DiskSentry/releases/tag/1.2.3",
   "screenshots": [
    "docs/screenshots/1-disks.png",
    "docs/screenshots/2-what-writes.png",
@@ -114,8 +114,8 @@
    "docs/screenshots/5-check-repair.png",
    "docs/screenshots/6-smart-dark.png"
   ],
-  "size": 49175351,
-  "version": "1.1.0"
+  "size": 49174662,
+  "version": "1.2.3"
  },
  "dungeon-draft": {
   "date": "2026-12-19T13:11:32Z",
@@ -396,11 +396,11 @@
   "version": "v1.18.0"
  },
  "secure-browsing": {
-  "date": "2026-12-19T21:59:54Z",
-  "download": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/download/1.4.1/SecureBrowsing-standalone.exe",
+  "date": "2026-12-20T11:50:26Z",
+  "download": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/download/1.5.0/SecureBrowsing-standalone.exe",
   "file": "SecureBrowsing-standalone.exe",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/tag/1.4.1",
+  "releaseUrl": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/tag/1.5.0",
   "screenshots": [
    "docs/screenshots/1-start-page.png",
    "docs/screenshots/2-browsing.png",
@@ -408,8 +408,8 @@
    "docs/screenshots/4-settings.png",
    "docs/screenshots/5-bookmarks.png"
   ],
-  "size": 52289938,
-  "version": "1.4.1"
+  "size": 52299986,
+  "version": "1.5.0"
  },
  "security-test": {
   "date": "2026-12-11T21:40:16Z",
