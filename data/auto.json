@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "id": "disksentry",
+  "repo": "DiskSentry",
+  "name": "DiskSentry",
+  "platform": "windows",
+  "category": "tools",
+  "icon": "https://raw.githubusercontent.com/polemarxos/DiskSentry/HEAD/docs/icon.png",
+  "tagline": {
+   "el": "Finds what wears out your disks, shows how healthy they are, and checks and repairs them.",
+   "en": "Finds what wears out your disks, shows how healthy they are, and checks and repairs them."
+  },
+  "description": {
+   "el": "Finds what wears out your disks, shows how healthy they are, and checks and repairs them. For Windows 10/11 (64-bit).",
+   "en": "Finds what wears out your disks, shows how healthy they are, and checks and repairs them. For Windows 10/11 (64-bit)."
+  },
+  "features": {
+   "el": [],
+   "en": []
+  },
+  "screenshots": [],
+  "auto": true
+ }
+]
