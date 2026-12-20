@@ -365,3 +365,27 @@ section.platform:first-of-type .cat-block:first-of-type .section-title { margin-
 .new-nav.prev { left: -14px; } .new-nav.next { right: -14px; }
 .new-nav[hidden] { display: none; }
 @media (hover: none) { .new-nav { display: none; } }
+.stat-cards em { display: block; margin-top: 2px; font-style: normal; font-size: 12.5px; color: var(--ok); }
+.stat-cards b.small { display: block; font-size: 19px; margin-top: 4px; }
+.gainers { margin: 0 0 22px; }
+.gainers ol { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; }
+.gainers li { display: flex; justify-content: space-between; gap: 10px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg2); font-size: 14px; }
+.gainers li b { color: var(--ok); }
+.stats td a.hot { color: #e8734a; font-weight: 700; }
+.vers-btn { padding: 0; border: 0; background: none; color: var(--accent); font: 500 13px/1.4 inherit; cursor: pointer; }
+.vers-btn::before { content: "▸ "; }
+.vers-btn[aria-expanded="true"]::before { content: "▾ "; }
+.vers-row td { background: var(--soft); white-space: normal; }
+ol.vers { margin: 2px 0; padding: 0; list-style: none; columns: 2 340px; column-gap: 40px; }
+.vers li { display: grid; grid-template-columns: 130px 1fr 50px 100px; align-items: center; gap: 10px; padding: 3px 0; font-size: 13px; break-inside: avoid; }
+.vers li span { overflow: hidden; text-overflow: ellipsis; }
+.vers li i { display: block; height: 7px; border-radius: 4px; background: var(--accent); max-width: 100%; }
+.vers li b { text-align: right; font-variant-numeric: tabular-nums; }
+.vers li small { color: var(--muted); }
+.stats td { vertical-align: top; }
+
+/* New apps, one row per platform */
+.new-block { position: relative; }
+.new-block + .new-block { margin-top: 18px; }
+.new-title { display: flex; align-items: center; gap: 7px; }
+.new-title svg { width: 15px; height: 15px; fill: currentColor; }

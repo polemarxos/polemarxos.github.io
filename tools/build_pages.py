@@ -289,21 +289,30 @@ def added_date(app, live):
 
 def new_apps_block(cfg, live, lang):
     t = T[lang]
-    have_release = [a for a in cfg["apps"] if (live.get(a["id"]) or {}).get("version") and added_date(a, live)]
-    newest = sorted(have_release, key=lambda a: added_date(a, live), reverse=True)[:NEW_COUNT]
-    if not newest:
-        return ""
+    rss = "/feed.xml" if lang == "el" else "/en/feed.xml"
+    blocks = []
+    for p in cfg["platforms"]:
+        have_release = [a for a in cfg["apps"] if a["platform"] == p["id"]
+                        and (live.get(a["id"]) or {}).get("version") and added_date(a, live)]
+        newest = sorted(have_release, key=lambda a: added_date(a, live), reverse=True)[:NEW_COUNT]
+        if newest:
+            blocks.append(new_row(cfg, live, lang, p, newest, rss if not blocks else ""))
+    return f'<section class="new-apps" id="new">{"".join(blocks)}</section>' if blocks else ""
+
+
+def new_row(cfg, live, lang, plat, newest, rss):
+    t = T[lang]
     cards = []
     for a in newest:
-        plat = next(p for p in cfg["platforms"] if p["id"] == a["platform"])
         cards.append(
             f'<a class="new-card" href="{app_url(a, lang)}">{icon_html(a, live)}'
-            f'<div><span class="new-date">{e(fmt_date(added_date(a, live), lang))} · {e(L(plat, lang))}</span>'
+            f'<div><span class="new-date">{e(fmt_date(added_date(a, live), lang))}</span>'
             f'<h3>{e(a["name"])}</h3><p>{e(L(a["tagline"], lang))}</p></div></a>')
-    rss = "/feed.xml" if lang == "el" else "/en/feed.xml"
-    return (f'<section class="new-apps" id="new"><h2 class="section-title">{e(t["new_apps"])}'
-            f'<a class="rss" href="{rss}" title="RSS">{RSS_SVG}RSS</a></h2>'
-            f'<div class="new-row">{"".join(cards)}</div></section>')
+    icon = WIN_SVG if plat["id"] == "windows" else DROID_SVG
+    link = f'<a class="rss" href="{rss}" title="RSS">{RSS_SVG}RSS</a>' if rss else ""
+    return (f'<div class="new-block" data-platform="{plat["id"]}"><h2 class="section-title new-title">{icon}'
+            f'{e(t["new_apps"])} · {e(L(plat, lang))}{link}</h2>'
+            f'<div class="new-row">{"".join(cards)}</div></div>')
 
 
 def build_home(cfg, live, lang):
@@ -582,6 +591,27 @@ def build_feed(cfg, live, lang):
     return "\n".join(xml) + "\n"
 
 
+def gh_cell(app, info, key):
+    n = info.get(key)
+    if n is None:
+        return "—"
+    path = {"stars": "stargazers", "forks": "forks", "issues": "issues"}[key]
+    cls = ' class="hot"' if key == "issues" and n else ""
+    return f'<a{cls} href="https://github.com/{CFG_OWNER}/{app["repo"]}/{path}" rel="noopener">{n}</a>'
+
+
+def versions_cell(info):
+    vs = info.get("versions") or []
+    if not vs:
+        return ""
+    top = max(v["n"] for v in vs) or 1
+    rows = "".join(
+        f'<li><span>{e(v["v"])}</span><i style="width:{max(2, round(100 * v["n"] / top))}%"></i>'
+        f'<b>{v["n"]}</b><small>{e(fmt_date(v["d"], "el"))}</small></li>' for v in vs)
+    return (f'<button type="button" class="vers-btn" aria-expanded="false">{len(vs)} {"έκδοση" if len(vs) == 1 else "εκδόσεις"}</button>',
+            f'<tr class="vers-row" hidden><td colspan="11"><ol class="vers">{rows}</ol></td></tr>')
+
+
 def build_stats(cfg, live):
     """Private stats page: not linked anywhere, not in the sitemap, noindex. Greek only."""
     from datetime import date, timedelta
@@ -600,8 +630,14 @@ def build_stats(cfg, live):
         older = [d for d in days if d <= limit]
         return hist[older[-1]] if older else None
     h7, h30 = ago(7), ago(30)
+    week = h7
+    if not week and len(days) > 1:  # less than a week of history: compare with the oldest day there is
+        week = hist[days[0]]
+    week_days = 7 if h7 else (len(days) - 1)
     fmt = lambda n: "—" if n is None else f"{n:,}".replace(",", ".")
     rows, sums = [], [0, 0, 0, 0]
+    plat_tot = {"windows": [0, 0], "android": [0, 0]}  # total, gained this week
+    gains = []
     apps = [a for a in cfg["apps"] if "downloads" in (live.get(a["id"]) or {})]
     apps.sort(key=lambda a: live[a["id"]]["downloads"], reverse=True)
     for a in apps:
@@ -609,12 +645,29 @@ def build_stats(cfg, live):
         tot = info["downloads"]
         d7 = tot - h7[a["id"]] if h7 and a["id"] in h7 else None
         d30 = tot - h30[a["id"]] if h30 and a["id"] in h30 else None
+        gain = tot - week[a["id"]] if week and a["id"] in week else None
+        plat_tot[a["platform"]][0] += tot
+        plat_tot[a["platform"]][1] += gain or 0
+        if gain:
+            gains.append((gain, a))
         for i, v in enumerate([tot, info.get("downloadsLatest", 0), d7, d30]):
             sums[i] += v or 0
         plat = "Windows" if a["platform"] == "windows" else "Android"
+        vc = versions_cell(info) or ("", "")
         rows.append(f'<tr><td><a href="{app_url(a, "el")}">{icon_html(a, live)}{e(a["name"])}</a></td><td>{plat}</td>'
                     f'<td>{e(info.get("version", ""))}</td><td class="n"><b>{fmt(tot)}</b></td>'
-                    f'<td class="n">{fmt(info.get("downloadsLatest"))}</td><td class="n">{fmt(d7)}</td><td class="n">{fmt(d30)}</td></tr>')
+                    f'<td class="n">{fmt(info.get("downloadsLatest"))}</td><td class="n">{fmt(d7)}</td><td class="n">{fmt(d30)}</td>'
+                    f'<td class="n">{gh_cell(a, info, "stars")}</td><td class="n">{gh_cell(a, info, "forks")}</td>'
+                    f'<td class="n">{gh_cell(a, info, "issues")}</td>'
+                    f'<td>{vc[0]}</td></tr>{vc[1]}')
+    gains.sort(key=lambda g: g[0], reverse=True)
+    if gains:
+        g, ga = gains[0]
+        fast = f'<b class="small">{e(ga["name"])}</b><em>+{fmt(g)} σε {week_days} {"μέρα" if week_days == 1 else "μέρες"}</em>'
+    else:
+        fast = '<b>—</b><em>θα φανεί από αύριο</em>'
+    wk = (lambda n: f'<em>+{fmt(n)} σε {week_days} {"μέρα" if week_days == 1 else "μέρες"}</em>') if week else (lambda n: "<em>&nbsp;</em>")
+    top_gain = "".join(f'<li><span>{e(a["name"])}</span><b>+{fmt(g)}</b></li>' for g, a in gains[:5])
     s7 = fmt(sums[2]) if h7 else "—"
     s30 = fmt(sums[3]) if h30 else "—"
     since = fmt_date(days[0] + "T00:00:00Z", "el") if days else ""
@@ -632,10 +685,17 @@ def build_stats(cfg, live):
   <div><span>Τελευταίες 30 μέρες</span><b>{s30}</b></div>
   <div><span>Εφαρμογές</span><b>{len(apps)}</b></div>
 </div>
+<div class="stat-cards">
+  <div><span>Windows</span><b>{fmt(plat_tot["windows"][0])}</b>{wk(plat_tot["windows"][1])}</div>
+  <div><span>Android</span><b>{fmt(plat_tot["android"][0])}</b>{wk(plat_tot["android"][1])}</div>
+  <div><span>Ανεβαίνει πιο γρήγορα</span>{fast}</div>
+  <div><span>Αστέρια · ανοιχτά issues</span><b>{fmt(sum(live[a["id"]].get("stars", 0) for a in apps))} · {fmt(sum(live[a["id"]].get("issues", 0) for a in apps))}</b></div>
+</div>
+{f'<section class="gainers"><h2 class="section-title">Πιο πολλές λήψεις αυτή την εβδομάδα</h2><ol>{top_gain}</ol></section>' if top_gain else ""}
 <div class="stats-wrap"><table class="stats">
-<thead><tr><th>Εφαρμογή</th><th>Πλατφόρμα</th><th>Έκδοση</th><th class="n">Σύνολο</th><th class="n">Τελευταία έκδοση</th><th class="n">7 μέρες</th><th class="n">30 μέρες</th></tr></thead>
+<thead><tr><th>Εφαρμογή</th><th>Πλατφόρμα</th><th>Έκδοση</th><th class="n">Σύνολο</th><th class="n">Τελευταία έκδοση</th><th class="n">7 μέρες</th><th class="n">30 μέρες</th><th class="n">Αστέρια</th><th class="n">Forks</th><th class="n">Issues</th><th>Ανά έκδοση</th></tr></thead>
 <tbody>{"".join(rows)}</tbody>
-<tfoot><tr><td>Σύνολο</td><td></td><td></td><td class="n"><b>{fmt(sums[0])}</b></td><td class="n">{fmt(sums[1])}</td><td class="n">{s7}</td><td class="n">{s30}</td></tr></tfoot>
+<tfoot><tr><td>Σύνολο</td><td></td><td></td><td class="n"><b>{fmt(sums[0])}</b></td><td class="n">{fmt(sums[1])}</td><td class="n">{s7}</td><td class="n">{s30}</td><td class="n">{fmt(sum(live[a["id"]].get("stars", 0) for a in apps))}</td><td class="n">{fmt(sum(live[a["id"]].get("forks", 0) for a in apps))}</td><td class="n">{fmt(sum(live[a["id"]].get("issues", 0) for a in apps))}</td><td></td></tr></tfoot>
 </table></div>
 <p class="note">Οι στήλες 7 και 30 μέρες γεμίζουν όσο μαζεύεται ιστορικό (από {e(since)}). «Τελευταία έκδοση» είναι οι λήψεις όλων των αρχείων της τρέχουσας έκδοσης.</p>
 </main>''')

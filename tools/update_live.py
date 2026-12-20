@@ -136,13 +136,17 @@ def min_sdk(owner, repo):
 
 
 def total_downloads(owner, repo):
-    """Every download of every file in every release (GitHub keeps one counter per file)."""
-    total, page = 0, 1
+    """Every download of every file in every release (GitHub keeps one counter per file),
+    plus the downloads of each release, newest first."""
+    total, page, per = 0, 1, []
     while True:
         rels = api(f"/repos/{owner}/{repo}/releases?per_page=100&page={page}") or []
-        total += sum(a.get("download_count", 0) for r in rels for a in r.get("assets", []))
+        for r in rels:
+            n = sum(a.get("download_count", 0) for a in r.get("assets", []))
+            total += n
+            per.append({"v": r.get("tag_name") or r.get("name"), "d": r.get("published_at"), "n": n})
         if len(rels) < 100:
-            return total
+            return total, per
         page += 1
 
 
@@ -209,6 +213,9 @@ def main():
         repo = app["repo"]
         info = {}
         meta = api(f"/repos/{owner}/{repo}") or {}
+        for k_api, k_out in (("stargazers_count", "stars"), ("forks_count", "forks"), ("open_issues_count", "issues")):
+            if k_api in meta:
+                info[k_out] = meta[k_api]
         if meta.get("created_at"):
             info["created"] = meta["created_at"]  # when the app first appeared (for "New apps")
         rel = api(f"/repos/{owner}/{repo}/releases/latest")
@@ -224,7 +231,8 @@ def main():
             if notes:
                 info["notes"] = notes
             info["downloadsLatest"] = sum(x.get("download_count", 0) for x in rel.get("assets", []))
-            info["downloads"] = total_downloads(owner, repo)
+            info["downloads"], per = total_downloads(owner, repo)
+            info["versions"] = per[:40]
             a = pick_asset(rel.get("assets", []), app.get("platform", "windows"), app["name"])
             if a:
                 info["download"] = a["browser_download_url"]

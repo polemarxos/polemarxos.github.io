@@ -79,8 +79,7 @@
   }
 
   /* ---------- New apps row: arrows for mouse users ---------- */
-  const row = $(".new-row");
-  if (row) {
+  document.querySelectorAll(".new-row").forEach(row => {
     const mk = (cls, txt, dir) => {
       const b = document.createElement("button");
       b.type = "button"; b.className = "new-nav " + cls; b.textContent = txt; b.setAttribute("aria-label", cls);
@@ -92,7 +91,12 @@
     row.addEventListener("scroll", upd, { passive: true });
     addEventListener("resize", upd);
     upd();
-  }
+  });
+  /* Stats page: per-version downloads open under their row */
+  document.querySelectorAll(".vers-btn").forEach(b => b.addEventListener("click", () => {
+    const r = b.closest("tr").nextElementSibling, open = r.hidden;
+    r.hidden = !open; b.setAttribute("aria-expanded", String(open));
+  }));
 
   /* ---------- Lightbox ---------- */
   const lb = $("#lightbox"), lbImg = lb.querySelector("img"), lbCount = lb.querySelector(".lb-count");
