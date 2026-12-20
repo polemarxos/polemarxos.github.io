@@ -498,6 +498,48 @@
       ]
     },
     {
+      "id": "disksentry",
+      "repo": "DiskSentry",
+      "name": "DiskSentry",
+      "platform": "windows",
+      "category": "system",
+      "icon": "icons/disksentry.png",
+      "tagline": {
+        "el": "Δείχνει ποια προγράμματα φθείρουν τους δίσκους σου, πόσο γεροί είναι και τους ελέγχει.",
+        "en": "Shows which programs wear out your disks, how healthy they are, and checks them."
+      },
+      "description": {
+        "el": "Οι SSD φθείρονται από τα γραψίματα. Το DiskSentry καταγράφει ποιο πρόγραμμα γράφει πόσα δεδομένα και σε ποιον δίσκο, κρατάει ιστορικό ανά μέρα και υπολογίζει πόσο θα κρατήσει ο δίσκος με αυτόν τον ρυθμό. Διαβάζει την υγεία κάθε δίσκου απευθείας από τον ίδιο (SMART), εξηγεί κάθε τιμή με απλά λόγια και προτείνει τι να αλλάξεις για να γράφονται λιγότερα. Κάνει επίσης έλεγχο και επισκευή αρχείων, TRIM και σάρωση επιφάνειας.",
+        "en": "SSDs wear out from writing. DiskSentry records which program writes how much to which disk, keeps a daily history and works out how long the disk will last at that rate. It reads each disk's health straight from the drive (SMART), explains every value in plain words and suggests what to change so less gets written. It also checks and repairs the file system, sends TRIM and runs a surface scan."
+      },
+      "features": {
+        "el": [
+          "Υγεία, φθορά, σφάλματα και θερμοκρασία για κάθε δίσκο",
+          "Ποιο πρόγραμμα γράφει πόσα, ζωντανά και ανά μέρα, εβδομάδα ή μήνα",
+          "Πρόβλεψη για το πόσο θα κρατήσει ο SSD",
+          "Προτάσεις για λιγότερα γραψίματα, με αναίρεση",
+          "Έλεγχος και επισκευή δίσκου, TRIM, σάρωση επιφάνειας",
+          "Ειδοποιήσεις όταν κάτι γράφει πολύ ή πέφτει η υγεία"
+        ],
+        "en": [
+          "Health, wear, errors and temperature for every disk",
+          "Which program writes how much, live and per day, week or month",
+          "Estimate of how long the SSD will last",
+          "Suggestions to write less, with undo",
+          "Disk check and repair, TRIM, surface scan",
+          "Alerts when something writes a lot or health drops"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/1-disks.png",
+        "docs/screenshots/2-what-writes.png",
+        "docs/screenshots/3-wear.png",
+        "docs/screenshots/4-reduce-writes.png",
+        "docs/screenshots/5-check-repair.png",
+        "docs/screenshots/6-smart-dark.png"
+      ]
+    },
+    {
       "id": "secure-browsing",
       "repo": "Secure-Browsing-Releases",
       "name": "Secure Browsing",
