@@ -4,6 +4,8 @@
   "date": "2026-12-20T21:30:01Z",
   "download": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.2.0/Aigialos.apk",
   "file": "Aigialos.apk",
+  "minSdk": 29,
+  "notes": "## What's new\n- The app updates itself at every start: if there is a newer version it is downloaded at once and Android's install screen opens\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Aigialos/releases/tag/v1.2.0",
   "screenshots": [
@@ -20,6 +22,8 @@
   "date": "2026-12-20T22:48:57Z",
   "download": "https://github.com/polemarxos/Android-WifiWatch/releases/download/v1.3.0/WifiWatch.apk",
   "file": "WifiWatch.apk",
+  "minSdk": 29,
+  "notes": "## What's new\n- Full list of about 40 000 makers from the MAC address\n- TP-Link Kasa and Tapo devices are found with their model and the name you gave them in the app\n- Devices with a TP-Link certificate are shown as TP-Link smart-home devices\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-WifiWatch/releases/tag/v1.3.0",
   "screenshots": [
@@ -35,6 +39,7 @@
   "date": "2026-12-20T17:27:23Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.55/AshenCrown-Windows.zip",
   "file": "AshenCrown-Windows.zip",
+  "notes": "Windows build 0.3.55 from 1171d2efe72e2d536a28badb793204c3fdb3189b. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.55",
   "screenshots": [
@@ -55,6 +60,8 @@
   "date": "2026-12-20T21:21:59Z",
   "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.6/Aspida.apk",
   "file": "Aspida.apk",
+  "minSdk": 29,
+  "notes": "## What's new\n- Fixed: when the network changed twice quickly (for example Wi-Fi off and mobile data coming up), Aspida could turn itself off with the error \"… was cancelled\". The restart now always finishes, and the newer network is checked right after.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.6",
   "screenshots": [
@@ -70,6 +77,7 @@
   "date": "2026-12-17T00:00:58Z",
   "download": "https://github.com/polemarxos/Android-Balloon-Siege/releases/download/v0.4.0-build15/BalloonSiege.apk",
   "file": "BalloonSiege.apk",
+  "notes": "Places have their own tricks: icy ground at Mt Fuji, soft sand at Giza, wind gusts in London and Sydney, moving platforms in New York, springs in Rio (push up to jump), floating platforms in Venice and conveyor belts on the Great Wall. Every boss has its own trick and look: King Bloat belly-flops, Madame Puff spits balloons, Baron Gust blows you away, Count Inflato splits in two and Emperor Pop does it all. New power-ups: Triple wire, Laser and Magnet. Pick up a second weapon and both work together for 8 seconds. Shop upgrades: Head Start, Long Power, Lucky Pops, Shield Start and Second Chance (switch them on and off). Difficulty: Easy, Normal or Arcade (one life, double gold). Better scoring: a chain bar, TOP POP bonus and a PERFECT AIM bonus for clearing a stage without missing. Clearer power-ups: timers on the top bar, icons, items blink before they vanish, and a power-up is sure to drop if none has for a while. Co-op: each player has their own colour, and an arrow points to a mate who needs help. Graphics: glow and colour grading, smoother edges, sharper shadows, shiny balloons that mirror the sky, fine surface detail, morning-to-sunset light across each place, layered hills, sun rays, fluffy clouds and a graphics quality setting. Real Kenney landmarks (New York skyline, London houses, Sydney ships, the Great Wall's towers and more), swaying trees, water with waves, birds, and weather for each place. Animations: the hero spins when hit, squashes on landing, picks things up, watches the balloons, high-fives in co-op and gets nervous when time runs low; balloons pop into shape, flinch from your harpoon and sweat; balls of dust, sparks and puffs; sliding menus, a balloon wipe between stages, flying stars and coins and a little hero walking the map. Music (Juhani Junkala, CC0) and recorded sounds (Kenney and others, CC0); the music speeds up in the last ten seconds.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Balloon-Siege/releases/tag/v0.4.0-build15",
   "screenshots": [
@@ -90,6 +98,7 @@
   "date": "2026-12-20T15:56:30Z",
   "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.11.0/BoardGameStudio-portable-win-x64.zip",
   "file": "BoardGameStudio-portable-win-x64.zip",
+  "notes": "- **Faster AI writing (guessing ahead):** while the built-in AI writes, the Studio guesses the next words from the text\n  it already has (card names, rule texts, JSON keys are copied a lot) and the AI checks several guesses in one step.\n  The AI still chooses every word itself, so the answers are the same — only faster. In a test about 60 % of the words\n  came from correct guesses; on a graphics card that means roughly 1.5–2× faster writing (on a processor the gain is\n  small). This is the same idea as Qwen's MTP, done in a way the Studio's AI engine supports today.\n- **Smaller pictures for the AI:** card pictures are shrunk to at most 896 pixels (board checks 768, rulebook pages\n  1600) before the AI looks at them — far fewer picture pieces to read, so the picture steps are much faster.\n- **Smooth computer turns (phone app):** computer players think in the background (a web worker), so the screen never\n  freezes while they decide. In a test with hard players the longest freeze went from 0.47 s to 0.03 s.\n- **Smaller, faster apps:** the pictures in apps and web versions are resized (cards 1000 px, rulebook pages 1800 px)\n  and saved as WebP (Google's cwebp, now next to the Studio) — usually several times smaller. The game folder itself\n  is not changed.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.11.0",
   "screenshots": [
@@ -105,6 +114,7 @@
   "date": "2026-12-19T06:09:19Z",
   "download": "https://github.com/polemarxos/Android-Brickmates/releases/download/v0.4.1-build20/Brickmates.apk",
   "file": "Brickmates.apk",
+  "notes": "No more messages over the field while the ball is in play: level messages show only before you serve, awards and rewards wait for the end of the level. Smoother online play: messages are sent in the background (no more freezes when the network is slow) and the ball on the joined phone glides instead of jumping. Magnet now pulls the ball toward your paddle as it comes to you (and still pulls power-ups). Style shop: tap an item to try it on in the preview, tap again to buy. Bolder, easier-to-read text everywhere. Event themes you own (or that are on now) show at the top of Themes. You can now see your name while you type it.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Brickmates/releases/tag/v0.4.1-build20",
   "screenshots": [
@@ -125,6 +135,7 @@
   "date": "2026-12-19T12:09:14Z",
   "download": "https://github.com/polemarxos/CrashScope/releases/download/1.3.1/CrashScope-win-x64.zip",
   "file": "CrashScope-win-x64.zip",
+  "notes": "- Fixed: when the debugger has no matching Windows symbols (common on Windows Insider builds), its placeholder results (\"ntdll.wrong.symbols.dll\", a fake stop code) are ignored. CrashScope uses what the dump itself says: the real error code and the module the crash happened in, and notes that a later re-analysis may give more detail.\n- Fixed: app crashes no longer show a \"Stop code\".\n\n---\n\n**Download:** `CrashScope-win-x64.zip` - unzip and run `CrashScope.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/CrashScope/releases/tag/1.3.1",
   "screenshots": [
@@ -142,6 +153,7 @@
   "date": "2026-12-20T12:01:43Z",
   "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.3.0/DiskSentry-win-x64.zip",
   "file": "DiskSentry-win-x64.zip",
+  "notes": "- Alerts: choose which disks get write alerts (Settings > Alerts, untick a disk) and keep a list of programs that never alert, for example your browser.\n- Right-click a program on \"What writes\" to stop (or restart) alerts about it.\n\n---\n\n**Download:** `DiskSentry-win-x64.zip` - unzip and run `DiskSentry.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/DiskSentry/releases/tag/1.3.0",
   "screenshots": [
@@ -160,6 +172,7 @@
   "date": "2026-12-19T13:11:32Z",
   "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.8.0-build60/DungeonDraft.apk",
   "file": "DungeonDraft.apk",
+  "notes": "Cloud save with an account: Menu > Cloud save > Create account (username and password). Your progress, the run in progress, your name and settings are saved online by themselves a few seconds after every change. On another phone, sign in with the same username and password; the game shows the saved progress and asks before replacing this phone's. Your save is encrypted with your password, which never leaves the phone. When you create the account you get a recovery key: it's the only way to set a new password if you forget yours. Fixed: on the title screen the menu was too short and Close covered 'How to play'. The menu now fits its buttons everywhere.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/tag/v0.8.0-build60",
   "screenshots": [
@@ -177,6 +190,8 @@
   "date": "2026-12-19T12:55:58Z",
   "download": "https://github.com/polemarxos/Android-Eortologio/releases/download/v1.10.0/Eortologio.apk",
   "file": "Eortologio.apk",
+  "minSdk": 26,
+  "notes": "## Τι νέο υπάρχει\n- Αυτόματη ενημέρωση χωρίς κατάστημα: η εφαρμογή ελέγχει μόνη της για νέα έκδοση στο GitHub (κάθε μέρα και όταν ανοίγει), δείχνει τι νέο υπάρχει και την εγκαθιστά με ένα πάτημα. Πριν την εγκατάσταση ελέγχονται το SHA-256 και η υπογραφή του αρχείου, και το Android ζητά επιβεβαίωση.\n- Ρυθμίσεις → Ενημερώσεις: «Αυτόματος έλεγχος» (ανοιχτός ή κλειστός) και «Έλεγχος τώρα». Όταν βγαίνει νέα έκδοση και η εφαρμογή είναι κλειστή, έρχεται ειδοποίηση.\n\n### Εγκατάσταση\nΚατέβασε το **Eortologio.apk** (Android 8 ή νεότερο) ή εγκατέστησέ το από το Agora, όπου έρχονται και οι νέες εκδόσεις.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Eortologio/releases/tag/v1.10.0",
   "screenshots": [
@@ -212,6 +227,8 @@
   "date": "2026-12-20T14:40:26Z",
   "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.7.2/Faros.apk",
   "file": "Faros.apk",
+  "minSdk": 29,
+  "notes": "## What's new\n- Updates: Faros now looks for a new version every time it is opened or brought back to the screen (at most once an hour), not once a day; a failed check is tried again next time\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.7.2",
   "screenshots": [
@@ -229,6 +246,7 @@
   "date": "2026-12-19T18:03:32Z",
   "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.7.1/Fotogramma-Setup-2.7.1.exe",
   "file": "Fotogramma-Setup-2.7.1.exe",
+  "notes": "- Οι λίστες επιλογής ανοίγουν όσο φαρδιές χρειάζεται, ώστε να φαίνονται ολόκληρα τα μεγάλα ονόματα (π.χ. υπότιτλοι με το όνομα της ταινίας)· όταν η επιλογή δεν χωρά στο πεδίο, φαίνεται ολόκληρη περνώντας το ποντίκι από πάνω.\n- Υπότιτλοι του βίντεο στον Editor: πρώτα η γλώσσα (π.χ. «#1 · Ελληνικά (gre) · subrip»)· το όνομα του βίντεο μόνο όταν υπάρχουν πολλά βίντεο με υπότιτλους.\n\n**Λήψη:** `Fotogramma-Setup-2.7.1.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.7.1.zip` (φορητό).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.7.1",
   "screenshots": [
@@ -244,6 +262,7 @@
   "date": "2026-12-20T00:02:41Z",
   "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.5-build50/HighwayDodge.apk",
   "file": "HighwayDodge.apk",
+  "notes": "Car levels explained: tap LV on the title screen or in CARS to see all 10 levels, the km each one needs, what it gives (+2% coins per level, signature paint at 5, chrome rims and 1,000 coins at 10) and how far you are from the next one. The rear-view panel that appears when an ambulance or the police comes up behind you is now smaller and sits at the top right, so it no longer covers the road ahead.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/tag/v0.8.5-build50",
   "screenshots": [
@@ -264,6 +283,7 @@
   "date": "2026-12-20T00:19:06Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.92/LocalMind-win-x64.zip",
   "file": "LocalMind-win-x64.zip",
+  "notes": "- Fixed: Save image as… still opened a second save window\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.26.92/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.26.92",
   "screenshots": [
@@ -278,6 +298,7 @@
   "date": "2026-12-17T00:10:50Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.9.1-build49/MeadowSnake.apk",
   "file": "MeadowSnake.apk",
+  "notes": "The event screen now lists every other event with its dates, including Valentine's Love and Easter (Pascha).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Snake3D/releases/tag/v2.9.1-build49",
   "screenshots": [
@@ -298,6 +319,8 @@
   "date": "2026-12-14T23:59:11Z",
   "download": "https://github.com/polemarxos/Android-Media-Downloader/releases/download/v1.8.0/MediaDownloader.apk",
   "file": "MediaDownloader.apk",
+  "minSdk": 24,
+  "notes": "## What's new\n- Lyrics that follow the music: downloaded songs now get timed lyrics in the file (when they exist), so the current line is highlighted while the song plays – in this app and in most other music players. Tap a line to jump there.\n- Songs you downloaded before get their timed lyrics the first time they play; they are saved into the song after it finishes (nothing extra on your phone).\n- \"Earlier\" and \"Later\" buttons in the lyrics move them by half a second, remembered for each song – for music videos with an intro.\n\n### Which file?\n- **MediaDownloader-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **MediaDownloader-armeabi-v7a.apk** – older 32-bit phones\n- **MediaDownloader.apk** – works on every phone (bigger download)\n- MediaDownloader-x86_64.apk – emulators / Chromebooks\n\nThe MusicDownloader-*.apk files are only for phones with a version before 1.6.0 (they move to the new app by themselves).\nOnce installed, the app finds and installs new versions by itself.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Media-Downloader/releases/tag/v1.8.0",
   "screenshots": [
@@ -315,6 +338,8 @@
   "date": "2026-12-19T11:16:11Z",
   "download": "https://github.com/polemarxos/Android-MetaPin/releases/download/v1.0.1/MetaPin.apk",
   "file": "MetaPin.apk",
+  "minSdk": 30,
+  "notes": "## What's new\n- Maintenance release (also lets you try the in-app update from 1.0.0)\n\nNeeds Android 11 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-MetaPin/releases/tag/v1.0.1",
   "screenshots": [
@@ -330,6 +355,7 @@
   "date": "2026-12-19T19:39:51Z",
   "download": "https://github.com/polemarxos/MovieRoom/releases/download/1.3.3/MovieRoom-win-x64.zip",
   "file": "MovieRoom-win-x64.zip",
+  "notes": "- Fixed: through both routers over UDP (for example to a phone on mobile data) the movie could arrive at only a few KB/s, so the friend's player stopped. A lost packet no longer slows the connection to a crawl: on a line like mobile data the movie now arrives about 20 times faster, while chat and syncing stay quick.\n\n---\n\n**Download:** `MovieRoom-win-x64.zip` (unzip and run MovieRoom.exe, no .NET needed). Installed copies update themselves.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/MovieRoom/releases/tag/1.3.3",
   "screenshots": [
@@ -350,6 +376,8 @@
   "date": "2026-12-19T19:46:41Z",
   "download": "https://github.com/polemarxos/Android-MovieRoom/releases/download/v1.0.2/MovieRoom.apk",
   "file": "MovieRoom.apk",
+  "minSdk": 26,
+  "notes": "## What's new\n\n- Fixed: on mobile data the movie arrived very slowly through both routers (a few KB/s) and the player gave up with \"network connection timeout\". Lost packets no longer slow the connection to a crawl: in a test like a mobile line the movie now arrives about 20 times faster, and chat stays quick. Needs MovieRoom 1.3.3 on PCs that host.\n- When the stream stalls, the player now waits longer and tries again by itself instead of stopping.\n\nNeeds Android 8 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-MovieRoom/releases/tag/v1.0.2",
   "screenshots": [
@@ -366,6 +394,7 @@
   "date": "2026-12-12T23:41:05Z",
   "download": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.7.2/MusicDownloader-standalone.exe",
   "file": "MusicDownloader-standalone.exe",
+  "notes": "## What's new\n\n- Back to the previous app icon.\n\n**Which file?** `MusicDownloader-standalone.exe` runs on any Windows 10/11 PC (x64), nothing to install. `MusicDownloader.exe` is smaller but needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Put the exe in a folder you can write to. Installed copies update themselves.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Music-Downloader/releases/tag/v2.7.2",
   "screenshots": [
@@ -380,6 +409,8 @@
   "date": "2026-12-19T10:32:21Z",
   "download": "https://github.com/polemarxos/Android-NightFrame/releases/download/v1.9.0/NightFrame.apk",
   "file": "NightFrame.apk",
+  "minSdk": 29,
+  "notes": "## What's new\n- New AR button in the bottom bar: opens the sky finder full screen (Moon from the Moon page, the core from the Milky Way page, else the last target)\n- Milky Way page: the two \"Find…\" buttons are gone (use AR)\n- Bottom bar: compact, all six labels share one size and always fit\n\n### Install\nDownload **NightFrame.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-NightFrame/releases/tag/v1.9.0",
   "screenshots": [
@@ -395,6 +426,7 @@
   "date": "2026-12-20T00:23:12Z",
   "download": "https://github.com/polemarxos/Nipsis/releases/download/1.10.0/Nipsis-Setup-1.10.0.exe",
   "file": "Nipsis-Setup-1.10.0.exe",
+  "notes": "- Duplicate Files: new \"Similar pictures\" mode in Options. It finds the same photo even when a copy was resized, saved with more compression, rotated by the camera or converted (jpg, png, bmp, gif, tif), by comparing how the pictures look instead of their bytes. Three levels: very close, close (recommended), loose. The best copy (most pixels, then the biggest file) stays unticked, the size column shows each picture's resolution, and a preview on the right shows the selected picture. Fingerprints are remembered, so a second search of the same folders is fast.\n\n---\n\n**Download:** `Nipsis-Setup-1.10.0.exe` (installer, recommended) or `Nipsis-win-x64.zip` (standalone, no .NET needed).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.10.0",
   "screenshots": [
@@ -411,6 +443,7 @@
   "date": "2026-12-19T18:20:43Z",
   "download": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/download/1.5.0/OracleServerDashboard-standalone.exe",
   "file": "OracleServerDashboard-standalone.exe",
+  "notes": "- **Αυτόματες ενημερώσεις πρόσθετων**: ένα πρόσθετο δηλώνει στο `addon.json` (`update`) το repo του GitHub όπου βγαίνουν οι εκδόσεις του. Η εφαρμογή ελέγχει στην εκκίνηση, το λέει στις Ειδοποιήσεις και στο ⋯ → Πρόσθετα…, και ενημερώνει με ένα κλικ. Το αρχείο ελέγχεται με SHA-256 και πρέπει να είναι το ίδιο πρόσθετο στην έκδοση που λέει το release.\n- **Ιδιωτικά repos**: ⋯ → Πρόσθετα… → «Κλειδί GitHub…» για ένα fine-grained token (Contents: Read-only). Αποθηκεύεται κρυπτογραφημένο και στέλνεται μόνο στο GitHub.\n- Οδηγός για όσους φτιάχνουν πρόσθετα: ενότητα «Automatic updates» στο `docs/ADDONS.md`.\n\n**Λήψη:** `OracleServerDashboard.exe` (χρειάζεται .NET 10 Desktop Runtime) ή `OracleServerDashboard-standalone.exe` (χωρίς εγκατάσταση .NET).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/tag/1.5.0",
   "screenshots": [
@@ -426,6 +459,8 @@
   "date": "2026-12-19T13:00:08Z",
   "download": "https://github.com/polemarxos/Android-ParkPin/releases/download/v1.3.0/ParkPin.apk",
   "file": "ParkPin.apk",
+  "minSdk": 29,
+  "notes": "## What's new\n- Checks for a new version by itself when you open the app (at most every 12 hours) and offers to update\n- New switch: Settings → About → Check for updates automatically\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-ParkPin/releases/tag/v1.3.0",
   "screenshots": [
@@ -441,6 +476,8 @@
   "date": "2026-12-16T14:08:19Z",
   "download": "https://github.com/polemarxos/Android-PhoneVitals/releases/download/v1.18.0/PhoneVitals.apk",
   "file": "PhoneVitals.apk",
+  "minSdk": 29,
+  "notes": "## What's new\n- **New look** across the app: rounded cards with a thin border and an icon by each title, calmer colours and clearer text sizes.\n- **Monitor:** a battery ring with % and charging state, with temperature, current, watts and voltage beside it; processor tiles (CPU, GPU, heat); all graphs in one **History** card where you pick the graph and the range.\n- **Battery usage:** the summary as tiles (drop per hour, screen on, battery used, deep sleep, max temperatures, mAh); each app as one clean row (icon, name, mAh, bar, then time, %/h and mA).\n- Widgets: slightly stronger tiles and rounder corners.\n- Fixed: a widget's tap action didn't change (tiles kept opening their screen after choosing e.g. *Turns the overlay on/off*).\n- Fixed: dragging a tile in the widget preview sometimes didn't move it.\n\n### Install\nDownload **PhoneVitals.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-PhoneVitals/releases/tag/v1.18.0",
   "screenshots": [
@@ -456,6 +493,7 @@
   "date": "2026-12-20T11:50:26Z",
   "download": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/download/1.5.0/SecureBrowsing-standalone.exe",
   "file": "SecureBrowsing-standalone.exe",
+  "notes": "- Ad blocker with a list of about 90,000 ad domains, kept up to date. The shield button turns it off everywhere or for one site.\n- Tracker blocking is now its own switch.\n- Allowing the physical keyboard in pages hides the on-screen keyboard; blocking it again shows it.\n- The update check at start no longer depends on the browser starting and retries when there's no internet. About shows the last check.\n- Fixed: after switching tabs the address bar could show the other tab's address.\n- Settings drop-downs and lists match the dark theme.\n\n**Download:** `SecureBrowsing.exe` needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0); `SecureBrowsing-standalone.exe` runs without it (bigger file). Both need the Microsoft Edge WebView2 Runtime (built into Windows 11).\n\nInstalled copies update themselves.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/tag/1.5.0",
   "screenshots": [
@@ -473,6 +511,7 @@
   "date": "2026-12-11T21:40:16Z",
   "download": "https://github.com/polemarxos/Security-Test/releases/download/v2.3.0/SecurityTest-standalone.exe",
   "file": "SecurityTest-standalone.exe",
+  "notes": "Download **SecurityTest.exe** (needs the .NET 10 Desktop Runtime) or **SecurityTest-standalone.exe** (nothing to install).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Security-Test/releases/tag/v2.3.0",
   "screenshots": [
@@ -487,6 +526,7 @@
   "date": "2026-12-20T00:54:29Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.1/SimpleFirewall-Setup-2.14.1.exe",
   "file": "SimpleFirewall-Setup-2.14.1.exe",
+  "notes": "- Fixed: the LAN tab could say a home network is Public when it isn't. The network type and name are now read from\n  Windows' own network profiles (matched by the router)\n- New: *Scan this network anyway* for a home network that Windows has as Public. It's remembered for that router\n  only; *Stop scanning it* undoes it\n\n---\n\n**Download:** `SimpleFirewall-Setup-2.14.1.exe` (installer, recommended) or `SimpleFirewall-win-x64.zip` (standalone, no .NET needed).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Simple-Firewall/releases/tag/2.14.1",
   "screenshots": [
@@ -503,6 +543,7 @@
   "date": "2026-12-02T05:56:16Z",
   "download": "https://github.com/polemarxos/Spectrogram/releases/download/v1.2.0/Spectrogram.exe",
   "file": "Spectrogram.exe",
+  "notes": "## What's new in 1.2.0\n\n- **Longer sounds:** Image >> Sound can now make sounds up to 10 minutes long (was 2 minutes).\n- **Stretch picture to a song:** \"Hide in song...\" asks whether to stretch the picture over the whole song. Choose Yes and the picture is converted again to the exact length of the song, so it fills the whole track.\n- **Update notes:** the app now shows what is new before it installs an update, and only downloads after you press \"Update now\".\n- The \"Updates\" menu item is now called \"Check for updates at start\".",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Spectrogram/releases/tag/v1.2.0",
   "screenshots": [
@@ -518,6 +559,8 @@
   "date": "2026-12-15T00:23:41Z",
   "download": "https://github.com/polemarxos/Android-Spectrogram/releases/download/v1.1.0/Spectrogram.apk",
   "file": "Spectrogram.apk",
+  "minSdk": 29,
+  "notes": "## What's new\n- Everything the app saves (recordings, sounds and spectrogram pictures) now goes to Download/Spectrogram instead of Music and Pictures. Files saved before stay where they are.\n\n### Install\nDownload **Spectrogram.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Spectrogram/releases/tag/v1.1.0",
   "screenshots": [
@@ -533,6 +576,7 @@
   "date": "2026-12-01T19:43:40Z",
   "download": "https://github.com/polemarxos/Subtitle-Machine/releases/download/v1.9.4/SubtitleMachine-standalone.exe",
   "file": "SubtitleMachine-standalone.exe",
+  "notes": "**Which file?**\n- `SubtitleMachine-standalone.exe` – works on any Windows 10/11 x64 PC, nothing else to install.\n- `SubtitleMachine.exe` – smaller; needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0).\n\nFFmpeg, Whisper, llama.cpp and the TranslateGemma model are downloaded by the app on first start.\n\n[Privacy](https://github.com/polemarxos/Subtitle-Machine#privacy)",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Subtitle-Machine/releases/tag/v1.9.4",
   "screenshots": [
