@@ -17,18 +17,18 @@
  },
  "android-wifiwatch": {
   "created": "2026-12-20T15:50:07Z",
-  "date": "2026-12-20T21:58:46Z",
-  "download": "https://github.com/polemarxos/Android-WifiWatch/releases/download/v1.1.1/WifiWatch.apk",
+  "date": "2026-12-20T22:08:49Z",
+  "download": "https://github.com/polemarxos/Android-WifiWatch/releases/download/v1.2.0/WifiWatch.apk",
   "file": "WifiWatch.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-WifiWatch/releases/tag/v1.1.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-WifiWatch/releases/tag/v1.2.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 3471587,
-  "version": "v1.1.1"
+  "size": 3472027,
+  "version": "v1.2.0"
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
