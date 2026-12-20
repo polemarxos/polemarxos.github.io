@@ -43,6 +43,8 @@ T = {
         "alpha_note": "Έκδοση alpha: το παιχνίδι είναι σε πρώιμη ανάπτυξη, οπότε μπορεί να έχει bugs και να λείπουν πράγματα.",
         "screenshot_of": "Screenshot του",
         "other_lang": "EN",
+        "support": "Υποστήριξε",
+        "support_long": "Σου φάνηκε χρήσιμη; Υποστήριξέ με",
         "months": ["Ιαν", "Φεβ", "Μαρ", "Απρ", "Μαΐ", "Ιουν", "Ιουλ", "Αυγ", "Σεπ", "Οκτ", "Νοε", "Δεκ"],
     },
     "en": {
@@ -69,6 +71,8 @@ T = {
         "alpha_note": "Alpha version: the game is in early development, so expect bugs and missing content.",
         "screenshot_of": "Screenshot of",
         "other_lang": "ΕΛ",
+        "support": "Support",
+        "support_long": "Found it useful? Support me",
         "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
     },
 }
@@ -79,6 +83,8 @@ SCHEMA_CATEGORY = {"games": "GameApplication", "media": "MultimediaApplication",
 WIN_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zm8.5-1.2L21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zm8.5 0H21V21l-9.5-1.3z"/></svg>'
 DROID_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10h12v7a1 1 0 0 1-1 1h-1v3h-2v-3h-4v3H8v-3H7a1 1 0 0 1-1-1zm-3 0h2v6H3zm16 0h2v6h-2zM7.2 9a4.9 4.9 0 0 1 2.3-3.7L8.4 3.6l.6-.4 1.2 1.8a5.7 5.7 0 0 1 3.6 0l1.2-1.8.6.4-1.1 1.7A4.9 4.9 0 0 1 16.8 9zm2.6-2a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4m4.4 0a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4"/></svg>'
 DL_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>'
+SPONSOR_URL = "https://github.com/sponsors/polemarxos"
+HEART_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg>'
 GH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.5 9.5 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2"/></svg>'
 
 e = lambda s: html.escape(str(s or ""), quote=True)
@@ -195,6 +201,7 @@ def header(lang, other_url):
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
       <input id="q" type="search" autocomplete="off" placeholder="{e(t['search'])}" aria-label="{e(t['search'])}">
     </label>
+    <a class="sponsor" href="{SPONSOR_URL}" rel="noopener">{HEART_SVG}<span>{e(t['support'])}</span></a>
     <a id="lang" class="lang" href="{other_url}" hreflang="{'en' if lang == 'el' else 'el'}">{t['other_lang']}</a>
   </div>
 </header>
@@ -333,7 +340,7 @@ def build_app(cfg, live, app, lang):
   </div>
   <div class="actions">
     <div id="dl" class="actions">{download_block(app, live, lang)}</div>
-    <div class="row-actions"><a class="btn ghost" href="{repo_url}" rel="noopener">{GH_SVG}{e(t["source"])}</a></div>
+    <div class="row-actions"><a class="btn ghost" href="{repo_url}" rel="noopener">{GH_SVG}{e(t["source"])}</a><a class="btn ghost sponsor-btn" href="{SPONSOR_URL}" rel="noopener">{HEART_SVG}{e(t["support"])}</a></div>
   </div>
 </section>''')
     if shots:

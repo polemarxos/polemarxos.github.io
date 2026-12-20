@@ -231,3 +231,20 @@ a.lang { display: inline-flex; align-items: center; text-decoration: none; }
 a.lang:hover { text-decoration: none; }
 .cat-block + .cat-block .section-title, .cat-block .section-title { margin-top: 30px; }
 section.platform:first-of-type .cat-block:first-of-type .section-title { margin-top: 6px; }
+
+/* Support (GitHub Sponsors) */
+.sponsor {
+  display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; border-radius: 10px;
+  border: 1px solid rgba(219,97,162,.45); background: rgba(219,97,162,.10); color: #f08ac0;
+  font: 600 13px/1 inherit; text-decoration: none; white-space: nowrap;
+}
+.sponsor:hover { text-decoration: none; background: rgba(219,97,162,.18); }
+.sponsor svg, .sponsor-btn svg { width: 15px; height: 15px; fill: #db61a2; stroke: none; }
+.btn.ghost.sponsor-btn:hover { border-color: rgba(219,97,162,.6); }
+@media (max-width: 560px) { .sponsor span { display: none; } .sponsor { padding: 8px 10px; } }
+@media (max-width: 560px) {
+  .top { gap: 8px; padding: 12px 14px; }
+  .top-actions { gap: 6px; }
+  .search input { width: 34vw; min-width: 0; }
+  .brand-text b { font-size: 15px; }
+}
