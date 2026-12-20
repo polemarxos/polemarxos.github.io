@@ -101,11 +101,11 @@
   "version": "1.3.1"
  },
  "disksentry": {
-  "date": "2026-12-20T01:32:58Z",
-  "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.0.0/DiskSentry-win-x64.zip",
+  "date": "2026-12-20T09:57:17Z",
+  "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.1.0/DiskSentry-win-x64.zip",
   "file": "DiskSentry-win-x64.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/DiskSentry/releases/tag/1.0.0",
+  "releaseUrl": "https://github.com/polemarxos/DiskSentry/releases/tag/1.1.0",
   "screenshots": [
    "docs/screenshots/1-disks.png",
    "docs/screenshots/2-what-writes.png",
@@ -114,8 +114,8 @@
    "docs/screenshots/5-check-repair.png",
    "docs/screenshots/6-smart-dark.png"
   ],
-  "size": 49170738,
-  "version": "1.0.0"
+  "size": 49175351,
+  "version": "1.1.0"
  },
  "dungeon-draft": {
   "date": "2026-12-19T13:11:32Z",
