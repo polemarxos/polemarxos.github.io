@@ -438,7 +438,9 @@ def notes_block(app, live, lang):
     info = live.get(app["id"]) or {}
     if not info.get("notes"):
         return ""
-    html_notes = notes_html(info["notes"])
+    md = re.sub(r"^\s*#{1,6}\s*(what'?s new|τι νέο)[^\n]*\n+", "", info["notes"], flags=re.I)  # the page has its own heading
+    md = re.sub(r"\s*(from|@)?\s*\b[0-9a-f]{40}\b", "", md)  # commit hashes mean nothing to visitors
+    html_notes = notes_html(md)
     if not html_notes:
         return ""
     tail = " · ".join(x for x in [info.get("version", ""), fmt_date(info.get("date"), lang)] if x)
