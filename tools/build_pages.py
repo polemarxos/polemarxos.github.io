@@ -1,0 +1,398 @@
+"""Builds the static, search-engine-friendly pages of the site from data/*.json.
+
+  /                    home, Greek            /en/                 home, English
+  /app/<id>/           app page, Greek        /en/app/<id>/        app page, English
+  /sitemap.xml, /robots.txt
+
+Every page carries its full text in the HTML (title, description, features, screenshots, download link)
+plus Open Graph tags and schema.org structured data, so search engines and link previews can read it
+without running JavaScript. app.js only adds search, filters, the lightbox and live version checks.
+"""
+import html
+import json
+import os
+import shutil
+from datetime import datetime, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = "https://polemarxos.github.io"
+LANGS = ("el", "en")
+
+T = {
+    "el": {
+        "subtitle": "Εφαρμογές για Windows και Android",
+        "home_title": "polemarxos · Δωρεάν εφαρμογές για Windows και Android",
+        "home_desc": "Δωρεάν εφαρμογές για Windows και Android, χωρίς διαφημίσεις: {names} και άλλες. Δες τι κάνει η καθεμία, screenshots και κατέβασε την τελευταία έκδοση.",
+        "hero_title": "Οι εφαρμογές μου",
+        "hero_text": "Διάλεξε μια εφαρμογή για να δεις τι κάνει, screenshots και το αρχείο λήψης. Όλες είναι δωρεάν και ανοιχτού κώδικα.",
+        "search": "Αναζήτηση…",
+        "all": "Όλες",
+        "back": "Όλες οι εφαρμογές",
+        "download": "Λήψη",
+        "download_apk": "Λήψη APK",
+        "soon": "Σύντομα",
+        "source": "Κώδικας στο GitHub",
+        "about": "Τι κάνει",
+        "features": "Χαρακτηριστικά",
+        "no_shots": "Δεν υπάρχουν ακόμη screenshots για αυτή την εφαρμογή.",
+        "no_results": "Δεν βρέθηκε εφαρμογή.",
+        "free": "Δωρεάν",
+        "for": "για",
+        "note_win": "Οι εφαρμογές δεν έχουν ψηφιακή υπογραφή, οπότε τα Windows μπορεί να δείξουν «Τα Windows προστάτευσαν τον υπολογιστή σας». Πάτα «Περισσότερες πληροφορίες» → «Εκτέλεση οπωσδήποτε».",
+        "note_android": "Για να εγκαταστήσεις το APK, άνοιξέ το από το κινητό και επίτρεψε την εγκατάσταση από αυτή την πηγή όταν σου το ζητήσει.",
+        "alpha_note": "Έκδοση alpha: το παιχνίδι είναι σε πρώιμη ανάπτυξη, οπότε μπορεί να έχει bugs και να λείπουν πράγματα.",
+        "screenshot_of": "Screenshot του",
+        "other_lang": "EN",
+        "months": ["Ιαν", "Φεβ", "Μαρ", "Απρ", "Μαΐ", "Ιουν", "Ιουλ", "Αυγ", "Σεπ", "Οκτ", "Νοε", "Δεκ"],
+    },
+    "en": {
+        "subtitle": "Apps for Windows and Android",
+        "home_title": "polemarxos · Free apps for Windows and Android",
+        "home_desc": "Free Windows and Android apps with no ads: {names} and more. See what each one does, screenshots, and download the latest version.",
+        "hero_title": "My apps",
+        "hero_text": "Pick an app to see what it does, screenshots and the download. All of them are free and open source.",
+        "search": "Search…",
+        "all": "All",
+        "back": "All apps",
+        "download": "Download",
+        "download_apk": "Download APK",
+        "soon": "Coming soon",
+        "source": "Source on GitHub",
+        "about": "What it does",
+        "features": "Features",
+        "no_shots": "No screenshots for this app yet.",
+        "no_results": "No app found.",
+        "free": "Free",
+        "for": "for",
+        "note_win": "The apps aren't code-signed, so Windows may say \"Windows protected your PC\". Click \"More info\" → \"Run anyway\".",
+        "note_android": "To install the APK, open it on your phone and allow installs from that source when asked.",
+        "alpha_note": "Alpha version: the game is in early development, so expect bugs and missing content.",
+        "screenshot_of": "Screenshot of",
+        "other_lang": "ΕΛ",
+        "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    },
+}
+
+SCHEMA_CATEGORY = {"games": "GameApplication", "media": "MultimediaApplication", "system": "SecurityApplication",
+                   "ai": "UtilitiesApplication", "tools": "UtilitiesApplication"}
+
+WIN_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zm8.5-1.2L21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zm8.5 0H21V21l-9.5-1.3z"/></svg>'
+DROID_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10h12v7a1 1 0 0 1-1 1h-1v3h-2v-3h-4v3H8v-3H7a1 1 0 0 1-1-1zm-3 0h2v6H3zm16 0h2v6h-2zM7.2 9a4.9 4.9 0 0 1 2.3-3.7L8.4 3.6l.6-.4 1.2 1.8a5.7 5.7 0 0 1 3.6 0l1.2-1.8.6.4-1.1 1.7A4.9 4.9 0 0 1 16.8 9zm2.6-2a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4m4.4 0a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4"/></svg>'
+DL_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>'
+GH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.5 9.5 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2"/></svg>'
+
+e = lambda s: html.escape(str(s or ""), quote=True)
+
+
+def load():
+    with open(os.path.join(ROOT, "data", "apps.json"), encoding="utf-8") as f:
+        cfg = json.load(f)
+    live, auto = {}, []
+    try:
+        with open(os.path.join(ROOT, "data", "live.json"), encoding="utf-8") as f:
+            live = json.load(f)
+    except FileNotFoundError:
+        pass
+    try:
+        with open(os.path.join(ROOT, "data", "auto.json"), encoding="utf-8") as f:
+            auto = json.load(f)
+    except FileNotFoundError:
+        pass
+    known, hidden = {a["repo"] for a in cfg["apps"]}, set(cfg.get("hidden", []))
+    cfg["apps"] += [a for a in auto if a["repo"] not in known and a["repo"] not in hidden]
+    return cfg, live
+
+
+def L(o, lang):
+    return (o or {}).get(lang) or (o or {}).get("el") or (o or {}).get("en") or ""
+
+
+def home_url(lang):
+    return "/" if lang == "el" else "/en/"
+
+
+def app_url(app, lang):
+    return f"/app/{app['id']}/" if lang == "el" else f"/en/app/{app['id']}/"
+
+
+def raw(owner, repo, path):
+    from urllib.parse import quote
+    return path if path.startswith("http") else f"https://raw.githubusercontent.com/{owner}/{repo}/HEAD/{quote(path)}"
+
+
+def icon_src(app, live):
+    src = app.get("icon") or (live.get(app["id"]) or {}).get("icon") or ""
+    if src and not src.startswith("http"):
+        src = "/" + src.lstrip("/")
+    return src
+
+
+def icon_html(app, live, cls="icon"):
+    src = icon_src(app, live)
+    if src:
+        return f'<img class="{cls}" src="{e(src)}" alt="" width="96" height="96" loading="lazy">'
+    h = sum(ord(c) * (i + 1) for i, c in enumerate(app["name"])) % 360
+    letters = "".join(w[0] for w in app["name"].split()[:2]).upper()
+    return (f'<div class="{cls} mono" style="background:linear-gradient(135deg,hsl({h} 65% 48%),'
+            f'hsl({(h + 50) % 360} 60% 32%))">{e(letters)}</div>')
+
+
+def shots_of(app, live):
+    found = (live.get(app["id"]) or {}).get("screenshots") or []
+    return found or app.get("screenshots") or []
+
+
+def fmt_size(b):
+    return f"{b / 1e9:.1f} GB" if b > 1e9 else f"{b / 1e6:.1f} MB" if b > 1e6 else f"{max(1, round(b / 1e3))} KB"
+
+
+def fmt_date(s, lang):
+    if not s:
+        return ""
+    d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+    return f"{d.day} {T[lang]['months'][d.month - 1]} {d.year}"
+
+
+def head(lang, title, desc, path_el, path_en, image="", extra=""):
+    canonical = SITE + (path_el if lang == "el" else path_en)
+    img = image if image.startswith("http") else (SITE + image if image else SITE + "/icons/og.png")
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{canonical}">
+<link rel="alternate" hreflang="el" href="{SITE}{path_el}">
+<link rel="alternate" hreflang="en" href="{SITE}{path_en}">
+<link rel="alternate" hreflang="x-default" href="{SITE}{path_el}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="polemarxos">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:image" content="{e(img)}">
+<meta property="og:locale" content="{'el_GR' if lang == 'el' else 'en_US'}">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+{extra}</head>"""
+
+
+def header(lang, other_url):
+    t = T[lang]
+    return f"""<body data-lang="{lang}">
+<header class="top">
+  <a class="brand" href="{home_url(lang)}">
+    <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="brand-text"><b>polemarxos</b><small>{e(t['subtitle'])}</small></span>
+  </a>
+  <div class="top-actions">
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" autocomplete="off" placeholder="{e(t['search'])}" aria-label="{e(t['search'])}">
+    </label>
+    <a id="lang" class="lang" href="{other_url}" hreflang="{'en' if lang == 'el' else 'el'}">{t['other_lang']}</a>
+  </div>
+</header>
+"""
+
+
+FOOT = """
+<div id="lightbox" class="lightbox" hidden>
+  <button class="lb-close" type="button" aria-label="Close">×</button>
+  <button class="lb-nav lb-prev" type="button" aria-label="Previous">‹</button>
+  <img alt="">
+  <button class="lb-nav lb-next" type="button" aria-label="Next">›</button>
+  <div class="lb-count"></div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
+"""
+
+
+def tile(app, live, lang):
+    v = (live.get(app["id"]) or {}).get("version")
+    badge = f' <span class="badge">{e(app["badge"])}</span>' if app.get("badge") else ""
+    words = " ".join([app["name"], app["repo"], L(app["tagline"], "el"), L(app["tagline"], "en"),
+                      L(app["description"], lang), " ".join((app.get("features") or {}).get(lang) or [])]).lower()
+    return (f'<a class="tile" href="{app_url(app, lang)}" data-id="{e(app["id"])}" data-platform="{app["platform"]}" '
+            f'data-cat="{app["category"]}" data-words="{e(words)}">'
+            f'{icon_html(app, live)}<div><h3>{e(app["name"])}{badge}</h3><p>{e(L(app["tagline"], lang))}</p>'
+            + (f'<span class="ver">{e(v)}</span>' if v else "") + "</div></a>")
+
+
+def build_home(cfg, live, lang):
+    t = T[lang]
+    apps = cfg["apps"]
+    names = ", ".join(a["name"] for a in apps[:8])
+    desc = t["home_desc"].format(names=names)
+    item_list = {
+        "@context": "https://schema.org", "@type": "ItemList", "name": t["home_title"],
+        "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + app_url(a, lang), "name": a["name"]}
+                            for i, a in enumerate(apps)],
+    }
+    extra = f'<script type="application/ld+json">{json.dumps(item_list, ensure_ascii=False)}</script>\n'
+    out = [head(lang, t["home_title"], desc, "/", "/en/", extra=extra), header(lang, home_url("en" if lang == "el" else "el"))]
+    out.append(f'<main id="view" class="home">\n<section class="hero"><h1>{e(t["hero_title"])}</h1><p>{e(t["hero_text"])}</p></section>')
+    seg = "".join(
+        f'<button type="button" class="seg-btn" data-platform="{p["id"]}" aria-pressed="{str(p["id"] == "windows").lower()}">'
+        f'{WIN_SVG if p["id"] == "windows" else DROID_SVG}<span>{e(L(p, lang))}</span>'
+        f'<small>{sum(1 for a in apps if a["platform"] == p["id"])}</small></button>' for p in cfg["platforms"])
+    out.append(f'<div class="seg" role="group">{seg}</div>')
+    chips = [f'<button class="chip" type="button" data-cat="all" aria-pressed="true">{e(t["all"])}</button>']
+    chips += [f'<button class="chip" type="button" data-cat="{c["id"]}" aria-pressed="false">{e(L(c, lang))}</button>'
+              for c in cfg["categories"]]
+    out.append(f'<div class="chips">{"".join(chips)}</div>')
+    for p in cfg["platforms"]:
+        out.append(f'<section class="platform" data-platform="{p["id"]}"><h2 class="platform-title">{e(L(p, lang))}</h2>')
+        for c in cfg["categories"]:
+            lst = [a for a in apps if a["platform"] == p["id"] and a["category"] == c["id"]]
+            if lst:
+                out.append(f'<div class="cat-block" data-cat="{c["id"]}"><h3 class="section-title">{e(L(c, lang))}</h3>'
+                           f'<div class="grid">{"".join(tile(a, live, lang) for a in lst)}</div></div>')
+        out.append("</section>")
+    out.append(f'<p class="empty" id="noresults" hidden>{e(t["no_results"])}</p>\n</main>')
+    out.append(FOOT)
+    return "\n".join(out)
+
+
+def download_block(app, live, lang):
+    t = T[lang]
+    info = live.get(app["id"]) or {}
+    label = t["download_apk"] if app["platform"] == "android" else t["download"]
+    repo_url = f"https://github.com/{CFG_OWNER}/{app['repo']}"
+    if info.get("download"):
+        meta = " · ".join(x for x in [info.get("version"), fmt_size(info["size"]) if info.get("size") else "",
+                                     fmt_date(info.get("date"), lang)] if x)
+        return (f'<a class="btn primary" href="{e(info["download"])}">{DL_SVG}{e(label)}</a>'
+                f'<span class="meta">{e(meta)}<br>{e(info.get("file", ""))}</span>')
+    if info.get("version") or info.get("releaseUrl"):
+        return f'<a class="btn primary" href="{repo_url}/releases/latest" rel="noopener">{DL_SVG}{e(label)}</a>'
+    return f'<span class="btn disabled">{e(t["soon"])}</span>'
+
+
+def build_app(cfg, live, app, lang):
+    t = T[lang]
+    info = live.get(app["id"]) or {}
+    plat = next(p for p in cfg["platforms"] if p["id"] == app["platform"])
+    cat = next((c for c in cfg["categories"] if c["id"] == app["category"]), None)
+    tagline, desc = L(app["tagline"], lang), L(app["description"], lang)
+    feats = (app.get("features") or {}).get(lang) or (app.get("features") or {}).get("el") or []
+    title = f"{app['name']}: {tagline.rstrip('.')} | {t['free']} {t['for']} {L(plat, lang)}"
+    meta_desc = (desc if len(desc) <= 300 else desc[:297].rsplit(" ", 1)[0] + "…")
+    shots = [raw(CFG_OWNER, app["repo"], s) for s in shots_of(app, live)]
+    icon = icon_src(app, live)
+    repo_url = f"https://github.com/{CFG_OWNER}/{app['repo']}"
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "VideoGame" if app["category"] == "games" else "SoftwareApplication",
+        "name": app["name"],
+        "description": desc,
+        "url": SITE + app_url(app, lang),
+        "applicationCategory": SCHEMA_CATEGORY.get(app["category"], "UtilitiesApplication"),
+        "operatingSystem": "Windows 10, Windows 11" if app["platform"] == "windows" else "Android",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+        "author": {"@type": "Person", "name": "polemarxos", "url": "https://github.com/" + CFG_OWNER},
+        "inLanguage": ["el", "en"],
+        "isAccessibleForFree": True,
+        "codeRepository": repo_url,
+    }
+    if app["category"] == "games":
+        schema["gamePlatform"] = "PC" if app["platform"] == "windows" else "Android"
+    if icon:
+        schema["image"] = icon if icon.startswith("http") else SITE + icon
+    if shots:
+        schema["screenshot"] = shots[:8]
+    if info.get("version"):
+        schema["softwareVersion"] = info["version"]
+    if info.get("download"):
+        schema["downloadUrl"] = info["download"]
+    if info.get("size"):
+        schema["fileSize"] = fmt_size(info["size"])
+    if info.get("date"):
+        schema["dateModified"] = info["date"]
+    if feats:
+        schema["featureList"] = feats
+    extra = f'<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>\n'
+    out = [head(lang, title, meta_desc, f"/app/{app['id']}/", f"/en/app/{app['id']}/", icon, extra),
+           header(lang, app_url(app, "en" if lang == "el" else "el"))]
+    badge = f' <span class="badge">{e(app["badge"])}</span>' if app.get("badge") else ""
+    out.append(f'''<main id="view" class="app-page" data-id="{e(app["id"])}" data-repo="{e(app["repo"])}" data-platform="{app["platform"]}" data-name="{e(app["name"])}">
+<a class="back" href="{home_url(lang)}#{app["platform"]}">← {e(t["back"])}</a>
+<section class="app-head">
+  {icon_html(app, live)}
+  <div class="titles">
+    <h1>{e(app["name"])}{badge}</h1>
+    <p class="tag">{e(tagline)}</p>
+    <span class="cat">{e(L(plat, lang))}{" · " + e(L(cat, lang)) if cat else ""}</span>
+  </div>
+  <div class="actions">
+    <div id="dl" class="actions">{download_block(app, live, lang)}</div>
+    <div class="row-actions"><a class="btn ghost" href="{repo_url}" rel="noopener">{GH_SVG}{e(t["source"])}</a></div>
+  </div>
+</section>''')
+    if shots:
+        cls = "shots" + (" phone" if app["platform"] == "android" else "") + f" n{min(len(shots), 4)}"
+        items = "".join(
+            f'<button type="button" class="shot{" one" if len(shots) == 1 else ""}" data-i="{i}" data-full="{e(s)}">'
+            f'<img src="{e(s)}" alt="{e(t["screenshot_of"])} {e(app["name"])} {i + 1}" loading="lazy"></button>'
+            for i, s in enumerate(shots))
+        out.append(f'<section class="gallery"><div class="{cls}">{items}</div></section>')
+    else:
+        out.append(f'<section class="gallery"><div class="noshots">{icon_html(app, live)}<span>{e(t["no_shots"])}</span></div></section>')
+    fl = "".join(f"<li>{e(f)}</li>" for f in feats)
+    out.append(f'''<section class="cols">
+  <div><h2>{e(t["about"])}</h2><p>{e(desc)}</p></div>
+  <div>{f'<h2>{e(t["features"])}</h2><ul class="features">{fl}</ul>' if feats else ""}</div>
+</section>''')
+    if app.get("badge") == "alpha":
+        out.append(f'<p class="note alpha-note">{e(t["alpha_note"])}</p>')
+    out.append(f'<p class="note">{e(t["note_android"] if app["platform"] == "android" else t["note_win"])}</p>\n</main>')
+    out.append(FOOT)
+    return "\n".join(out)
+
+
+def write(path, text):
+    full = os.path.join(ROOT, path.lstrip("/"))
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as f:
+        f.write(text)
+
+
+def main():
+    global CFG_OWNER
+    cfg, live = load()
+    CFG_OWNER = cfg["owner"]
+    # start clean, so removed apps disappear
+    for d in ("app", "en"):
+        shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
+    urls = []
+    for lang in LANGS:
+        write(home_url(lang) + "index.html", build_home(cfg, live, lang))
+        urls.append(home_url(lang))
+        for app in cfg["apps"]:
+            write(app_url(app, lang) + "index.html", build_app(cfg, live, app, lang))
+            urls.append(app_url(app, lang))
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for u in urls:
+        el = u[3:] if u.startswith("/en/") else u
+        en = "/en" + el if el != "/" else "/en/"
+        sm.append(f"<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod>"
+                  f'<xhtml:link rel="alternate" hreflang="el" href="{SITE}{el}"/>'
+                  f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{en}"/></url>')
+    sm.append("</urlset>")
+    write("/sitemap.xml", "\n".join(sm) + "\n")
+    write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+    print(f"built {len(urls)} pages")
+
+
+CFG_OWNER = "polemarxos"
+
+if __name__ == "__main__":
+    main()

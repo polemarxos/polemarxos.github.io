@@ -5,6 +5,15 @@ latest version.
 
 **Site:** https://polemarxos.github.io/
 
+## Pages and search engines
+
+`tools/build_pages.py` writes a real HTML page for every app, in Greek (`/app/<id>/`) and English
+(`/en/app/<id>/`), plus both home pages, `sitemap.xml` and `robots.txt`. Each page has its title, description,
+features, screenshots and download link in the HTML, with Open Graph tags (link previews) and schema.org
+data (SoftwareApplication), so search engines can read it without JavaScript. `app.js` only adds search,
+filters, the screenshot viewer and a live check for newer releases. The hourly workflow rebuilds the pages,
+so don't edit `index.html`, `app/` or `en/` by hand: change `data/apps.json` instead.
+
 ## How it works
 
 - `data/apps.json`: the list of apps (name, repo, platform, category, description, features, screenshots), in

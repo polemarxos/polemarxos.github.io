@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["data/apps.json", "tools/update_live.py"]
+    paths: ["data/apps.json", "tools/update_live.py", "tools/build_pages.py"]
 
 permissions:
   contents: write
@@ -28,9 +28,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python tools/update_live.py
+      - name: Build the pages (index, app pages, sitemap)
+        run: python tools/build_pages.py
       - name: Commit if changed
         run: |
-          git add data/live.json data/auto.json
+          git add -A data index.html app en sitemap.xml robots.txt
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
