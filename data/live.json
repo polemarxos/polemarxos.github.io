@@ -1,32 +1,32 @@
 {
- "android-aigialos": {
-  "date": "2026-12-20T17:24:40Z",
-  "download": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.0.0/Aigialos.apk",
+ "aigialos": {
+  "date": "2026-12-20T21:30:01Z",
+  "download": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.2.0/Aigialos.apk",
   "file": "Aigialos.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aigialos/releases/tag/v1.0.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aigialos/releases/tag/v1.2.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png",
    "store/screenshots/4.png"
   ],
-  "size": 3265584,
-  "version": "v1.0.0"
+  "size": 3282668,
+  "version": "v1.2.0"
  },
  "android-wifiwatch": {
-  "date": "2026-12-20T16:56:54Z",
-  "download": "https://github.com/polemarxos/Android-WifiWatch/releases/download/v1.0.0/WifiWatch.apk",
+  "date": "2026-12-20T21:15:48Z",
+  "download": "https://github.com/polemarxos/Android-WifiWatch/releases/download/v1.0.1/WifiWatch.apk",
   "file": "WifiWatch.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-WifiWatch/releases/tag/v1.0.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-WifiWatch/releases/tag/v1.0.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
   "size": 3451879,
-  "version": "v1.0.0"
+  "version": "v1.0.1"
  },
  "ashen-crown": {
   "date": "2026-12-20T17:27:23Z",
@@ -48,18 +48,18 @@
   "version": "v0.3.55"
  },
  "aspida": {
-  "date": "2026-12-19T11:22:32Z",
-  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.5/Aspida.apk",
+  "date": "2026-12-20T21:21:59Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.6/Aspida.apk",
   "file": "Aspida.apk",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.5",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.6",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
   "size": 37001657,
-  "version": "v1.5.5"
+  "version": "v1.5.6"
  },
  "balloon-siege": {
   "date": "2026-12-17T00:00:58Z",
