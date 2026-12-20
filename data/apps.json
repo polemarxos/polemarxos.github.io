@@ -911,6 +911,44 @@
       ]
     },
     {
+      "id": "aigialos",
+      "repo": "Android-Aigialos",
+      "name": "Αιγιαλός (Aigialos)",
+      "platform": "android",
+      "category": "tools",
+      "icon": "icons/aigialos.png",
+      "tagline": {
+        "el": "Οι παραλίες με Γαλάζια Σημαία στον χάρτη, με τα μποφόρ τους τώρα.",
+        "en": "Blue Flag beaches on a map, with their wind in Beaufort right now."
+      },
+      "description": {
+        "el": "Όλες οι παραλίες της Ελλάδας με Γαλάζια Σημαία σε έναν χάρτη, με το πόσα μποφόρ έχει η καθεμία αυτή τη στιγμή. Διαλέγεις πότε θα πας και πόσο μακριά, και σου λέει σε ποια παραλία θα βρεις λίγο αέρα, ήρεμη θάλασσα και καλό καιρό.",
+        "en": "Every Blue Flag beach in Greece on one map, with how many Beaufort each one has right now. Choose when you're going and how far, and it tells you which beach will have little wind, a calm sea and good weather."
+      },
+      "features": {
+        "el": [
+          "Πρόταση παραλίας για τώρα, σε 3 ώρες ή για αύριο, μέσα στην απόσταση που θέλεις",
+          "Χάρτης με όλες τις παραλίες, χρωματισμένες ανάλογα με τα μποφόρ",
+          "Άνεμος και κατεύθυνση (Μαΐστρος, Όστρια…), ριπές, κύμα, θερμοκρασία θάλασσας",
+          "Ο καιρός για τις επόμενες 36 ώρες και πλοήγηση με ένα πάτημα",
+          "Η λίστα των παραλιών ενημερώνεται μόνη της κάθε εβδομάδα"
+        ],
+        "en": [
+          "A beach suggestion for now, in 3 hours or tomorrow, within the distance you choose",
+          "A map of every beach, coloured by Beaufort",
+          "Wind and its direction, gusts, waves and sea temperature",
+          "The weather for the next 36 hours and navigation in one tap",
+          "The beach list updates itself every week"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png",
+        "store/screenshots/4.png"
+      ]
+    },
+    {
       "id": "media-downloader",
       "repo": "Android-Media-Downloader",
       "name": "Media Downloader",
