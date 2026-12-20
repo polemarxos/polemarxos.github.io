@@ -142,11 +142,11 @@
   "version": "v1.10.0"
  },
  "evolution": {
-  "date": "2026-12-19T18:27:05Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.56/Evolution-Windows.zip",
+  "date": "2026-12-20T03:55:52Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.57/Evolution-Windows.zip",
   "file": "Evolution-Windows.zip",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.56",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.57",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-child-copying.jpg",
@@ -157,8 +157,8 @@
    "docs/screenshots/09-space-station.jpg",
    "docs/screenshots/10-interface.jpg"
   ],
-  "size": 173094932,
-  "version": "v0.1.56"
+  "size": 173104160,
+  "version": "v0.1.57"
  },
  "faros": {
   "date": "2026-12-19T12:55:25Z",
