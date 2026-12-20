@@ -6,6 +6,8 @@
   "downloads": 9,
   "downloadsLatest": 3,
   "file": "Aigialos.apk",
+  "forks": 0,
+  "issues": 0,
   "minSdk": 29,
   "notes": "## What's new\n- The app updates itself at every start: if there is a newer version it is downloaded at once and Android's install screen opens\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
@@ -17,26 +19,89 @@
    "store/screenshots/4.png"
   ],
   "size": 3282668,
-  "version": "v1.2.0"
+  "stars": 0,
+  "version": "v1.2.0",
+  "versions": [
+   {
+    "d": "2026-12-20T21:30:01Z",
+    "n": 3,
+    "v": "v1.2.0"
+   },
+   {
+    "d": "2026-12-20T21:07:55Z",
+    "n": 3,
+    "v": "v1.1.0"
+   },
+   {
+    "d": "2026-12-20T17:24:40Z",
+    "n": 3,
+    "v": "v1.0.0"
+   }
+  ]
  },
  "android-wifiwatch": {
   "created": "2026-12-20T15:50:07Z",
-  "date": "2026-12-20T22:48:57Z",
-  "download": "https://github.com/polemarxos/Android-WifiWatch/releases/download/v1.3.0/WifiWatch.apk",
-  "downloads": 22,
-  "downloadsLatest": 4,
+  "date": "2026-12-20T23:32:31Z",
+  "download": "https://github.com/polemarxos/Android-WifiWatch/releases/download/v1.3.1/WifiWatch.apk",
+  "downloads": 25,
+  "downloadsLatest": 3,
   "file": "WifiWatch.apk",
+  "forks": 0,
+  "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Full list of about 40 000 makers from the MAC address\n- TP-Link Kasa and Tapo devices are found with their model and the name you gave them in the app\n- Devices with a TP-Link certificate are shown as TP-Link smart-home devices\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- No more devices listed twice: a device is recognised by any of its names or its MAC, and entries saved twice by older versions are joined into one (your names and trusted marks are kept)\n- Android phones change their network name (Android_XXXX) from time to time; that name no longer counts as a new device, and the phone is shown as an Android phone\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-WifiWatch/releases/tag/v1.3.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-WifiWatch/releases/tag/v1.3.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
   "size": 3794679,
-  "version": "v1.3.0"
+  "stars": 0,
+  "version": "v1.3.1",
+  "versions": [
+   {
+    "d": "2026-12-20T23:32:31Z",
+    "n": 3,
+    "v": "v1.3.1"
+   },
+   {
+    "d": "2026-12-20T22:48:57Z",
+    "n": 4,
+    "v": "v1.3.0"
+   },
+   {
+    "d": "2026-12-20T22:08:49Z",
+    "n": 3,
+    "v": "v1.2.0"
+   },
+   {
+    "d": "2026-12-20T21:58:46Z",
+    "n": 3,
+    "v": "v1.1.1"
+   },
+   {
+    "d": "2026-12-20T21:49:55Z",
+    "n": 3,
+    "v": "v1.1.0"
+   },
+   {
+    "d": "2026-12-20T21:36:23Z",
+    "n": 3,
+    "v": "v1.0.2"
+   },
+   {
+    "d": "2026-12-20T21:15:48Z",
+    "n": 3,
+    "v": "v1.0.1"
+   },
+   {
+    "d": "2026-12-20T16:56:54Z",
+    "n": 3,
+    "v": "v1.0.0"
+   }
+  ]
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
@@ -45,6 +110,8 @@
   "downloads": 62,
   "downloadsLatest": 1,
   "file": "AshenCrown-Windows.zip",
+  "forks": 0,
+  "issues": 0,
   "notes": "Windows build 0.3.55 from 1171d2efe72e2d536a28badb793204c3fdb3189b. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.55",
@@ -59,26 +126,404 @@
    "hub/screens/8.jpg"
   ],
   "size": 584555707,
-  "version": "v0.3.55"
+  "stars": 0,
+  "version": "v0.3.55",
+  "versions": [
+   {
+    "d": "2026-12-20T17:27:23Z",
+    "n": 1,
+    "v": "v0.3.55"
+   },
+   {
+    "d": "2026-12-20T11:00:36Z",
+    "n": 2,
+    "v": "v0.3.54"
+   },
+   {
+    "d": "2026-12-20T09:18:41Z",
+    "n": 1,
+    "v": "v0.3.53"
+   },
+   {
+    "d": "2026-12-19T23:27:08Z",
+    "n": 2,
+    "v": "v0.3.52"
+   },
+   {
+    "d": "2026-12-19T21:58:02Z",
+    "n": 3,
+    "v": "v0.3.51"
+   },
+   {
+    "d": "2026-12-19T18:27:29Z",
+    "n": 2,
+    "v": "v0.3.50"
+   },
+   {
+    "d": "2026-12-19T14:16:47Z",
+    "n": 3,
+    "v": "v0.3.48"
+   },
+   {
+    "d": "2026-12-17T03:09:10Z",
+    "n": 3,
+    "v": "v0.3.47"
+   },
+   {
+    "d": "2026-12-16T22:29:25Z",
+    "n": 1,
+    "v": "v0.3.46"
+   },
+   {
+    "d": "2026-12-16T16:07:00Z",
+    "n": 2,
+    "v": "v0.3.45"
+   },
+   {
+    "d": "2026-12-16T15:36:50Z",
+    "n": 1,
+    "v": "v0.3.44"
+   },
+   {
+    "d": "2026-12-16T15:22:12Z",
+    "n": 1,
+    "v": "v0.3.43"
+   },
+   {
+    "d": "2026-12-16T15:13:15Z",
+    "n": 1,
+    "v": "v0.3.42"
+   },
+   {
+    "d": "2026-12-16T15:07:29Z",
+    "n": 1,
+    "v": "v0.3.41"
+   },
+   {
+    "d": "2026-12-16T14:22:38Z",
+    "n": 1,
+    "v": "v0.3.39"
+   },
+   {
+    "d": "2026-12-16T14:15:49Z",
+    "n": 1,
+    "v": "v0.3.38"
+   },
+   {
+    "d": "2026-12-16T13:59:30Z",
+    "n": 1,
+    "v": "v0.3.37"
+   },
+   {
+    "d": "2026-12-16T13:18:46Z",
+    "n": 1,
+    "v": "v0.3.36"
+   },
+   {
+    "d": "2026-12-16T12:44:12Z",
+    "n": 1,
+    "v": "v0.3.35"
+   },
+   {
+    "d": "2026-12-16T11:59:31Z",
+    "n": 2,
+    "v": "v0.3.34"
+   },
+   {
+    "d": "2026-12-16T11:25:35Z",
+    "n": 1,
+    "v": "v0.3.33"
+   },
+   {
+    "d": "2026-12-16T09:29:03Z",
+    "n": 1,
+    "v": "v0.3.32"
+   },
+   {
+    "d": "2026-12-16T08:45:11Z",
+    "n": 1,
+    "v": "v0.3.31"
+   },
+   {
+    "d": "2026-12-16T07:46:30Z",
+    "n": 1,
+    "v": "v0.3.30"
+   },
+   {
+    "d": "2026-12-16T07:33:40Z",
+    "n": 1,
+    "v": "v0.3.27"
+   },
+   {
+    "d": "2026-12-16T07:13:52Z",
+    "n": 1,
+    "v": "v0.3.26"
+   },
+   {
+    "d": "2026-12-16T06:20:59Z",
+    "n": 1,
+    "v": "v0.3.25"
+   },
+   {
+    "d": "2026-12-16T01:03:07Z",
+    "n": 1,
+    "v": "v0.3.24"
+   },
+   {
+    "d": "2026-12-16T00:16:54Z",
+    "n": 1,
+    "v": "v0.3.23"
+   },
+   {
+    "d": "2026-12-15T23:35:06Z",
+    "n": 1,
+    "v": "v0.3.22"
+   },
+   {
+    "d": "2026-12-15T23:24:12Z",
+    "n": 1,
+    "v": "v0.3.21"
+   },
+   {
+    "d": "2026-12-15T22:49:46Z",
+    "n": 1,
+    "v": "v0.3.20"
+   },
+   {
+    "d": "2026-12-15T22:42:55Z",
+    "n": 1,
+    "v": "v0.3.19"
+   },
+   {
+    "d": "2026-12-15T20:46:35Z",
+    "n": 2,
+    "v": "v0.3.18"
+   },
+   {
+    "d": "2026-12-15T19:34:40Z",
+    "n": 1,
+    "v": "v0.3.17"
+   },
+   {
+    "d": "2026-12-15T19:28:40Z",
+    "n": 1,
+    "v": "v0.3.16"
+   },
+   {
+    "d": "2026-12-15T18:48:05Z",
+    "n": 1,
+    "v": "v0.2.15"
+   },
+   {
+    "d": "2026-12-15T18:25:37Z",
+    "n": 1,
+    "v": "v0.2.14"
+   },
+   {
+    "d": "2026-12-15T18:09:24Z",
+    "n": 1,
+    "v": "v0.2.13"
+   },
+   {
+    "d": "2026-12-15T18:03:24Z",
+    "n": 1,
+    "v": "v0.1.12"
+   }
+  ]
  },
  "aspida": {
   "created": "2026-12-14T23:43:05Z",
-  "date": "2026-12-20T21:21:59Z",
-  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.6/Aspida.apk",
-  "downloads": 193,
-  "downloadsLatest": 5,
+  "date": "2026-12-20T23:35:07Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.8/Aspida.apk",
+  "downloads": 199,
+  "downloadsLatest": 6,
   "file": "Aspida.apk",
+  "forks": 0,
+  "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Fixed: when the network changed twice quickly (for example Wi-Fi off and mobile data coming up), Aspida could turn itself off with the error \"… was cancelled\". The restart now always finishes, and the newer network is checked right after.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- **Local Network Protection** (Home, on by default): local devices (TV, printer, NAS) go through the tunnel and can't be reached, except on Wi-Fi you trust. Off: local devices can be reached on every network. Your internet always stays in WireGuard; only the fixed home-network address ranges are opened (never what a Wi-Fi claims is local), and the VPN's own DNS and networks always stay in the tunnel.\n- Aspida reads the Wi-Fi name also when you open the app (Android hides it from background apps unless Location is \"Allow all the time\"); Home asks for \"Allow all the time\" when trusted Wi-Fi needs it.\n- **Trusted networks** button under it opens the new \"Trusted Wi-Fi\" card on the VPN tab (also used by the Auto tunnel mode).\n- Clearer text for the Auto tunnel mode.\n- New installs: \"Use the tunnel\" starts on Always once you add a WireGuard server (your current choice is kept).\n- The power button is animated: it glows and spins while starting, sends out a wave when protection turns on, and fades back to grey when it turns off.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.6",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.8",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 37001657,
-  "version": "v1.5.6"
+  "size": 37018041,
+  "stars": 0,
+  "version": "v1.5.8",
+  "versions": [
+   {
+    "d": "2026-12-20T23:35:07Z",
+    "n": 6,
+    "v": "v1.5.8"
+   },
+   {
+    "d": "2026-12-20T21:21:59Z",
+    "n": 5,
+    "v": "v1.5.6"
+   },
+   {
+    "d": "2026-12-19T11:22:32Z",
+    "n": 11,
+    "v": "v1.5.5"
+   },
+   {
+    "d": "2026-12-19T11:12:38Z",
+    "n": 5,
+    "v": "v1.5.4"
+   },
+   {
+    "d": "2026-12-19T07:15:15Z",
+    "n": 6,
+    "v": "v1.5.3"
+   },
+   {
+    "d": "2026-12-19T07:01:16Z",
+    "n": 6,
+    "v": "v1.5.2"
+   },
+   {
+    "d": "2026-12-19T06:28:49Z",
+    "n": 5,
+    "v": "v1.5.1"
+   },
+   {
+    "d": "2026-12-19T06:06:29Z",
+    "n": 6,
+    "v": "v1.5.0"
+   },
+   {
+    "d": "2026-12-15T22:51:21Z",
+    "n": 5,
+    "v": "v1.4.8"
+   },
+   {
+    "d": "2026-12-15T22:39:45Z",
+    "n": 5,
+    "v": "v1.4.7"
+   },
+   {
+    "d": "2026-12-15T21:54:52Z",
+    "n": 5,
+    "v": "v1.4.6"
+   },
+   {
+    "d": "2026-12-15T19:54:21Z",
+    "n": 6,
+    "v": "v1.4.5"
+   },
+   {
+    "d": "2026-12-15T19:22:53Z",
+    "n": 6,
+    "v": "v1.4.4"
+   },
+   {
+    "d": "2026-12-15T19:11:30Z",
+    "n": 6,
+    "v": "v1.4.3"
+   },
+   {
+    "d": "2026-12-15T16:14:34Z",
+    "n": 5,
+    "v": "v1.4.2"
+   },
+   {
+    "d": "2026-12-15T14:26:45Z",
+    "n": 5,
+    "v": "v1.4.1"
+   },
+   {
+    "d": "2026-12-15T14:06:11Z",
+    "n": 5,
+    "v": "v1.4.0"
+   },
+   {
+    "d": "2026-12-15T13:41:56Z",
+    "n": 6,
+    "v": "v1.3.11"
+   },
+   {
+    "d": "2026-12-15T13:28:04Z",
+    "n": 6,
+    "v": "v1.3.10"
+   },
+   {
+    "d": "2026-12-15T13:14:31Z",
+    "n": 6,
+    "v": "v1.3.9"
+   },
+   {
+    "d": "2026-12-15T12:42:43Z",
+    "n": 6,
+    "v": "v1.3.8"
+   },
+   {
+    "d": "2026-12-15T12:26:23Z",
+    "n": 6,
+    "v": "v1.3.7"
+   },
+   {
+    "d": "2026-12-15T11:50:05Z",
+    "n": 6,
+    "v": "v1.3.6"
+   },
+   {
+    "d": "2026-12-15T11:39:21Z",
+    "n": 6,
+    "v": "v1.3.5"
+   },
+   {
+    "d": "2026-12-15T11:24:39Z",
+    "n": 6,
+    "v": "v1.3.4"
+   },
+   {
+    "d": "2026-12-15T10:49:57Z",
+    "n": 6,
+    "v": "v1.3.3"
+   },
+   {
+    "d": "2026-12-15T09:18:40Z",
+    "n": 6,
+    "v": "v1.3.2"
+   },
+   {
+    "d": "2026-12-15T09:05:04Z",
+    "n": 6,
+    "v": "v1.3.1"
+   },
+   {
+    "d": "2026-12-15T08:47:41Z",
+    "n": 6,
+    "v": "v1.3.0"
+   },
+   {
+    "d": "2026-12-15T08:20:44Z",
+    "n": 6,
+    "v": "v1.2.1"
+   },
+   {
+    "d": "2026-12-15T08:09:39Z",
+    "n": 7,
+    "v": "v1.2.0"
+   },
+   {
+    "d": "2026-12-15T01:20:00Z",
+    "n": 6,
+    "v": "v1.1.0"
+   },
+   {
+    "d": "2026-12-15T00:58:50Z",
+    "n": 5,
+    "v": "v1.0.1"
+   },
+   {
+    "d": "2026-12-15T00:27:51Z",
+    "n": 5,
+    "v": "v1.0.0"
+   }
+  ]
  },
  "balloon-siege": {
   "created": "2026-12-16T13:54:32Z",
@@ -87,6 +532,8 @@
   "downloads": 4,
   "downloadsLatest": 4,
   "file": "BalloonSiege.apk",
+  "forks": 0,
+  "issues": 0,
   "notes": "Places have their own tricks: icy ground at Mt Fuji, soft sand at Giza, wind gusts in London and Sydney, moving platforms in New York, springs in Rio (push up to jump), floating platforms in Venice and conveyor belts on the Great Wall. Every boss has its own trick and look: King Bloat belly-flops, Madame Puff spits balloons, Baron Gust blows you away, Count Inflato splits in two and Emperor Pop does it all. New power-ups: Triple wire, Laser and Magnet. Pick up a second weapon and both work together for 8 seconds. Shop upgrades: Head Start, Long Power, Lucky Pops, Shield Start and Second Chance (switch them on and off). Difficulty: Easy, Normal or Arcade (one life, double gold). Better scoring: a chain bar, TOP POP bonus and a PERFECT AIM bonus for clearing a stage without missing. Clearer power-ups: timers on the top bar, icons, items blink before they vanish, and a power-up is sure to drop if none has for a while. Co-op: each player has their own colour, and an arrow points to a mate who needs help. Graphics: glow and colour grading, smoother edges, sharper shadows, shiny balloons that mirror the sky, fine surface detail, morning-to-sunset light across each place, layered hills, sun rays, fluffy clouds and a graphics quality setting. Real Kenney landmarks (New York skyline, London houses, Sydney ships, the Great Wall's towers and more), swaying trees, water with waves, birds, and weather for each place. Animations: the hero spins when hit, squashes on landing, picks things up, watches the balloons, high-fives in co-op and gets nervous when time runs low; balloons pop into shape, flinch from your harpoon and sweat; balls of dust, sparks and puffs; sliding menus, a balloon wipe between stages, flying stars and coins and a little hero walking the map. Music (Juhani Junkala, CC0) and recorded sounds (Kenney and others, CC0); the music speeds up in the last ten seconds.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Balloon-Siege/releases/tag/v0.4.0-build15",
@@ -101,15 +548,25 @@
    "hub/screens/8.jpg"
   ],
   "size": 29908907,
-  "version": "v0.4.0-build15"
+  "stars": 0,
+  "version": "v0.4.0-build15",
+  "versions": [
+   {
+    "d": "2026-12-17T00:00:58Z",
+    "n": 4,
+    "v": "v0.4.0-build15"
+   }
+  ]
  },
  "board-game-studio": {
   "created": "2026-12-15T09:23:40Z",
   "date": "2026-12-20T15:56:30Z",
   "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.11.0/BoardGameStudio-portable-win-x64.zip",
-  "downloads": 32,
-  "downloadsLatest": 2,
+  "downloads": 34,
+  "downloadsLatest": 4,
   "file": "BoardGameStudio-portable-win-x64.zip",
+  "forks": 0,
+  "issues": 0,
   "notes": "- **Faster AI writing (guessing ahead):** while the built-in AI writes, the Studio guesses the next words from the text\n  it already has (card names, rule texts, JSON keys are copied a lot) and the AI checks several guesses in one step.\n  The AI still chooses every word itself, so the answers are the same — only faster. In a test about 60 % of the words\n  came from correct guesses; on a graphics card that means roughly 1.5–2× faster writing (on a processor the gain is\n  small). This is the same idea as Qwen's MTP, done in a way the Studio's AI engine supports today.\n- **Smaller pictures for the AI:** card pictures are shrunk to at most 896 pixels (board checks 768, rulebook pages\n  1600) before the AI looks at them — far fewer picture pieces to read, so the picture steps are much faster.\n- **Smooth computer turns (phone app):** computer players think in the background (a web worker), so the screen never\n  freezes while they decide. In a test with hard players the longest freeze went from 0.47 s to 0.03 s.\n- **Smaller, faster apps:** the pictures in apps and web versions are resized (cards 1000 px, rulebook pages 1800 px)\n  and saved as WebP (Google's cwebp, now next to the Studio) — usually several times smaller. The game folder itself\n  is not changed.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.11.0",
@@ -119,7 +576,65 @@
    "docs/screenshots/settings.png"
   ],
   "size": 73302262,
-  "version": "1.11.0"
+  "stars": 0,
+  "version": "1.11.0",
+  "versions": [
+   {
+    "d": "2026-12-20T15:56:30Z",
+    "n": 4,
+    "v": "1.11.0"
+   },
+   {
+    "d": "2026-12-20T14:51:16Z",
+    "n": 2,
+    "v": "1.10.0"
+   },
+   {
+    "d": "2026-12-20T14:24:59Z",
+    "n": 2,
+    "v": "1.9.0"
+   },
+   {
+    "d": "2026-12-20T13:02:41Z",
+    "n": 2,
+    "v": "1.8.0"
+   },
+   {
+    "d": "2026-12-20T12:13:57Z",
+    "n": 2,
+    "v": "1.7.0"
+   },
+   {
+    "d": "2026-12-20T11:12:01Z",
+    "n": 4,
+    "v": "1.6.1"
+   },
+   {
+    "d": "2026-12-20T10:22:17Z",
+    "n": 4,
+    "v": "1.6.0"
+   },
+   {
+    "d": "2026-12-19T23:46:46Z",
+    "n": 4,
+    "v": "1.5.1"
+   },
+   {
+    "d": "2026-12-19T22:42:04Z",
+    "n": 4,
+    "v": "1.5.0"
+   },
+   {
+    "d": "2026-12-15T11:39:38Z",
+    "n": 4,
+    "v": "1.4.0"
+   },
+   {
+    "d": "2026-12-15T10:37:13Z",
+    "n": 2,
+    "v": "1.3.0"
+   }
+  ]
  },
  "brickmates": {
   "created": "2026-12-16T12:22:17Z",
@@ -128,6 +643,8 @@
   "downloads": 11,
   "downloadsLatest": 7,
   "file": "Brickmates.apk",
+  "forks": 0,
+  "issues": 0,
   "notes": "No more messages over the field while the ball is in play: level messages show only before you serve, awards and rewards wait for the end of the level. Smoother online play: messages are sent in the background (no more freezes when the network is slow) and the ball on the joined phone glides instead of jumping. Magnet now pulls the ball toward your paddle as it comes to you (and still pulls power-ups). Style shop: tap an item to try it on in the preview, tap again to buy. Bolder, easier-to-read text everywhere. Event themes you own (or that are on now) show at the top of Themes. You can now see your name while you type it.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Brickmates/releases/tag/v0.4.1-build20",
@@ -142,7 +659,20 @@
    "hub/shots/8.jpg"
   ],
   "size": 23329533,
-  "version": "v0.4.1-build20"
+  "stars": 0,
+  "version": "v0.4.1-build20",
+  "versions": [
+   {
+    "d": "2026-12-19T06:09:19Z",
+    "n": 7,
+    "v": "v0.4.1-build20"
+   },
+   {
+    "d": "2026-12-16T20:44:15Z",
+    "n": 4,
+    "v": "v0.4.0-build16"
+   }
+  ]
  },
  "crashscope": {
   "created": "2026-12-19T05:29:57Z",
@@ -151,6 +681,8 @@
   "downloads": 21,
   "downloadsLatest": 6,
   "file": "CrashScope-win-x64.zip",
+  "forks": 0,
+  "issues": 5,
   "notes": "- Fixed: when the debugger has no matching Windows symbols (common on Windows Insider builds), its placeholder results (\"ntdll.wrong.symbols.dll\", a fake stop code) are ignored. CrashScope uses what the dump itself says: the real error code and the module the crash happened in, and notes that a later re-analysis may give more detail.\n- Fixed: app crashes no longer show a \"Stop code\".\n\n---\n\n**Download:** `CrashScope-win-x64.zip` - unzip and run `CrashScope.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/CrashScope/releases/tag/1.3.1",
@@ -162,7 +694,35 @@
    "docs/screenshots/5-ask-ai.png"
   ],
   "size": 48995530,
-  "version": "1.3.1"
+  "stars": 0,
+  "version": "1.3.1",
+  "versions": [
+   {
+    "d": "2026-12-19T12:09:14Z",
+    "n": 6,
+    "v": "1.3.1"
+   },
+   {
+    "d": "2026-12-19T11:36:01Z",
+    "n": 4,
+    "v": "1.3.0"
+   },
+   {
+    "d": "2026-12-19T10:46:33Z",
+    "n": 4,
+    "v": "1.2.0"
+   },
+   {
+    "d": "2026-12-19T10:28:32Z",
+    "n": 4,
+    "v": "1.1.0"
+   },
+   {
+    "d": "2026-12-19T07:00:57Z",
+    "n": 3,
+    "v": "1.0.0"
+   }
+  ]
  },
  "disksentry": {
   "created": "2026-12-20T01:01:32Z",
@@ -171,6 +731,8 @@
   "downloads": 25,
   "downloadsLatest": 4,
   "file": "DiskSentry-win-x64.zip",
+  "forks": 0,
+  "issues": 6,
   "notes": "- Alerts: choose which disks get write alerts (Settings > Alerts, untick a disk) and keep a list of programs that never alert, for example your browser.\n- Right-click a program on \"What writes\" to stop (or restart) alerts about it.\n\n---\n\n**Download:** `DiskSentry-win-x64.zip` - unzip and run `DiskSentry.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/DiskSentry/releases/tag/1.3.0",
@@ -183,7 +745,45 @@
    "docs/screenshots/6-smart-dark.png"
   ],
   "size": 49177136,
-  "version": "1.3.0"
+  "stars": 0,
+  "version": "1.3.0",
+  "versions": [
+   {
+    "d": "2026-12-20T12:01:43Z",
+    "n": 4,
+    "v": "1.3.0"
+   },
+   {
+    "d": "2026-12-20T11:00:26Z",
+    "n": 6,
+    "v": "1.2.3"
+   },
+   {
+    "d": "2026-12-20T10:57:12Z",
+    "n": 2,
+    "v": "1.2.2"
+   },
+   {
+    "d": "2026-12-20T10:54:47Z",
+    "n": 2,
+    "v": "1.2.1"
+   },
+   {
+    "d": "2026-12-20T10:44:08Z",
+    "n": 4,
+    "v": "1.2.0"
+   },
+   {
+    "d": "2026-12-20T09:57:17Z",
+    "n": 4,
+    "v": "1.1.0"
+   },
+   {
+    "d": "2026-12-20T01:32:58Z",
+    "n": 3,
+    "v": "1.0.0"
+   }
+  ]
  },
  "dungeon-draft": {
   "created": "2026-12-15T00:35:28Z",
@@ -192,6 +792,8 @@
   "downloads": 87,
   "downloadsLatest": 6,
   "file": "DungeonDraft.apk",
+  "forks": 0,
+  "issues": 0,
   "notes": "Cloud save with an account: Menu > Cloud save > Create account (username and password). Your progress, the run in progress, your name and settings are saved online by themselves a few seconds after every change. On another phone, sign in with the same username and password; the game shows the saved progress and asks before replacing this phone's. Your save is encrypted with your password, which never leaves the phone. When you create the account you get a recovery key: it's the only way to set a new password if you forget yours. Fixed: on the title screen the menu was too short and Close covered 'How to play'. The menu now fits its buttons everywhere.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/tag/v0.8.0-build60",
@@ -203,7 +805,210 @@
    "hub/screens/5.jpg"
   ],
   "size": 33800785,
-  "version": "v0.8.0-build60"
+  "stars": 0,
+  "version": "v0.8.0-build60",
+  "versions": [
+   {
+    "d": "2026-12-19T13:11:32Z",
+    "n": 6,
+    "v": "v0.8.0-build60"
+   },
+   {
+    "d": "2026-12-19T11:39:29Z",
+    "n": 2,
+    "v": "v0.7.1-build56"
+   },
+   {
+    "d": "2026-12-19T10:20:26Z",
+    "n": 2,
+    "v": "v0.7.0-build52"
+   },
+   {
+    "d": "2026-12-19T12:30:02Z",
+    "n": 1,
+    "v": "test-rpg-gear-build58"
+   },
+   {
+    "d": "2026-12-19T12:11:47Z",
+    "n": 1,
+    "v": "test-rpg-gear-build57"
+   },
+   {
+    "d": "2026-12-19T11:09:21Z",
+    "n": 1,
+    "v": "test-rpg-gear-build55"
+   },
+   {
+    "d": "2026-12-19T11:02:42Z",
+    "n": 1,
+    "v": "test-rpg-gear-build53"
+   },
+   {
+    "d": "2026-12-19T07:47:12Z",
+    "n": 1,
+    "v": "test-rpg-gear-build51"
+   },
+   {
+    "d": "2026-12-19T07:16:27Z",
+    "n": 1,
+    "v": "test-rpg-gear-build50"
+   },
+   {
+    "d": "2026-12-19T06:27:26Z",
+    "n": 1,
+    "v": "test-rpg-gear-build49"
+   },
+   {
+    "d": "2026-12-16T23:06:20Z",
+    "n": 4,
+    "v": "v0.6.0-build46"
+   },
+   {
+    "d": "2026-12-16T21:49:44Z",
+    "n": 1,
+    "v": "test-rpg-gear-build45"
+   },
+   {
+    "d": "2026-12-16T19:58:35Z",
+    "n": 2,
+    "v": "test-rpg-gear-build44"
+   },
+   {
+    "d": "2026-12-16T18:52:57Z",
+    "n": 2,
+    "v": "test-rpg-gear-build42"
+   },
+   {
+    "d": "2026-12-16T18:14:03Z",
+    "n": 1,
+    "v": "test-rpg-gear-build41"
+   },
+   {
+    "d": "2026-12-16T17:05:45Z",
+    "n": 2,
+    "v": "test-rpg-gear-build40"
+   },
+   {
+    "d": "2026-12-16T16:25:04Z",
+    "n": 1,
+    "v": "test-rpg-gear-build39"
+   },
+   {
+    "d": "2026-12-16T14:51:20Z",
+    "n": 1,
+    "v": "test-rpg-gear-build38"
+   },
+   {
+    "d": "2026-12-16T14:07:59Z",
+    "n": 1,
+    "v": "test-rpg-gear-build37"
+   },
+   {
+    "d": "2026-12-16T13:25:09Z",
+    "n": 1,
+    "v": "test-rpg-gear-build36"
+   },
+   {
+    "d": "2026-12-16T13:16:49Z",
+    "n": 1,
+    "v": "test-rpg-gear-build35"
+   },
+   {
+    "d": "2026-12-16T12:51:28Z",
+    "n": 1,
+    "v": "test-rpg-gear-build34"
+   },
+   {
+    "d": "2026-12-16T12:44:49Z",
+    "n": 1,
+    "v": "test-rpg-gear-build33"
+   },
+   {
+    "d": "2026-12-16T12:18:54Z",
+    "n": 1,
+    "v": "test-rpg-gear-build32"
+   },
+   {
+    "d": "2026-12-16T11:45:43Z",
+    "n": 1,
+    "v": "test-rpg-gear-build31"
+   },
+   {
+    "d": "2026-12-16T11:17:10Z",
+    "n": 1,
+    "v": "test-rpg-gear-build30"
+   },
+   {
+    "d": "2026-12-16T10:43:50Z",
+    "n": 2,
+    "v": "test-rpg-gear-build29"
+   },
+   {
+    "d": "2026-12-16T10:03:24Z",
+    "n": 1,
+    "v": "test-rpg-gear-build28"
+   },
+   {
+    "d": "2026-12-16T09:34:00Z",
+    "n": 1,
+    "v": "test-rpg-gear-build27"
+   },
+   {
+    "d": "2026-12-16T09:19:48Z",
+    "n": 1,
+    "v": "test-rpg-gear-build26"
+   },
+   {
+    "d": "2026-12-16T08:54:10Z",
+    "n": 1,
+    "v": "test-rpg-gear-build25"
+   },
+   {
+    "d": "2026-12-16T08:00:57Z",
+    "n": 2,
+    "v": "test-rpg-gear-build24"
+   },
+   {
+    "d": "2026-12-16T07:44:06Z",
+    "n": 1,
+    "v": "test-rpg-gear-build23"
+   },
+   {
+    "d": "2026-12-16T07:24:34Z",
+    "n": 1,
+    "v": "test-rpg-gear-build22"
+   },
+   {
+    "d": "2026-12-16T07:05:49Z",
+    "n": 1,
+    "v": "test-rpg-gear-build21"
+   },
+   {
+    "d": "2026-12-15T19:07:21Z",
+    "n": 4,
+    "v": "v0.5.0-build20"
+   },
+   {
+    "d": "2026-12-15T18:51:05Z",
+    "n": 1,
+    "v": "v0.5.0-build19"
+   },
+   {
+    "d": "2026-12-15T18:31:48Z",
+    "n": 3,
+    "v": "v0.5.0-build18"
+   },
+   {
+    "d": "2026-12-15T18:18:21Z",
+    "n": 2,
+    "v": "v0.5.0-build17"
+   },
+   {
+    "d": "2026-12-15T18:05:00Z",
+    "n": 2,
+    "v": "v0.5.0-build16"
+   }
+  ]
  },
  "eortologio": {
   "created": "2026-12-15T10:00:23Z",
@@ -212,6 +1017,8 @@
   "downloads": 45,
   "downloadsLatest": 5,
   "file": "Eortologio.apk",
+  "forks": 0,
+  "issues": 0,
   "minSdk": 26,
   "notes": "## Τι νέο υπάρχει\n- Αυτόματη ενημέρωση χωρίς κατάστημα: η εφαρμογή ελέγχει μόνη της για νέα έκδοση στο GitHub (κάθε μέρα και όταν ανοίγει), δείχνει τι νέο υπάρχει και την εγκαθιστά με ένα πάτημα. Πριν την εγκατάσταση ελέγχονται το SHA-256 και η υπογραφή του αρχείου, και το Android ζητά επιβεβαίωση.\n- Ρυθμίσεις → Ενημερώσεις: «Αυτόματος έλεγχος» (ανοιχτός ή κλειστός) και «Έλεγχος τώρα». Όταν βγαίνει νέα έκδοση και η εφαρμογή είναι κλειστή, έρχεται ειδοποίηση.\n\n### Εγκατάσταση\nΚατέβασε το **Eortologio.apk** (Android 8 ή νεότερο) ή εγκατέστησέ το από το Agora, όπου έρχονται και οι νέες εκδόσεις.",
   "prerelease": false,
@@ -222,7 +1029,80 @@
    "store/screenshots/3.png"
   ],
   "size": 40456956,
-  "version": "v1.10.0"
+  "stars": 0,
+  "version": "v1.10.0",
+  "versions": [
+   {
+    "d": "2026-12-19T12:55:58Z",
+    "n": 5,
+    "v": "v1.10.0"
+   },
+   {
+    "d": "2026-12-19T12:31:31Z",
+    "n": 4,
+    "v": "v1.9.1"
+   },
+   {
+    "d": "2026-12-15T21:25:23Z",
+    "n": 3,
+    "v": "v1.9.0"
+   },
+   {
+    "d": "2026-12-15T21:02:07Z",
+    "n": 3,
+    "v": "v1.8.0"
+   },
+   {
+    "d": "2026-12-15T20:49:56Z",
+    "n": 3,
+    "v": "v1.7.1"
+   },
+   {
+    "d": "2026-12-15T16:44:13Z",
+    "n": 3,
+    "v": "v1.7.0"
+   },
+   {
+    "d": "2026-12-15T16:25:21Z",
+    "n": 3,
+    "v": "v1.6.0"
+   },
+   {
+    "d": "2026-12-15T15:57:03Z",
+    "n": 3,
+    "v": "v1.5.0"
+   },
+   {
+    "d": "2026-12-15T15:34:22Z",
+    "n": 3,
+    "v": "v1.4.0"
+   },
+   {
+    "d": "2026-12-15T15:03:32Z",
+    "n": 3,
+    "v": "v1.3.1"
+   },
+   {
+    "d": "2026-12-15T14:55:00Z",
+    "n": 3,
+    "v": "v1.3.0"
+   },
+   {
+    "d": "2026-12-15T14:27:47Z",
+    "n": 3,
+    "v": "v1.2.0"
+   },
+   {
+    "d": "2026-12-15T13:42:23Z",
+    "n": 3,
+    "v": "v1.1.0"
+   },
+   {
+    "d": "2026-12-15T10:50:06Z",
+    "n": 3,
+    "v": "v1.0.0"
+   }
+  ]
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
@@ -231,6 +1111,8 @@
   "downloads": 79,
   "downloadsLatest": 1,
   "file": "Evolution-Windows.zip",
+  "forks": 0,
+  "issues": 0,
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.59",
   "screenshots": [
@@ -244,7 +1126,210 @@
    "docs/screenshots/08-space-station.jpg"
   ],
   "size": 173109642,
-  "version": "v0.1.59"
+  "stars": 0,
+  "version": "v0.1.59",
+  "versions": [
+   {
+    "d": "2026-12-20T19:16:07Z",
+    "n": 1,
+    "v": "v0.1.59"
+   },
+   {
+    "d": "2026-12-20T15:22:47Z",
+    "n": 1,
+    "v": "v0.1.58"
+   },
+   {
+    "d": "2026-12-20T03:55:52Z",
+    "n": 3,
+    "v": "v0.1.57"
+   },
+   {
+    "d": "2026-12-19T18:27:05Z",
+    "n": 2,
+    "v": "v0.1.56"
+   },
+   {
+    "d": "2026-12-17T05:09:44Z",
+    "n": 2,
+    "v": "v0.1.55"
+   },
+   {
+    "d": "2026-12-17T00:31:04Z",
+    "n": 1,
+    "v": "v0.1.54"
+   },
+   {
+    "d": "2026-12-16T12:14:12Z",
+    "n": 1,
+    "v": "v0.1.53"
+   },
+   {
+    "d": "2026-12-15T23:00:02Z",
+    "n": 1,
+    "v": "v0.1.52"
+   },
+   {
+    "d": "2026-12-15T17:55:03Z",
+    "n": 1,
+    "v": "v0.1.51"
+   },
+   {
+    "d": "2026-12-15T13:44:43Z",
+    "n": 1,
+    "v": "v0.1.50"
+   },
+   {
+    "d": "2026-12-15T08:34:01Z",
+    "n": 1,
+    "v": "v0.1.49"
+   },
+   {
+    "d": "2026-12-15T01:08:18Z",
+    "n": 1,
+    "v": "v0.1.48"
+   },
+   {
+    "d": "2026-12-12T16:16:30Z",
+    "n": 2,
+    "v": "v0.1.47"
+   },
+   {
+    "d": "2026-12-12T11:10:04Z",
+    "n": 1,
+    "v": "v0.1.46"
+   },
+   {
+    "d": "2026-12-12T02:33:37Z",
+    "n": 1,
+    "v": "v0.1.45"
+   },
+   {
+    "d": "2026-12-11T11:33:26Z",
+    "n": 1,
+    "v": "v0.1.44"
+   },
+   {
+    "d": "2026-12-10T11:01:20Z",
+    "n": 4,
+    "v": "v0.1.43"
+   },
+   {
+    "d": "2026-12-09T11:50:18Z",
+    "n": 1,
+    "v": "v0.1.42"
+   },
+   {
+    "d": "2026-12-07T18:06:55Z",
+    "n": 1,
+    "v": "v0.1.41"
+   },
+   {
+    "d": "2026-12-03T23:24:10Z",
+    "n": 2,
+    "v": "v0.1.40"
+   },
+   {
+    "d": "2026-12-03T17:27:59Z",
+    "n": 1,
+    "v": "v0.1.39"
+   },
+   {
+    "d": "2026-12-03T15:03:55Z",
+    "n": 1,
+    "v": "v0.1.38"
+   },
+   {
+    "d": "2026-12-03T09:34:44Z",
+    "n": 1,
+    "v": "v0.1.37"
+   },
+   {
+    "d": "2026-12-03T07:41:00Z",
+    "n": 1,
+    "v": "v0.1.36"
+   },
+   {
+    "d": "2026-12-03T03:15:37Z",
+    "n": 1,
+    "v": "v0.1.35"
+   },
+   {
+    "d": "2026-12-02T19:37:49Z",
+    "n": 1,
+    "v": "v0.1.34"
+   },
+   {
+    "d": "2026-12-02T19:32:05Z",
+    "n": 1,
+    "v": "v0.1.33"
+   },
+   {
+    "d": "2026-12-02T11:31:30Z",
+    "n": 1,
+    "v": "v0.1.32"
+   },
+   {
+    "d": "2026-12-02T01:19:26Z",
+    "n": 1,
+    "v": "v0.1.31"
+   },
+   {
+    "d": "2026-12-01T17:40:51Z",
+    "n": 1,
+    "v": "v0.1.30"
+   },
+   {
+    "d": "2026-12-01T12:24:21Z",
+    "n": 3,
+    "v": "v0.1.29"
+   },
+   {
+    "d": "2026-12-01T10:49:31Z",
+    "n": 1,
+    "v": "v0.1.28"
+   },
+   {
+    "d": "2026-12-01T09:25:58Z",
+    "n": 1,
+    "v": "v0.1.27"
+   },
+   {
+    "d": "2026-12-01T00:13:54Z",
+    "n": 1,
+    "v": "v0.1.26"
+   },
+   {
+    "d": "2026-11-30T17:21:30Z",
+    "n": 1,
+    "v": "v0.1.25"
+   },
+   {
+    "d": "2026-11-30T04:35:09Z",
+    "n": 1,
+    "v": "v0.1.24"
+   },
+   {
+    "d": "2026-11-29T21:10:12Z",
+    "n": 3,
+    "v": "v0.1.23"
+   },
+   {
+    "d": "2026-11-29T19:58:55Z",
+    "n": 1,
+    "v": "v0.1.22"
+   },
+   {
+    "d": "2026-11-29T13:28:20Z",
+    "n": 2,
+    "v": "v0.1.21"
+   },
+   {
+    "d": "2026-11-29T08:02:22Z",
+    "n": 1,
+    "v": "v0.1.20"
+   }
+  ]
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
@@ -253,6 +1338,8 @@
   "downloads": 49,
   "downloadsLatest": 3,
   "file": "Faros.apk",
+  "forks": 0,
+  "issues": 0,
   "minSdk": 29,
   "notes": "## What's new\n- Updates: Faros now looks for a new version every time it is opened or brought back to the screen (at most once an hour), not once a day; a failed check is tried again next time\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
@@ -265,7 +1352,90 @@
    "store/screenshots/5.png"
   ],
   "size": 4303295,
-  "version": "v1.7.2"
+  "stars": 0,
+  "version": "v1.7.2",
+  "versions": [
+   {
+    "d": "2026-12-20T14:40:26Z",
+    "n": 3,
+    "v": "v1.7.2"
+   },
+   {
+    "d": "2026-12-20T14:29:38Z",
+    "n": 2,
+    "v": "v1.7.1"
+   },
+   {
+    "d": "2026-12-20T14:02:52Z",
+    "n": 3,
+    "v": "v1.7.0"
+   },
+   {
+    "d": "2026-12-19T12:55:25Z",
+    "n": 4,
+    "v": "v1.6.1"
+   },
+   {
+    "d": "2026-12-16T11:50:07Z",
+    "n": 3,
+    "v": "v1.6.0"
+   },
+   {
+    "d": "2026-12-16T11:26:25Z",
+    "n": 3,
+    "v": "v1.5.4"
+   },
+   {
+    "d": "2026-12-16T11:08:05Z",
+    "n": 3,
+    "v": "v1.5.3"
+   },
+   {
+    "d": "2026-12-16T10:39:10Z",
+    "n": 3,
+    "v": "v1.5.2"
+   },
+   {
+    "d": "2026-12-16T10:27:04Z",
+    "n": 3,
+    "v": "v1.5.1"
+   },
+   {
+    "d": "2026-12-16T09:58:09Z",
+    "n": 3,
+    "v": "v1.5.0"
+   },
+   {
+    "d": "2026-12-16T08:38:14Z",
+    "n": 3,
+    "v": "v1.4.0"
+   },
+   {
+    "d": "2026-12-16T08:08:29Z",
+    "n": 3,
+    "v": "v1.3.0"
+   },
+   {
+    "d": "2026-12-16T07:13:14Z",
+    "n": 3,
+    "v": "v1.2.0"
+   },
+   {
+    "d": "2026-12-16T06:52:32Z",
+    "n": 3,
+    "v": "v1.1.1"
+   },
+   {
+    "d": "2026-12-16T06:29:43Z",
+    "n": 4,
+    "v": "v1.1.0"
+   },
+   {
+    "d": "2026-12-15T23:17:27Z",
+    "n": 3,
+    "v": "v1.0.0"
+   }
+  ]
  },
  "fotogramma": {
   "created": "2026-12-16T21:07:20Z",
@@ -274,6 +1444,8 @@
   "downloads": 88,
   "downloadsLatest": 8,
   "file": "Fotogramma-Setup-2.7.1.exe",
+  "forks": 0,
+  "issues": 0,
   "notes": "- Οι λίστες επιλογής ανοίγουν όσο φαρδιές χρειάζεται, ώστε να φαίνονται ολόκληρα τα μεγάλα ονόματα (π.χ. υπότιτλοι με το όνομα της ταινίας)· όταν η επιλογή δεν χωρά στο πεδίο, φαίνεται ολόκληρη περνώντας το ποντίκι από πάνω.\n- Υπότιτλοι του βίντεο στον Editor: πρώτα η γλώσσα (π.χ. «#1 · Ελληνικά (gre) · subrip»)· το όνομα του βίντεο μόνο όταν υπάρχουν πολλά βίντεο με υπότιτλους.\n\n**Λήψη:** `Fotogramma-Setup-2.7.1.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.7.1.zip` (φορητό).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.7.1",
@@ -283,7 +1455,100 @@
    "docs/screenshots/3-preset.png"
   ],
   "size": 62868768,
-  "version": "2.7.1"
+  "stars": 0,
+  "version": "2.7.1",
+  "versions": [
+   {
+    "d": "2026-12-19T18:03:32Z",
+    "n": 8,
+    "v": "2.7.1"
+   },
+   {
+    "d": "2026-12-19T17:48:22Z",
+    "n": 5,
+    "v": "2.7.0"
+   },
+   {
+    "d": "2026-12-19T17:04:57Z",
+    "n": 5,
+    "v": "2.6.0"
+   },
+   {
+    "d": "2026-12-19T16:40:00Z",
+    "n": 3,
+    "v": "2.5.1"
+   },
+   {
+    "d": "2026-12-19T16:23:33Z",
+    "n": 6,
+    "v": "2.5.0"
+   },
+   {
+    "d": "2026-12-19T14:32:28Z",
+    "n": 5,
+    "v": "2.4.1"
+   },
+   {
+    "d": "2026-12-19T13:04:13Z",
+    "n": 5,
+    "v": "2.4.0"
+   },
+   {
+    "d": "2026-12-19T12:00:22Z",
+    "n": 5,
+    "v": "2.3.2"
+   },
+   {
+    "d": "2026-12-19T11:43:54Z",
+    "n": 5,
+    "v": "2.3.1"
+   },
+   {
+    "d": "2026-12-19T05:43:47Z",
+    "n": 5,
+    "v": "2.3.0"
+   },
+   {
+    "d": "2026-12-17T08:31:42Z",
+    "n": 5,
+    "v": "2.2.0"
+   },
+   {
+    "d": "2026-12-17T01:53:47Z",
+    "n": 5,
+    "v": "2.1.1"
+   },
+   {
+    "d": "2026-12-17T01:49:17Z",
+    "n": 3,
+    "v": "2.1.0"
+   },
+   {
+    "d": "2026-12-17T01:17:25Z",
+    "n": 5,
+    "v": "2.0.1"
+   },
+   {
+    "d": "2026-12-17T01:13:17Z",
+    "n": 3,
+    "v": "2.0.0"
+   },
+   {
+    "d": "2026-12-17T00:09:12Z",
+    "n": 7,
+    "v": "1.1.1"
+   },
+   {
+    "d": "2026-12-16T23:26:11Z",
+    "n": 4,
+    "v": "1.1.0"
+   },
+   {
+    "d": "2026-12-16T22:01:50Z",
+    "n": 4,
+    "v": "1.0.0"
+   }
+  ]
  },
  "highway-dodge": {
   "created": "2026-12-14T21:49:57Z",
@@ -292,6 +1557,8 @@
   "downloads": 60,
   "downloadsLatest": 3,
   "file": "HighwayDodge.apk",
+  "forks": 0,
+  "issues": 0,
   "notes": "Car levels explained: tap LV on the title screen or in CARS to see all 10 levels, the km each one needs, what it gives (+2% coins per level, signature paint at 5, chrome rims and 1,000 coins at 10) and how far you are from the next one. The rear-view panel that appears when an ambulance or the police comes up behind you is now smaller and sits at the top right, so it no longer covers the road ahead.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/tag/v0.8.5-build50",
@@ -306,7 +1573,150 @@
    "hub/shots/fest1.jpg"
   ],
   "size": 24724239,
-  "version": "v0.8.5-build50"
+  "stars": 0,
+  "version": "v0.8.5-build50",
+  "versions": [
+   {
+    "d": "2026-12-20T00:02:41Z",
+    "n": 3,
+    "v": "v0.8.5-build50"
+   },
+   {
+    "d": "2026-12-19T10:53:39Z",
+    "n": 3,
+    "v": "v0.8.4-build45"
+   },
+   {
+    "d": "2026-12-19T10:18:57Z",
+    "n": 2,
+    "v": "v0.8.3-build43"
+   },
+   {
+    "d": "2026-12-19T06:17:43Z",
+    "n": 4,
+    "v": "v0.8.2-build41"
+   },
+   {
+    "d": "2026-12-16T14:43:26Z",
+    "n": 2,
+    "v": "v0.8.1-build36"
+   },
+   {
+    "d": "2026-12-16T11:44:25Z",
+    "n": 2,
+    "v": "v0.8.0-build31"
+   },
+   {
+    "d": "2026-12-16T08:58:56Z",
+    "n": 2,
+    "v": "v0.7.1-build24"
+   },
+   {
+    "d": "2026-12-16T08:43:48Z",
+    "n": 2,
+    "v": "v0.7.0-build23"
+   },
+   {
+    "d": "2026-12-15T17:46:50Z",
+    "n": 3,
+    "v": "v0.6.8-build22"
+   },
+   {
+    "d": "2026-12-15T17:31:43Z",
+    "n": 2,
+    "v": "v0.6.7-build21"
+   },
+   {
+    "d": "2026-12-15T17:10:28Z",
+    "n": 2,
+    "v": "v0.6.6-build20"
+   },
+   {
+    "d": "2026-12-15T16:53:36Z",
+    "n": 3,
+    "v": "v0.6.5-build19"
+   },
+   {
+    "d": "2026-12-15T16:35:54Z",
+    "n": 2,
+    "v": "v0.6.4-build18"
+   },
+   {
+    "d": "2026-12-15T15:57:58Z",
+    "n": 2,
+    "v": "v0.6.3-build17"
+   },
+   {
+    "d": "2026-12-15T15:32:33Z",
+    "n": 2,
+    "v": "v0.6.2-build15"
+   },
+   {
+    "d": "2026-12-15T15:15:25Z",
+    "n": 2,
+    "v": "v0.6.1-build14"
+   },
+   {
+    "d": "2026-12-15T13:55:59Z",
+    "n": 2,
+    "v": "v0.6.0-build13"
+   },
+   {
+    "d": "2026-12-15T09:39:25Z",
+    "n": 2,
+    "v": "v0.5.3-build12"
+   },
+   {
+    "d": "2026-12-15T09:10:57Z",
+    "n": 2,
+    "v": "v0.5.2-build11"
+   },
+   {
+    "d": "2026-12-15T08:44:42Z",
+    "n": 2,
+    "v": "v0.5.1-build10"
+   },
+   {
+    "d": "2026-12-15T01:17:03Z",
+    "n": 2,
+    "v": "v0.5.0-build8"
+   },
+   {
+    "d": "2026-12-15T00:56:18Z",
+    "n": 1,
+    "v": "v0.4.1-build7"
+   },
+   {
+    "d": "2026-12-15T00:39:07Z",
+    "n": 2,
+    "v": "v0.4.0-build6"
+   },
+   {
+    "d": "2026-12-15T00:10:34Z",
+    "n": 2,
+    "v": "v0.3.1-build5"
+   },
+   {
+    "d": "2026-12-14T23:52:23Z",
+    "n": 2,
+    "v": "v0.3.0-build4"
+   },
+   {
+    "d": "2026-12-14T22:52:12Z",
+    "n": 2,
+    "v": "v0.2.0-build3"
+   },
+   {
+    "d": "2026-12-14T22:22:04Z",
+    "n": 2,
+    "v": "v0.1.0-build2"
+   },
+   {
+    "d": "2026-12-14T22:11:42Z",
+    "n": 1,
+    "v": "v0.1.0-build1"
+   }
+  ]
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
@@ -315,6 +1725,8 @@
   "downloads": 4,
   "downloadsLatest": 3,
   "file": "LocalMind-win-x64.zip",
+  "forks": 0,
+  "issues": 0,
   "notes": "- Fixed: Save image as… still opened a second save window\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.26.92/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.26.92",
@@ -323,7 +1735,20 @@
    "docs/screenshots/model-manager.png"
   ],
   "size": 76225294,
-  "version": "v2.26.92"
+  "stars": 0,
+  "version": "v2.26.92",
+  "versions": [
+   {
+    "d": "2026-12-20T00:19:06Z",
+    "n": 3,
+    "v": "v2.26.92"
+   },
+   {
+    "d": "2026-11-25T01:56:11Z",
+    "n": 1,
+    "v": "engines-cuda13"
+   }
+  ]
  },
  "meadow-snake": {
   "created": "2026-11-29T05:45:07Z",
@@ -332,6 +1757,8 @@
   "downloads": 136,
   "downloadsLatest": 17,
   "file": "MeadowSnake.apk",
+  "forks": 0,
+  "issues": 0,
   "notes": "The event screen now lists every other event with its dates, including Valentine's Love and Easter (Pascha).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Snake3D/releases/tag/v2.9.1-build49",
@@ -346,7 +1773,210 @@
    "docs/screenshots/replay.gif"
   ],
   "size": 23417253,
-  "version": "v2.9.1-build49"
+  "stars": 0,
+  "version": "v2.9.1-build49",
+  "versions": [
+   {
+    "d": "2026-12-17T00:10:50Z",
+    "n": 17,
+    "v": "v2.9.1-build49"
+   },
+   {
+    "d": "2026-12-12T23:03:10Z",
+    "n": 17,
+    "v": "v2.9.0-build48"
+   },
+   {
+    "d": "2026-12-12T22:48:50Z",
+    "n": 2,
+    "v": "v2.8.2-build47"
+   },
+   {
+    "d": "2026-12-12T18:32:40Z",
+    "n": 4,
+    "v": "v2.8.1-build46"
+   },
+   {
+    "d": "2026-12-12T17:49:43Z",
+    "n": 2,
+    "v": "v2.8.0-build45"
+   },
+   {
+    "d": "2026-12-12T17:39:06Z",
+    "n": 1,
+    "v": "v2.7.2-build44"
+   },
+   {
+    "d": "2026-12-12T14:32:17Z",
+    "n": 3,
+    "v": "v2.7.1-build43"
+   },
+   {
+    "d": "2026-12-12T13:50:43Z",
+    "n": 2,
+    "v": "v2.7.0-build42"
+   },
+   {
+    "d": "2026-12-12T13:40:54Z",
+    "n": 1,
+    "v": "v2.6.0-build41"
+   },
+   {
+    "d": "2026-12-12T02:40:40Z",
+    "n": 6,
+    "v": "v2.5.0-build39"
+   },
+   {
+    "d": "2026-12-11T21:40:50Z",
+    "n": 4,
+    "v": "v2.4.0-build38"
+   },
+   {
+    "d": "2026-12-11T11:19:01Z",
+    "n": 5,
+    "v": "v2.3.0-build37"
+   },
+   {
+    "d": "2026-12-11T11:13:26Z",
+    "n": 2,
+    "v": "v2.3.0-build36"
+   },
+   {
+    "d": "2026-12-11T11:05:14Z",
+    "n": 1,
+    "v": "v2.3.0-build35"
+   },
+   {
+    "d": "2026-11-30T13:13:14Z",
+    "n": 4,
+    "v": "v2.2.1-build34"
+   },
+   {
+    "d": "2026-11-30T13:05:04Z",
+    "n": 2,
+    "v": "v2.2.0-build33"
+   },
+   {
+    "d": "2026-11-30T11:43:33Z",
+    "n": 4,
+    "v": "v2.1.0-build32"
+   },
+   {
+    "d": "2026-11-30T11:22:25Z",
+    "n": 2,
+    "v": "v2.0.0-build31"
+   },
+   {
+    "d": "2026-11-30T10:51:52Z",
+    "n": 2,
+    "v": "v1.15.3-build30"
+   },
+   {
+    "d": "2026-11-30T08:01:32Z",
+    "n": 2,
+    "v": "v1.15.2-build29"
+   },
+   {
+    "d": "2026-11-30T03:34:31Z",
+    "n": 3,
+    "v": "v1.15.1-build28"
+   },
+   {
+    "d": "2026-11-30T03:21:37Z",
+    "n": 2,
+    "v": "v1.15.0-build27"
+   },
+   {
+    "d": "2026-11-30T03:03:16Z",
+    "n": 2,
+    "v": "v1.14.0-build26"
+   },
+   {
+    "d": "2026-11-30T02:41:33Z",
+    "n": 2,
+    "v": "v1.13.2-build25"
+   },
+   {
+    "d": "2026-11-30T02:00:14Z",
+    "n": 2,
+    "v": "v1.13.1-build24"
+   },
+   {
+    "d": "2026-11-30T01:38:49Z",
+    "n": 2,
+    "v": "v1.13.0-build23"
+   },
+   {
+    "d": "2026-11-29T20:44:35Z",
+    "n": 3,
+    "v": "v1.12.0-build22"
+   },
+   {
+    "d": "2026-11-29T20:19:43Z",
+    "n": 2,
+    "v": "v1.11.0-build21"
+   },
+   {
+    "d": "2026-11-29T20:03:17Z",
+    "n": 2,
+    "v": "v1.10.2-build20"
+   },
+   {
+    "d": "2026-11-29T19:48:49Z",
+    "n": 2,
+    "v": "v1.10.1-build19"
+   },
+   {
+    "d": "2026-11-29T19:20:42Z",
+    "n": 2,
+    "v": "v1.10.0-build18"
+   },
+   {
+    "d": "2026-11-29T18:52:49Z",
+    "n": 2,
+    "v": "v1.9.0-build17"
+   },
+   {
+    "d": "2026-11-29T16:36:51Z",
+    "n": 3,
+    "v": "v1.8.0-build16"
+   },
+   {
+    "d": "2026-11-29T16:00:24Z",
+    "n": 2,
+    "v": "v1.7.0-build15"
+   },
+   {
+    "d": "2026-11-29T15:47:57Z",
+    "n": 2,
+    "v": "v1.6.1-build14"
+   },
+   {
+    "d": "2026-11-29T15:37:29Z",
+    "n": 2,
+    "v": "v1.6.0-build13"
+   },
+   {
+    "d": "2026-11-29T13:36:20Z",
+    "n": 2,
+    "v": "v1.5.1-build12"
+   },
+   {
+    "d": "2026-11-29T13:20:44Z",
+    "n": 2,
+    "v": "v1.5.0-build11"
+   },
+   {
+    "d": "2026-11-29T13:07:15Z",
+    "n": 1,
+    "v": "v1.4.2-build10"
+   },
+   {
+    "d": "2026-11-29T12:59:18Z",
+    "n": 1,
+    "v": "v1.4.1-build9"
+   }
+  ]
  },
  "media-downloader": {
   "created": "2026-12-12T23:01:20Z",
@@ -355,6 +1985,8 @@
   "downloads": 303,
   "downloadsLatest": 23,
   "file": "MediaDownloader.apk",
+  "forks": 0,
+  "issues": 0,
   "minSdk": 24,
   "notes": "## What's new\n- Lyrics that follow the music: downloaded songs now get timed lyrics in the file (when they exist), so the current line is highlighted while the song plays – in this app and in most other music players. Tap a line to jump there.\n- Songs you downloaded before get their timed lyrics the first time they play; they are saved into the song after it finishes (nothing extra on your phone).\n- \"Earlier\" and \"Later\" buttons in the lyrics move them by half a second, remembered for each song – for music videos with an intro.\n\n### Which file?\n- **MediaDownloader-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **MediaDownloader-armeabi-v7a.apk** – older 32-bit phones\n- **MediaDownloader.apk** – works on every phone (bigger download)\n- MediaDownloader-x86_64.apk – emulators / Chromebooks\n\nThe MusicDownloader-*.apk files are only for phones with a version before 1.6.0 (they move to the new app by themselves).\nOnce installed, the app finds and installs new versions by itself.",
   "prerelease": false,
@@ -367,7 +1999,130 @@
    "store/screenshots/settings.png"
   ],
   "size": 168005869,
-  "version": "v1.8.0"
+  "stars": 0,
+  "version": "v1.8.0",
+  "versions": [
+   {
+    "d": "2026-12-14T23:59:11Z",
+    "n": 23,
+    "v": "v1.8.0"
+   },
+   {
+    "d": "2026-12-14T23:36:15Z",
+    "n": 11,
+    "v": "v1.7.2"
+   },
+   {
+    "d": "2026-12-14T23:16:27Z",
+    "n": 11,
+    "v": "v1.7.1"
+   },
+   {
+    "d": "2026-12-14T22:52:45Z",
+    "n": 11,
+    "v": "v1.7.0"
+   },
+   {
+    "d": "2026-12-14T22:33:39Z",
+    "n": 11,
+    "v": "v1.6.6"
+   },
+   {
+    "d": "2026-12-14T22:27:55Z",
+    "n": 12,
+    "v": "v1.6.5"
+   },
+   {
+    "d": "2026-12-14T20:39:20Z",
+    "n": 11,
+    "v": "v1.6.4"
+   },
+   {
+    "d": "2026-12-13T16:53:41Z",
+    "n": 13,
+    "v": "v1.6.3"
+   },
+   {
+    "d": "2026-12-13T16:40:36Z",
+    "n": 11,
+    "v": "v1.6.2"
+   },
+   {
+    "d": "2026-12-13T16:18:19Z",
+    "n": 12,
+    "v": "v1.6.1"
+   },
+   {
+    "d": "2026-12-13T14:22:56Z",
+    "n": 18,
+    "v": "v1.6.0"
+   },
+   {
+    "d": "2026-12-13T14:05:46Z",
+    "n": 7,
+    "v": "v1.5.4"
+   },
+   {
+    "d": "2026-12-13T13:12:26Z",
+    "n": 14,
+    "v": "v1.5.3"
+   },
+   {
+    "d": "2026-12-13T12:56:09Z",
+    "n": 13,
+    "v": "v1.5.2"
+   },
+   {
+    "d": "2026-12-13T11:43:24Z",
+    "n": 13,
+    "v": "v1.5.1"
+   },
+   {
+    "d": "2026-12-13T11:29:41Z",
+    "n": 11,
+    "v": "v1.5.0"
+   },
+   {
+    "d": "2026-12-13T09:34:07Z",
+    "n": 11,
+    "v": "v1.4.1"
+   },
+   {
+    "d": "2026-12-13T09:17:36Z",
+    "n": 11,
+    "v": "v1.4.0"
+   },
+   {
+    "d": "2026-12-13T09:03:48Z",
+    "n": 11,
+    "v": "v1.3.1"
+   },
+   {
+    "d": "2026-12-13T08:39:31Z",
+    "n": 11,
+    "v": "v1.3.0"
+   },
+   {
+    "d": "2026-12-13T00:27:49Z",
+    "n": 22,
+    "v": "v1.2.0"
+   },
+   {
+    "d": "2026-12-13T00:05:35Z",
+    "n": 12,
+    "v": "v1.1.1"
+   },
+   {
+    "d": "2026-12-12T23:55:03Z",
+    "n": 11,
+    "v": "v1.1.0"
+   },
+   {
+    "d": "2026-12-12T23:28:25Z",
+    "n": 12,
+    "v": "v1.0.0"
+   }
+  ]
  },
  "metapin": {
   "created": "2026-12-19T06:07:15Z",
@@ -376,6 +2131,8 @@
   "downloads": 6,
   "downloadsLatest": 4,
   "file": "MetaPin.apk",
+  "forks": 0,
+  "issues": 0,
   "minSdk": 30,
   "notes": "## What's new\n- Maintenance release (also lets you try the in-app update from 1.0.0)\n\nNeeds Android 11 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
@@ -386,7 +2143,20 @@
    "store/screenshots/3.png"
   ],
   "size": 4601435,
-  "version": "v1.0.1"
+  "stars": 0,
+  "version": "v1.0.1",
+  "versions": [
+   {
+    "d": "2026-12-19T11:16:11Z",
+    "n": 4,
+    "v": "v1.0.1"
+   },
+   {
+    "d": "2026-12-19T10:44:16Z",
+    "n": 2,
+    "v": "v1.0.0"
+   }
+  ]
  },
  "movieroom": {
   "created": "2026-12-19T06:21:26Z",
@@ -395,6 +2165,8 @@
   "downloads": 42,
   "downloadsLatest": 6,
   "file": "MovieRoom-win-x64.zip",
+  "forks": 0,
+  "issues": 0,
   "notes": "- Fixed: through both routers over UDP (for example to a phone on mobile data) the movie could arrive at only a few KB/s, so the friend's player stopped. A lost packet no longer slows the connection to a crawl: on a line like mobile data the movie now arrives about 20 times faster, while chat and syncing stay quick.\n\n---\n\n**Download:** `MovieRoom-win-x64.zip` (unzip and run MovieRoom.exe, no .NET needed). Installed copies update themselves.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/MovieRoom/releases/tag/1.3.3",
@@ -409,7 +2181,50 @@
    "docs/screenshots/8-settings.png"
   ],
   "size": 46547881,
-  "version": "1.3.3"
+  "stars": 0,
+  "version": "1.3.3",
+  "versions": [
+   {
+    "d": "2026-12-19T19:39:51Z",
+    "n": 6,
+    "v": "1.3.3"
+   },
+   {
+    "d": "2026-12-19T19:02:01Z",
+    "n": 4,
+    "v": "1.3.2"
+   },
+   {
+    "d": "2026-12-19T17:30:32Z",
+    "n": 6,
+    "v": "1.3.1"
+   },
+   {
+    "d": "2026-12-19T17:17:23Z",
+    "n": 4,
+    "v": "1.3.0"
+   },
+   {
+    "d": "2026-12-19T16:26:53Z",
+    "n": 4,
+    "v": "1.2.1"
+   },
+   {
+    "d": "2026-12-19T14:34:18Z",
+    "n": 6,
+    "v": "1.2.0"
+   },
+   {
+    "d": "2026-12-19T11:19:22Z",
+    "n": 7,
+    "v": "1.1.0"
+   },
+   {
+    "d": "2026-12-19T07:54:14Z",
+    "n": 5,
+    "v": "1.0.0"
+   }
+  ]
  },
  "movieroom-android": {
   "created": "2026-12-19T16:50:33Z",
@@ -418,6 +2233,8 @@
   "downloads": 12,
   "downloadsLatest": 5,
   "file": "MovieRoom.apk",
+  "forks": 0,
+  "issues": 0,
   "minSdk": 26,
   "notes": "## What's new\n\n- Fixed: on mobile data the movie arrived very slowly through both routers (a few KB/s) and the player gave up with \"network connection timeout\". Lost packets no longer slow the connection to a crawl: in a test like a mobile line the movie now arrives about 20 times faster, and chat stays quick. Needs MovieRoom 1.3.3 on PCs that host.\n- When the stream stalls, the player now waits longer and tries again by itself instead of stopping.\n\nNeeds Android 8 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
@@ -429,7 +2246,25 @@
    "store/screenshots/4.png"
   ],
   "size": 2334219,
-  "version": "v1.0.2"
+  "stars": 0,
+  "version": "v1.0.2",
+  "versions": [
+   {
+    "d": "2026-12-19T19:46:41Z",
+    "n": 5,
+    "v": "v1.0.2"
+   },
+   {
+    "d": "2026-12-19T19:07:05Z",
+    "n": 4,
+    "v": "v1.0.1"
+   },
+   {
+    "d": "2026-12-19T18:35:08Z",
+    "n": 3,
+    "v": "v1.0.0"
+   }
+  ]
  },
  "music-downloader": {
   "created": "2026-12-01T21:50:38Z",
@@ -438,6 +2273,8 @@
   "downloads": 51,
   "downloadsLatest": 8,
   "file": "MusicDownloader-standalone.exe",
+  "forks": 0,
+  "issues": 0,
   "notes": "## What's new\n\n- Back to the previous app icon.\n\n**Which file?** `MusicDownloader-standalone.exe` runs on any Windows 10/11 PC (x64), nothing to install. `MusicDownloader.exe` is smaller but needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Put the exe in a folder you can write to. Installed copies update themselves.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Music-Downloader/releases/tag/v2.7.2",
@@ -446,7 +2283,80 @@
    "docs/screenshots/search.png"
   ],
   "size": 52283506,
-  "version": "v2.7.2"
+  "stars": 0,
+  "version": "v2.7.2",
+  "versions": [
+   {
+    "d": "2026-12-12T23:41:05Z",
+    "n": 8,
+    "v": "v2.7.2"
+   },
+   {
+    "d": "2026-12-12T23:31:56Z",
+    "n": 3,
+    "v": "v2.7.1"
+   },
+   {
+    "d": "2026-12-12T12:40:44Z",
+    "n": 4,
+    "v": "v2.7.0"
+   },
+   {
+    "d": "2026-12-12T09:37:44Z",
+    "n": 3,
+    "v": "v2.6.2"
+   },
+   {
+    "d": "2026-12-12T09:18:55Z",
+    "n": 3,
+    "v": "v2.6.1"
+   },
+   {
+    "d": "2026-12-12T09:06:22Z",
+    "n": 3,
+    "v": "v2.6.0"
+   },
+   {
+    "d": "2026-12-02T13:28:25Z",
+    "n": 3,
+    "v": "v2.5.1"
+   },
+   {
+    "d": "2026-12-02T13:11:18Z",
+    "n": 3,
+    "v": "v2.5.0"
+   },
+   {
+    "d": "2026-12-02T10:44:28Z",
+    "n": 4,
+    "v": "v2.4.0"
+   },
+   {
+    "d": "2026-12-02T10:29:45Z",
+    "n": 4,
+    "v": "v2.3.1"
+   },
+   {
+    "d": "2026-12-02T10:02:32Z",
+    "n": 4,
+    "v": "v2.3.0"
+   },
+   {
+    "d": "2026-12-02T09:37:54Z",
+    "n": 4,
+    "v": "v2.2.0"
+   },
+   {
+    "d": "2026-12-02T09:12:14Z",
+    "n": 4,
+    "v": "v2.1.0"
+   },
+   {
+    "d": "2026-12-01T22:19:45Z",
+    "n": 1,
+    "v": "v2.0.0"
+   }
+  ]
  },
  "nightframe": {
   "created": "2026-12-15T16:17:39Z",
@@ -455,6 +2365,8 @@
   "downloads": 87,
   "downloadsLatest": 14,
   "file": "NightFrame.apk",
+  "forks": 0,
+  "issues": 0,
   "minSdk": 29,
   "notes": "## What's new\n- New AR button in the bottom bar: opens the sky finder full screen (Moon from the Moon page, the core from the Milky Way page, else the last target)\n- Milky Way page: the two \"Find…\" buttons are gone (use AR)\n- Bottom bar: compact, all six labels share one size and always fit\n\n### Install\nDownload **NightFrame.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
@@ -465,7 +2377,65 @@
    "store/screenshots/3.png"
   ],
   "size": 5419524,
-  "version": "v1.9.0"
+  "stars": 0,
+  "version": "v1.9.0",
+  "versions": [
+   {
+    "d": "2026-12-19T10:32:21Z",
+    "n": 14,
+    "v": "v1.9.0"
+   },
+   {
+    "d": "2026-12-19T06:22:19Z",
+    "n": 6,
+    "v": "v1.8.0"
+   },
+   {
+    "d": "2026-12-16T19:11:34Z",
+    "n": 6,
+    "v": "v1.7.1"
+   },
+   {
+    "d": "2026-12-16T14:52:21Z",
+    "n": 6,
+    "v": "v1.7.0"
+   },
+   {
+    "d": "2026-12-16T11:56:45Z",
+    "n": 6,
+    "v": "v1.6.0"
+   },
+   {
+    "d": "2026-12-15T20:33:01Z",
+    "n": 6,
+    "v": "v1.5.0"
+   },
+   {
+    "d": "2026-12-15T19:50:43Z",
+    "n": 9,
+    "v": "v1.4.0"
+   },
+   {
+    "d": "2026-12-15T19:06:50Z",
+    "n": 6,
+    "v": "v1.3.0"
+   },
+   {
+    "d": "2026-12-15T18:21:27Z",
+    "n": 7,
+    "v": "v1.2.0"
+   },
+   {
+    "d": "2026-12-15T17:45:43Z",
+    "n": 8,
+    "v": "v1.1.0"
+   },
+   {
+    "d": "2026-12-15T17:08:21Z",
+    "n": 13,
+    "v": "v1.0.0"
+   }
+  ]
  },
  "nipsis": {
   "created": "2026-12-16T21:43:40Z",
@@ -474,6 +2444,8 @@
   "downloads": 93,
   "downloadsLatest": 8,
   "file": "Nipsis-Setup-1.10.0.exe",
+  "forks": 0,
+  "issues": 3,
   "notes": "- Duplicate Files: new \"Similar pictures\" mode in Options. It finds the same photo even when a copy was resized, saved with more compression, rotated by the camera or converted (jpg, png, bmp, gif, tif), by comparing how the pictures look instead of their bytes. Three levels: very close, close (recommended), loose. The best copy (most pixels, then the biggest file) stays unticked, the size column shows each picture's resolution, and a preview on the right shows the selected picture. Fingerprints are remembered, so a second search of the same folders is fast.\n\n---\n\n**Download:** `Nipsis-Setup-1.10.0.exe` (installer, recommended) or `Nipsis-win-x64.zip` (standalone, no .NET needed).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.10.0",
@@ -484,7 +2456,110 @@
    "docs/screenshots/4-windows-repair.png"
   ],
   "size": 46856928,
-  "version": "1.10.0"
+  "stars": 0,
+  "version": "1.10.0",
+  "versions": [
+   {
+    "d": "2026-12-20T00:23:12Z",
+    "n": 8,
+    "v": "1.10.0"
+   },
+   {
+    "d": "2026-12-20T00:06:23Z",
+    "n": 5,
+    "v": "1.9.2"
+   },
+   {
+    "d": "2026-12-19T10:16:23Z",
+    "n": 8,
+    "v": "1.9.1"
+   },
+   {
+    "d": "2026-12-19T08:13:38Z",
+    "n": 5,
+    "v": "1.9.0"
+   },
+   {
+    "d": "2026-12-19T08:03:37Z",
+    "n": 5,
+    "v": "1.8.1"
+   },
+   {
+    "d": "2026-12-19T05:24:07Z",
+    "n": 5,
+    "v": "1.8.0"
+   },
+   {
+    "d": "2026-12-17T08:42:08Z",
+    "n": 5,
+    "v": "1.7.0"
+   },
+   {
+    "d": "2026-12-17T08:37:26Z",
+    "n": 3,
+    "v": "1.6.0"
+   },
+   {
+    "d": "2026-12-17T08:32:25Z",
+    "n": 3,
+    "v": "1.5.2"
+   },
+   {
+    "d": "2026-12-17T08:21:25Z",
+    "n": 5,
+    "v": "1.5.1"
+   },
+   {
+    "d": "2026-12-17T07:49:01Z",
+    "n": 5,
+    "v": "1.5.0"
+   },
+   {
+    "d": "2026-12-17T02:49:06Z",
+    "n": 5,
+    "v": "1.4.0"
+   },
+   {
+    "d": "2026-12-17T02:25:42Z",
+    "n": 3,
+    "v": "1.3.0"
+   },
+   {
+    "d": "2026-12-17T01:41:44Z",
+    "n": 3,
+    "v": "1.2.0"
+   },
+   {
+    "d": "2026-12-17T01:11:01Z",
+    "n": 3,
+    "v": "1.1.3"
+   },
+   {
+    "d": "2026-12-17T00:51:00Z",
+    "n": 4,
+    "v": "1.1.2"
+   },
+   {
+    "d": "2026-12-17T00:43:45Z",
+    "n": 4,
+    "v": "1.1.1"
+   },
+   {
+    "d": "2026-12-17T00:33:55Z",
+    "n": 5,
+    "v": "1.1.0"
+   },
+   {
+    "d": "2026-12-17T00:14:19Z",
+    "n": 5,
+    "v": "1.0.1"
+   },
+   {
+    "d": "2026-12-16T22:08:19Z",
+    "n": 4,
+    "v": "1.0.0"
+   }
+  ]
  },
  "oracle-server-dashboard": {
   "created": "2026-12-16T21:32:06Z",
@@ -493,6 +2568,8 @@
   "downloads": 60,
   "downloadsLatest": 15,
   "file": "OracleServerDashboard-standalone.exe",
+  "forks": 0,
+  "issues": 0,
   "notes": "- **Αυτόματες ενημερώσεις πρόσθετων**: ένα πρόσθετο δηλώνει στο `addon.json` (`update`) το repo του GitHub όπου βγαίνουν οι εκδόσεις του. Η εφαρμογή ελέγχει στην εκκίνηση, το λέει στις Ειδοποιήσεις και στο ⋯ → Πρόσθετα…, και ενημερώνει με ένα κλικ. Το αρχείο ελέγχεται με SHA-256 και πρέπει να είναι το ίδιο πρόσθετο στην έκδοση που λέει το release.\n- **Ιδιωτικά repos**: ⋯ → Πρόσθετα… → «Κλειδί GitHub…» για ένα fine-grained token (Contents: Read-only). Αποθηκεύεται κρυπτογραφημένο και στέλνεται μόνο στο GitHub.\n- Οδηγός για όσους φτιάχνουν πρόσθετα: ενότητα «Automatic updates» στο `docs/ADDONS.md`.\n\n**Λήψη:** `OracleServerDashboard.exe` (χρειάζεται .NET 10 Desktop Runtime) ή `OracleServerDashboard-standalone.exe` (χωρίς εγκατάσταση .NET).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/tag/1.5.0",
@@ -502,7 +2579,45 @@
    "docs/screenshots/services.png"
   ],
   "size": 54798975,
-  "version": "1.5.0"
+  "stars": 0,
+  "version": "1.5.0",
+  "versions": [
+   {
+    "d": "2026-12-19T18:20:43Z",
+    "n": 15,
+    "v": "1.5.0"
+   },
+   {
+    "d": "2026-12-19T05:30:05Z",
+    "n": 20,
+    "v": "1.4.0"
+   },
+   {
+    "d": "2026-12-16T23:53:30Z",
+    "n": 6,
+    "v": "1.3.1"
+   },
+   {
+    "d": "2026-12-16T23:43:45Z",
+    "n": 5,
+    "v": "1.3.0"
+   },
+   {
+    "d": "2026-12-16T23:35:26Z",
+    "n": 4,
+    "v": "1.2.1"
+   },
+   {
+    "d": "2026-12-16T21:59:04Z",
+    "n": 6,
+    "v": "1.2.0"
+   },
+   {
+    "d": "2026-12-16T21:45:37Z",
+    "n": 4,
+    "v": "1.1.0"
+   }
+  ]
  },
  "parkpin": {
   "created": "2026-12-15T19:32:53Z",
@@ -511,6 +2626,8 @@
   "downloads": 15,
   "downloadsLatest": 5,
   "file": "ParkPin.apk",
+  "forks": 0,
+  "issues": 0,
   "minSdk": 29,
   "notes": "## What's new\n- Checks for a new version by itself when you open the app (at most every 12 hours) and offers to update\n- New switch: Settings → About → Check for updates automatically\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
@@ -521,7 +2638,30 @@
    "store/screenshots/3.png"
   ],
   "size": 3015485,
-  "version": "v1.3.0"
+  "stars": 0,
+  "version": "v1.3.0",
+  "versions": [
+   {
+    "d": "2026-12-19T13:00:08Z",
+    "n": 5,
+    "v": "v1.3.0"
+   },
+   {
+    "d": "2026-12-15T21:17:53Z",
+    "n": 3,
+    "v": "v1.2.0"
+   },
+   {
+    "d": "2026-12-15T20:36:39Z",
+    "n": 3,
+    "v": "v1.1.0"
+   },
+   {
+    "d": "2026-12-15T19:38:51Z",
+    "n": 4,
+    "v": "v1.0.0"
+   }
+  ]
  },
  "phonevitals": {
   "created": "2026-12-15T01:11:50Z",
@@ -530,6 +2670,8 @@
   "downloads": 228,
   "downloadsLatest": 19,
   "file": "PhoneVitals.apk",
+  "forks": 0,
+  "issues": 0,
   "minSdk": 29,
   "notes": "## What's new\n- **New look** across the app: rounded cards with a thin border and an icon by each title, calmer colours and clearer text sizes.\n- **Monitor:** a battery ring with % and charging state, with temperature, current, watts and voltage beside it; processor tiles (CPU, GPU, heat); all graphs in one **History** card where you pick the graph and the range.\n- **Battery usage:** the summary as tiles (drop per hour, screen on, battery used, deep sleep, max temperatures, mAh); each app as one clean row (icon, name, mAh, bar, then time, %/h and mA).\n- Widgets: slightly stronger tiles and rounder corners.\n- Fixed: a widget's tap action didn't change (tiles kept opening their screen after choosing e.g. *Turns the overlay on/off*).\n- Fixed: dragging a tile in the widget preview sometimes didn't move it.\n\n### Install\nDownload **PhoneVitals.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
@@ -540,7 +2682,165 @@
    "store/screenshots/3.png"
   ],
   "size": 2756762,
-  "version": "v1.18.0"
+  "stars": 0,
+  "version": "v1.18.0",
+  "versions": [
+   {
+    "d": "2026-12-16T14:08:19Z",
+    "n": 19,
+    "v": "v1.18.0"
+   },
+   {
+    "d": "2026-12-16T13:12:46Z",
+    "n": 7,
+    "v": "v1.17.0"
+   },
+   {
+    "d": "2026-12-16T12:45:01Z",
+    "n": 8,
+    "v": "v1.16.0"
+   },
+   {
+    "d": "2026-12-16T12:14:44Z",
+    "n": 9,
+    "v": "v1.15.0"
+   },
+   {
+    "d": "2026-12-16T06:59:19Z",
+    "n": 9,
+    "v": "v1.14.0"
+   },
+   {
+    "d": "2026-12-15T20:42:22Z",
+    "n": 7,
+    "v": "v1.13.0"
+   },
+   {
+    "d": "2026-12-15T20:26:24Z",
+    "n": 7,
+    "v": "v1.12.2"
+   },
+   {
+    "d": "2026-12-15T19:59:23Z",
+    "n": 7,
+    "v": "v1.12.1"
+   },
+   {
+    "d": "2026-12-15T18:28:17Z",
+    "n": 7,
+    "v": "v1.12.0"
+   },
+   {
+    "d": "2026-12-15T18:03:49Z",
+    "n": 7,
+    "v": "v1.11.0"
+   },
+   {
+    "d": "2026-12-15T17:40:35Z",
+    "n": 7,
+    "v": "v1.10.1"
+   },
+   {
+    "d": "2026-12-15T17:15:21Z",
+    "n": 7,
+    "v": "v1.10.0"
+   },
+   {
+    "d": "2026-12-15T16:43:42Z",
+    "n": 7,
+    "v": "v1.9.1"
+   },
+   {
+    "d": "2026-12-15T16:28:00Z",
+    "n": 9,
+    "v": "v1.9.0"
+   },
+   {
+    "d": "2026-12-15T16:03:12Z",
+    "n": 8,
+    "v": "v1.8.4"
+   },
+   {
+    "d": "2026-12-15T15:51:39Z",
+    "n": 7,
+    "v": "v1.8.3"
+   },
+   {
+    "d": "2026-12-15T15:36:00Z",
+    "n": 7,
+    "v": "v1.8.2"
+   },
+   {
+    "d": "2026-12-15T13:39:43Z",
+    "n": 8,
+    "v": "v1.8.1"
+   },
+   {
+    "d": "2026-12-15T13:02:26Z",
+    "n": 7,
+    "v": "v1.8.0"
+   },
+   {
+    "d": "2026-12-15T11:02:01Z",
+    "n": 7,
+    "v": "v1.7.1"
+   },
+   {
+    "d": "2026-12-15T10:37:06Z",
+    "n": 8,
+    "v": "v1.7.0"
+   },
+   {
+    "d": "2026-12-15T10:01:11Z",
+    "n": 14,
+    "v": "v1.6.0"
+   },
+   {
+    "d": "2026-12-15T09:44:07Z",
+    "n": 8,
+    "v": "v1.5.0"
+   },
+   {
+    "d": "2026-12-15T09:23:06Z",
+    "n": 10,
+    "v": "v1.4.0"
+   },
+   {
+    "d": "2026-12-15T08:57:48Z",
+    "n": 7,
+    "v": "v1.3.0"
+   },
+   {
+    "d": "2026-12-15T08:27:33Z",
+    "n": 7,
+    "v": "v1.2.1"
+   },
+   {
+    "d": "2026-12-15T08:19:55Z",
+    "n": 3,
+    "v": "v1.2.0"
+   },
+   {
+    "d": "2026-12-15T07:59:17Z",
+    "n": 3,
+    "v": "v1.1.0"
+   },
+   {
+    "d": "2026-12-15T01:59:15Z",
+    "n": 3,
+    "v": "v1.0.2"
+   },
+   {
+    "d": "2026-12-15T01:53:02Z",
+    "n": 2,
+    "v": "v1.0.1"
+   },
+   {
+    "d": "2026-12-15T01:46:25Z",
+    "n": 2,
+    "v": "v1.0.0"
+   }
+  ]
  },
  "secure-browsing": {
   "created": "2026-12-19T19:42:13Z",
@@ -549,6 +2849,8 @@
   "downloads": 25,
   "downloadsLatest": 5,
   "file": "SecureBrowsing-standalone.exe",
+  "forks": 0,
+  "issues": 0,
   "notes": "- Ad blocker with a list of about 90,000 ad domains, kept up to date. The shield button turns it off everywhere or for one site.\n- Tracker blocking is now its own switch.\n- Allowing the physical keyboard in pages hides the on-screen keyboard; blocking it again shows it.\n- The update check at start no longer depends on the browser starting and retries when there's no internet. About shows the last check.\n- Fixed: after switching tabs the address bar could show the other tab's address.\n- Settings drop-downs and lists match the dark theme.\n\n**Download:** `SecureBrowsing.exe` needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0); `SecureBrowsing-standalone.exe` runs without it (bigger file). Both need the Microsoft Edge WebView2 Runtime (built into Windows 11).\n\nInstalled copies update themselves.",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/tag/1.5.0",
@@ -560,7 +2862,20 @@
    "docs/screenshots/5-bookmarks.png"
   ],
   "size": 52299986,
-  "version": "1.5.0"
+  "stars": 0,
+  "version": "1.5.0",
+  "versions": [
+   {
+    "d": "2026-12-20T11:50:26Z",
+    "n": 5,
+    "v": "1.5.0"
+   },
+   {
+    "d": "2026-12-19T21:59:54Z",
+    "n": 20,
+    "v": "1.4.1"
+   }
+  ]
  },
  "security-test": {
   "created": "2026-12-11T21:34:27Z",
@@ -569,6 +2884,8 @@
   "downloads": 6,
   "downloadsLatest": 6,
   "file": "SecurityTest-standalone.exe",
+  "forks": 0,
+  "issues": 0,
   "notes": "Download **SecurityTest.exe** (needs the .NET 10 Desktop Runtime) or **SecurityTest-standalone.exe** (nothing to install).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Security-Test/releases/tag/v2.3.0",
@@ -577,7 +2894,15 @@
    "docs/screenshots/start-screen.png"
   ],
   "size": 49240955,
-  "version": "v2.3.0"
+  "stars": 0,
+  "version": "v2.3.0",
+  "versions": [
+   {
+    "d": "2026-12-11T21:40:16Z",
+    "n": 6,
+    "v": "v2.3.0"
+   }
+  ]
  },
  "simple-firewall": {
   "created": "2026-12-09T12:03:02Z",
@@ -586,6 +2911,8 @@
   "downloads": 243,
   "downloadsLatest": 15,
   "file": "SimpleFirewall-Setup-2.14.1.exe",
+  "forks": 0,
+  "issues": 6,
   "notes": "- Fixed: the LAN tab could say a home network is Public when it isn't. The network type and name are now read from\n  Windows' own network profiles (matched by the router)\n- New: *Scan this network anyway* for a home network that Windows has as Public. It's remembered for that router\n  only; *Stop scanning it* undoes it\n\n---\n\n**Download:** `SimpleFirewall-Setup-2.14.1.exe` (installer, recommended) or `SimpleFirewall-win-x64.zip` (standalone, no .NET needed).",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Simple-Firewall/releases/tag/2.14.1",
@@ -596,7 +2923,185 @@
    "docs/screenshots/settings.png"
   ],
   "size": 49821562,
-  "version": "2.14.1"
+  "stars": 0,
+  "version": "2.14.1",
+  "versions": [
+   {
+    "d": "2026-12-20T00:54:29Z",
+    "n": 15,
+    "v": "2.14.1"
+   },
+   {
+    "d": "2026-12-20T00:36:31Z",
+    "n": 8,
+    "v": "2.14.0"
+   },
+   {
+    "d": "2026-12-19T05:19:59Z",
+    "n": 11,
+    "v": "2.13.2"
+   },
+   {
+    "d": "2026-12-12T23:28:22Z",
+    "n": 30,
+    "v": "2.13.1"
+   },
+   {
+    "d": "2026-12-12T22:47:50Z",
+    "n": 8,
+    "v": "2.13.0"
+   },
+   {
+    "d": "2026-12-12T20:14:40Z",
+    "n": 7,
+    "v": "2.12.1"
+   },
+   {
+    "d": "2026-12-12T12:39:25Z",
+    "n": 10,
+    "v": "2.12.0"
+   },
+   {
+    "d": "2026-12-12T09:28:40Z",
+    "n": 7,
+    "v": "2.11.1"
+   },
+   {
+    "d": "2026-12-12T08:25:38Z",
+    "n": 8,
+    "v": "2.11.0"
+   },
+   {
+    "d": "2026-12-12T08:13:43Z",
+    "n": 7,
+    "v": "2.10.2"
+   },
+   {
+    "d": "2026-12-12T08:09:54Z",
+    "n": 4,
+    "v": "2.10.1"
+   },
+   {
+    "d": "2026-12-12T08:04:04Z",
+    "n": 7,
+    "v": "2.10.0"
+   },
+   {
+    "d": "2026-12-12T02:42:03Z",
+    "n": 9,
+    "v": "2.9.2"
+   },
+   {
+    "d": "2026-12-12T02:27:36Z",
+    "n": 4,
+    "v": "2.9.1"
+   },
+   {
+    "d": "2026-12-12T02:24:08Z",
+    "n": 4,
+    "v": "2.9.0"
+   },
+   {
+    "d": "2026-12-12T00:12:33Z",
+    "n": 13,
+    "v": "2.8.0"
+   },
+   {
+    "d": "2026-12-11T22:00:31Z",
+    "n": 7,
+    "v": "2.7.1"
+   },
+   {
+    "d": "2026-12-11T21:56:50Z",
+    "n": 4,
+    "v": "2.7.0"
+   },
+   {
+    "d": "2026-12-11T21:39:19Z",
+    "n": 9,
+    "v": "2.6.4"
+   },
+   {
+    "d": "2026-12-11T18:38:32Z",
+    "n": 9,
+    "v": "2.6.3"
+   },
+   {
+    "d": "2026-12-11T18:34:16Z",
+    "n": 4,
+    "v": "2.6.2"
+   },
+   {
+    "d": "2026-12-11T18:31:08Z",
+    "n": 6,
+    "v": "2.6.1"
+   },
+   {
+    "d": "2026-12-11T18:21:44Z",
+    "n": 5,
+    "v": "2.6.0"
+   },
+   {
+    "d": "2026-12-11T18:04:12Z",
+    "n": 8,
+    "v": "2.5.0"
+   },
+   {
+    "d": "2026-12-11T17:48:08Z",
+    "n": 4,
+    "v": "2.4.1"
+   },
+   {
+    "d": "2026-12-11T17:40:13Z",
+    "n": 4,
+    "v": "2.4.0"
+   },
+   {
+    "d": "2026-12-11T17:22:44Z",
+    "n": 4,
+    "v": "2.3.0"
+   },
+   {
+    "d": "2026-12-11T17:00:40Z",
+    "n": 4,
+    "v": "2.2.0"
+   },
+   {
+    "d": "2026-12-11T16:47:42Z",
+    "n": 4,
+    "v": "2.1.5"
+   },
+   {
+    "d": "2026-12-11T16:44:20Z",
+    "n": 3,
+    "v": "2.1.4"
+   },
+   {
+    "d": "2026-12-11T16:38:26Z",
+    "n": 4,
+    "v": "2.1.3"
+   },
+   {
+    "d": "2026-12-11T11:26:38Z",
+    "n": 4,
+    "v": "2.1.2"
+   },
+   {
+    "d": "2026-12-10T20:26:09Z",
+    "n": 4,
+    "v": "2.1.1"
+   },
+   {
+    "d": "2026-12-10T06:16:47Z",
+    "n": 3,
+    "v": "2.1.0"
+   },
+   {
+    "d": "2026-12-09T12:30:42Z",
+    "n": 1,
+    "v": "2.0.0"
+   }
+  ]
  },
  "spectrogram": {
   "created": "2026-12-01T19:47:05Z",
@@ -605,6 +3110,8 @@
   "downloads": 9,
   "downloadsLatest": 6,
   "file": "Spectrogram.exe",
+  "forks": 0,
+  "issues": 0,
   "notes": "## What's new in 1.2.0\n\n- **Longer sounds:** Image >> Sound can now make sounds up to 10 minutes long (was 2 minutes).\n- **Stretch picture to a song:** \"Hide in song...\" asks whether to stretch the picture over the whole song. Choose Yes and the picture is converted again to the exact length of the song, so it fills the whole track.\n- **Update notes:** the app now shows what is new before it installs an update, and only downloads after you press \"Update now\".\n- The \"Updates\" menu item is now called \"Check for updates at start\".",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Spectrogram/releases/tag/v1.2.0",
@@ -614,7 +3121,20 @@
    "docs/screenshots/sound-to-image.png"
   ],
   "size": 61574834,
-  "version": "v1.2.0"
+  "stars": 0,
+  "version": "v1.2.0",
+  "versions": [
+   {
+    "d": "2026-12-02T05:56:16Z",
+    "n": 6,
+    "v": "v1.2.0"
+   },
+   {
+    "d": "2026-12-01T20:30:51Z",
+    "n": 3,
+    "v": "v1.1.0"
+   }
+  ]
  },
  "spectrogram-android": {
   "created": "2026-12-14T23:19:02Z",
@@ -623,6 +3143,8 @@
   "downloads": 11,
   "downloadsLatest": 5,
   "file": "Spectrogram.apk",
+  "forks": 0,
+  "issues": 0,
   "minSdk": 29,
   "notes": "## What's new\n- Everything the app saves (recordings, sounds and spectrogram pictures) now goes to Download/Spectrogram instead of Music and Pictures. Files saved before stay where they are.\n\n### Install\nDownload **Spectrogram.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
@@ -633,7 +3155,25 @@
    "store/screenshots/3.png"
   ],
   "size": 2489657,
-  "version": "v1.1.0"
+  "stars": 0,
+  "version": "v1.1.0",
+  "versions": [
+   {
+    "d": "2026-12-15T00:23:41Z",
+    "n": 5,
+    "v": "v1.1.0"
+   },
+   {
+    "d": "2026-12-15T00:13:18Z",
+    "n": 3,
+    "v": "v1.0.1"
+   },
+   {
+    "d": "2026-12-14T23:49:11Z",
+    "n": 3,
+    "v": "v1.0.0"
+   }
+  ]
  },
  "subtitle-machine": {
   "created": "2026-05-29T15:14:53Z",
@@ -642,6 +3182,8 @@
   "downloads": 72,
   "downloadsLatest": 6,
   "file": "SubtitleMachine-standalone.exe",
+  "forks": 0,
+  "issues": 0,
   "notes": "**Which file?**\n- `SubtitleMachine-standalone.exe` – works on any Windows 10/11 x64 PC, nothing else to install.\n- `SubtitleMachine.exe` – smaller; needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0).\n\nFFmpeg, Whisper, llama.cpp and the TranslateGemma model are downloaded by the app on first start.\n\n[Privacy](https://github.com/polemarxos/Subtitle-Machine#privacy)",
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Subtitle-Machine/releases/tag/v1.9.4",
@@ -650,6 +3192,119 @@
    "docs/screenshots/main-window.png"
   ],
   "size": 58309921,
-  "version": "v1.9.4"
+  "stars": 0,
+  "version": "v1.9.4",
+  "versions": [
+   {
+    "d": "2026-12-01T19:43:40Z",
+    "n": 6,
+    "v": "v1.9.4"
+   },
+   {
+    "d": "2026-11-29T11:08:15Z",
+    "n": 3,
+    "v": "v1.9.3"
+   },
+   {
+    "d": "2026-11-28T15:45:48Z",
+    "n": 4,
+    "v": "v1.9.2"
+   },
+   {
+    "d": "2026-11-28T15:32:54Z",
+    "n": 5,
+    "v": "v1.9.1"
+   },
+   {
+    "d": "2026-11-28T15:28:29Z",
+    "n": 2,
+    "v": "v1.9.0"
+   },
+   {
+    "d": "2026-11-23T16:23:05Z",
+    "n": 3,
+    "v": "v1.8.10"
+   },
+   {
+    "d": "2026-11-23T16:19:24Z",
+    "n": 2,
+    "v": "v1.8.9"
+   },
+   {
+    "d": "2026-11-23T16:11:35Z",
+    "n": 9,
+    "v": "v1.8.8"
+   },
+   {
+    "d": "2026-11-23T16:05:25Z",
+    "n": 4,
+    "v": "v1.8.7"
+   },
+   {
+    "d": "2026-11-23T16:01:06Z",
+    "n": 2,
+    "v": "v1.8.6"
+   },
+   {
+    "d": "2026-11-23T15:54:37Z",
+    "n": 3,
+    "v": "v1.8.5"
+   },
+   {
+    "d": "2026-11-23T08:41:31Z",
+    "n": 4,
+    "v": "v1.8.4"
+   },
+   {
+    "d": "2026-11-22T23:22:04Z",
+    "n": 3,
+    "v": "v1.8.3"
+   },
+   {
+    "d": "2026-11-22T23:03:15Z",
+    "n": 0,
+    "v": "v1.8.1"
+   },
+   {
+    "d": "2026-11-22T22:32:55Z",
+    "n": 3,
+    "v": "v1.8.0"
+   },
+   {
+    "d": "2026-11-22T22:07:37Z",
+    "n": 3,
+    "v": "v1.7.0"
+   },
+   {
+    "d": "2026-11-22T21:38:37Z",
+    "n": 3,
+    "v": "v1.6.0"
+   },
+   {
+    "d": "2026-11-22T21:11:30Z",
+    "n": 3,
+    "v": "v1.5.1"
+   },
+   {
+    "d": "2026-11-22T20:34:10Z",
+    "n": 3,
+    "v": "v1.5.0"
+   },
+   {
+    "d": "2026-11-22T19:47:57Z",
+    "n": 2,
+    "v": "v1.4.1"
+   },
+   {
+    "d": "2026-11-22T18:56:12Z",
+    "n": 3,
+    "v": "v1.4.0"
+   },
+   {
+    "d": "2026-11-22T18:21:17Z",
+    "n": 2,
+    "v": "v1.3.0"
+   }
+  ]
  }
 }
