@@ -23,13 +23,20 @@ def api(path):
     req.add_header("User-Agent", "windows-apps-launcher")
     if TOKEN:
         req.add_header("Authorization", "Bearer " + TOKEN)
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        if e.code == 404:
-            return None
-        raise
+    import time
+    for attempt in range(4):  # GitHub sometimes answers 502/503 for a moment: try again
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            if e.code < 500 or attempt == 3:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 3:
+                raise
+        time.sleep(3 * (attempt + 1))
 
 
 def natural(path):
