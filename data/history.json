@@ -104,6 +104,15 @@
  ],
  "ashen-crown": [
   {
+   "d": "2026-12-21T12:40:43Z",
+   "file": "AshenCrown-Windows.zip",
+   "notes": "Windows build 0.3.59 from 1a3570d4d853807bc64267ab3cbf60707817cdcf. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+   "pre": false,
+   "size": 587907654,
+   "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.59/AshenCrown-Windows.zip",
+   "v": "v0.3.59"
+  },
+  {
    "d": "2026-12-21T06:23:24Z",
    "file": "AshenCrown-Windows.zip",
    "notes": "Windows build 0.3.58 from 685ba7f583285f81d6b3186b3ac11f581de07df0. Unzip and run AshenCrown.exe (Steam must be running for invites).",
@@ -583,6 +592,24 @@
  ],
  "aspida": [
   {
+   "d": "2026-12-21T09:12:16Z",
+   "file": "Aspida.apk",
+   "notes": "## What's new\n- **Fixed: connections Aspida stopped (ad servers, blocked apps) stayed in its connection table for up to 30 minutes.** After heavy browsing that meant thousands of dead entries, more memory and a little more work for every packet. They now leave within about a minute.\n- **Mobile data that doesn't tell its packet size**: Aspida now assumes a safe size (1280), so the tunnel can't stall with \"message too long\".\n- **Home: \"Keep Aspida running\"**: turns off battery limits (Allow) and, on Xiaomi phones, opens the Autostart list to turn Aspida on. Each step shows \"Done\" once done; the card goes away when both are done (some phones reset the battery setting after a restart, so allowing it once is enough).\n- Turning Aspida on (or changing a setting) while a restart was already waiting no longer builds the VPN twice.\n- Firefox account and sync connections (no ads) go straight through instead of being filtered.\n- Debug log: the same problem repeated is shown once with a count; open connections are broken down (finished, stopped by Aspida).\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 37262489,
+   "url": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.1/Aspida.apk",
+   "v": "v1.6.1"
+  },
+  {
+   "d": "2026-12-21T07:21:45Z",
+   "file": "Aspida.apk",
+   "notes": "## What's new\n- **AdGuard Base list removed**: it broke many sites. If it was on, it is turned off and its download deleted.\n\nAds inside web pages (needs HTTPS filtering):\n- **Page scripts from the lists now run**: about 8,000 rules that click \"Reject\" on cookie notices (Google too), set consent cookies, stop anti-adblock walls, pop-ups and many video-ad scripts. Aspida has its own version of the 35 most used kinds (about 95% of all such rules); plain JavaScript from lists is never run. Works with sites' security rules (CSP) without weakening them.\n- **HTML cleaning ($$)**: ad and anti-adblock scripts are taken out of pages before the browser gets them.\n- **More hiding rules**: about 3,000 \"advanced\" rules that only need `:has()` (which browsers now understand) are used.\n- **Fixed: 103 sites (google.com, bing.com, airbnb.com, disqus.com, …) got no hiding at all**, because an exception for one page of a site (like Google's reCAPTCHA page) was read as one for the whole site.\n- **Fixed: rules the lists cancel with `$badfilter` are no longer used** (they could block things wrongly).\n- Rules for `www.example.*` (every country domain of a site) now match.\n- **EasyList Cookie List** is now on by default.\n- A browser closing a connection it no longer needs no longer counts as \"doesn't trust the certificate\", so filtering stays the same on every load (before, some parts of a site were filtered on the first load and not after a refresh).\n- Pages that a list sets cookies on and reloads are reloaded at most once.\n- Connections to blocked ad servers in filtered browsers close at once (they were kept open for 20 seconds).\n- Debug log: each filtered page shows how many hiding rules, page scripts and removed elements it got.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 37241177,
+   "url": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.0/Aspida.apk",
+   "v": "v1.6.0"
+  },
+  {
    "d": "2026-12-20T23:35:07Z",
    "file": "Aspida.apk",
    "notes": "## What's new\n- **Local Network Protection** (Home, on by default): local devices (TV, printer, NAS) go through the tunnel and can't be reached, except on Wi-Fi you trust. Off: local devices can be reached on every network. Your internet always stays in WireGuard; only the fixed home-network address ranges are opened (never what a Wi-Fi claims is local), and the VPN's own DNS and networks always stay in the tunnel.\n- Aspida reads the Wi-Fi name also when you open the app (Android hides it from background apps unless Location is \"Allow all the time\"); Home asks for \"Allow all the time\" when trusted Wi-Fi needs it.\n- **Trusted networks** button under it opens the new \"Trusted Wi-Fi\" card on the VPN tab (also used by the Auto tunnel mode).\n- Clearer text for the Auto tunnel mode.\n- New installs: \"Use the tunnel\" starts on Always once you add a WireGuard server (your current choice is kept).\n- The power button is animated: it glows and spins while starting, sends out a wave when protection turns on, and fades back to grey when it turns off.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
@@ -910,6 +937,42 @@
   }
  ],
  "board-game-studio": [
+  {
+   "d": "2026-12-21T12:28:21Z",
+   "file": "BoardGameStudio-portable-win-x64.zip",
+   "notes": "Nine new tested sample games, one for each kind of game the engine could not do well before, and the engine changes\nthey needed. When a rulebook sounds like one of them, the AI gets the closest one as an extra example.\n- **Reaction cards** (e.g. an Assassin that strikes back when a Guard chooses you): a card's `onChosen` runs when its\n  holder is chosen, with `chooser` and `by` (the card that chose); the new op `cancel` stops the rest of that effect.\n- **Play direction** can change during the game (Uno's Reverse): a global var `direction` (1 / −1) is followed by the\n  turn order, `next()` and `prev()`.\n- **Grid lines and gravity** (Connect Four): `ray`, `dirs`, `takeWhile`.\n- **Routes and maps** (Ticket to Ride): `connected(a, b, ok)`, `path(a, b, ok)`; graph spaces have a `name`.\n- **Monsters that chase heroes** (co-op adventures): `towards(a, b)` gives the next step; an unowned piece's player\n  zones read as empty instead of stopping the game.\n- **Dice keep and reroll + score sheet** (Yahtzee): choose several of the rolled dice; playerVars with `\"sheet\": true`\n  are shown in a 📋 score sheet table (all players × all boxes).\n- **Pick a team** (The Resistance): new choice kind `players` (several players).\n- **Everyone answers at once** now gives the option ids (`votes[p] == 'yes'`), as a single answer does — before it gave\n  the option's number, so such votes never counted.\n- The rules checker knows the new op, functions and choice kind; RULES-FORMAT.md has a pattern for each kind of game.",
+   "pre": false,
+   "size": 73369584,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.15.0/BoardGameStudio-portable-win-x64.zip",
+   "v": "1.15.0"
+  },
+  {
+   "d": "2026-12-21T11:47:06Z",
+   "file": "BoardGameStudio-portable-win-x64.zip",
+   "notes": "- **5–8 player cards no longer turn up with 2–4 players.** The AI wrote them as \"1 copy, and 1 copy from 5 players\"\n  (meaning \"only from 5 players on\"), which put them in every game. That form is now read as \"only from 5 players on\",\n  the AI can say it plainly with `fromPlayers`, and it is told that the deck size per number of players must match the\n  rulebook.\n- **Check the cards shows the deck size for every number of players** (\"2–4 players: 16 cards · 5–8 players: 32\n  cards\") and updates it while you change copies; copies can be written as \"0 (3 from 5)\".\n- **Played cards without a picture show their name** at small size (before only the number, e.g. \"2\", \"3\").\n- **Fewer false \"differs from the rulebook\" items:** the built-in effects now describe exactly what they do in the\n  rulebook's words (Guard \"other than 1\", King \"still in the round\", Prince \"set-aside card if the deck is empty\",\n  Princess \"no matter how or why\", Countess \"if you ever have…\"), and the checker is told that the same rule in other\n  words is not a difference.",
+   "pre": false,
+   "size": 73337565,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.14.1/BoardGameStudio-portable-win-x64.zip",
+   "v": "1.14.1"
+  },
+  {
+   "d": "2026-12-21T09:37:38Z",
+   "file": "BoardGameStudio-portable-win-x64.zip",
+   "notes": "- **Cards were drawn as wide strips** (pictures cut to a band, \"4 Προστάτης\" squeezed): when a game was opened while its\n  game folder was missing, the empty *Card shape* box (0.50) was saved into the game at the next build. Now the look\n  boxes start with the normal values, are only written back once they were read from the game, and a game already saved\n  with 0.50 is set back to 1.40 when opened (rebuild the app to update the phone).\n- **Test games crashed with \"Cannot read properties of undefined (reading 't')\"** — so no game ever ended: a card\n  choice was given numbers (e.g. \"name a number\") instead of cards. The engine now treats such a choice as choosing a\n  value, and skips things that are not cards in card lists.\n- **New Game Maker effect \"Guess a number\"** (Love Letter Premium's Guard: \"name a number other than 1; if that player\n  has it, they are out\"). The AI is told to use it when a card says \"name a number\".\n- **Cards used only with more players:** a card can have 0 copies with fewer players and some from e.g. 5 players on\n  (Love Letter Premium: 16 cards for 2–4 players, 32 for 5–8). The AI is told how to write that, *Check the cards* shows\n  it (\"0 (1 from 5)\") and the rulebook check sees the deck size for each number of players.\n- **Special card rules:** text lines and steps without \"op\" in the AI's answer are removed instead of failing the card;\n  cards that only work at the round's end (Constable, Count) are accepted when their rule is in the round-end steps.\n- **The AI's reuse of the read rulebook failed on the graphics card** (\"External component has thrown an exception\"):\n  the Studio now tries again without guessing ahead before falling back to the slower way.\n- **Closing the Studio with a missing game folder** no longer shows an error (and no near-empty game.json is made).",
+   "pre": false,
+   "size": 73335343,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.14.0/BoardGameStudio-portable-win-x64.zip",
+   "v": "1.14.0"
+  },
+  {
+   "d": "2026-12-21T08:00:23Z",
+   "file": "BoardGameStudio-portable-win-x64.zip",
+   "notes": "- **A value chosen by a card and read later is fixed at once.** Example from Love Letter Premium: the Jester's chosen\n  player (`jesterTarget`) was saved only inside the Jester card, but the round's end reads it → \"Unknown name\n  'jesterTarget'\" in every test game and games that never ended. The rules check now finds this before any test\n  game (\"saved with as/local in another part … only exists there\"), and the Studio fixes it without the AI: the\n  value becomes a game variable, saved right after the choice and emptied when a new round starts. The AI that writes\n  special card rules is also told how to keep a value for later.\n- **The rulebook check no longer lists rules that match** (the AI sometimes listed a rule and then wrote \"(Matches.)\").\n- **Update check blocked by a firewall:** instead of \"An attempt was made to access a socket in a way forbidden by its\n  access permissions\", the Studio says that a firewall or security program blocks it and what to allow.",
+   "pre": false,
+   "size": 73332458,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.13.1/BoardGameStudio-portable-win-x64.zip",
+   "v": "1.13.1"
+  },
   {
    "d": "2026-12-21T03:36:16Z",
    "file": "BoardGameStudio-portable-win-x64.zip",
@@ -1814,6 +1877,15 @@
  ],
  "evolution": [
   {
+   "d": "2026-12-21T09:46:24Z",
+   "file": "Evolution-Windows.zip",
+   "notes": "",
+   "pre": false,
+   "size": 173115756,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.62/Evolution-Windows.zip",
+   "v": "v0.1.62"
+  },
+  {
    "d": "2026-12-21T04:24:44Z",
    "file": "Evolution-Windows.zip",
    "notes": "",
@@ -2329,6 +2401,69 @@
  ],
  "faros": [
   {
+   "d": "2026-12-21T12:36:45Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Beach wind and sea are downloaded only when the beaches are on screen (Beaches page or the beaches map layer), not at every refresh (about 6–7 MB less each time)\n- Open-Meteo \"too many requests\" (HTTP 429): the app waits and tries again instead of failing (snow, beaches)\n- A second refresh started a few seconds after the first is skipped\n- The Blue Flag beach list now lives in this repo (data/beaches.json, weekly \"Beach list\" workflow), no longer in Aigialos\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 5006114,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.19.0/Faros.apk",
+   "v": "v1.19.0"
+  },
+  {
+   "d": "2026-12-21T11:04:55Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Fire notifications are clearly described as being only for high-intensity wildfires\n- \"Hide small spots\" removed from Settings (it stays on the Fires page)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 5006110,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.18.1/Faros.apk",
+   "v": "v1.18.1"
+  },
+  {
+   "d": "2026-12-21T10:30:34Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Earthquake and fire alerts are for all of Greece by default (fires now have an \"All of Greece\" choice; the old defaults 200 km / 30 km switch to it once)\n- Settings: distance choices wrap onto a second line instead of scrolling sideways\n- Map: tap the layer name (top left) to pick a layer; the extra Layers button and the fire-count bar are gone\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 5006030,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.18.0/Faros.apk",
+   "v": "v1.18.0"
+  },
+  {
+   "d": "2026-12-21T09:49:55Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Beaches: the suggestion knows which way each beach looks out to sea. Wind from the land keeps the water by the beach calm, wind from the sea brings waves onto it; the beach page says which way the beach faces and where the wind comes from, with \"Wind from land\" / \"Waves on the shore\" chips (directions worked out from Natural Earth coastlines, tools/beach_facing.py)\n- Beaches: favourites with a red heart in the list and on the beach page; favourites come first in the list\n- Map: the row of layer buttons is replaced by the current layer's name and a Layers button that opens all eight layers at once\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 5004326,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.17.0/Faros.apk",
+   "v": "v1.17.0"
+  },
+  {
+   "d": "2026-12-21T09:24:10Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Beaches, \"When will you go?\": Now, or pick any day of the coming week and an hour (wind and sea forecast now covers 7 days)\n- Beaches, \"How far?\": 20 km (now the default), 50 km, or any distance from 5 to 300 km or all of Greece\n- Beach list: a button that opens the map with all the beaches\n- The Map tile always opens the map where you are now\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4918916,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.16.0/Faros.apk",
+   "v": "v1.16.0"
+  },
+  {
+   "d": "2026-12-21T08:49:15Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- No bottom bar any more: Home shows all 12 sections as icons, three in a row (Pharmacies, Hospitals, Weather, Earthquakes, Fires, Cameras, Beaches, Fuel, Snow, Strikes, Map, Preparedness), white icons on coloured rounded squares, with a number on Weather, Earthquakes, Fires and Strikes when something concerns you\n- \"Dangers\" is gone: Weather, Earthquakes and Fires are sections of their own; Preparedness (\"I'm OK\", the guide, emergency numbers) too\n- Every page has Back to Home (the guide goes back to Preparedness, a beach's page to the beach list)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4605800,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.15.0/Faros.apk",
+   "v": "v1.15.0"
+  },
+  {
+   "d": "2026-12-21T08:03:28Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- New Home page: eight tiles, always shown, two in a row: nearest open pharmacy, hospital on duty, weather warnings, strong fires near you, earthquakes, strikes, best beach now and snow near you; tiles with a warning take its colour. Tap a tile to open its page\n- New bottom bar: Home, Health, Dangers, Map, Cameras, More. \"More\" lists Beaches, Fuel, Snow, Strikes and the preparedness guide, each with what is inside\n- Beaches (from the Aigialos app): 616 Blue Flag beaches with wind, gusts, waves and sea temperature now and over the next hours, a suggestion of where to go (now, in 3 hours, tomorrow) within the distance you choose, a searchable list and a page for each beach; also a Beaches layer on the map with the Beaufort of each beach. The beach list updates by itself once a day\n- Back goes from a page of \"More\" to \"More\", and from the other tabs to Home\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4634884,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.14.0/Faros.apk",
+   "v": "v1.14.0"
+  },
+  {
    "d": "2026-12-21T06:36:10Z",
    "file": "Faros.apk",
    "notes": "## What's new\n- Fires: one icon for every fire (white flame on a filled circle). Small spots: very light yellow at 2 MW → light amber at 9 MW; strong fires: orange at 10 MW → red → deep red at 300+ MW\n- Map: every fire dot has a white flame inside; small spots 22 dp so they are easy to see, strong ones 24 → 36 dp by MW\n- Small spots are hidden by default (switch \"Hide small spots\" in the Fires list and in Settings)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
@@ -2582,6 +2717,24 @@
   }
  ],
  "fotogramma": [
+  {
+   "d": "2026-12-21T08:12:24Z",
+   "file": "Fotogramma-Setup-2.8.1.exe",
+   "notes": "- Το κουμπί εισαγωγής δίπλα στα «Αρχεία»/«FX» έγινε εικονίδιο «+», ώστε να χωρά στη στενή στήλη (κοβόταν).\n\n**Λήψη:** `Fotogramma-Setup-2.8.1.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.8.1.zip` (φορητό).",
+   "pre": false,
+   "size": 62867904,
+   "url": "https://github.com/polemarxos/Fotogramma/releases/download/2.8.1/Fotogramma-Setup-2.8.1.exe",
+   "v": "2.8.1"
+  },
+  {
+   "d": "2026-12-21T08:05:06Z",
+   "file": "Fotogramma-Setup-2.8.0.exe",
+   "notes": "- **Εισαγωγή βίντεο στον Editor χωρίς σύρσιμο:** μενού Αρχείο → «Εισαγωγή βίντεο/εικόνων στην Επεξεργασία…» (Ctrl+I), κουμπί «Εισαγωγή» δίπλα στα Αρχεία/FX, μεγάλο κουμπί «Εισαγωγή βίντεο…» όταν η λίστα αρχείων είναι άδεια, και διπλό κλικ σε κενό σημείο της λίστας.\n\n**Λήψη:** `Fotogramma-Setup-2.8.0.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.8.0.zip` (φορητό).",
+   "pre": false,
+   "size": 62884628,
+   "url": "https://github.com/polemarxos/Fotogramma/releases/download/2.8.0/Fotogramma-Setup-2.8.0.exe",
+   "v": "2.8.0"
+  },
   {
    "d": "2026-12-19T18:03:32Z",
    "file": "Fotogramma-Setup-2.7.1.exe",
@@ -4300,6 +4453,15 @@
   }
  ],
  "phonevitals": [
+  {
+   "d": "2026-12-21T11:42:07Z",
+   "file": "PhoneVitals.apk",
+   "notes": "## What's new\n- Battery usage: **Screen on** now counts all the time the screen was on off the charger, lock screen included, the same way as the widget and the overlay (it added up only the time an app was known to be on screen, so it was lower than the widget). The apps' own total is still in the note under it.\n\n### Install\nDownload **PhoneVitals.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 2756762,
+   "url": "https://github.com/polemarxos/Android-PhoneVitals/releases/download/v1.18.1/PhoneVitals.apk",
+   "v": "v1.18.1"
+  },
   {
    "d": "2026-12-16T14:08:19Z",
    "file": "PhoneVitals.apk",

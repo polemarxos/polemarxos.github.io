@@ -105,16 +105,16 @@
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
-  "date": "2026-12-21T06:23:24Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.58/AshenCrown-Windows.zip",
-  "downloads": 66,
-  "downloadsLatest": 1,
+  "date": "2026-12-21T12:40:43Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.59/AshenCrown-Windows.zip",
+  "downloads": 67,
+  "downloadsLatest": 0,
   "file": "AshenCrown-Windows.zip",
   "forks": 0,
   "issues": 0,
-  "notes": "Windows build 0.3.58 from 685ba7f583285f81d6b3186b3ac11f581de07df0. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+  "notes": "Windows build 0.3.59 from 1a3570d4d853807bc64267ab3cbf60707817cdcf. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.58",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.59",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -125,13 +125,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 587818129,
+  "size": 587907654,
   "stars": 0,
-  "version": "v0.3.58",
+  "version": "v0.3.59",
   "versions": [
    {
+    "d": "2026-12-21T12:40:43Z",
+    "n": 0,
+    "v": "v0.3.59"
+   },
+   {
     "d": "2026-12-21T06:23:24Z",
-    "n": 1,
+    "n": 2,
     "v": "v0.3.58"
    },
    {
@@ -323,36 +328,41 @@
     "d": "2026-12-15T19:28:40Z",
     "n": 1,
     "v": "v0.3.16"
-   },
-   {
-    "d": "2026-12-15T18:48:05Z",
-    "n": 1,
-    "v": "v0.2.15"
    }
   ]
  },
  "aspida": {
   "created": "2026-12-14T23:43:05Z",
-  "date": "2026-12-20T23:35:07Z",
-  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.8/Aspida.apk",
-  "downloads": 204,
-  "downloadsLatest": 11,
+  "date": "2026-12-21T09:12:16Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.1/Aspida.apk",
+  "downloads": 215,
+  "downloadsLatest": 5,
   "file": "Aspida.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- **Local Network Protection** (Home, on by default): local devices (TV, printer, NAS) go through the tunnel and can't be reached, except on Wi-Fi you trust. Off: local devices can be reached on every network. Your internet always stays in WireGuard; only the fixed home-network address ranges are opened (never what a Wi-Fi claims is local), and the VPN's own DNS and networks always stay in the tunnel.\n- Aspida reads the Wi-Fi name also when you open the app (Android hides it from background apps unless Location is \"Allow all the time\"); Home asks for \"Allow all the time\" when trusted Wi-Fi needs it.\n- **Trusted networks** button under it opens the new \"Trusted Wi-Fi\" card on the VPN tab (also used by the Auto tunnel mode).\n- Clearer text for the Auto tunnel mode.\n- New installs: \"Use the tunnel\" starts on Always once you add a WireGuard server (your current choice is kept).\n- The power button is animated: it glows and spins while starting, sends out a wave when protection turns on, and fades back to grey when it turns off.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- **Fixed: connections Aspida stopped (ad servers, blocked apps) stayed in its connection table for up to 30 minutes.** After heavy browsing that meant thousands of dead entries, more memory and a little more work for every packet. They now leave within about a minute.\n- **Mobile data that doesn't tell its packet size**: Aspida now assumes a safe size (1280), so the tunnel can't stall with \"message too long\".\n- **Home: \"Keep Aspida running\"**: turns off battery limits (Allow) and, on Xiaomi phones, opens the Autostart list to turn Aspida on. Each step shows \"Done\" once done; the card goes away when both are done (some phones reset the battery setting after a restart, so allowing it once is enough).\n- Turning Aspida on (or changing a setting) while a restart was already waiting no longer builds the VPN twice.\n- Firefox account and sync connections (no ads) go straight through instead of being filtered.\n- Debug log: the same problem repeated is shown once with a count; open connections are broken down (finished, stopped by Aspida).\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.5.8",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.6.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 37018041,
+  "size": 37262489,
   "stars": 0,
-  "version": "v1.5.8",
+  "version": "v1.6.1",
   "versions": [
+   {
+    "d": "2026-12-21T09:12:16Z",
+    "n": 5,
+    "v": "v1.6.1"
+   },
+   {
+    "d": "2026-12-21T07:21:45Z",
+    "n": 6,
+    "v": "v1.6.0"
+   },
    {
     "d": "2026-12-20T23:35:07Z",
     "n": 11,
@@ -529,8 +539,8 @@
   "created": "2026-12-16T13:54:32Z",
   "date": "2026-12-21T01:57:38Z",
   "download": "https://github.com/polemarxos/Android-Balloon-Siege/releases/download/v0.4.1-build17/BalloonSiege.apk",
-  "downloads": 6,
-  "downloadsLatest": 2,
+  "downloads": 7,
+  "downloadsLatest": 3,
   "file": "BalloonSiege.apk",
   "forks": 0,
   "issues": 0,
@@ -553,7 +563,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:57:38Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.4.1-build17"
    },
    {
@@ -565,25 +575,45 @@
  },
  "board-game-studio": {
   "created": "2026-12-15T09:23:40Z",
-  "date": "2026-12-21T03:36:16Z",
-  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.13.0/BoardGameStudio-portable-win-x64.zip",
-  "downloads": 44,
-  "downloadsLatest": 4,
+  "date": "2026-12-21T12:28:21Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.15.0/BoardGameStudio-portable-win-x64.zip",
+  "downloads": 56,
+  "downloadsLatest": 0,
   "file": "BoardGameStudio-portable-win-x64.zip",
   "forks": 0,
   "issues": 0,
-  "notes": "- **Rules (advanced) → Fix problems / Change… no longer overflow the AI's memory** on big games: they now use the same\n  size-safe way as the automatic build (long rules are changed by small edits).\n- **Safer signing keys:** new games get a random 20-character key password (before it was the game's short name + the\n  year, easy to guess). Games you already have keep their key and password. The *Make the app* page no longer shows the\n  password on screen.\n- **Home screen:** the \"may differ from the rulebook\" list keeps every item's buttons on the right and no longer cuts\n  off the last items; the *My games* strip fits the window width without an extra scroll bar; the *Table* choice shows\n  its whole text; tooltips explain every main button.\n- **Check the cards:** long card texts wrap instead of being cut, and the text column uses the window's width.\n- **Rulebook and pictures page:** the file list has its intended width (it was squeezed to a narrow strip) and its\n  title is no longer cut.\n- **Make your game / Cut out cards:** the boxes leave room for bigger text, so the last choice (\"Dice: push your luck\")\n  and its help are no longer cut off.\n- Quick fixes without the AI no longer guess \"me.…\" for a player value written alone (that can be wrong inside\n  `p => …`); the AI handles that case. A Gemini model typed as \"models/…\" also works.",
+  "notes": "Nine new tested sample games, one for each kind of game the engine could not do well before, and the engine changes\nthey needed. When a rulebook sounds like one of them, the AI gets the closest one as an extra example.\n- **Reaction cards** (e.g. an Assassin that strikes back when a Guard chooses you): a card's `onChosen` runs when its\n  holder is chosen, with `chooser` and `by` (the card that chose); the new op `cancel` stops the rest of that effect.\n- **Play direction** can change during the game (Uno's Reverse): a global var `direction` (1 / −1) is followed by the\n  turn order, `next()` and `prev()`.\n- **Grid lines and gravity** (Connect Four): `ray`, `dirs`, `takeWhile`.\n- **Routes and maps** (Ticket to Ride): `connected(a, b, ok)`, `path(a, b, ok)`; graph spaces have a `name`.\n- **Monsters that chase heroes** (co-op adventures): `towards(a, b)` gives the next step; an unowned piece's player\n  zones read as empty instead of stopping the game.\n- **Dice keep and reroll + score sheet** (Yahtzee): choose several of the rolled dice; playerVars with `\"sheet\": true`\n  are shown in a 📋 score sheet table (all players × all boxes).\n- **Pick a team** (The Resistance): new choice kind `players` (several players).\n- **Everyone answers at once** now gives the option ids (`votes[p] == 'yes'`), as a single answer does — before it gave\n  the option's number, so such votes never counted.\n- The rules checker knows the new op, functions and choice kind; RULES-FORMAT.md has a pattern for each kind of game.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.13.0",
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.15.0",
   "screenshots": [
    "docs/screenshots/home.png",
    "docs/screenshots/phone-games.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 73330965,
+  "size": 73369584,
   "stars": 0,
-  "version": "1.13.0",
+  "version": "1.15.0",
   "versions": [
+   {
+    "d": "2026-12-21T12:28:21Z",
+    "n": 0,
+    "v": "1.15.0"
+   },
+   {
+    "d": "2026-12-21T11:47:06Z",
+    "n": 4,
+    "v": "1.14.1"
+   },
+   {
+    "d": "2026-12-21T09:37:38Z",
+    "n": 4,
+    "v": "1.14.0"
+   },
+   {
+    "d": "2026-12-21T08:00:23Z",
+    "n": 4,
+    "v": "1.13.1"
+   },
    {
     "d": "2026-12-21T03:36:16Z",
     "n": 4,
@@ -1131,15 +1161,15 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-21T04:24:44Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.61/Evolution-Windows.zip",
-  "downloads": 82,
+  "date": "2026-12-21T09:46:24Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.62/Evolution-Windows.zip",
+  "downloads": 83,
   "downloadsLatest": 1,
   "file": "Evolution-Windows.zip",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.61",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.62",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-child-copying.jpg",
@@ -1150,10 +1180,15 @@
    "docs/screenshots/07-maglev.jpg",
    "docs/screenshots/08-spacewalk.jpg"
   ],
-  "size": 173112777,
+  "size": 173115756,
   "stars": 0,
-  "version": "v0.1.61",
+  "version": "v0.1.62",
   "versions": [
+   {
+    "d": "2026-12-21T09:46:24Z",
+    "n": 1,
+    "v": "v0.1.62"
+   },
    {
     "d": "2026-12-21T04:24:44Z",
     "n": 1,
@@ -1348,27 +1383,22 @@
     "d": "2026-11-29T21:10:12Z",
     "n": 3,
     "v": "v0.1.23"
-   },
-   {
-    "d": "2026-11-29T19:58:55Z",
-    "n": 1,
-    "v": "v0.1.22"
    }
   ]
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-21T06:36:10Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.13.0/Faros.apk",
-  "downloads": 83,
-  "downloadsLatest": 3,
+  "date": "2026-12-21T12:36:45Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.19.0/Faros.apk",
+  "downloads": 103,
+  "downloadsLatest": 0,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Fires: one icon for every fire (white flame on a filled circle). Small spots: very light yellow at 2 MW → light amber at 9 MW; strong fires: orange at 10 MW → red → deep red at 300+ MW\n- Map: every fire dot has a white flame inside; small spots 22 dp so they are easy to see, strong ones 24 → 36 dp by MW\n- Small spots are hidden by default (switch \"Hide small spots\" in the Fires list and in Settings)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Beach wind and sea are downloaded only when the beaches are on screen (Beaches page or the beaches map layer), not at every refresh (about 6–7 MB less each time)\n- Open-Meteo \"too many requests\" (HTTP 429): the app waits and tries again instead of failing (snow, beaches)\n- A second refresh started a few seconds after the first is skipped\n- The Blue Flag beach list now lives in this repo (data/beaches.json, weekly \"Beach list\" workflow), no longer in Aigialos\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.13.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.19.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -1376,15 +1406,51 @@
    "store/screenshots/4.png",
    "store/screenshots/5.png",
    "store/screenshots/6.png",
-   "store/screenshots/7.png"
+   "store/screenshots/7.png",
+   "store/screenshots/8.png"
   ],
-  "size": 4389691,
+  "size": 5006114,
   "stars": 0,
-  "version": "v1.13.0",
+  "version": "v1.19.0",
   "versions": [
    {
-    "d": "2026-12-21T06:36:10Z",
+    "d": "2026-12-21T12:36:45Z",
+    "n": 0,
+    "v": "v1.19.0"
+   },
+   {
+    "d": "2026-12-21T11:04:55Z",
     "n": 3,
+    "v": "v1.18.1"
+   },
+   {
+    "d": "2026-12-21T10:30:34Z",
+    "n": 3,
+    "v": "v1.18.0"
+   },
+   {
+    "d": "2026-12-21T09:49:55Z",
+    "n": 4,
+    "v": "v1.17.0"
+   },
+   {
+    "d": "2026-12-21T09:24:10Z",
+    "n": 3,
+    "v": "v1.16.0"
+   },
+   {
+    "d": "2026-12-21T08:49:15Z",
+    "n": 3,
+    "v": "v1.15.0"
+   },
+   {
+    "d": "2026-12-21T08:03:28Z",
+    "n": 3,
+    "v": "v1.14.0"
+   },
+   {
+    "d": "2026-12-21T06:36:10Z",
+    "n": 4,
     "v": "v1.13.0"
    },
    {
@@ -1526,25 +1592,35 @@
  },
  "fotogramma": {
   "created": "2026-12-16T21:07:20Z",
-  "date": "2026-12-19T18:03:32Z",
-  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.7.1/Fotogramma-Setup-2.7.1.exe",
-  "downloads": 88,
-  "downloadsLatest": 8,
-  "file": "Fotogramma-Setup-2.7.1.exe",
+  "date": "2026-12-21T08:12:24Z",
+  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.8.1/Fotogramma-Setup-2.8.1.exe",
+  "downloads": 96,
+  "downloadsLatest": 5,
+  "file": "Fotogramma-Setup-2.8.1.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Οι λίστες επιλογής ανοίγουν όσο φαρδιές χρειάζεται, ώστε να φαίνονται ολόκληρα τα μεγάλα ονόματα (π.χ. υπότιτλοι με το όνομα της ταινίας)· όταν η επιλογή δεν χωρά στο πεδίο, φαίνεται ολόκληρη περνώντας το ποντίκι από πάνω.\n- Υπότιτλοι του βίντεο στον Editor: πρώτα η γλώσσα (π.χ. «#1 · Ελληνικά (gre) · subrip»)· το όνομα του βίντεο μόνο όταν υπάρχουν πολλά βίντεο με υπότιτλους.\n\n**Λήψη:** `Fotogramma-Setup-2.7.1.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.7.1.zip` (φορητό).",
+  "notes": "- Το κουμπί εισαγωγής δίπλα στα «Αρχεία»/«FX» έγινε εικονίδιο «+», ώστε να χωρά στη στενή στήλη (κοβόταν).\n\n**Λήψη:** `Fotogramma-Setup-2.8.1.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.8.1.zip` (φορητό).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.7.1",
+  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.8.1",
   "screenshots": [
    "docs/screenshots/1-editor.png",
    "docs/screenshots/2-batch.png",
    "docs/screenshots/3-preset.png"
   ],
-  "size": 62868768,
+  "size": 62867904,
   "stars": 0,
-  "version": "2.7.1",
+  "version": "2.8.1",
   "versions": [
+   {
+    "d": "2026-12-21T08:12:24Z",
+    "n": 5,
+    "v": "2.8.1"
+   },
+   {
+    "d": "2026-12-21T08:05:06Z",
+    "n": 3,
+    "v": "2.8.0"
+   },
    {
     "d": "2026-12-19T18:03:32Z",
     "n": 8,
@@ -2757,17 +2833,17 @@
  },
  "phonevitals": {
   "created": "2026-12-15T01:11:50Z",
-  "date": "2026-12-16T14:08:19Z",
-  "download": "https://github.com/polemarxos/Android-PhoneVitals/releases/download/v1.18.0/PhoneVitals.apk",
-  "downloads": 228,
-  "downloadsLatest": 19,
+  "date": "2026-12-21T11:42:07Z",
+  "download": "https://github.com/polemarxos/Android-PhoneVitals/releases/download/v1.18.1/PhoneVitals.apk",
+  "downloads": 237,
+  "downloadsLatest": 9,
   "file": "PhoneVitals.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- **New look** across the app: rounded cards with a thin border and an icon by each title, calmer colours and clearer text sizes.\n- **Monitor:** a battery ring with % and charging state, with temperature, current, watts and voltage beside it; processor tiles (CPU, GPU, heat); all graphs in one **History** card where you pick the graph and the range.\n- **Battery usage:** the summary as tiles (drop per hour, screen on, battery used, deep sleep, max temperatures, mAh); each app as one clean row (icon, name, mAh, bar, then time, %/h and mA).\n- Widgets: slightly stronger tiles and rounder corners.\n- Fixed: a widget's tap action didn't change (tiles kept opening their screen after choosing e.g. *Turns the overlay on/off*).\n- Fixed: dragging a tile in the widget preview sometimes didn't move it.\n\n### Install\nDownload **PhoneVitals.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Battery usage: **Screen on** now counts all the time the screen was on off the charger, lock screen included, the same way as the widget and the overlay (it added up only the time an app was known to be on screen, so it was lower than the widget). The apps' own total is still in the note under it.\n\n### Install\nDownload **PhoneVitals.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-PhoneVitals/releases/tag/v1.18.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-PhoneVitals/releases/tag/v1.18.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -2775,8 +2851,13 @@
   ],
   "size": 2756762,
   "stars": 0,
-  "version": "v1.18.0",
+  "version": "v1.18.1",
   "versions": [
+   {
+    "d": "2026-12-21T11:42:07Z",
+    "n": 9,
+    "v": "v1.18.1"
+   },
    {
     "d": "2026-12-16T14:08:19Z",
     "n": 19,
