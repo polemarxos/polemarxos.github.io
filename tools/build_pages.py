@@ -190,6 +190,13 @@ SCHEMA_CATEGORY = {"games": "GameApplication", "media": "MultimediaApplication",
                    "ai": "UtilitiesApplication", "tools": "UtilitiesApplication"}
 
 WIN_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zm8.5-1.2L21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zm8.5 0H21V21l-9.5-1.3z"/></svg>'
+GLOBE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8M12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4M4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4zm.8 2h2.9c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16M8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.3 6.7 8 8m4 12c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4m2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4m.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6m1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4z"/></svg>'
+
+
+def plat_svg(pid):
+    return WIN_SVG if pid == "windows" else GLOBE_SVG if pid == "web" else DROID_SVG
+
+
 DROID_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10h12v7a1 1 0 0 1-1 1h-1v3h-2v-3h-4v3H8v-3H7a1 1 0 0 1-1-1zm-3 0h2v6H3zm16 0h2v6h-2zM7.2 9a4.9 4.9 0 0 1 2.3-3.7L8.4 3.6l.6-.4 1.2 1.8a5.7 5.7 0 0 1 3.6 0l1.2-1.8.6.4-1.1 1.7A4.9 4.9 0 0 1 16.8 9zm2.6-2a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4m4.4 0a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4"/></svg>'
 DL_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>'
 THEME_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z"/></svg>'
@@ -228,6 +235,13 @@ def L(o, lang):
 
 def home_url(lang):
     return "/" if lang == "el" else "/en/"
+
+
+def page_url(app, lang):
+    """Where a tile leads: a web page entry opens the page itself, every other app its app page."""
+    if app.get("url"):
+        return app["url"] + ("" if lang == "el" else "?lang=en")
+    return app_url(app, lang)
 
 
 def app_url(app, lang):
@@ -361,7 +375,7 @@ def tile(app, live, lang):
         v = None
     words = " ".join([app["name"], app["repo"], L(app["tagline"], "el"), L(app["tagline"], "en"),
                       L(app["description"], lang), " ".join((app.get("features") or {}).get(lang) or [])]).lower()
-    return (f'<a class="tile" href="{app_url(app, lang)}" data-id="{e(app["id"])}" data-platform="{app["platform"]}" '
+    return (f'<a class="tile" href="{page_url(app, lang)}" data-id="{e(app["id"])}" data-platform="{app["platform"]}" '
             f'data-cat="{app["category"]}" data-words="{e(words)}">'
             f'{icon_html(app, live)}<div><h3>{e(app["name"])}{badge}</h3><p>{e(L(app["tagline"], lang))}</p>'
             + (f'<span class="ver">{e(v)}</span>' if v else "") + "</div></a>")
@@ -393,10 +407,10 @@ def new_row(cfg, live, lang, plat, newest, rss):
     cards = []
     for a in newest:
         cards.append(
-            f'<a class="new-card" href="{app_url(a, lang)}">{icon_html(a, live)}'
+            f'<a class="new-card" href="{page_url(a, lang)}">{icon_html(a, live)}'
             f'<div><span class="new-date">{e(fmt_date(added_date(a, live), lang))}</span>'
             f'<h3>{e(a["name"])}</h3><p>{e(L(a["tagline"], lang))}</p></div></a>')
-    icon = WIN_SVG if plat["id"] == "windows" else DROID_SVG
+    icon = plat_svg(plat["id"])
     link = f'<a class="rss" href="{rss}" title="RSS">{RSS_SVG}RSS</a>' if rss else ""
     return (f'<div class="new-block" data-platform="{plat["id"]}"><h2 class="section-title new-title">{icon}'
             f'{e(t["new_apps"])} · {e(L(plat, lang))}{link}</h2>'
@@ -410,7 +424,7 @@ def build_home(cfg, live, lang):
     desc = t["home_desc"].format(names=names)
     item_list = {
         "@context": "https://schema.org", "@type": "ItemList", "name": t["home_title"],
-        "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + app_url(a, lang), "name": a["name"]}
+        "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + page_url(a, lang), "name": a["name"]}
                             for i, a in enumerate(apps)],
     }
     extra = f'<script type="application/ld+json">{json.dumps(item_list, ensure_ascii=False)}</script>\n'
@@ -418,7 +432,7 @@ def build_home(cfg, live, lang):
     out.append(f'<main id="view" class="home">\n<section class="hero"><h1>{e(t["hero_title"])}</h1><p>{e(t["hero_text"])}</p></section>')
     seg = "".join(
         f'<button type="button" class="seg-btn" data-platform="{p["id"]}" aria-pressed="{str(p["id"] == "windows").lower()}">'
-        f'{WIN_SVG if p["id"] == "windows" else DROID_SVG}<span>{e(L(p, lang))}</span>'
+        f'{plat_svg(p["id"])}<span>{e(L(p, lang))}</span>'
         f'<small>{sum(1 for a in apps if a["platform"] == p["id"])}</small></button>' for p in cfg["platforms"])
     out.append(new_apps_block(cfg, live, lang))
     out.append(f'<div class="seg" role="group">{seg}</div>')
@@ -961,6 +975,10 @@ def main():
         write(home_url(lang) + "index.html", build_home(cfg, live, lang))
         urls.append(home_url(lang))
         for app in cfg["apps"]:
+            if app.get("url"):  # web page: it is its own page
+                if lang == "el":
+                    urls.append(app["url"])
+                continue
             write(app_url(app, lang) + "index.html", build_app(cfg, live, app, lang))
             urls.append(app_url(app, lang))
             if HISTORY.get(app["id"]):
@@ -969,9 +987,12 @@ def main():
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    web = {a["url"] for a in cfg["apps"] if a.get("url")}
     for u in urls:
         el = u[3:] if u.startswith("/en/") else u
         en = "/en" + el if el != "/" else "/en/"
+        if u in web:  # one page for both languages, English by ?lang=en
+            el, en = u, u + "?lang=en"
         sm.append(f"<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod>"
                   f'<xhtml:link rel="alternate" hreflang="el" href="{SITE}{el}"/>'
                   f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{en}"/></url>')

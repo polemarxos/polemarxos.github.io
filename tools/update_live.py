@@ -225,6 +225,8 @@ def main():
         f.write("\n")
     out, history = {}, {}
     for app in cfg["apps"] + auto:
+        if app.get("platform") == "web":  # web pages have no release of their own
+            continue
         repo = app["repo"]
         info = {}
         meta = api(f"/repos/{owner}/{repo}") or {}

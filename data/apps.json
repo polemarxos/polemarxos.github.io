@@ -17,6 +17,11 @@
       "id": "android",
       "el": "Android",
       "en": "Android"
+    },
+    {
+      "id": "web",
+      "el": "Ιστοσελίδες",
+      "en": "Web pages"
     }
   ],
   "categories": [
@@ -1641,6 +1646,27 @@
         "en": "Free balloon popping action game for Android"
       },
       "self_update": true
+    },
+    {
+      "id": "adbait-web",
+      "name": "AdBait Web",
+      "platform": "web",
+      "category": "system",
+      "repo": "Android-AdBait",
+      "url": "/adbait/",
+      "icon": "icons/adbait.png",
+      "tagline": {
+        "el": "Έλεγχος ad blocker στον browser του υπολογιστή.",
+        "en": "Ad blocker test in your computer's browser."
+      },
+      "description": {
+        "el": "Ελέγχει αν ο browser σου και ό,τι ad blocker έχεις σταματούν δίκτυα διαφημίσεων, trackers, κρυφά κουτιά διαφημίσεων και κρυπτογραφημένο DNS. Ίδιες λίστες με το AdBait για Android.",
+        "en": "Checks whether your browser and whatever ad blocker you use stop ad networks, trackers, hidden ad boxes and encrypted DNS. Same lists as AdBait for Android."
+      },
+      "features": {
+        "el": [],
+        "en": []
+      }
     }
   ]
 }

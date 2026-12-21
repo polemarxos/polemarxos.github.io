@@ -41,6 +41,7 @@ Repos that must never appear go in the `hidden` list at the top of `apps.json`.
 ## Adding an app
 
 1. Add an entry to `data/apps.json` (copy an existing one; `platform` is `windows` or `android`).
+   For a web page (the **Web pages** tab) use `platform` `web` and a `url` (e.g. `/adbait/`): its tile opens that page directly, with `?lang=en` from the English site, and it gets no app page or download stats.
 2. Put its icon in `icons/` as a PNG (256×256 is enough).
 3. Push. The workflow fills in the version and download link.
 

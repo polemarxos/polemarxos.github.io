@@ -74,7 +74,7 @@ footer{margin-top:30px;color:var(--muted);font-size:14px}a{color:var(--amber)}
   <a class="btn" href="../app/adbait/" data-t="getApp"></a>
 </div>
 
-<footer><span data-t="footer"></span> · <a href="../">polemarxos.github.io</a></footer>
+<footer><span data-t="footer"></span> · <a href="../#web">polemarxos.github.io</a></footer>
 <div class="baits" id="baits" aria-hidden="true"></div>
 </main>
 <script>
@@ -106,7 +106,7 @@ const METHOD={
 };
 const BAITS=[["c-adsbygoogle","ins","adsbygoogle"],["c-adbanner","div","ad-banner"],["c-adsbox","div","adsbox"],["c-adslot","div","",'ad_slot'],["c-sponsored","div","sponsored-content"],["c-textads","div","textads banner-ads"],["c-advert","div","advertisement"],["c-gptad","div","","div-gpt-ad-1234567890"]];
 const DOHS=[["doh-google","dns.google","https://dns.google/resolve?name=example.com&type=A"],["doh-cloudflare","cloudflare-dns.com","https://cloudflare-dns.com/dns-query?name=example.com&type=A"],["doh-quad9","dns.quad9.net","https://dns.quad9.net:5053/dns-query?name=example.com&type=A"]];
-let lang=(localStorage.getItem("ab-lang")||(navigator.language||"en").slice(0,2))==="el"?"el":"en",data=FALLBACK,last=null,aiMode=false;
+let lang=(new URLSearchParams(location.search).get("lang")||localStorage.getItem("ab-lang")||(navigator.language||"en").slice(0,2))==="el"?"el":"en",data=FALLBACK,last=null,aiMode=false;
 const $=id=>document.getElementById(id),t=(k,v={})=>(TX[lang][k]||k).replace(/\{(\w)\}/g,(_,x)=>v[x]);
 function paint(){document.documentElement.lang=lang;document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));$("lang").textContent=lang==="el"?"English":"Ελληνικά";$("start").textContent=t(last?"again":"start");$("ver").textContent=t("ver",{v:data.version});if(last)show(last)}
 $("lang").onclick=()=>{lang=lang==="el"?"en":"el";localStorage.setItem("ab-lang",lang);paint()};

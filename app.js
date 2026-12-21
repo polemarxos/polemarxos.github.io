@@ -34,7 +34,7 @@
   const home = $("main.home");
   const q = $("#q");
   if (home) {
-    let platform = (location.hash.match(/^#(windows|android)$/) || [])[1] || store.get("platform") || "windows";
+    let platform = (location.hash.match(/^#(windows|android|web)$/) || [])[1] || store.get("platform") || "windows";
     let category = "all";
     const tiles = [...home.querySelectorAll(".tile")];
     const apply = () => {
