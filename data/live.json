@@ -105,16 +105,16 @@
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
-  "date": "2026-12-20T17:27:23Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.55/AshenCrown-Windows.zip",
+  "date": "2026-12-21T01:56:08Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.56/AshenCrown-Windows.zip",
   "downloads": 63,
-  "downloadsLatest": 2,
+  "downloadsLatest": 0,
   "file": "AshenCrown-Windows.zip",
   "forks": 0,
   "issues": 0,
-  "notes": "Windows build 0.3.55 from 1171d2efe72e2d536a28badb793204c3fdb3189b. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+  "notes": "Windows build 0.3.56 from 4d6525dd7a9082c7e2a2f3bd47634468ab239dff. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.55",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.56",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -125,10 +125,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 584555707,
+  "size": 585166949,
   "stars": 0,
-  "version": "v0.3.55",
+  "version": "v0.3.56",
   "versions": [
+   {
+    "d": "2026-12-21T01:56:08Z",
+    "n": 0,
+    "v": "v0.3.56"
+   },
    {
     "d": "2026-12-20T17:27:23Z",
     "n": 2,
@@ -323,11 +328,6 @@
     "d": "2026-12-15T18:09:24Z",
     "n": 1,
     "v": "v0.2.13"
-   },
-   {
-    "d": "2026-12-15T18:03:24Z",
-    "n": 1,
-    "v": "v0.1.12"
    }
   ]
  },
@@ -527,16 +527,16 @@
  },
  "balloon-siege": {
   "created": "2026-12-16T13:54:32Z",
-  "date": "2026-12-17T00:00:58Z",
-  "download": "https://github.com/polemarxos/Android-Balloon-Siege/releases/download/v0.4.0-build15/BalloonSiege.apk",
+  "date": "2026-12-21T01:57:38Z",
+  "download": "https://github.com/polemarxos/Android-Balloon-Siege/releases/download/v0.4.1-build17/BalloonSiege.apk",
   "downloads": 4,
-  "downloadsLatest": 4,
+  "downloadsLatest": 0,
   "file": "BalloonSiege.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "Places have their own tricks: icy ground at Mt Fuji, soft sand at Giza, wind gusts in London and Sydney, moving platforms in New York, springs in Rio (push up to jump), floating platforms in Venice and conveyor belts on the Great Wall. Every boss has its own trick and look: King Bloat belly-flops, Madame Puff spits balloons, Baron Gust blows you away, Count Inflato splits in two and Emperor Pop does it all. New power-ups: Triple wire, Laser and Magnet. Pick up a second weapon and both work together for 8 seconds. Shop upgrades: Head Start, Long Power, Lucky Pops, Shield Start and Second Chance (switch them on and off). Difficulty: Easy, Normal or Arcade (one life, double gold). Better scoring: a chain bar, TOP POP bonus and a PERFECT AIM bonus for clearing a stage without missing. Clearer power-ups: timers on the top bar, icons, items blink before they vanish, and a power-up is sure to drop if none has for a while. Co-op: each player has their own colour, and an arrow points to a mate who needs help. Graphics: glow and colour grading, smoother edges, sharper shadows, shiny balloons that mirror the sky, fine surface detail, morning-to-sunset light across each place, layered hills, sun rays, fluffy clouds and a graphics quality setting. Real Kenney landmarks (New York skyline, London houses, Sydney ships, the Great Wall's towers and more), swaying trees, water with waves, birds, and weather for each place. Animations: the hero spins when hit, squashes on landing, picks things up, watches the balloons, high-fives in co-op and gets nervous when time runs low; balloons pop into shape, flinch from your harpoon and sweat; balls of dust, sparks and puffs; sliding menus, a balloon wipe between stages, flying stars and coins and a little hero walking the map. Music (Juhani Junkala, CC0) and recorded sounds (Kenney and others, CC0); the music speeds up in the last ten seconds.",
+  "notes": "Auto update: the game finds new versions by itself, downloads them in the background and offers INSTALL on the title screen (Settings > Updates: Auto or Ask). Heroes: choose from 21 characters in the shop; 5 new wires and 3 new pop effects. Easier to read: one clear font for menus, buttons, prices and the top bar. The version number is shown in Settings.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Balloon-Siege/releases/tag/v0.4.0-build15",
+  "releaseUrl": "https://github.com/polemarxos/Android-Balloon-Siege/releases/tag/v0.4.1-build17",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -547,10 +547,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 29908907,
+  "size": 30909159,
   "stars": 0,
-  "version": "v0.4.0-build15",
+  "version": "v0.4.1-build17",
   "versions": [
+   {
+    "d": "2026-12-21T01:57:38Z",
+    "n": 0,
+    "v": "v0.4.1-build17"
+   },
    {
     "d": "2026-12-17T00:00:58Z",
     "n": 4,
@@ -560,25 +565,30 @@
  },
  "board-game-studio": {
   "created": "2026-12-15T09:23:40Z",
-  "date": "2026-12-20T15:56:30Z",
-  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.11.0/BoardGameStudio-portable-win-x64.zip",
-  "downloads": 36,
-  "downloadsLatest": 6,
+  "date": "2026-12-21T01:32:35Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.11.1/BoardGameStudio-portable-win-x64.zip",
+  "downloads": 38,
+  "downloadsLatest": 2,
   "file": "BoardGameStudio-portable-win-x64.zip",
   "forks": 0,
   "issues": 0,
-  "notes": "- **Faster AI writing (guessing ahead):** while the built-in AI writes, the Studio guesses the next words from the text\n  it already has (card names, rule texts, JSON keys are copied a lot) and the AI checks several guesses in one step.\n  The AI still chooses every word itself, so the answers are the same — only faster. In a test about 60 % of the words\n  came from correct guesses; on a graphics card that means roughly 1.5–2× faster writing (on a processor the gain is\n  small). This is the same idea as Qwen's MTP, done in a way the Studio's AI engine supports today.\n- **Smaller pictures for the AI:** card pictures are shrunk to at most 896 pixels (board checks 768, rulebook pages\n  1600) before the AI looks at them — far fewer picture pieces to read, so the picture steps are much faster.\n- **Smooth computer turns (phone app):** computer players think in the background (a web worker), so the screen never\n  freezes while they decide. In a test with hard players the longest freeze went from 0.47 s to 0.03 s.\n- **Smaller, faster apps:** the pictures in apps and web versions are resized (cards 1000 px, rulebook pages 1800 px)\n  and saved as WebP (Google's cwebp, now next to the Studio) — usually several times smaller. The game folder itself\n  is not changed.",
+  "notes": "- **Fixed \"The context window is full … ThrowException\" in *Test with computer players and fix*.** A fix round sent the\n  whole rules file to the AI and asked for the whole file back; for big games the question plus the answer did not fit\n  in the AI's memory, and the build stopped. Now:\n  - long rules are fixed by **changes only** — the AI names what to change (\"cards/guard/onPlay\", \"end/when\" …) and\n    the Studio applies it, so the answer is small whatever the size of the game;\n  - the rules are sent compact, without the looks, rulebook pages and quick rules text (they are kept as they were);\n  - Game Maker / game-type games are fixed at that level (much smaller) instead of in the rules file;\n  - the AI's answer length is always fitted to the memory that is left, and a question that is really too long gives\n    a clear message (bigger model / online AI) instead of the engine error;\n  - if a fix round still cannot run, the build **keeps the best version so far and goes on** instead of stopping.\n  The same applies to *Tell the AI what to change*.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.11.0",
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.11.1",
   "screenshots": [
    "docs/screenshots/home.png",
    "docs/screenshots/phone-games.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 73302262,
+  "size": 73307817,
   "stars": 0,
-  "version": "1.11.0",
+  "version": "1.11.1",
   "versions": [
+   {
+    "d": "2026-12-21T01:32:35Z",
+    "n": 2,
+    "v": "1.11.1"
+   },
    {
     "d": "2026-12-20T15:56:30Z",
     "n": 6,
@@ -638,16 +648,16 @@
  },
  "brickmates": {
   "created": "2026-12-16T12:22:17Z",
-  "date": "2026-12-19T06:09:19Z",
-  "download": "https://github.com/polemarxos/Android-Brickmates/releases/download/v0.4.1-build20/Brickmates.apk",
-  "downloads": 11,
-  "downloadsLatest": 7,
+  "date": "2026-12-21T01:36:13Z",
+  "download": "https://github.com/polemarxos/Android-Brickmates/releases/download/v0.4.2-build23/Brickmates.apk",
+  "downloads": 14,
+  "downloadsLatest": 3,
   "file": "Brickmates.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "No more messages over the field while the ball is in play: level messages show only before you serve, awards and rewards wait for the end of the level. Smoother online play: messages are sent in the background (no more freezes when the network is slow) and the ball on the joined phone glides instead of jumping. Magnet now pulls the ball toward your paddle as it comes to you (and still pulls power-ups). Style shop: tap an item to try it on in the preview, tap again to buy. Bolder, easier-to-read text everywhere. Event themes you own (or that are on now) show at the top of Themes. You can now see your name while you type it.",
+  "notes": "The game now updates itself: when a new version is out it offers to download and install it. Online play needs the newest version.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Brickmates/releases/tag/v0.4.1-build20",
+  "releaseUrl": "https://github.com/polemarxos/Android-Brickmates/releases/tag/v0.4.2-build23",
   "screenshots": [
    "hub/shots/1.jpg",
    "hub/shots/2.jpg",
@@ -658,10 +668,15 @@
    "hub/shots/7.jpg",
    "hub/shots/8.jpg"
   ],
-  "size": 23329533,
+  "size": 24331345,
   "stars": 0,
-  "version": "v0.4.1-build20",
+  "version": "v0.4.2-build23",
   "versions": [
+   {
+    "d": "2026-12-21T01:36:13Z",
+    "n": 3,
+    "v": "v0.4.2-build23"
+   },
    {
     "d": "2026-12-19T06:09:19Z",
     "n": 7,
@@ -787,16 +802,16 @@
  },
  "dungeon-draft": {
   "created": "2026-12-15T00:35:28Z",
-  "date": "2026-12-19T13:11:32Z",
-  "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.8.0-build60/DungeonDraft.apk",
-  "downloads": 88,
-  "downloadsLatest": 7,
+  "date": "2026-12-21T01:39:41Z",
+  "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.9.0-build63/DungeonDraft.apk",
+  "downloads": 90,
+  "downloadsLatest": 0,
   "file": "DungeonDraft.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "Cloud save with an account: Menu > Cloud save > Create account (username and password). Your progress, the run in progress, your name and settings are saved online by themselves a few seconds after every change. On another phone, sign in with the same username and password; the game shows the saved progress and asks before replacing this phone's. Your save is encrypted with your password, which never leaves the phone. When you create the account you get a recovery key: it's the only way to set a new password if you forget yours. Fixed: on the title screen the menu was too short and Close covered 'How to play'. The menu now fits its buttons everywhere.",
+  "notes": "Auto update: when a new version is out, the title screen offers it with what's new, downloads it and opens Android's installer. The first time, Android asks you to allow installs from Dungeon Draft. Your progress stays. Until you update, Play together and the Daily leaderboard are locked; solo play still works, and offline nothing is locked.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/tag/v0.8.0-build60",
+  "releaseUrl": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/tag/v0.9.0-build63",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -804,10 +819,20 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 33800785,
+  "size": 34797253,
   "stars": 0,
-  "version": "v0.8.0-build60",
+  "version": "v0.9.0-build63",
   "versions": [
+   {
+    "d": "2026-12-21T01:39:41Z",
+    "n": 0,
+    "v": "v0.9.0-build63"
+   },
+   {
+    "d": "2026-12-21T01:00:39Z",
+    "n": 2,
+    "v": "test-rpg-gear-build61"
+   },
    {
     "d": "2026-12-19T13:11:32Z",
     "n": 7,
@@ -997,16 +1022,6 @@
     "d": "2026-12-15T18:31:48Z",
     "n": 3,
     "v": "v0.5.0-build18"
-   },
-   {
-    "d": "2026-12-15T18:18:21Z",
-    "n": 2,
-    "v": "v0.5.0-build17"
-   },
-   {
-    "d": "2026-12-15T18:05:00Z",
-    "n": 2,
-    "v": "v0.5.0-build16"
    }
   ]
  },
@@ -1106,15 +1121,15 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-20T19:16:07Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.59/Evolution-Windows.zip",
-  "downloads": 80,
-  "downloadsLatest": 2,
+  "date": "2026-12-21T00:58:31Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.60/Evolution-Windows.zip",
+  "downloads": 81,
+  "downloadsLatest": 1,
   "file": "Evolution-Windows.zip",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.59",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.60",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-child-copying.jpg",
@@ -1125,10 +1140,15 @@
    "docs/screenshots/07-harbour.jpg",
    "docs/screenshots/08-space-station.jpg"
   ],
-  "size": 173109642,
+  "size": 173112646,
   "stars": 0,
-  "version": "v0.1.59",
+  "version": "v0.1.60",
   "versions": [
+   {
+    "d": "2026-12-21T00:58:31Z",
+    "n": 1,
+    "v": "v0.1.60"
+   },
    {
     "d": "2026-12-20T19:16:07Z",
     "n": 2,
@@ -1323,27 +1343,22 @@
     "d": "2026-11-29T13:28:20Z",
     "n": 2,
     "v": "v0.1.21"
-   },
-   {
-    "d": "2026-11-29T08:02:22Z",
-    "n": 1,
-    "v": "v0.1.20"
    }
   ]
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-21T00:19:41Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.7.3/Faros.apk",
-  "downloads": 53,
+  "date": "2026-12-21T01:34:24Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.8.1/Faros.apk",
+  "downloads": 58,
   "downloadsLatest": 2,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Strikes: the \"Alerts for all strikes\" switch (schools, hospitals, public sector and others, not only transport) is now also in the Strikes tab, under the alerts note; the source note no longer talks only about transport\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Closed roads removed (the police bulletins also showed old events); the app is small again\n- Snow and Cameras are now two separate tabs in the bottom bar\n- Snow on the map is much easier to see: strong blue squares with the centimetres written on them, and a note that explains them\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.7.3",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.8.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -1351,10 +1366,20 @@
    "store/screenshots/4.png",
    "store/screenshots/5.png"
   ],
-  "size": 4303379,
+  "size": 4364047,
   "stars": 0,
-  "version": "v1.7.3",
+  "version": "v1.8.1",
   "versions": [
+   {
+    "d": "2026-12-21T01:34:24Z",
+    "n": 2,
+    "v": "v1.8.1"
+   },
+   {
+    "d": "2026-12-21T00:58:43Z",
+    "n": 3,
+    "v": "v1.8.0"
+   },
    {
     "d": "2026-12-21T00:19:41Z",
     "n": 2,
@@ -1557,16 +1582,16 @@
  },
  "highway-dodge": {
   "created": "2026-12-14T21:49:57Z",
-  "date": "2026-12-20T00:02:41Z",
-  "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.5-build50/HighwayDodge.apk",
-  "downloads": 60,
-  "downloadsLatest": 3,
+  "date": "2026-12-21T01:30:58Z",
+  "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.6-build53/HighwayDodge.apk",
+  "downloads": 61,
+  "downloadsLatest": 1,
   "file": "HighwayDodge.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "Car levels explained: tap LV on the title screen or in CARS to see all 10 levels, the km each one needs, what it gives (+2% coins per level, signature paint at 5, chrome rims and 1,000 coins at 10) and how far you are from the next one. The rear-view panel that appears when an ambulance or the police comes up behind you is now smaller and sits at the top right, so it no longer covers the road ahead.",
+  "notes": "Auto update: the game now checks for new versions by itself. A new version downloads in the background, then TAP TO INSTALL appears above DRIVE. The first time, Android asks you to allow installs from Highway Dodge.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/tag/v0.8.5-build50",
+  "releaseUrl": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/tag/v0.8.6-build53",
   "screenshots": [
    "hub/shots/1.jpg",
    "hub/shots/2.jpg",
@@ -1577,10 +1602,15 @@
    "hub/shots/event.jpg",
    "hub/shots/fest1.jpg"
   ],
-  "size": 24724239,
+  "size": 25719319,
   "stars": 0,
-  "version": "v0.8.5-build50",
+  "version": "v0.8.6-build53",
   "versions": [
+   {
+    "d": "2026-12-21T01:30:58Z",
+    "n": 1,
+    "v": "v0.8.6-build53"
+   },
    {
     "d": "2026-12-20T00:02:41Z",
     "n": 3,
@@ -1757,16 +1787,16 @@
  },
  "meadow-snake": {
   "created": "2026-11-29T05:45:07Z",
-  "date": "2026-12-17T00:10:50Z",
-  "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.9.1-build49/MeadowSnake.apk",
-  "downloads": 137,
-  "downloadsLatest": 18,
+  "date": "2026-12-21T00:54:39Z",
+  "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.10.0-build50/MeadowSnake.apk",
+  "downloads": 140,
+  "downloadsLatest": 3,
   "file": "MeadowSnake.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "The event screen now lists every other event with its dates, including Valentine's Love and Easter (Pascha).",
+  "notes": "Auto-update: when a new version is out, the title screen shows an UPDATE bar. One tap downloads it inside the game and opens the installer (Android asks once to allow installs from Meadow Snake). Updated README.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Snake3D/releases/tag/v2.9.1-build49",
+  "releaseUrl": "https://github.com/polemarxos/Snake3D/releases/tag/v2.10.0-build50",
   "screenshots": [
    "docs/screenshots/1.jpg",
    "docs/screenshots/2.jpg",
@@ -1777,10 +1807,15 @@
    "docs/screenshots/7.jpg",
    "docs/screenshots/replay.gif"
   ],
-  "size": 23417253,
+  "size": 24212565,
   "stars": 0,
-  "version": "v2.9.1-build49",
+  "version": "v2.10.0-build50",
   "versions": [
+   {
+    "d": "2026-12-21T00:54:39Z",
+    "n": 3,
+    "v": "v2.10.0-build50"
+   },
    {
     "d": "2026-12-17T00:10:50Z",
     "n": 18,
@@ -1975,11 +2010,6 @@
     "d": "2026-11-29T13:07:15Z",
     "n": 1,
     "v": "v1.4.2-build10"
-   },
-   {
-    "d": "2026-11-29T12:59:18Z",
-    "n": 1,
-    "v": "v1.4.1-build9"
    }
   ]
  },
