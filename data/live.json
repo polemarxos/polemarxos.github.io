@@ -3,8 +3,8 @@
   "created": "2026-12-21T17:12:38Z",
   "date": "2026-12-21T18:09:56Z",
   "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.1.0/AdBait.apk",
-  "downloads": 8,
-  "downloadsLatest": 5,
+  "downloads": 11,
+  "downloadsLatest": 8,
   "file": "AdBait.apk",
   "forks": 0,
   "issues": 0,
@@ -23,7 +23,7 @@
   "versions": [
    {
     "d": "2026-12-21T18:09:56Z",
-    "n": 5,
+    "n": 8,
     "v": "v1.1.0"
    },
    {
@@ -37,8 +37,8 @@
   "created": "2026-12-20T16:33:07Z",
   "date": "2026-12-21T13:04:07Z",
   "download": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.3.0/Aigialos.apk",
-  "downloads": 14,
-  "downloadsLatest": 3,
+  "downloads": 16,
+  "downloadsLatest": 5,
   "file": "Aigialos.apk",
   "forks": 0,
   "issues": 0,
@@ -58,7 +58,7 @@
   "versions": [
    {
     "d": "2026-12-21T13:04:07Z",
-    "n": 3,
+    "n": 5,
     "v": "v1.3.0"
    },
    {
@@ -146,8 +146,8 @@
   "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-21T12:40:43Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.59/AshenCrown-Windows.zip",
-  "downloads": 68,
-  "downloadsLatest": 1,
+  "downloads": 70,
+  "downloadsLatest": 3,
   "file": "AshenCrown-Windows.zip",
   "forks": 0,
   "issues": 0,
@@ -170,7 +170,7 @@
   "versions": [
    {
     "d": "2026-12-21T12:40:43Z",
-    "n": 1,
+    "n": 3,
     "v": "v0.3.59"
    },
    {
@@ -372,17 +372,17 @@
  },
  "aspida": {
   "created": "2026-12-14T23:43:05Z",
-  "date": "2026-12-21T20:29:55Z",
-  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.4/Aspida.apk",
-  "downloads": 220,
+  "date": "2026-12-21T21:08:05Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.5/Aspida.apk",
+  "downloads": 231,
   "downloadsLatest": 0,
   "file": "Aspida.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- **Block lists now match uBlock Origin's**, in the same groups:\n  - **Built-in**: uBlock filters (ads, privacy, bad sites, quick fixes, fixes for broken pages);\n  - **Ads**: EasyList, AdGuard Mobile Ads;\n  - **Privacy**: EasyPrivacy;\n  - **Multipurpose**: Peter Lowe's list;\n  - **Cookie notices**: EasyList/uBO and AdGuard/uBO;\n  - **Annoyances**: EasyList, AdGuard and uBlock annoyances;\n  - **Regions, languages**: Greek AdBlock Filter.\n\n  The old lists (AdGuard DNS filter, AdGuard Tracking, Fanboy and others) are removed, and their downloads deleted. Lists that are made of several files (like uBlock's) are downloaded whole. Aspida's own small list is always on.\n- **Almost every rule in these lists now works**:\n  - rules that **remove tracking parts from links** (`removeparam`);\n  - rules that **skip redirect pages** and go straight to the real link (`urlskip`);\n  - rules that **change a page's security settings or text** (`csp`, `permissions`, `replace`);\n  - rules for **one target site, one request method or one server address** (`to=`, `method=`, `ipaddress=`, `strict1p`).\n- **Hiding rules** that remove an attribute or class, hide everything else on a page, or apply only on some screen sizes now work.\n- **About 45 more page scripts**, the ones these lists use (81 in all):\n  - editing a site's data before it reads it (JSON, video playlists, video-ad lists);\n  - fixing links that go through ad redirects;\n  - stopping auto-refresh;\n  - hiding the signs anti-adblock scripts look for.\n- **Stand-in files, like uBlock**: when the lists block a file that a page waits for, Aspida now answers with a harmless stand-in instead of nothing. Examples: Google's video-ad system (the video then plays without ads), ad slots, analytics, tiny images and silent sound or video. Before, some video players waited forever.\n- **Ad servers that some sites need**: when a list blocks a whole server but makes an exception for a few sites (often a video player's ad system), Aspida's filtered browsers now go through Aspida's page rules for that server, as uBlock does. Everything on it stays blocked except what an exception allows, and Aspida doesn't even connect to the server unless a request to it is allowed. Other apps still have these servers blocked by name, exactly as before.\n- Hiding inside sealed parts of pages (`:shadow()`), rules that check a request's headers, and the last page scripts in your lists now work: **every rule in your lists is used** except the ones skipped on purpose (rules that would block too much, rules cancelled by other rules, and rules Aspida doesn't need).\n- **Faster, lighter browsing**: browsers open several connections to a site at once and drop the extras. Aspida had already connected to the real server for each one and threw that work away. It now keeps those connections for a few seconds and gives them to the browser's next connection to the same site, so pages load a little faster with less data and battery.\n- **Apps can't get around the blocking with their own encrypted DNS** any more:\n  - DNS over HTTPS by name (dns.google, cloudflare-dns.com, …) or straight to a DNS server's address (8.8.8.8, 1.1.1.1, …);\n  - DNS over TLS (port 853);\n  - DNS over QUIC.\n\n  Apps then use the phone's normal DNS, which Aspida filters. Filtered browsers (like Firefox with \"Max protection\") keep their secure DNS: Aspida answers it itself, with the same blocking. Web pages (ad scripts) that try to use encrypted DNS themselves are stopped. Android's own Private DNS setting is not touched.\n- **Blocked requests now fail, as in uBlock**: a blocked script or style sheet fails to load, and a blocked data request gets a network error, instead of an empty answer. Pages and ad scripts see it as blocked, not as \"loaded\" (where a page needs something, the lists give it a stand-in). Blocked pages still show Aspida's notice, and blocked images and frames stay empty. (Scripts fail with an error status rather than a broken connection: Firefox",
+  "notes": "## What's new\n- **Simpler Home screen**: the \"HTTPS ad blocking\" switch is gone. Blocking ad servers in encrypted connections now simply follows the **Ad Blocking** switch (it never needed the certificate).\n- \"Ad blocking\" is now written \"Ad Blocking\".\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.6.4",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.6.5",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -390,11 +390,16 @@
   ],
   "size": 38997638,
   "stars": 0,
-  "version": "v1.6.4",
+  "version": "v1.6.5",
   "versions": [
    {
-    "d": "2026-12-21T20:29:55Z",
+    "d": "2026-12-21T21:08:05Z",
     "n": 0,
+    "v": "v1.6.5"
+   },
+   {
+    "d": "2026-12-21T20:29:55Z",
+    "n": 11,
     "v": "v1.6.4"
    },
    {
@@ -588,8 +593,8 @@
   "created": "2026-12-16T13:54:32Z",
   "date": "2026-12-21T01:57:38Z",
   "download": "https://github.com/polemarxos/Android-Balloon-Siege/releases/download/v0.4.1-build17/BalloonSiege.apk",
-  "downloads": 7,
-  "downloadsLatest": 3,
+  "downloads": 8,
+  "downloadsLatest": 4,
   "file": "BalloonSiege.apk",
   "forks": 0,
   "issues": 0,
@@ -612,7 +617,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:57:38Z",
-    "n": 3,
+    "n": 4,
     "v": "v0.4.1-build17"
    },
    {
@@ -626,8 +631,8 @@
   "created": "2026-12-15T09:23:40Z",
   "date": "2026-12-21T12:28:21Z",
   "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.15.0/BoardGameStudio-portable-win-x64.zip",
-  "downloads": 58,
-  "downloadsLatest": 2,
+  "downloads": 62,
+  "downloadsLatest": 6,
   "file": "BoardGameStudio-portable-win-x64.zip",
   "forks": 0,
   "issues": 0,
@@ -645,7 +650,7 @@
   "versions": [
    {
     "d": "2026-12-21T12:28:21Z",
-    "n": 2,
+    "n": 6,
     "v": "1.15.0"
    },
    {
@@ -739,8 +744,8 @@
   "created": "2026-12-16T12:22:17Z",
   "date": "2026-12-21T01:36:13Z",
   "download": "https://github.com/polemarxos/Android-Brickmates/releases/download/v0.4.2-build23/Brickmates.apk",
-  "downloads": 16,
-  "downloadsLatest": 5,
+  "downloads": 17,
+  "downloadsLatest": 6,
   "file": "Brickmates.apk",
   "forks": 0,
   "issues": 0,
@@ -763,7 +768,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:36:13Z",
-    "n": 5,
+    "n": 6,
     "v": "v0.4.2-build23"
    },
    {
@@ -893,8 +898,8 @@
   "created": "2026-12-15T00:35:28Z",
   "date": "2026-12-21T01:39:41Z",
   "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.9.0-build63/DungeonDraft.apk",
-  "downloads": 92,
-  "downloadsLatest": 2,
+  "downloads": 94,
+  "downloadsLatest": 4,
   "file": "DungeonDraft.apk",
   "forks": 0,
   "issues": 0,
@@ -914,7 +919,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:39:41Z",
-    "n": 2,
+    "n": 4,
     "v": "v0.9.0-build63"
    },
    {
@@ -1212,8 +1217,8 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2026-12-21T13:37:26Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.63/Evolution-Windows.zip",
-  "downloads": 84,
-  "downloadsLatest": 1,
+  "downloads": 85,
+  "downloadsLatest": 2,
   "file": "Evolution-Windows.zip",
   "forks": 0,
   "issues": 0,
@@ -1235,7 +1240,7 @@
   "versions": [
    {
     "d": "2026-12-21T13:37:26Z",
-    "n": 1,
+    "n": 2,
     "v": "v0.1.63"
    },
    {
@@ -1439,8 +1444,8 @@
   "created": "2026-12-15T22:08:48Z",
   "date": "2026-12-21T18:22:07Z",
   "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.21.0/Faros.apk",
-  "downloads": 116,
-  "downloadsLatest": 4,
+  "downloads": 118,
+  "downloadsLatest": 6,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
@@ -1464,7 +1469,7 @@
   "versions": [
    {
     "d": "2026-12-21T18:22:07Z",
-    "n": 4,
+    "n": 6,
     "v": "v1.21.0"
    },
    {
@@ -1658,8 +1663,8 @@
   "created": "2026-12-16T21:07:20Z",
   "date": "2026-12-21T08:12:24Z",
   "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.8.1/Fotogramma-Setup-2.8.1.exe",
-  "downloads": 96,
-  "downloadsLatest": 5,
+  "downloads": 99,
+  "downloadsLatest": 8,
   "file": "Fotogramma-Setup-2.8.1.exe",
   "forks": 0,
   "issues": 0,
@@ -1677,7 +1682,7 @@
   "versions": [
    {
     "d": "2026-12-21T08:12:24Z",
-    "n": 5,
+    "n": 8,
     "v": "2.8.1"
    },
    {
@@ -1781,8 +1786,8 @@
   "created": "2026-12-14T21:49:57Z",
   "date": "2026-12-21T01:30:58Z",
   "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.6-build53/HighwayDodge.apk",
-  "downloads": 62,
-  "downloadsLatest": 2,
+  "downloads": 63,
+  "downloadsLatest": 3,
   "file": "HighwayDodge.apk",
   "forks": 0,
   "issues": 0,
@@ -1805,7 +1810,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:30:58Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.8.6-build53"
    },
    {
@@ -1954,7 +1959,7 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-20T00:19:06Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.92/LocalMind-win-x64.zip",
-  "downloads": 4,
+  "downloads": 5,
   "downloadsLatest": 3,
   "file": "LocalMind-win-x64.zip",
   "forks": 0,
@@ -1977,7 +1982,7 @@
    },
    {
     "d": "2026-11-25T01:56:11Z",
-    "n": 1,
+    "n": 2,
     "v": "engines-cuda13"
    }
   ]
@@ -1986,8 +1991,8 @@
   "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-21T00:54:39Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.10.0-build50/MeadowSnake.apk",
-  "downloads": 143,
-  "downloadsLatest": 6,
+  "downloads": 144,
+  "downloadsLatest": 7,
   "file": "MeadowSnake.apk",
   "forks": 0,
   "issues": 0,
@@ -2010,7 +2015,7 @@
   "versions": [
    {
     "d": "2026-12-21T00:54:39Z",
-    "n": 6,
+    "n": 7,
     "v": "v2.10.0-build50"
    },
    {
@@ -2899,8 +2904,8 @@
   "created": "2026-12-15T01:11:50Z",
   "date": "2026-12-21T18:30:45Z",
   "download": "https://github.com/polemarxos/Android-PhoneVitals/releases/download/v1.19.0/PhoneVitals.apk",
-  "downloads": 248,
-  "downloadsLatest": 11,
+  "downloads": 253,
+  "downloadsLatest": 16,
   "file": "PhoneVitals.apk",
   "forks": 0,
   "issues": 0,
@@ -2919,7 +2924,7 @@
   "versions": [
    {
     "d": "2026-12-21T18:30:45Z",
-    "n": 11,
+    "n": 16,
     "v": "v1.19.0"
    },
    {
