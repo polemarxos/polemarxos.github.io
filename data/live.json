@@ -107,8 +107,8 @@
   "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-21T01:56:08Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.56/AshenCrown-Windows.zip",
-  "downloads": 63,
-  "downloadsLatest": 0,
+  "downloads": 64,
+  "downloadsLatest": 1,
   "file": "AshenCrown-Windows.zip",
   "forks": 0,
   "issues": 0,
@@ -131,7 +131,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:56:08Z",
-    "n": 0,
+    "n": 1,
     "v": "v0.3.56"
    },
    {
@@ -529,8 +529,8 @@
   "created": "2026-12-16T13:54:32Z",
   "date": "2026-12-21T01:57:38Z",
   "download": "https://github.com/polemarxos/Android-Balloon-Siege/releases/download/v0.4.1-build17/BalloonSiege.apk",
-  "downloads": 4,
-  "downloadsLatest": 0,
+  "downloads": 6,
+  "downloadsLatest": 2,
   "file": "BalloonSiege.apk",
   "forks": 0,
   "issues": 0,
@@ -553,7 +553,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:57:38Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.4.1-build17"
    },
    {
@@ -804,8 +804,8 @@
   "created": "2026-12-15T00:35:28Z",
   "date": "2026-12-21T01:39:41Z",
   "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.9.0-build63/DungeonDraft.apk",
-  "downloads": 90,
-  "downloadsLatest": 0,
+  "downloads": 91,
+  "downloadsLatest": 1,
   "file": "DungeonDraft.apk",
   "forks": 0,
   "issues": 0,
@@ -825,7 +825,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:39:41Z",
-    "n": 0,
+    "n": 1,
     "v": "v0.9.0-build63"
    },
    {
@@ -1348,17 +1348,17 @@
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-21T01:34:24Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.8.1/Faros.apk",
-  "downloads": 58,
-  "downloadsLatest": 2,
+  "date": "2026-12-21T02:25:47Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.8.3/Faros.apk",
+  "downloads": 62,
+  "downloadsLatest": 1,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Closed roads removed (the police bulletins also showed old events); the app is small again\n- Snow and Cameras are now two separate tabs in the bottom bar\n- Snow on the map is much easier to see: strong blue squares with the centimetres written on them, and a note that explains them\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Fires: only spots the satellites saw in the last 24 hours are shown and counted (older ones in NASA's files were showing as \"2 days ago\")\n- Strikes: alerts for every strike, always; the switches and the Transport filter are gone\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.8.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.8.3",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -1366,13 +1366,23 @@
    "store/screenshots/4.png",
    "store/screenshots/5.png"
   ],
-  "size": 4364047,
+  "size": 4346527,
   "stars": 0,
-  "version": "v1.8.1",
+  "version": "v1.8.3",
   "versions": [
    {
-    "d": "2026-12-21T01:34:24Z",
+    "d": "2026-12-21T02:25:47Z",
+    "n": 1,
+    "v": "v1.8.3"
+   },
+   {
+    "d": "2026-12-21T02:13:22Z",
     "n": 2,
+    "v": "v1.8.2"
+   },
+   {
+    "d": "2026-12-21T01:34:24Z",
+    "n": 3,
     "v": "v1.8.1"
    },
    {
@@ -1584,8 +1594,8 @@
   "created": "2026-12-14T21:49:57Z",
   "date": "2026-12-21T01:30:58Z",
   "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.6-build53/HighwayDodge.apk",
-  "downloads": 61,
-  "downloadsLatest": 1,
+  "downloads": 62,
+  "downloadsLatest": 2,
   "file": "HighwayDodge.apk",
   "forks": 0,
   "issues": 0,
@@ -1608,7 +1618,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:30:58Z",
-    "n": 1,
+    "n": 2,
     "v": "v0.8.6-build53"
    },
    {

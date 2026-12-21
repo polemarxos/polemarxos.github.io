@@ -2284,6 +2284,24 @@
  ],
  "faros": [
   {
+   "d": "2026-12-21T02:25:47Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Fires: only spots the satellites saw in the last 24 hours are shown and counted (older ones in NASA's files were showing as \"2 days ago\")\n- Strikes: alerts for every strike, always; the switches and the Transport filter are gone\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4346527,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.8.3/Faros.apk",
+   "v": "v1.8.3"
+  },
+  {
+   "d": "2026-12-21T02:13:22Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Snow map: the explanation box is gone\n- Cameras: they are still pictures every few minutes, not live video, and the app now says so: it shows when the picture was taken, refreshes it every minute while open, has a Time-lapse button, and a Live button only for the few cameras that really stream\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4364427,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.8.2/Faros.apk",
+   "v": "v1.8.2"
+  },
+  {
    "d": "2026-12-21T01:34:24Z",
    "file": "Faros.apk",
    "notes": "## What's new\n- Closed roads removed (the police bulletins also showed old events); the app is small again\n- Snow and Cameras are now two separate tabs in the bottom bar\n- Snow on the map is much easier to see: strong blue squares with the centimetres written on them, and a note that explains them\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
