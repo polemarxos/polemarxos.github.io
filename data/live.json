@@ -372,26 +372,31 @@
  },
  "aspida": {
   "created": "2026-12-14T23:43:05Z",
-  "date": "2026-12-21T15:11:34Z",
-  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.2/Aspida.apk",
+  "date": "2026-12-21T20:29:55Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.4/Aspida.apk",
   "downloads": 220,
-  "downloadsLatest": 5,
+  "downloadsLatest": 0,
   "file": "Aspida.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- **Video ads before videos**: some players, when they think an ad blocker is on, ask a different ad server each time (a new name every day), so no list can name it. Aspida now blocks the video-ad request itself (`/v1/vast.php?` to another site's server), whatever server it goes to.\n- **Pop-under ad tabs** from the same rotating servers are blocked too (also when opened through a hidden link), and a blocked page that a site opened by itself closes on its own.\n- **Tab-unders stopped**: some sites, when you tap a link, open that link in a new tab and send the tab you were on to an ad. Aspida now spots this and simply opens the link in the same tab; the trip to the ad is cancelled.\n- **Pop-up ad tabs are not opened at all** (like uBlock): Aspida's page script checks every new tab a page tries to open (`window.open`, or a hidden link clicked by a script) against the lists' pop-up rules and does nothing for ads. Before, the ad was blocked but an empty \"Blocked\" tab could stay open, because a browser lets a page close only tabs it opened itself.\n- **Pop-up ad rules now work**: rules written for pop-up and pop-under ad tabs (2,700+ in EasyList, more in other lists) are used when a site opens a new tab or sends you to another site. Before, Aspida skipped them all. Pages you open yourself are never affected, and rules too broad to be safe (e.g. \"every pop-up from this site\") are still skipped.\n- **Sites no longer notice the ad blocker as easily**: hiding rules meant for every site now switch on a moment after the page starts, as uBlock does. Many sites check for a blocker in their first instant; until now they saw Aspida, and some then served ads from servers that change every day (no list can block those). Rules written for a specific site still apply at once.\n- **Advanced hiding** (like uBlock): rules that hide boxes by their text (\"Sponsored\", \"Advertisement\"), go up to a parent box, check a style, or use XPath (`#?#`, `#$?#`, `:has-text()`, `:contains()`, `:upward()`, `:matches-css()`, `:min-text-length()`, `:xpath()`) now work, also for boxes that appear later. About 2,000 more rules in your lists.\n- Hiding rules with `{` inside quotes, `denyallow=` rules (block a site's scripts except from listed servers), `$popunder`, and HTML rules with `:contains()` are used.\n- New page scripts: no-eval, no-WebRTC, anti-adblock-detector fakes (BlockAdBlock, FuckAdBlock, PopAds), and hiding inside shadow DOM parts of pages.\n- **Pattern rules** (`/regular expression/` rules in the lists) are used.\n- Site CSS rules written as `##element {style}` are used.\n- **New list: uBlock filters** (uBlock Origin's own ad list), on by default under Ads.\n- **New list: Greek AdBlock Filter** (ads on Greek and Cypriot sites), under Ads; on by default when the phone is in Greek.\n- Rules meant only for some browsers or blockers (`!#if … !#endif` in a list) are skipped as they should be, and uBlock's `:style()` and `:remove()` rules are used.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- **Block lists now match uBlock Origin's**, in the same groups:\n  - **Built-in**: uBlock filters (ads, privacy, bad sites, quick fixes, fixes for broken pages);\n  - **Ads**: EasyList, AdGuard Mobile Ads;\n  - **Privacy**: EasyPrivacy;\n  - **Multipurpose**: Peter Lowe's list;\n  - **Cookie notices**: EasyList/uBO and AdGuard/uBO;\n  - **Annoyances**: EasyList, AdGuard and uBlock annoyances;\n  - **Regions, languages**: Greek AdBlock Filter.\n\n  The old lists (AdGuard DNS filter, AdGuard Tracking, Fanboy and others) are removed, and their downloads deleted. Lists that are made of several files (like uBlock's) are downloaded whole. Aspida's own small list is always on.\n- **Almost every rule in these lists now works**:\n  - rules that **remove tracking parts from links** (`removeparam`);\n  - rules that **skip redirect pages** and go straight to the real link (`urlskip`);\n  - rules that **change a page's security settings or text** (`csp`, `permissions`, `replace`);\n  - rules for **one target site, one request method or one server address** (`to=`, `method=`, `ipaddress=`, `strict1p`).\n- **Hiding rules** that remove an attribute or class, hide everything else on a page, or apply only on some screen sizes now work.\n- **About 45 more page scripts**, the ones these lists use (81 in all):\n  - editing a site's data before it reads it (JSON, video playlists, video-ad lists);\n  - fixing links that go through ad redirects;\n  - stopping auto-refresh;\n  - hiding the signs anti-adblock scripts look for.\n- **Stand-in files, like uBlock**: when the lists block a file that a page waits for, Aspida now answers with a harmless stand-in instead of nothing. Examples: Google's video-ad system (the video then plays without ads), ad slots, analytics, tiny images and silent sound or video. Before, some video players waited forever.\n- **Ad servers that some sites need**: when a list blocks a whole server but makes an exception for a few sites (often a video player's ad system), Aspida's filtered browsers now go through Aspida's page rules for that server, as uBlock does. Everything on it stays blocked except what an exception allows, and Aspida doesn't even connect to the server unless a request to it is allowed. Other apps still have these servers blocked by name, exactly as before.\n- Hiding inside sealed parts of pages (`:shadow()`), rules that check a request's headers, and the last page scripts in your lists now work: **every rule in your lists is used** except the ones skipped on purpose (rules that would block too much, rules cancelled by other rules, and rules Aspida doesn't need).\n- **Faster, lighter browsing**: browsers open several connections to a site at once and drop the extras. Aspida had already connected to the real server for each one and threw that work away. It now keeps those connections for a few seconds and gives them to the browser's next connection to the same site, so pages load a little faster with less data and battery.\n- **Apps can't get around the blocking with their own encrypted DNS** any more:\n  - DNS over HTTPS by name (dns.google, cloudflare-dns.com, …) or straight to a DNS server's address (8.8.8.8, 1.1.1.1, …);\n  - DNS over TLS (port 853);\n  - DNS over QUIC.\n\n  Apps then use the phone's normal DNS, which Aspida filters. Filtered browsers (like Firefox with \"Max protection\") keep their secure DNS: Aspida answers it itself, with the same blocking. Web pages (ad scripts) that try to use encrypted DNS themselves are stopped. Android's own Private DNS setting is not touched.\n- **Blocked requests now fail, as in uBlock**: a blocked script or style sheet fails to load, and a blocked data request gets a network error, instead of an empty answer. Pages and ad scripts see it as blocked, not as \"loaded\" (where a page needs something, the lists give it a stand-in). Blocked pages still show Aspida's notice, and blocked images and frames stay empty. (Scripts fail with an error status rather than a broken connection: Firefox",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.6.2",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.6.4",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 37562513,
+  "size": 38997638,
   "stars": 0,
-  "version": "v1.6.2",
+  "version": "v1.6.4",
   "versions": [
+   {
+    "d": "2026-12-21T20:29:55Z",
+    "n": 0,
+    "v": "v1.6.4"
+   },
    {
     "d": "2026-12-21T15:11:34Z",
     "n": 5,
@@ -1434,8 +1439,8 @@
   "created": "2026-12-15T22:08:48Z",
   "date": "2026-12-21T18:22:07Z",
   "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.21.0/Faros.apk",
-  "downloads": 114,
-  "downloadsLatest": 2,
+  "downloads": 116,
+  "downloadsLatest": 4,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
@@ -1459,7 +1464,7 @@
   "versions": [
    {
     "d": "2026-12-21T18:22:07Z",
-    "n": 2,
+    "n": 4,
     "v": "v1.21.0"
    },
    {
