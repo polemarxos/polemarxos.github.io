@@ -787,10 +787,10 @@
         "docs/screenshots/02-child-copying.jpg",
         "docs/screenshots/03-smith.jpg",
         "docs/screenshots/04-steam-train.jpg",
-        "docs/screenshots/05-snowman.jpg",
-        "docs/screenshots/06-tram.jpg",
-        "docs/screenshots/07-harbour.jpg",
-        "docs/screenshots/08-space-station.jpg"
+        "docs/screenshots/05-tram.jpg",
+        "docs/screenshots/06-park.jpg",
+        "docs/screenshots/07-maglev.jpg",
+        "docs/screenshots/08-spacewalk.jpg"
       ],
       "platform": "windows",
       "badge": "alpha",
