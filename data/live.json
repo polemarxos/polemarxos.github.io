@@ -1,27 +1,32 @@
 {
  "aigialos": {
   "created": "2026-12-20T16:33:07Z",
-  "date": "2026-12-20T21:30:01Z",
-  "download": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.2.0/Aigialos.apk",
+  "date": "2026-12-21T13:04:07Z",
+  "download": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.3.0/Aigialos.apk",
   "downloads": 11,
-  "downloadsLatest": 5,
+  "downloadsLatest": 0,
   "file": "Aigialos.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- The app updates itself at every start: if there is a newer version it is downloaded at once and Android's install screen opens\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Last version: Aigialos is now part of Φάρος (Faros). The app shows only a page that explains this, with buttons to get Faros (its page on polemarxos.github.io) or open it, and to uninstall Aigialos\n- No more update checks, location or weather requests\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aigialos/releases/tag/v1.2.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aigialos/releases/tag/v1.3.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png",
    "store/screenshots/4.png"
   ],
-  "size": 3282668,
+  "size": 2404062,
   "stars": 0,
-  "version": "v1.2.0",
+  "version": "v1.3.0",
   "versions": [
+   {
+    "d": "2026-12-21T13:04:07Z",
+    "n": 0,
+    "v": "v1.3.0"
+   },
    {
     "d": "2026-12-20T21:30:01Z",
     "n": 5,
@@ -107,8 +112,8 @@
   "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-21T12:40:43Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.59/AshenCrown-Windows.zip",
-  "downloads": 67,
-  "downloadsLatest": 0,
+  "downloads": 68,
+  "downloadsLatest": 1,
   "file": "AshenCrown-Windows.zip",
   "forks": 0,
   "issues": 0,
@@ -131,7 +136,7 @@
   "versions": [
    {
     "d": "2026-12-21T12:40:43Z",
-    "n": 0,
+    "n": 1,
     "v": "v0.3.59"
    },
    {
@@ -577,8 +582,8 @@
   "created": "2026-12-15T09:23:40Z",
   "date": "2026-12-21T12:28:21Z",
   "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.15.0/BoardGameStudio-portable-win-x64.zip",
-  "downloads": 56,
-  "downloadsLatest": 0,
+  "downloads": 58,
+  "downloadsLatest": 2,
   "file": "BoardGameStudio-portable-win-x64.zip",
   "forks": 0,
   "issues": 0,
@@ -596,7 +601,7 @@
   "versions": [
    {
     "d": "2026-12-21T12:28:21Z",
-    "n": 0,
+    "n": 2,
     "v": "1.15.0"
    },
    {
@@ -1390,8 +1395,8 @@
   "created": "2026-12-15T22:08:48Z",
   "date": "2026-12-21T12:36:45Z",
   "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.19.0/Faros.apk",
-  "downloads": 103,
-  "downloadsLatest": 0,
+  "downloads": 106,
+  "downloadsLatest": 3,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
@@ -1415,7 +1420,7 @@
   "versions": [
    {
     "d": "2026-12-21T12:36:45Z",
-    "n": 0,
+    "n": 3,
     "v": "v1.19.0"
    },
    {

@@ -1,6 +1,15 @@
 {
  "aigialos": [
   {
+   "d": "2026-12-21T13:04:07Z",
+   "file": "Aigialos.apk",
+   "notes": "## What's new\n- Last version: Aigialos is now part of Φάρος (Faros). The app shows only a page that explains this, with buttons to get Faros (its page on polemarxos.github.io) or open it, and to uninstall Aigialos\n- No more update checks, location or weather requests\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 2404062,
+   "url": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.3.0/Aigialos.apk",
+   "v": "v1.3.0"
+  },
+  {
    "d": "2026-12-20T21:30:01Z",
    "file": "Aigialos.apk",
    "notes": "## What's new\n- The app updates itself at every start: if there is a newer version it is downloaded at once and Android's install screen opens\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
