@@ -105,16 +105,16 @@
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
-  "date": "2026-12-21T01:56:08Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.56/AshenCrown-Windows.zip",
+  "date": "2026-12-21T05:46:15Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.57/AshenCrown-Windows.zip",
   "downloads": 64,
-  "downloadsLatest": 1,
+  "downloadsLatest": 0,
   "file": "AshenCrown-Windows.zip",
   "forks": 0,
   "issues": 0,
-  "notes": "Windows build 0.3.56 from 4d6525dd7a9082c7e2a2f3bd47634468ab239dff. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+  "notes": "Windows build 0.3.57 from 0a859e3f1d3f2f132b714c9d4651daa26780bc7c. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.56",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.57",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -125,10 +125,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 585166949,
+  "size": 587817391,
   "stars": 0,
-  "version": "v0.3.56",
+  "version": "v0.3.57",
   "versions": [
+   {
+    "d": "2026-12-21T05:46:15Z",
+    "n": 0,
+    "v": "v0.3.57"
+   },
    {
     "d": "2026-12-21T01:56:08Z",
     "n": 1,
@@ -323,11 +328,6 @@
     "d": "2026-12-15T18:25:37Z",
     "n": 1,
     "v": "v0.2.14"
-   },
-   {
-    "d": "2026-12-15T18:09:24Z",
-    "n": 1,
-    "v": "v0.2.13"
    }
   ]
  },
@@ -567,8 +567,8 @@
   "created": "2026-12-15T09:23:40Z",
   "date": "2026-12-21T03:36:16Z",
   "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.13.0/BoardGameStudio-portable-win-x64.zip",
-  "downloads": 42,
-  "downloadsLatest": 2,
+  "downloads": 44,
+  "downloadsLatest": 4,
   "file": "BoardGameStudio-portable-win-x64.zip",
   "forks": 0,
   "issues": 0,
@@ -586,7 +586,7 @@
   "versions": [
    {
     "d": "2026-12-21T03:36:16Z",
-    "n": 2,
+    "n": 4,
     "v": "1.13.0"
    },
    {
