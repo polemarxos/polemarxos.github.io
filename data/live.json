@@ -3,8 +3,8 @@
   "created": "2026-12-20T16:33:07Z",
   "date": "2026-12-20T21:30:01Z",
   "download": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.2.0/Aigialos.apk",
-  "downloads": 9,
-  "downloadsLatest": 3,
+  "downloads": 11,
+  "downloadsLatest": 5,
   "file": "Aigialos.apk",
   "forks": 0,
   "issues": 0,
@@ -24,7 +24,7 @@
   "versions": [
    {
     "d": "2026-12-20T21:30:01Z",
-    "n": 3,
+    "n": 5,
     "v": "v1.2.0"
    },
    {
@@ -43,8 +43,8 @@
   "created": "2026-12-20T15:50:07Z",
   "date": "2026-12-20T23:32:31Z",
   "download": "https://github.com/polemarxos/Android-WifiWatch/releases/download/v1.3.1/WifiWatch.apk",
-  "downloads": 25,
-  "downloadsLatest": 3,
+  "downloads": 27,
+  "downloadsLatest": 5,
   "file": "WifiWatch.apk",
   "forks": 0,
   "issues": 0,
@@ -63,7 +63,7 @@
   "versions": [
    {
     "d": "2026-12-20T23:32:31Z",
-    "n": 3,
+    "n": 5,
     "v": "v1.3.1"
    },
    {
@@ -107,8 +107,8 @@
   "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-20T17:27:23Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.55/AshenCrown-Windows.zip",
-  "downloads": 62,
-  "downloadsLatest": 1,
+  "downloads": 63,
+  "downloadsLatest": 2,
   "file": "AshenCrown-Windows.zip",
   "forks": 0,
   "issues": 0,
@@ -131,7 +131,7 @@
   "versions": [
    {
     "d": "2026-12-20T17:27:23Z",
-    "n": 1,
+    "n": 2,
     "v": "v0.3.55"
    },
    {
@@ -335,8 +335,8 @@
   "created": "2026-12-14T23:43:05Z",
   "date": "2026-12-20T23:35:07Z",
   "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.8/Aspida.apk",
-  "downloads": 199,
-  "downloadsLatest": 6,
+  "downloads": 204,
+  "downloadsLatest": 11,
   "file": "Aspida.apk",
   "forks": 0,
   "issues": 0,
@@ -355,7 +355,7 @@
   "versions": [
    {
     "d": "2026-12-20T23:35:07Z",
-    "n": 6,
+    "n": 11,
     "v": "v1.5.8"
    },
    {
@@ -562,8 +562,8 @@
   "created": "2026-12-15T09:23:40Z",
   "date": "2026-12-20T15:56:30Z",
   "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.11.0/BoardGameStudio-portable-win-x64.zip",
-  "downloads": 34,
-  "downloadsLatest": 4,
+  "downloads": 36,
+  "downloadsLatest": 6,
   "file": "BoardGameStudio-portable-win-x64.zip",
   "forks": 0,
   "issues": 0,
@@ -581,7 +581,7 @@
   "versions": [
    {
     "d": "2026-12-20T15:56:30Z",
-    "n": 4,
+    "n": 6,
     "v": "1.11.0"
    },
    {
@@ -728,8 +728,8 @@
   "created": "2026-12-20T01:01:32Z",
   "date": "2026-12-20T12:01:43Z",
   "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.3.0/DiskSentry-win-x64.zip",
-  "downloads": 25,
-  "downloadsLatest": 4,
+  "downloads": 27,
+  "downloadsLatest": 6,
   "file": "DiskSentry-win-x64.zip",
   "forks": 0,
   "issues": 0,
@@ -750,7 +750,7 @@
   "versions": [
    {
     "d": "2026-12-20T12:01:43Z",
-    "n": 4,
+    "n": 6,
     "v": "1.3.0"
    },
    {
@@ -789,8 +789,8 @@
   "created": "2026-12-15T00:35:28Z",
   "date": "2026-12-19T13:11:32Z",
   "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.8.0-build60/DungeonDraft.apk",
-  "downloads": 87,
-  "downloadsLatest": 6,
+  "downloads": 88,
+  "downloadsLatest": 7,
   "file": "DungeonDraft.apk",
   "forks": 0,
   "issues": 0,
@@ -810,7 +810,7 @@
   "versions": [
    {
     "d": "2026-12-19T13:11:32Z",
-    "n": 6,
+    "n": 7,
     "v": "v0.8.0-build60"
    },
    {
@@ -1108,8 +1108,8 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2026-12-20T19:16:07Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.59/Evolution-Windows.zip",
-  "downloads": 79,
-  "downloadsLatest": 1,
+  "downloads": 80,
+  "downloadsLatest": 2,
   "file": "Evolution-Windows.zip",
   "forks": 0,
   "issues": 0,
@@ -1131,7 +1131,7 @@
   "versions": [
    {
     "d": "2026-12-20T19:16:07Z",
-    "n": 1,
+    "n": 2,
     "v": "v0.1.59"
    },
    {
@@ -1333,17 +1333,17 @@
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-20T14:40:26Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.7.2/Faros.apk",
-  "downloads": 49,
-  "downloadsLatest": 3,
+  "date": "2026-12-21T00:19:41Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.7.3/Faros.apk",
+  "downloads": 53,
+  "downloadsLatest": 2,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Updates: Faros now looks for a new version every time it is opened or brought back to the screen (at most once an hour), not once a day; a failed check is tried again next time\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Strikes: the \"Alerts for all strikes\" switch (schools, hospitals, public sector and others, not only transport) is now also in the Strikes tab, under the alerts note; the source note no longer talks only about transport\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.7.2",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.7.3",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -1351,13 +1351,18 @@
    "store/screenshots/4.png",
    "store/screenshots/5.png"
   ],
-  "size": 4303295,
+  "size": 4303379,
   "stars": 0,
-  "version": "v1.7.2",
+  "version": "v1.7.3",
   "versions": [
    {
+    "d": "2026-12-21T00:19:41Z",
+    "n": 2,
+    "v": "v1.7.3"
+   },
+   {
     "d": "2026-12-20T14:40:26Z",
-    "n": 3,
+    "n": 5,
     "v": "v1.7.2"
    },
    {
@@ -1754,8 +1759,8 @@
   "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-17T00:10:50Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.9.1-build49/MeadowSnake.apk",
-  "downloads": 136,
-  "downloadsLatest": 17,
+  "downloads": 137,
+  "downloadsLatest": 18,
   "file": "MeadowSnake.apk",
   "forks": 0,
   "issues": 0,
@@ -1778,7 +1783,7 @@
   "versions": [
    {
     "d": "2026-12-17T00:10:50Z",
-    "n": 17,
+    "n": 18,
     "v": "v2.9.1-build49"
    },
    {
@@ -2846,8 +2851,8 @@
   "created": "2026-12-19T19:42:13Z",
   "date": "2026-12-20T11:50:26Z",
   "download": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/download/1.5.0/SecureBrowsing-standalone.exe",
-  "downloads": 25,
-  "downloadsLatest": 5,
+  "downloads": 28,
+  "downloadsLatest": 8,
   "file": "SecureBrowsing-standalone.exe",
   "forks": 0,
   "issues": 0,
@@ -2867,7 +2872,7 @@
   "versions": [
    {
     "d": "2026-12-20T11:50:26Z",
-    "n": 5,
+    "n": 8,
     "v": "1.5.0"
    },
    {
