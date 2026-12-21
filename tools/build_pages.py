@@ -36,6 +36,8 @@ T = {
         "about": "Τι κάνει",
         "features": "Χαρακτηριστικά",
         "no_shots": "Δεν υπάρχουν ακόμη screenshots για αυτή την εφαρμογή.",
+        "moved_badge": "Τώρα στον {to}",
+        "moved_btn": "Πήγαινε στον {to}",
         "no_results": "Δεν βρέθηκε εφαρμογή.",
         "free": "Δωρεάν",
         "for": "για",
@@ -116,6 +118,8 @@ T = {
         "about": "What it does",
         "features": "Features",
         "no_shots": "No screenshots for this app yet.",
+        "moved_badge": "Now in {to}",
+        "moved_btn": "Go to {to}",
         "no_results": "No app found.",
         "free": "Free",
         "for": "for",
@@ -336,9 +340,25 @@ FOOT = """
 """
 
 
+def moved_to(app, apps):
+    """An app that became part of another one ("moved": {"to": id, "el": text, "en": text, "name": {el, en}})."""
+    m = app.get("moved")
+    if not m:
+        return None
+    return next((a for a in apps if a["id"] == m["to"]), None)
+
+
+def moved_label(app, lang, key):
+    m = app["moved"]
+    return T[lang][key].format(to=L(m.get("name"), lang) or m["to"])
+
+
 def tile(app, live, lang):
     v = (live.get(app["id"]) or {}).get("version")
     badge = f' <span class="badge">{e(app["badge"])}</span>' if app.get("badge") else ""
+    if app.get("moved"):
+        badge = f' <span class="badge">{e(moved_label(app, lang, "moved_badge"))}</span>'
+        v = None
     words = " ".join([app["name"], app["repo"], L(app["tagline"], "el"), L(app["tagline"], "en"),
                       L(app["description"], lang), " ".join((app.get("features") or {}).get(lang) or [])]).lower()
     return (f'<a class="tile" href="{app_url(app, lang)}" data-id="{e(app["id"])}" data-platform="{app["platform"]}" '
@@ -671,7 +691,19 @@ def build_app(cfg, live, app, lang):
     out = [head(lang, title, meta_desc, f"/app/{app['id']}/", f"/en/app/{app['id']}/", icon, extra),
            header(lang, app_url(app, "en" if lang == "el" else "el"))]
     badge = f' <span class="badge">{e(app["badge"])}</span>' if app.get("badge") else ""
-    out.append(f'''<main id="view" class="app-page" data-id="{e(app["id"])}" data-repo="{e(app["repo"])}" data-platform="{app["platform"]}" data-name="{e(app["name"])}">
+    moved = moved_to(app, cfg["apps"]) if app.get("moved") else None
+    if app.get("moved"):
+        target = app_url(moved, lang) if moved else home_url(lang)
+        actions_html = f'<div id="dl" class="actions"><a class="btn primary" href="{target}">{e(moved_label(app, lang, "moved_btn"))} →</a></div>'
+    else:
+        actions_html = (f'<div id="dl" class="actions">{download_block(app, live, lang)}</div>\n    {qr_block(app, live, lang)}\n'
+                        f'    <div class="row-actions"><a class="btn ghost" href="{repo_url}" rel="noopener">{GH_SVG}{e(t["source"])}</a>'
+                        f'<a class="btn ghost sponsor-btn" href="{SPONSOR_URL}" rel="noopener">{HEART_SVG}{e(t["support"])}</a></div>')
+    if app.get("moved"):
+        # Retired app: a button to the app it became part of instead of a download; no release lookups.
+        badge = f' <span class="badge">{e(moved_label(app, lang, "moved_badge"))}</span>'
+        shots = []
+    out.append(f'''<main id="view" class="app-page" data-id="{e(app["id"])}" data-repo="{"" if app.get("moved") else e(app["repo"])}" data-platform="{app["platform"]}" data-name="{e(app["name"])}">
 <a class="back" href="{home_url(lang)}#{app["platform"]}">← {e(t["back"])}</a>
 <section class="app-head">
   {icon_html(app, live)}
@@ -681,12 +713,14 @@ def build_app(cfg, live, app, lang):
     <span class="cat">{e(L(plat, lang))}{" · " + e(L(cat, lang)) if cat else ""}</span>
   </div>
   <div class="actions">
-    <div id="dl" class="actions">{download_block(app, live, lang)}</div>
-    {qr_block(app, live, lang)}
-    <div class="row-actions"><a class="btn ghost" href="{repo_url}" rel="noopener">{GH_SVG}{e(t["source"])}</a><a class="btn ghost sponsor-btn" href="{SPONSOR_URL}" rel="noopener">{HEART_SVG}{e(t["support"])}</a></div>
+    {actions_html}
   </div>
 </section>''')
-    if shots:
+    if app.get("moved"):
+        out.append(f'<p class="note moved-note">{e(L(app["moved"], lang))}</p>')
+    if app.get("moved"):
+        pass
+    elif shots:
         cls = "shots" + (" phone" if app["platform"] == "android" else "") + f" n{min(len(shots), 4)}"
         items = "".join(
             f'<button type="button" class="shot{" one" if len(shots) == 1 else ""}" data-i="{i}" data-full="{e(s)}">'
@@ -701,7 +735,7 @@ def build_app(cfg, live, app, lang):
   <div>{f'<h2>{e(t["features"])}</h2><ul class="features">{fl}</ul>' if feats else ""}</div>
 </section>''')
     out.append(f'<div class="cols cols2">{notes_block(app, live, lang)}{requirements_block(app, live, lang)}</div>')
-    if HISTORY.get(app["id"]):
+    if HISTORY.get(app["id"]) and not app.get("moved"):
         n = len(HISTORY[app["id"]])
         out.append(f'<p class="all-versions"><a href="{versions_url(app, lang)}">{e(t["all_versions"])} ({n}) →</a></p>')
     faq = faq_items(app, live, lang)

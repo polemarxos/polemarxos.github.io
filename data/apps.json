@@ -1186,8 +1186,8 @@
       "category": "tools",
       "icon": "icons/aigialos.png",
       "tagline": {
-        "el": "Οι παραλίες με Γαλάζια Σημαία στον χάρτη, με τα μποφόρ τους τώρα.",
-        "en": "Blue Flag beaches on a map, with their wind in Beaufort right now."
+        "el": "Έγινε μέρος του Φάρου: οι παραλίες με Γαλάζια Σημαία και τα μποφόρ τους είναι πλέον εκεί.",
+        "en": "Now part of Faros: the Blue Flag beaches and their Beaufort wind are there now."
       },
       "description": {
         "el": "Όλες οι παραλίες της Ελλάδας με Γαλάζια Σημαία σε έναν χάρτη, με το πόσα μποφόρ έχει η καθεμία αυτή τη στιγμή. Διαλέγεις πότε θα πας και πόσο μακριά, και σου λέει σε ποια παραλία θα βρεις λίγο αέρα, ήρεμη θάλασσα και καλό καιρό.",
@@ -1226,7 +1226,16 @@
       "seo": {
         "en": "Blue Flag beaches in Greece with live wind in Beaufort, free Android app"
       },
-      "self_update": true
+      "self_update": true,
+      "moved": {
+        "to": "faros",
+        "name": {
+          "el": "Φάρο",
+          "en": "Faros"
+        },
+        "el": "Ο Αιγιαλός έγινε μέρος του Φάρου και δεν ενημερώνεται πια. Οι παραλίες με Γαλάζια Σημαία, τα μποφόρ, το κύμα και η πρόταση παραλίας υπάρχουν πλέον στον Φάρο, μαζί με εφημερεύοντα φαρμακεία, σεισμούς, φωτιές και καιρό.",
+        "en": "Aigialos is now part of Faros and is no longer updated. The Blue Flag beaches, the Beaufort wind, the waves and the beach suggestion are now in Faros, together with on-duty pharmacies, earthquakes, fires and weather."
+      }
     },
     {
       "id": "media-downloader",
