@@ -789,7 +789,7 @@ def daily_chart(cfg, hist):
         bars.append((cur, w, a_))
     top = max(w + a for _, w, a in bars) or 1
     W, H, pad = 720, 200, 28
-    bw = (W - pad) / len(bars)
+    bw = min((W - pad) / len(bars), 40)  # a few days of history shouldn't make huge bars
     parts = []
     for i, (d, w, a) in enumerate(bars):
         x = pad + i * bw + bw * 0.15
