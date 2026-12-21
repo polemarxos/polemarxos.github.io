@@ -947,6 +947,49 @@
       "self_update": true
     },
     {
+      "id": "adbait",
+      "name": "AdBait",
+      "platform": "android",
+      "category": "system",
+      "repo": "Android-AdBait",
+      "icon": "icons/adbait.png",
+      "tagline": {
+        "el": "Πόσο καλά μπλοκάρει διαφημίσεις το κινητό σου;",
+        "en": "How well does your phone block ads?"
+      },
+      "description": {
+        "el": "Βάζει μπροστά στο ad blocker σου πραγματικές διαφημίσεις, trackers και τα κόλπα που χρησιμοποιούν οι εφαρμογές για να ξεφύγουν από τα VPN ad blockers. Στο τέλος παίρνεις βαθμό από 0 έως 100 και αναφορά με το τι πέρασε και τι να αλλάξεις. Δείχνει μόνο δοκιμαστικές διαφημίσεις της Google και δεν συλλέγει τίποτα.",
+        "en": "It puts real ads, trackers and the tricks apps use to slip past VPN ad blockers in front of your ad blocker. At the end you get a score from 0 to 100 and a report of what got through and what to change. It only shows Google test ads and collects nothing."
+      },
+      "features": {
+        "el": [
+          "78 έλεγχοι: δίκτυα διαφημίσεων, trackers, διαφημίσεις σε εφαρμογές και ιστοσελίδες",
+          "Κόλπα παράκαμψης: DNS over HTTPS, απευθείας DNS, DNS over TLS, IPv6, QUIC, έξω από το VPN",
+          "Βαθμός ανά κατηγορία και συνολικός, από 0 έως 100",
+          "Αναφορά κειμένου για αντιγραφή ή κοινοποίηση, με προτάσεις διόρθωσης",
+          "Σελίδα γεμάτη ζωντανές διαφημίσεις: κόκκινο ό,τι πέρασε, πράσινο ό,τι μπλοκαρίστηκε",
+          "Ιστορικό με τους τελευταίους 20 ελέγχους"
+        ],
+        "en": [
+          "78 checks: ad networks, trackers, in-app and web page ads",
+          "Bypass tricks: DNS over HTTPS, direct DNS, DNS over TLS, IPv6, QUIC, around the VPN",
+          "Score per group and overall, from 0 to 100",
+          "Text report to copy or share, with what to fix",
+          "A page full of live ads: red got through, green was blocked",
+          "History of the last 20 tests"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png"
+      ],
+      "self_update": true,
+      "seo": {
+        "en": "Ad blocker test for Android: score your VPN ad blocker"
+      }
+    },
+    {
       "id": "faros",
       "repo": "Android-Faros",
       "name": "Φάρος (Faros)",
