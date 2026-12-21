@@ -565,25 +565,35 @@
  },
  "board-game-studio": {
   "created": "2026-12-15T09:23:40Z",
-  "date": "2026-12-21T01:32:35Z",
-  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.11.1/BoardGameStudio-portable-win-x64.zip",
-  "downloads": 38,
+  "date": "2026-12-21T03:36:16Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.13.0/BoardGameStudio-portable-win-x64.zip",
+  "downloads": 42,
   "downloadsLatest": 2,
   "file": "BoardGameStudio-portable-win-x64.zip",
   "forks": 0,
   "issues": 0,
-  "notes": "- **Fixed \"The context window is full … ThrowException\" in *Test with computer players and fix*.** A fix round sent the\n  whole rules file to the AI and asked for the whole file back; for big games the question plus the answer did not fit\n  in the AI's memory, and the build stopped. Now:\n  - long rules are fixed by **changes only** — the AI names what to change (\"cards/guard/onPlay\", \"end/when\" …) and\n    the Studio applies it, so the answer is small whatever the size of the game;\n  - the rules are sent compact, without the looks, rulebook pages and quick rules text (they are kept as they were);\n  - Game Maker / game-type games are fixed at that level (much smaller) instead of in the rules file;\n  - the AI's answer length is always fitted to the memory that is left, and a question that is really too long gives\n    a clear message (bigger model / online AI) instead of the engine error;\n  - if a fix round still cannot run, the build **keeps the best version so far and goes on** instead of stopping.\n  The same applies to *Tell the AI what to change*.",
+  "notes": "- **Rules (advanced) → Fix problems / Change… no longer overflow the AI's memory** on big games: they now use the same\n  size-safe way as the automatic build (long rules are changed by small edits).\n- **Safer signing keys:** new games get a random 20-character key password (before it was the game's short name + the\n  year, easy to guess). Games you already have keep their key and password. The *Make the app* page no longer shows the\n  password on screen.\n- **Home screen:** the \"may differ from the rulebook\" list keeps every item's buttons on the right and no longer cuts\n  off the last items; the *My games* strip fits the window width without an extra scroll bar; the *Table* choice shows\n  its whole text; tooltips explain every main button.\n- **Check the cards:** long card texts wrap instead of being cut, and the text column uses the window's width.\n- **Rulebook and pictures page:** the file list has its intended width (it was squeezed to a narrow strip) and its\n  title is no longer cut.\n- **Make your game / Cut out cards:** the boxes leave room for bigger text, so the last choice (\"Dice: push your luck\")\n  and its help are no longer cut off.\n- Quick fixes without the AI no longer guess \"me.…\" for a player value written alone (that can be wrong inside\n  `p => …`); the AI handles that case. A Gemini model typed as \"models/…\" also works.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.11.1",
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.13.0",
   "screenshots": [
    "docs/screenshots/home.png",
    "docs/screenshots/phone-games.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 73307817,
+  "size": 73330965,
   "stars": 0,
-  "version": "1.11.1",
+  "version": "1.13.0",
   "versions": [
+   {
+    "d": "2026-12-21T03:36:16Z",
+    "n": 2,
+    "v": "1.13.0"
+   },
+   {
+    "d": "2026-12-21T02:59:39Z",
+    "n": 2,
+    "v": "1.12.0"
+   },
    {
     "d": "2026-12-21T01:32:35Z",
     "n": 2,
@@ -650,8 +660,8 @@
   "created": "2026-12-16T12:22:17Z",
   "date": "2026-12-21T01:36:13Z",
   "download": "https://github.com/polemarxos/Android-Brickmates/releases/download/v0.4.2-build23/Brickmates.apk",
-  "downloads": 14,
-  "downloadsLatest": 3,
+  "downloads": 15,
+  "downloadsLatest": 4,
   "file": "Brickmates.apk",
   "forks": 0,
   "issues": 0,
@@ -674,7 +684,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:36:13Z",
-    "n": 3,
+    "n": 4,
     "v": "v0.4.2-build23"
    },
    {
@@ -1121,29 +1131,34 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-21T00:58:31Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.60/Evolution-Windows.zip",
-  "downloads": 81,
+  "date": "2026-12-21T04:24:44Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.61/Evolution-Windows.zip",
+  "downloads": 82,
   "downloadsLatest": 1,
   "file": "Evolution-Windows.zip",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.60",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.61",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-child-copying.jpg",
    "docs/screenshots/03-smith.jpg",
    "docs/screenshots/04-steam-train.jpg",
-   "docs/screenshots/05-snowman.jpg",
-   "docs/screenshots/06-tram.jpg",
-   "docs/screenshots/07-harbour.jpg",
-   "docs/screenshots/08-space-station.jpg"
+   "docs/screenshots/05-tram.jpg",
+   "docs/screenshots/06-park.jpg",
+   "docs/screenshots/07-maglev.jpg",
+   "docs/screenshots/08-spacewalk.jpg"
   ],
-  "size": 173112646,
+  "size": 173112777,
   "stars": 0,
-  "version": "v0.1.60",
+  "version": "v0.1.61",
   "versions": [
+   {
+    "d": "2026-12-21T04:24:44Z",
+    "n": 1,
+    "v": "v0.1.61"
+   },
    {
     "d": "2026-12-21T00:58:31Z",
     "n": 1,
@@ -1338,27 +1353,22 @@
     "d": "2026-11-29T19:58:55Z",
     "n": 1,
     "v": "v0.1.22"
-   },
-   {
-    "d": "2026-11-29T13:28:20Z",
-    "n": 2,
-    "v": "v0.1.21"
    }
   ]
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-21T02:25:47Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.8.3/Faros.apk",
-  "downloads": 64,
-  "downloadsLatest": 3,
+  "date": "2026-12-21T03:53:36Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.10.0/Faros.apk",
+  "downloads": 74,
+  "downloadsLatest": 2,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Fires: only spots the satellites saw in the last 24 hours are shown and counted (older ones in NASA's files were showing as \"2 days ago\")\n- Strikes: alerts for every strike, always; the switches and the Transport filter are gone\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Cameras: webcams from all over Greece that are live on YouTube now, playing right inside Faros with YouTube's own player; the list (cams/youtube.json) is refreshed every 2 hours by GitHub Actions and keeps only streams that are live and allowed to be embedded\n- Windy cameras: \"Live\" and \"Time-lapse\" now play inside Faros (Windy's own embeddable player) instead of opening the site; the whole list of Greek Windy cameras is shown, not only the nearest 40\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.8.3",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.10.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -1366,10 +1376,30 @@
    "store/screenshots/4.png",
    "store/screenshots/5.png"
   ],
-  "size": 4346527,
+  "size": 4386443,
   "stars": 0,
-  "version": "v1.8.3",
+  "version": "v1.10.0",
   "versions": [
+   {
+    "d": "2026-12-21T03:53:36Z",
+    "n": 2,
+    "v": "v1.10.0"
+   },
+   {
+    "d": "2026-12-21T03:44:25Z",
+    "n": 2,
+    "v": "v1.9.2"
+   },
+   {
+    "d": "2026-12-21T03:26:45Z",
+    "n": 3,
+    "v": "v1.9.1"
+   },
+   {
+    "d": "2026-12-21T02:56:03Z",
+    "n": 3,
+    "v": "v1.9.0"
+   },
    {
     "d": "2026-12-21T02:25:47Z",
     "n": 3,
@@ -1799,8 +1829,8 @@
   "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-21T00:54:39Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.10.0-build50/MeadowSnake.apk",
-  "downloads": 140,
-  "downloadsLatest": 3,
+  "downloads": 141,
+  "downloadsLatest": 4,
   "file": "MeadowSnake.apk",
   "forks": 0,
   "issues": 0,
@@ -1823,7 +1853,7 @@
   "versions": [
    {
     "d": "2026-12-21T00:54:39Z",
-    "n": 3,
+    "n": 4,
     "v": "v2.10.0-build50"
    },
    {

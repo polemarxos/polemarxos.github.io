@@ -893,6 +893,24 @@
  ],
  "board-game-studio": [
   {
+   "d": "2026-12-21T03:36:16Z",
+   "file": "BoardGameStudio-portable-win-x64.zip",
+   "notes": "- **Rules (advanced) → Fix problems / Change… no longer overflow the AI's memory** on big games: they now use the same\n  size-safe way as the automatic build (long rules are changed by small edits).\n- **Safer signing keys:** new games get a random 20-character key password (before it was the game's short name + the\n  year, easy to guess). Games you already have keep their key and password. The *Make the app* page no longer shows the\n  password on screen.\n- **Home screen:** the \"may differ from the rulebook\" list keeps every item's buttons on the right and no longer cuts\n  off the last items; the *My games* strip fits the window width without an extra scroll bar; the *Table* choice shows\n  its whole text; tooltips explain every main button.\n- **Check the cards:** long card texts wrap instead of being cut, and the text column uses the window's width.\n- **Rulebook and pictures page:** the file list has its intended width (it was squeezed to a narrow strip) and its\n  title is no longer cut.\n- **Make your game / Cut out cards:** the boxes leave room for bigger text, so the last choice (\"Dice: push your luck\")\n  and its help are no longer cut off.\n- Quick fixes without the AI no longer guess \"me.…\" for a player value written alone (that can be wrong inside\n  `p => …`); the AI handles that case. A Gemini model typed as \"models/…\" also works.",
+   "pre": false,
+   "size": 73330965,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.13.0/BoardGameStudio-portable-win-x64.zip",
+   "v": "1.13.0"
+  },
+  {
+   "d": "2026-12-21T02:59:39Z",
+   "file": "BoardGameStudio-portable-win-x64.zip",
+   "notes": "- **Online AI: Google Gemini** (Settings → AI → Service). A free key from Google AI Studio works (*Get a free Gemini\n  key…*). The Studio picks Google's newest stable Flash model by itself, reads pictures, and waits and tries again when\n- **Fix simple mistakes without the AI:** misspelt names (`goalz` → `goal`), zones, procs and ops, and `=` for `==`\n  are fixed at once. In a test, a mistake that 5 AI rounds with a small model could not fix was fixed in under a second.\n- **Better rules check before testing:** it now finds unknown names and unknown zones written in `zone('…')` etc. in\n  seconds, and a quick 2-game test runs before the full test.\n- **One cause per round:** the AI gets the biggest problem first (errors before \"games do not end\", which they usually\n  cause) — a smaller question gets a better answer.\n- **Stop when stuck:** when a fix round does not change the problems, the fixing stops instead of wasting rounds.\n- **Every fix round is saved:** after a stop, sleep or crash, *Continue* goes on from the same round.\n- **Parallel test games:** the test games run on all processor cores at the same time (same games, much less waiting\n  on PCs with many cores).\n- **Skip unchanged steps:** the AI's answers of the reading steps are kept; running a build again only asks the AI\n  what changed (*Forget the AI's answers* on Home asks everything again). A long rulebook's summary is made again when\n  the rulebook changes (before, an old summary could be reused by mistake).\n- **Picture reader only when needed:** the built-in AI loads its picture part only for picture steps and puts it away\n  after them.\n- **Check before start:** low disk space and a missing browser for the tests are reported at the start; graphics\n  memory used by other programs (games, browsers…) is measured and the AI plans with what is really free.\n- **Fixed (found by the new check):** in the *bluff* game type, computer players could not judge a challenge of a\n  block (their hint looked at a zone that does not exist).\n- **Long rulebook check:** the build says at once whether the rulebook fits the AI's memory whole or will be summarised\n  in parts, and suggests a bigger model or an online AI for very long rulebooks.",
+   "pre": false,
+   "size": 73327471,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.12.0/BoardGameStudio-portable-win-x64.zip",
+   "v": "1.12.0"
+  },
+  {
    "d": "2026-12-21T01:32:35Z",
    "file": "BoardGameStudio-portable-win-x64.zip",
    "notes": "- **Fixed \"The context window is full … ThrowException\" in *Test with computer players and fix*.** A fix round sent the\n  whole rules file to the AI and asked for the whole file back; for big games the question plus the answer did not fit\n  in the AI's memory, and the build stopped. Now:\n  - long rules are fixed by **changes only** — the AI names what to change (\"cards/guard/onPlay\", \"end/when\" …) and\n    the Studio applies it, so the answer is small whatever the size of the game;\n  - the rules are sent compact, without the looks, rulebook pages and quick rules text (they are kept as they were);\n  - Game Maker / game-type games are fixed at that level (much smaller) instead of in the rules file;\n  - the AI's answer length is always fitted to the memory that is left, and a question that is really too long gives\n    a clear message (bigger model / online AI) instead of the engine error;\n  - if a fix round still cannot run, the build **keeps the best version so far and goes on** instead of stopping.\n  The same applies to *Tell the AI what to change*.",
@@ -1778,6 +1796,15 @@
  ],
  "evolution": [
   {
+   "d": "2026-12-21T04:24:44Z",
+   "file": "Evolution-Windows.zip",
+   "notes": "",
+   "pre": false,
+   "size": 173112777,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.61/Evolution-Windows.zip",
+   "v": "v0.1.61"
+  },
+  {
    "d": "2026-12-21T00:58:31Z",
    "file": "Evolution-Windows.zip",
    "notes": "",
@@ -2283,6 +2310,42 @@
   }
  ],
  "faros": [
+  {
+   "d": "2026-12-21T03:53:36Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Cameras: webcams from all over Greece that are live on YouTube now, playing right inside Faros with YouTube's own player; the list (cams/youtube.json) is refreshed every 2 hours by GitHub Actions and keeps only streams that are live and allowed to be embedded\n- Windy cameras: \"Live\" and \"Time-lapse\" now play inside Faros (Windy's own embeddable player) instead of opening the site; the whole list of Greek Windy cameras is shown, not only the nearest 40\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4386443,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.10.0/Faros.apk",
+   "v": "v1.10.0"
+  },
+  {
+   "d": "2026-12-21T03:44:25Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Fires: small spots get an outlined flame (they can also be factory heat, not only fields); new switch \"Hide small spots\" in the Fires list and in Settings, which also hides them on the map\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4369311,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.9.2/Faros.apk",
+   "v": "v1.9.2"
+  },
+  {
+   "d": "2026-12-21T03:26:45Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Fires: the icon gets redder the more powerful the fire (MW); small spots (under 10 MW, usually field or pruning burning) get a grass icon and the note \"likely field burning\"\n- Fire notifications only for strong fires (10 MW or more, or 3+ spots together, or high confidence). A small spot that grows into a real fire still alerts\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4368419,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.9.1/Faros.apk",
+   "v": "v1.9.1"
+  },
+  {
+   "d": "2026-12-21T02:56:03Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Cameras: live video from mountains and ski resorts (35+ streams listed by snowreport.gr), on air first and nearest first, on the map as red ▶ marks; \"Live\" opens the stream inside Faros. The list lives in the repo (cams/live.json) and updates itself every hour, so streams that start, stop or move are followed without a new version\n- Fires: \"What is burning\" now comes from the EU land-cover map (CORINE), which answers in under a second; the OpenStreetMap servers were too slow and left \"looking…\" for ever. If it cannot find out, it says so\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4367051,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.9.0/Faros.apk",
+   "v": "v1.9.0"
+  },
   {
    "d": "2026-12-21T02:25:47Z",
    "file": "Faros.apk",
