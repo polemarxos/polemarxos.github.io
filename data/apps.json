@@ -1004,18 +1004,19 @@
       "category": "tools",
       "icon": "icons/faros.png",
       "tagline": {
-        "el": "Εφημερεύοντα φαρμακεία και νοσοκομεία, ειδοποιήσεις για σεισμούς, φωτιές και απεργίες, και ζωντανές κάμερες.",
-        "en": "On-duty pharmacies and hospitals, alerts for earthquakes, fires and strikes, and live cameras."
+        "el": "Εφημερεύοντα φαρμακεία και νοσοκομεία, ειδοποιήσεις για σεισμούς, φωτιές και απεργίες, παραλίες με μποφόρ και ζωντανές κάμερες.",
+        "en": "On-duty pharmacies and hospitals, alerts for earthquakes, fires and strikes, beaches with the wind in Beaufort, and live cameras."
       },
       "description": {
-        "el": "Ό,τι επείγον μπορεί να χρειαστείς στην Ελλάδα, σε μία εφαρμογή. Ποιο φαρμακείο είναι ανοιχτό πιο κοντά σου, ποιο νοσοκομείο εφημερεύει, και ειδοποίηση αν γίνει σεισμός, ξεσπάσει φωτιά κοντά σου ή έχει απεργία. Βλέπεις ακόμα πού έχει χιόνι, τιμές καυσίμων και ζωντανές κάμερες από όλη τη χώρα. Μόνο για Ελλάδα.",
-        "en": "Everything urgent you might need in Greece, in one app. Which pharmacy is open nearest to you, which hospital is on duty, and an alert if there's an earthquake, a fire near you or a strike. You can also see where there's snow, fuel prices and live cameras from all over the country. Greece only."
+        "el": "Ό,τι επείγον μπορεί να χρειαστείς στην Ελλάδα, σε μία εφαρμογή. Ποιο φαρμακείο είναι ανοιχτό πιο κοντά σου, ποιο νοσοκομείο εφημερεύει, και ειδοποίηση αν γίνει σεισμός, ξεσπάσει μεγάλη φωτιά ή έχει απεργία. Βλέπεις ακόμα τις παραλίες με Γαλάζια Σημαία και τα μποφόρ τους, πού έχει χιόνι, τιμές καυσίμων και ζωντανές κάμερες από όλη τη χώρα. Όλα σε μία αρχική οθόνη. Μόνο για Ελλάδα.",
+        "en": "Everything urgent you might need in Greece, in one app. Which pharmacy is open nearest to you, which hospital is on duty, and an alert if there's an earthquake, a big fire or a strike. You can also see the Blue Flag beaches and their wind in Beaufort, where there's snow, fuel prices and live cameras from all over the country. All on one Home screen. Greece only."
       },
       "features": {
         "el": [
-          "Φαρμακεία και νοσοκομεία, με κλήση και οδηγίες με ένα πάτημα",
-          "Σεισμοί, φωτιές και προειδοποιήσεις για τον καιρό, με χάρτη",
+          "Φαρμακεία και νοσοκομεία, με κλήση και οδηγίες με ένα πάτημα· αν στην περιοχή σου είναι ανοιχτά λίγα, προστίθενται αυτόματα οι κοντινές",
+          "Σεισμοί, μεγάλες φωτιές και προειδοποιήσεις για τον καιρό, με χάρτη, για όλη την Ελλάδα ή μόνο κοντά σου",
           "Φωτιές με χρώμα ανάλογα με το πόσο δυνατές είναι, και τι υπάρχει στο σημείο",
+          "Όλες οι παραλίες με Γαλάζια Σημαία, με μποφόρ, κύμα και πρόταση πού να πας",
           "Ειδοποίηση για κάθε απεργία",
           "Χάρτης με το χιόνι τώρα και τις επόμενες 24 ώρες",
           "Ζωντανές κάμερες από όλη την Ελλάδα, που παίζουν μέσα στην εφαρμογή",
@@ -1024,9 +1025,10 @@
           "Τι να κάνεις σε σεισμό, φωτιά ή πλημμύρα"
         ],
         "en": [
-          "Pharmacies and hospitals, call or get directions in one tap",
-          "Earthquakes, fires and weather warnings, on a map",
+          "Pharmacies and hospitals, call or get directions in one tap; if few are open in your area, nearby areas are added by themselves",
+          "Earthquakes, big fires and weather warnings, on a map, for all of Greece or only near you",
           "Fires coloured by how strong they are, and what is at the spot",
+          "All Blue Flag beaches with Beaufort wind, waves and a suggestion of where to go",
           "An alert for every strike",
           "A map of the snow now and over the next 24 hours",
           "Live cameras from all over Greece, playing inside the app",
@@ -1036,12 +1038,12 @@
         ]
       },
       "screenshots": [
+        "store/screenshots/8.png",
         "store/screenshots/1.png",
+        "store/screenshots/9.png",
         "store/screenshots/6.png",
         "store/screenshots/7.png",
-        "store/screenshots/3.png",
-        "store/screenshots/5.png",
-        "store/screenshots/2.png"
+        "store/screenshots/3.png"
       ],
       "requires": {
         "el": [
