@@ -1,6 +1,15 @@
 {
  "adbait": [
   {
+   "d": "2026-12-21T18:09:56Z",
+   "file": "AdBait.apk",
+   "notes": "## What's new\n- New \"Report for AI\": a report in English for ad blocker developers. Paste it into an AI chat to get exact fixes: it lists every ad that got through with its full address, how each test works and what counts as blocked, and asks for fixes in order of importance.\n- The report window can switch between the normal report and the report for AI.\n- Settings → About links to the browser test page for computers (polemarxos.github.io/adbait), which uses the same lists as the app.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 6589620,
+   "url": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.1.0/AdBait.apk",
+   "v": "v1.1.0"
+  },
+  {
    "d": "2026-12-21T17:20:07Z",
    "file": "AdBait.apk",
    "notes": "## What's new\n- First version: ad blocker test with a score (0–100) and a text report.\n- Tests ad networks, trackers, in-app ads (Google test ads), ads in web pages (WebView) and the tricks apps use to get past VPN ad blockers: DNS over HTTPS, plain DNS to public servers, DNS over TLS, IPv6, QUIC, going around the VPN, plain HTTP, and ad scripts on ordinary servers.\n- Ads tab full of live ads (banners, full-screen, rewarded, web ads) with a warning not to trust them.\n- Reports tab with the last 20 tests; copy or share any report.\n- Greek and English, light and dark theme, error log, in-app updates.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
@@ -2438,6 +2447,24 @@
   }
  ],
  "faros": [
+  {
+   "d": "2026-12-21T17:52:17Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Pharmacies: with the automatic area off, nearby areas are searched around the first area you added (shown as \"+ N nearby\" on it)\n- Area list checked against the real positions of each area's pharmacies: 369 of 374 were right, 5 fixed (Λεωνίδι, Τραγανό, Παραλία Πατρών, Καστελλάνοι Μέσης, Πευκοχώρι); areas vrisko lists only on some days are kept\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 5016366,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.20.1/Faros.apk",
+   "v": "v1.20.1"
+  },
+  {
+   "d": "2026-12-21T17:24:17Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Pharmacies: when fewer than 5 are open in your area, the nearest areas are added, from the closest outwards (up to 10 areas, 60 km), so a village or island still gets results; the area chip shows \"+ N nearby\"\n- New bundled list of all vrisko.gr pharmacy areas with map points (tools/pharmacy_areas.py, refreshed monthly)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 5016370,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.20.0/Faros.apk",
+   "v": "v1.20.0"
+  },
   {
    "d": "2026-12-21T12:36:45Z",
    "file": "Faros.apk",

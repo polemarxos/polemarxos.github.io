@@ -1,29 +1,34 @@
 {
  "adbait": {
   "created": "2026-12-21T17:12:38Z",
-  "date": "2026-12-21T17:20:07Z",
-  "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.0.0/AdBait.apk",
-  "downloads": 0,
+  "date": "2026-12-21T18:09:56Z",
+  "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.1.0/AdBait.apk",
+  "downloads": 3,
   "downloadsLatest": 0,
   "file": "AdBait.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- First version: ad blocker test with a score (0–100) and a text report.\n- Tests ad networks, trackers, in-app ads (Google test ads), ads in web pages (WebView) and the tricks apps use to get past VPN ad blockers: DNS over HTTPS, plain DNS to public servers, DNS over TLS, IPv6, QUIC, going around the VPN, plain HTTP, and ad scripts on ordinary servers.\n- Ads tab full of live ads (banners, full-screen, rewarded, web ads) with a warning not to trust them.\n- Reports tab with the last 20 tests; copy or share any report.\n- Greek and English, light and dark theme, error log, in-app updates.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- New \"Report for AI\": a report in English for ad blocker developers. Paste it into an AI chat to get exact fixes: it lists every ad that got through with its full address, how each test works and what counts as blocked, and asks for fixes in order of importance.\n- The report window can switch between the normal report and the report for AI.\n- Settings → About links to the browser test page for computers (polemarxos.github.io/adbait), which uses the same lists as the app.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-AdBait/releases/tag/v1.0.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-AdBait/releases/tag/v1.1.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 6554176,
+  "size": 6589620,
   "stars": 0,
-  "version": "v1.0.0",
+  "version": "v1.1.0",
   "versions": [
    {
-    "d": "2026-12-21T17:20:07Z",
+    "d": "2026-12-21T18:09:56Z",
     "n": 0,
+    "v": "v1.1.0"
+   },
+   {
+    "d": "2026-12-21T17:20:07Z",
+    "n": 3,
     "v": "v1.0.0"
    }
   ]
@@ -1427,17 +1432,17 @@
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-21T12:36:45Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.19.0/Faros.apk",
-  "downloads": 106,
-  "downloadsLatest": 3,
+  "date": "2026-12-21T17:52:17Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.20.1/Faros.apk",
+  "downloads": 112,
+  "downloadsLatest": 2,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Beach wind and sea are downloaded only when the beaches are on screen (Beaches page or the beaches map layer), not at every refresh (about 6–7 MB less each time)\n- Open-Meteo \"too many requests\" (HTTP 429): the app waits and tries again instead of failing (snow, beaches)\n- A second refresh started a few seconds after the first is skipped\n- The Blue Flag beach list now lives in this repo (data/beaches.json, weekly \"Beach list\" workflow), no longer in Aigialos\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Pharmacies: with the automatic area off, nearby areas are searched around the first area you added (shown as \"+ N nearby\" on it)\n- Area list checked against the real positions of each area's pharmacies: 369 of 374 were right, 5 fixed (Λεωνίδι, Τραγανό, Παραλία Πατρών, Καστελλάνοι Μέσης, Πευκοχώρι); areas vrisko lists only on some days are kept\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.19.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.20.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -1448,10 +1453,20 @@
    "store/screenshots/7.png",
    "store/screenshots/8.png"
   ],
-  "size": 5006114,
+  "size": 5016366,
   "stars": 0,
-  "version": "v1.19.0",
+  "version": "v1.20.1",
   "versions": [
+   {
+    "d": "2026-12-21T17:52:17Z",
+    "n": 2,
+    "v": "v1.20.1"
+   },
+   {
+    "d": "2026-12-21T17:24:17Z",
+    "n": 4,
+    "v": "v1.20.0"
+   },
    {
     "d": "2026-12-21T12:36:45Z",
     "n": 3,
