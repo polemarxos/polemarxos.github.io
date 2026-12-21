@@ -91,7 +91,23 @@
           "A graphics card (the ready setup is picked to match it)",
           "Internet the first time, to download the models"
         ]
-      }
+      },
+      "seo": {
+        "en": "Free offline AI chat, image and video generator for Windows"
+      },
+      "self_update": true,
+      "faq": [
+        {
+          "q": {
+            "el": "Στέλνει κάπου όσα γράφω;",
+            "en": "Does it send what I write anywhere?"
+          },
+          "a": {
+            "el": "Όχι. Τα μοντέλα τρέχουν στον υπολογιστή σου και δεν χρειάζεσαι λογαριασμό. Internet χρειάζεται μόνο για να κατέβουν τα μοντέλα ή αν ζητήσεις αναζήτηση στο web.",
+            "en": "No. The models run on your PC and you don't need an account. It only goes online to download models, or when you ask it to search the web."
+          }
+        }
+      ]
     },
     {
       "id": "board-game-studio",
@@ -126,7 +142,23 @@
         "docs/screenshots/phone-games.png",
         "docs/screenshots/settings.png"
       ],
-      "platform": "windows"
+      "platform": "windows",
+      "seo": {
+        "en": "Turn a board game rulebook into an Android game (free, Windows)"
+      },
+      "self_update": true,
+      "faq": [
+        {
+          "q": {
+            "el": "Χρειάζεται να ξέρω προγραμματισμό;",
+            "en": "Do I need to know programming?"
+          },
+          "a": {
+            "el": "Όχι. Δίνεις τους κανόνες και φωτογραφίες, και η εφαρμογή φτιάχνει το παιχνίδι μόνη της, στον υπολογιστή σου.",
+            "en": "No. You give it the rules and pictures, and it builds the game by itself, on your PC."
+          }
+        }
+      ]
     },
     {
       "id": "subtitle-machine",
@@ -170,7 +202,23 @@
         "en": [
           "Internet the first time, for what it downloads by itself"
         ]
-      }
+      },
+      "seo": {
+        "en": "Free offline subtitle generator and translator for Windows"
+      },
+      "self_update": true,
+      "faq": [
+        {
+          "q": {
+            "el": "Στέλνει το βίντεο κάπου για μετάφραση;",
+            "en": "Does it upload my video for translation?"
+          },
+          "a": {
+            "el": "Όχι. Η αναγνώριση ομιλίας και η μετάφραση γίνονται στον υπολογιστή σου. Internet χρειάζεται μόνο την πρώτη φορά, για να κατέβουν όσα χρειάζεται.",
+            "en": "No. Speech recognition and translation run on your PC. It only goes online the first time, to download what it needs."
+          }
+        }
+      ]
     },
     {
       "id": "music-downloader",
@@ -214,7 +262,11 @@
         "en": [
           "Internet"
         ]
-      }
+      },
+      "seo": {
+        "en": "Free music downloader for Windows with covers and lyrics"
+      },
+      "self_update": true
     },
     {
       "id": "fotogramma",
@@ -251,7 +303,11 @@
         "docs/screenshots/2-batch.png",
         "docs/screenshots/3-preset.png"
       ],
-      "platform": "windows"
+      "platform": "windows",
+      "seo": {
+        "en": "Free simple video editor and batch video converter for Windows"
+      },
+      "self_update": true
     },
     {
       "id": "spectrogram",
@@ -288,7 +344,11 @@
         "docs/screenshots/live-input.png",
         "docs/screenshots/sound-to-image.png"
       ],
-      "platform": "windows"
+      "platform": "windows",
+      "seo": {
+        "en": "Free image-to-sound and sound-to-image spectrogram app for Windows"
+      },
+      "self_update": true
     },
     {
       "id": "movieroom",
@@ -342,6 +402,9 @@
         "en": [
           "Internet, or the same network as your friends"
         ]
+      },
+      "seo": {
+        "en": "Watch movies together with friends online, free watch party app for Windows"
       }
     },
     {
@@ -379,7 +442,11 @@
         "docs/screenshots/data-usage.png",
         "docs/screenshots/settings.png"
       ],
-      "platform": "windows"
+      "platform": "windows",
+      "seo": {
+        "en": "Free simple firewall for Windows: block any program from the internet"
+      },
+      "self_update": true
     },
     {
       "id": "security-test",
@@ -413,7 +480,10 @@
         "docs/screenshots/results.png",
         "docs/screenshots/start-screen.png"
       ],
-      "platform": "windows"
+      "platform": "windows",
+      "seo": {
+        "en": "Free antivirus and firewall test for Windows"
+      }
     },
     {
       "id": "oracle-server-dashboard",
@@ -458,7 +528,11 @@
         "en": [
           "A Linux server with SSH"
         ]
-      }
+      },
+      "seo": {
+        "en": "Free Linux server monitor and SSH manager for Windows"
+      },
+      "self_update": true
     },
     {
       "id": "nipsis",
@@ -498,7 +572,11 @@
         "docs/screenshots/2-uninstall-manager.png",
         "docs/screenshots/3-drive-health.png",
         "docs/screenshots/4-windows-repair.png"
-      ]
+      ],
+      "seo": {
+        "en": "Free safe PC cleaner and maintenance tool for Windows"
+      },
+      "self_update": true
     },
     {
       "id": "crashscope",
@@ -537,7 +615,11 @@
         "docs/screenshots/3-timeline.png",
         "docs/screenshots/4-live-activity.png",
         "docs/screenshots/5-ask-ai.png"
-      ]
+      ],
+      "seo": {
+        "en": "Free BSOD and crash dump analyzer for Windows: find out why your PC crashed"
+      },
+      "self_update": true
     },
     {
       "id": "disksentry",
@@ -579,7 +661,11 @@
         "docs/screenshots/4-reduce-writes.png",
         "docs/screenshots/5-check-repair.png",
         "docs/screenshots/6-smart-dark.png"
-      ]
+      ],
+      "seo": {
+        "en": "Free SSD health and disk write monitor for Windows"
+      },
+      "self_update": true
     },
     {
       "id": "secure-browsing",
@@ -618,7 +704,11 @@
         "docs/screenshots/3-find-greek-keyboard.png",
         "docs/screenshots/4-settings.png",
         "docs/screenshots/5-bookmarks.png"
-      ]
+      ],
+      "seo": {
+        "en": "Private browser hidden from screenshots and screen sharing, free for Windows"
+      },
+      "self_update": true
     },
     {
       "id": "ashen-crown",
@@ -656,6 +746,9 @@
         "en": [
           "Internet or the same network for co-op"
         ]
+      },
+      "seo": {
+        "en": "Free co-op roguelike RPG for Windows, 1 to 4 players"
       }
     },
     {
@@ -697,7 +790,11 @@
         "docs/screenshots/08-space-station.jpg"
       ],
       "platform": "windows",
-      "badge": "alpha"
+      "badge": "alpha",
+      "seo": {
+        "en": "Watch humanity evolve from the stone age to space, free simulation for Windows"
+      },
+      "self_update": true
     },
     {
       "id": "aspida",
@@ -734,6 +831,32 @@
         "store/screenshots/1.png",
         "store/screenshots/2.png",
         "store/screenshots/3.png"
+      ],
+      "seo": {
+        "en": "Free no-root firewall, ad blocker and WireGuard VPN for Android"
+      },
+      "self_update": true,
+      "faq": [
+        {
+          "q": {
+            "el": "Περνάει η κίνησή μου από κάποιον server;",
+            "en": "Does my traffic go through someone's server?"
+          },
+          "a": {
+            "el": "Όχι. Το firewall και το μπλοκάρισμα διαφημίσεων γίνονται μέσα στο κινητό. Η κίνηση πηγαίνει σε server μόνο αν ενεργοποιήσεις το WireGuard, στον server που θα διαλέξεις εσύ.",
+            "en": "No. The firewall and ad blocking run on the phone. Traffic only goes to a server if you turn on WireGuard, to the server you choose."
+          }
+        },
+        {
+          "q": {
+            "el": "Χρειάζεται root;",
+            "en": "Does it need root?"
+          },
+          "a": {
+            "el": "Όχι, δουλεύει σε κανονικό κινητό.",
+            "en": "No, it works on a normal phone."
+          }
+        }
       ]
     },
     {
@@ -771,7 +894,11 @@
         "store/screenshots/1.png",
         "store/screenshots/2.png",
         "store/screenshots/3.png"
-      ]
+      ],
+      "seo": {
+        "en": "Free battery drain and phone temperature monitor for Android"
+      },
+      "self_update": true
     },
     {
       "id": "android-wifiwatch",
@@ -810,7 +937,11 @@
         "store/screenshots/1.png",
         "store/screenshots/2.png",
         "store/screenshots/3.png"
-      ]
+      ],
+      "seo": {
+        "en": "Who is on my Wi-Fi? Free network scanner for Android"
+      },
+      "self_update": true
     },
     {
       "id": "faros",
@@ -857,7 +988,11 @@
         "en": [
           "Internet"
         ]
-      }
+      },
+      "seo": {
+        "en": "On-duty pharmacies and hospitals in Greece, earthquake and fire alerts, free Android app"
+      },
+      "self_update": true
     },
     {
       "id": "parkpin",
@@ -900,7 +1035,11 @@
         "en": [
           "Bluetooth in the car and location (GPS)"
         ]
-      }
+      },
+      "seo": {
+        "en": "Free find-my-car app for Android: remembers where you parked"
+      },
+      "self_update": true
     },
     {
       "id": "metapin",
@@ -939,7 +1078,11 @@
         "store/screenshots/1.png",
         "store/screenshots/2.png",
         "store/screenshots/3.png"
-      ]
+      ],
+      "seo": {
+        "en": "Free photo EXIF and GPS location editor for Android"
+      },
+      "self_update": true
     },
     {
       "id": "nightframe",
@@ -976,7 +1119,11 @@
         "store/screenshots/1.png",
         "store/screenshots/2.png",
         "store/screenshots/3.png"
-      ]
+      ],
+      "seo": {
+        "en": "Free Milky Way and moon planner for night photography on Android"
+      },
+      "self_update": true
     },
     {
       "id": "eortologio",
@@ -1013,7 +1160,11 @@
         "store/screenshots/1.png",
         "store/screenshots/2.png",
         "store/screenshots/3.png"
-      ]
+      ],
+      "seo": {
+        "en": "Greek name day calendar: who celebrates today, including your contacts, free Android app"
+      },
+      "self_update": true
     },
     {
       "id": "aigialos",
@@ -1059,7 +1210,11 @@
         "en": [
           "Internet"
         ]
-      }
+      },
+      "seo": {
+        "en": "Blue Flag beaches in Greece with live wind in Beaufort, free Android app"
+      },
+      "self_update": true
     },
     {
       "id": "media-downloader",
@@ -1105,7 +1260,11 @@
         "en": [
           "Internet"
         ]
-      }
+      },
+      "seo": {
+        "en": "Free music and video downloader and player for Android"
+      },
+      "self_update": true
     },
     {
       "id": "spectrogram-android",
@@ -1140,7 +1299,11 @@
         "store/screenshots/1.png",
         "store/screenshots/2.png",
         "store/screenshots/3.png"
-      ]
+      ],
+      "seo": {
+        "en": "Free live spectrogram and image-to-sound app for Android"
+      },
+      "self_update": true
     },
     {
       "id": "movieroom-android",
@@ -1190,7 +1353,11 @@
         "en": [
           "Internet, or the same network as your friends"
         ]
-      }
+      },
+      "seo": {
+        "en": "Watch movies together with friends, free watch party app for Android"
+      },
+      "self_update": true
     },
     {
       "id": "dungeon-draft",
@@ -1225,7 +1392,10 @@
         "hub/screens/3.jpg",
         "hub/screens/4.jpg",
         "hub/screens/5.jpg"
-      ]
+      ],
+      "seo": {
+        "en": "Free dungeon-building roguelike game for Android"
+      }
     },
     {
       "id": "brickmates",
@@ -1273,6 +1443,9 @@
         "en": [
           "Internet to play on two phones"
         ]
+      },
+      "seo": {
+        "en": "Free two-player co-op brick breaker game for Android"
       }
     },
     {
@@ -1312,7 +1485,10 @@
         "hub/shots/3.jpg",
         "hub/shots/4.jpg",
         "hub/shots/5.jpg"
-      ]
+      ],
+      "seo": {
+        "en": "Free endless highway driving game for Android"
+      }
     },
     {
       "id": "meadow-snake",
@@ -1345,7 +1521,10 @@
           "Saves your best moment as a GIF"
         ]
       },
-      "screenshots": []
+      "screenshots": [],
+      "seo": {
+        "en": "Free 3D snake game for Android"
+      }
     },
     {
       "id": "balloon-siege",
@@ -1387,7 +1566,10 @@
         "hub/screens/6.jpg",
         "hub/screens/7.jpg",
         "hub/screens/8.jpg"
-      ]
+      ],
+      "seo": {
+        "en": "Free balloon popping action game for Android"
+      }
     }
   ]
 }

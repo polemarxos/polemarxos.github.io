@@ -142,18 +142,26 @@ def min_sdk(owner, repo):
     return int(m.group(1)) if m else None
 
 
-def total_downloads(owner, repo):
+def total_downloads(owner, repo, platform, app_name):
     """Every download of every file in every release (GitHub keeps one counter per file),
-    plus the downloads of each release, newest first."""
-    total, page, per = 0, 1, []
+    the downloads of each release, and the history of the app's releases (newest first)."""
+    total, page, per, history = 0, 1, [], []
     while True:
         rels = api(f"/repos/{owner}/{repo}/releases?per_page=100&page={page}") or []
         for r in rels:
+            if r.get("draft"):
+                continue
             n = sum(a.get("download_count", 0) for a in r.get("assets", []))
             total += n
-            per.append({"v": r.get("tag_name") or r.get("name"), "d": r.get("published_at"), "n": n})
+            tag = r.get("tag_name") or r.get("name")
+            per.append({"v": tag, "d": r.get("published_at"), "n": n})
+            a = pick_asset(r.get("assets", []), platform, app_name)
+            if a and len(history) < 60:  # only releases of the app itself (not tool bundles)
+                history.append({"v": tag, "d": r.get("published_at"), "pre": bool(r.get("prerelease")),
+                                "url": a["browser_download_url"], "file": a["name"], "size": a["size"],
+                                "notes": clean_notes(r.get("body"))[:2500]})
         if len(rels) < 100:
-            return total, per
+            return total, per, history
         page += 1
 
 
@@ -215,7 +223,7 @@ def main():
     with open(os.path.join(ROOT, "data", "auto.json"), "w", encoding="utf-8") as f:
         json.dump(auto, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    out = {}
+    out, history = {}, {}
     for app in cfg["apps"] + auto:
         repo = app["repo"]
         info = {}
@@ -241,8 +249,9 @@ def main():
             if notes:
                 info["notes"] = notes
             info["downloadsLatest"] = sum(x.get("download_count", 0) for x in rel.get("assets", []))
-            info["downloads"], per = total_downloads(owner, repo)
+            info["downloads"], per, hist_list = total_downloads(owner, repo, app.get("platform", "windows"), app["name"])
             info["versions"] = per[:40]
+            history[app["id"]] = hist_list
             a = pick_asset(rel.get("assets", []), app.get("platform", "windows"), app["name"])
             if a:
                 info["download"] = a["browser_download_url"]
@@ -279,6 +288,10 @@ def main():
     hist = {d: v for d, v in sorted(hist.items()) if d >= oldest}
     with open(hist_path, "w", encoding="utf-8") as f:
         json.dump(hist, f, indent=1, sort_keys=True)
+        f.write("\n")
+
+    with open(os.path.join(ROOT, "data", "history.json"), "w", encoding="utf-8") as f:
+        json.dump(history, f, ensure_ascii=False, indent=1, sort_keys=True)
         f.write("\n")
 
     path = os.path.join(ROOT, "data", "live.json")

@@ -389,3 +389,41 @@ ol.vers { margin: 2px 0; padding: 0; list-style: none; columns: 2 340px; column-
 .new-block + .new-block { margin-top: 18px; }
 .new-title { display: flex; align-items: center; gap: 7px; }
 .new-title svg { width: 15px; height: 15px; fill: currentColor; }
+
+/* Report / idea buttons */
+.report { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 22px; }
+.report small { color: var(--muted); font-size: 12px; }
+.report .btn svg { fill: none; stroke: currentColor; stroke-width: 1.9; }
+
+/* All versions link + FAQ */
+.all-versions { margin: 14px 0 0; font-size: 14px; }
+.faq { margin-top: 30px; }
+.faq h2 { margin: 0 0 10px; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); }
+.faq details { border: 1px solid var(--line); border-radius: 10px; background: var(--bg2); margin-bottom: 8px; }
+.faq summary { cursor: pointer; padding: 11px 14px; font-weight: 600; font-size: 14.5px; list-style: none; position: relative; padding-right: 34px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 14px; top: 8px; font-size: 20px; color: var(--muted); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { margin: 0; padding: 0 14px 12px; color: var(--muted); font-size: 14.5px; }
+
+/* Versions page */
+.ver-item { padding: 18px 0; border-top: 1px solid var(--line); }
+.ver-item header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-bottom: 8px; }
+.ver-item h2 { margin: 0; font-size: 19px; font-weight: 650; }
+.ver-item .meta { text-align: left; }
+.ver-item .btn { margin-left: auto; }
+.vtag { display: inline-block; margin-left: 6px; padding: 2px 7px; border-radius: 6px; font-size: 11px; font-weight: 700; vertical-align: 3px; background: rgba(60,207,142,.14); color: var(--ok); }
+.vtag.pre { background: rgba(255,170,60,.14); color: var(--badge); }
+.ver-item .notes-body { max-height: none; }
+@media (max-width: 600px) { .ver-item .btn { margin-left: 0; } }
+
+/* Stats chart */
+.chart { margin: 0 0 22px; }
+.chart svg { width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg2); padding: 10px; }
+.chart text { fill: var(--muted); font-size: 10px; }
+.chart line { stroke: var(--line); }
+.chart .bw, .legend .bw { fill: var(--accent); background: var(--accent); }
+.chart .ba, .legend .ba { fill: var(--ok); background: var(--ok); }
+.legend { margin-left: 12px; text-transform: none; letter-spacing: 0; font-weight: 500; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin: 0 4px 0 10px; vertical-align: -1px; }
+.muted { color: var(--muted); }

@@ -13,7 +13,7 @@ import json
 import os
 import re
 import shutil
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://polemarxos.github.io"
@@ -48,6 +48,39 @@ T = {
         "support": "Υποστήριξε",
         "support_long": "Σου φάνηκε χρήσιμη; Υποστήριξέ με",
         "whats_new": "Τι νέο στην έκδοση",
+        "all_versions": "Όλες οι εκδόσεις",
+        "versions_title": "{name}: όλες οι εκδόσεις",
+        "versions_desc": "Όλες οι εκδόσεις του {name} με ημερομηνία, τι άλλαξε σε καθεμία και αρχείο λήψης.",
+        "back_app": "Πίσω στο {name}",
+        "latest": "τελευταία",
+        "pre": "δοκιμαστική",
+        "report": "Αναφορά προβλήματος",
+        "idea": "Πρόταση ιδέας",
+        "report_note": "Ανοίγει στο GitHub (θέλει λογαριασμό GitHub).",
+        "report_body": "**Έκδοση:** {v}\n**Σύστημα:** {os}\n\n**Τι έγινε:**\n\n\n**Τι περίμενα να γίνει:**\n\n\n**Πώς να το δεις κι εσύ (βήματα):**\n1. \n",
+        "idea_title": "Ιδέα: ",
+        "idea_body": "**Η ιδέα μου:**\n\n\n**Γιατί θα βοηθούσε:**\n",
+        "os_win": "Windows 10 / 11",
+        "os_android": "Android (μοντέλο κινητού:  )",
+        "faq": "Συχνές ερωτήσεις",
+        "q_free": "Είναι δωρεάν;",
+        "a_free": "Ναι. Είναι δωρεάν, χωρίς διαφημίσεις, και ο κώδικάς της είναι ανοιχτός στο GitHub.",
+        "q_install": "Πώς την εγκαθιστώ;",
+        "a_install_setup": "Κατεβάζεις το {file}, το ανοίγεις και ακολουθείς τα βήματα του προγράμματος εγκατάστασης.",
+        "a_install_zip": "Κατεβάζεις το {file}, το αποσυμπιέζεις σε έναν φάκελο και ανοίγεις το πρόγραμμα από εκεί. Δεν χρειάζεται εγκατάσταση.",
+        "a_install_exe": "Κατεβάζεις το {file} και το ανοίγεις. Είναι ένα αρχείο, δεν χρειάζεται εγκατάσταση.",
+        "a_install_apk": "Ανοίγεις αυτή τη σελίδα από το κινητό, πατάς «Λήψη APK» και ανοίγεις το αρχείο που κατέβηκε. Αν το κινητό ρωτήσει, επιτρέπεις την εγκατάσταση από αυτή την πηγή.",
+        "q_smartscreen": "Γιατί τα Windows λένε «Τα Windows προστάτευσαν τον υπολογιστή σας»;",
+        "a_smartscreen": "Γιατί το πρόγραμμα δεν έχει ψηφιακή υπογραφή, που κοστίζει. Πατάς «Περισσότερες πληροφορίες» και μετά «Εκτέλεση οπωσδήποτε». Ο κώδικας είναι δημόσιος στο GitHub για όποιον θέλει να τον ελέγξει.",
+        "q_update": "Πώς παίρνω τις νέες εκδόσεις;",
+        "a_update_self": "Η εφαρμογή ελέγχει μόνη της για νέα έκδοση και σου προτείνει να την εγκαταστήσεις. Σε αυτή τη σελίδα υπάρχει πάντα η τελευταία.",
+        "a_update_manual": "Κατεβάζεις τη νέα έκδοση από αυτή τη σελίδα και την εγκαθιστάς πάνω από την παλιά.",
+        "q_uninstall": "Πώς την απεγκαθιστώ;",
+        "a_uninstall_setup": "Από τις Ρυθμίσεις των Windows → Εφαρμογές → Εγκατεστημένες εφαρμογές, βρίσκεις το {name} και πατάς «Κατάργηση εγκατάστασης».",
+        "a_uninstall_portable": "Κλείνεις το πρόγραμμα και σβήνεις το αρχείο ή τον φάκελό του.",
+        "a_uninstall_apk": "Κρατάς πατημένο το εικονίδιο και επιλέγεις «Απεγκατάσταση», όπως σε κάθε εφαρμογή.",
+        "q_bug": "Βρήκα πρόβλημα ή έχω μια ιδέα. Πού το λέω;",
+        "a_bug": "Πάτα «Αναφορά προβλήματος» ή «Πρόταση ιδέας» πιο πάνω σε αυτή τη σελίδα. Ανοίγει έτοιμη φόρμα στο GitHub.",
         "qr": "Σκάναρε με το κινητό για να κατεβάσεις το APK",
         "req": "Απαιτήσεις",
         "req_os": "Σύστημα",
@@ -95,6 +128,39 @@ T = {
         "support": "Support",
         "support_long": "Found it useful? Support me",
         "whats_new": "What's new in",
+        "all_versions": "All versions",
+        "versions_title": "{name}: all versions",
+        "versions_desc": "Every version of {name} with its date, what changed and the download.",
+        "back_app": "Back to {name}",
+        "latest": "latest",
+        "pre": "pre-release",
+        "report": "Report a problem",
+        "idea": "Suggest an idea",
+        "report_note": "Opens on GitHub (needs a GitHub account).",
+        "report_body": "**Version:** {v}\n**System:** {os}\n\n**What happened:**\n\n\n**What I expected:**\n\n\n**Steps to see it:**\n1. \n",
+        "idea_title": "Idea: ",
+        "idea_body": "**My idea:**\n\n\n**Why it would help:**\n",
+        "os_win": "Windows 10 / 11",
+        "os_android": "Android (phone model:  )",
+        "faq": "Questions",
+        "q_free": "Is it free?",
+        "a_free": "Yes. It's free, with no ads, and its source code is open on GitHub.",
+        "q_install": "How do I install it?",
+        "a_install_setup": "Download {file}, open it and follow the setup steps.",
+        "a_install_zip": "Download {file}, unzip it to a folder and run the program from there. No installation needed.",
+        "a_install_exe": "Download {file} and run it. It's a single file, no installation needed.",
+        "a_install_apk": "Open this page on your phone, tap \"Download APK\" and open the downloaded file. If the phone asks, allow installs from that source.",
+        "q_smartscreen": "Why does Windows say \"Windows protected your PC\"?",
+        "a_smartscreen": "Because the program isn't code-signed, which costs money. Click \"More info\" and then \"Run anyway\". The source code is public on GitHub for anyone who wants to check it.",
+        "q_update": "How do I get new versions?",
+        "a_update_self": "The app checks for new versions by itself and offers to install them. This page always has the latest one.",
+        "a_update_manual": "Download the new version from this page and install it over the old one.",
+        "q_uninstall": "How do I uninstall it?",
+        "a_uninstall_setup": "In Windows Settings → Apps → Installed apps, find {name} and click Uninstall.",
+        "a_uninstall_portable": "Close the program and delete its file or folder.",
+        "a_uninstall_apk": "Long-press its icon and choose Uninstall, like any app.",
+        "q_bug": "I found a problem or have an idea. Where do I tell you?",
+        "a_bug": "Use \"Report a problem\" or \"Suggest an idea\" above on this page. It opens a ready form on GitHub.",
         "qr": "Scan with your phone to download the APK",
         "req": "Requirements",
         "req_os": "System",
@@ -124,6 +190,8 @@ DROID_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10h12v7a1 1
 DL_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>'
 THEME_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z"/></svg>'
 RSS_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>'
+BUG_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9h8v7a4 4 0 0 1-8 0zM9 9V7a3 3 0 0 1 6 0v2M4 13h4m8 0h4M5 8l3 2m11-2-3 2M5 19l3-2m11 2-3-2"/></svg>'
+IDEA_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6m-5 3h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>'
 SPONSOR_URL = "https://github.com/sponsors/polemarxos"
 HEART_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.1C1.4 8 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.5 4.3 6.9-1.8 4.5-9.3 9.1-9.3 9.1z"/></svg>'
 GH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.5 9.5 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2"/></svg>'
@@ -476,6 +544,85 @@ def qr_block(app, live, lang):
     return f'<div class="qr" title="{e(url)}">{svg}<span>{e(T[lang]["qr"])}</span></div>'
 
 
+def versions_url(app, lang):
+    return app_url(app, lang) + "versions/"
+
+
+def issue_links(app, live, lang):
+    from urllib.parse import urlencode
+    t = T[lang]
+    info = live.get(app["id"]) or {}
+    base = f"https://github.com/{CFG_OWNER}/{app['repo']}/issues/new?"
+    osname = t["os_win"] if app["platform"] == "windows" else t["os_android"]
+    bug = base + urlencode({"title": f"{app['name']} {info.get('version', '')}: ".replace("  ", " "),
+                            "body": t["report_body"].format(v=info.get("version", "?"), os=osname)})
+    idea = base + urlencode({"title": t["idea_title"], "body": t["idea_body"]})
+    return (f'<div class="report"><a class="btn ghost" href="{e(bug)}" rel="noopener">{BUG_SVG}{e(t["report"])}</a>'
+            f'<a class="btn ghost" href="{e(idea)}" rel="noopener">{IDEA_SVG}{e(t["idea"])}</a>'
+            f'<small>{e(t["report_note"])}</small></div>')
+
+
+def faq_items(app, live, lang):
+    t = T[lang]
+    info = live.get(app["id"]) or {}
+    f = (info.get("file") or "").lower()
+    file = info.get("file") or ""
+    win = app["platform"] == "windows"
+    setup = f.endswith(".msi") or "setup" in f or "install" in f
+    items = [(t["q_free"], t["a_free"])]
+    if file:
+        if not win:
+            inst = t["a_install_apk"]
+        elif setup:
+            inst = t["a_install_setup"]
+        elif f.endswith(".zip"):
+            inst = t["a_install_zip"]
+        else:
+            inst = t["a_install_exe"]
+        items.append((t["q_install"], inst.format(file=file)))
+    if win:
+        items.append((t["q_smartscreen"], t["a_smartscreen"]))
+    for qa in app.get("faq") or []:
+        items.append((L(qa["q"], lang), L(qa["a"], lang)))
+    items.append((t["q_update"], t["a_update_self"] if app.get("self_update") else t["a_update_manual"]))
+    if not win:
+        items.append((t["q_uninstall"], t["a_uninstall_apk"]))
+    elif file:
+        items.append((t["q_uninstall"], (t["a_uninstall_setup"] if setup else t["a_uninstall_portable"]).format(name=app["name"])))
+    items.append((t["q_bug"], t["a_bug"]))
+    return items
+
+
+def faq_block(items, lang):
+    body = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in items)
+    return f'<section class="faq"><h2>{e(T[lang]["faq"])}</h2>{body}</section>'
+
+
+def build_versions(cfg, live, history, app, lang):
+    t = T[lang]
+    rels = history.get(app["id"]) or []
+    title = t["versions_title"].format(name=app["name"])
+    desc = t["versions_desc"].format(name=app["name"])
+    out = [head(lang, title, desc, versions_url(app, "el"), versions_url(app, "en"), icon_src(app, live)),
+           header(lang, versions_url(app, "en" if lang == "el" else "el"))]
+    out.append(f'''<main id="view" class="versions-page">
+<a class="back" href="{app_url(app, lang)}">← {e(t["back_app"].format(name=app["name"]))}</a>
+<section class="app-head">{icon_html(app, live)}<div class="titles"><h1>{e(app["name"])}</h1><p class="tag">{e(t["all_versions"])} · {len(rels)}</p></div></section>''')
+    for i, r in enumerate(rels):
+        tags = (f' <span class="vtag">{e(t["latest"])}</span>' if i == 0 else "") + \
+               (f' <span class="vtag pre">{e(t["pre"])}</span>' if r.get("pre") else "")
+        md = re.sub(r"^\s*#{1,6}\s*(what'?s new|τι νέο)[^\n]*\n+", "", r.get("notes") or "", flags=re.I)
+        md = re.sub(r"\s*(from|@)?\s*\b[0-9a-f]{40}\b", "", md)
+        notes = notes_html(md)
+        meta = " · ".join(x for x in [fmt_date(r.get("d"), lang), fmt_size(r["size"]) if r.get("size") else ""] if x)
+        out.append(f'<article class="ver-item" id="{e(r["v"])}"><header><h2>{e(r["v"])}{tags}</h2><span class="meta">{e(meta)}</span>'
+                   f'<a class="btn ghost" href="{e(r["url"])}">{DL_SVG}{e(r["file"])}</a></header>'
+                   + (f'<div class="notes-body">{notes}</div>' if notes else "") + "</article>")
+    out.append("</main>")
+    out.append(FOOT)
+    return "\n".join(out)
+
+
 def build_app(cfg, live, app, lang):
     t = T[lang]
     info = live.get(app["id"]) or {}
@@ -484,6 +631,8 @@ def build_app(cfg, live, app, lang):
     tagline, desc = L(app["tagline"], lang), L(app["description"], lang)
     feats = (app.get("features") or {}).get(lang) or (app.get("features") or {}).get("el") or []
     title = f"{app['name']}: {tagline.rstrip('.')} | {t['free']} {t['for']} {L(plat, lang)}"
+    if lang == "en" and (app.get("seo") or {}).get("en"):
+        title = f"{app['name']}: {app['seo']['en']}"
     meta_desc = (desc if len(desc) <= 300 else desc[:297].rsplit(" ", 1)[0] + "…")
     shots = [raw(CFG_OWNER, app["repo"], s) for s in shots_of(app, live)]
     icon = icon_src(app, live)
@@ -552,6 +701,15 @@ def build_app(cfg, live, app, lang):
   <div>{f'<h2>{e(t["features"])}</h2><ul class="features">{fl}</ul>' if feats else ""}</div>
 </section>''')
     out.append(f'<div class="cols cols2">{notes_block(app, live, lang)}{requirements_block(app, live, lang)}</div>')
+    if HISTORY.get(app["id"]):
+        n = len(HISTORY[app["id"]])
+        out.append(f'<p class="all-versions"><a href="{versions_url(app, lang)}">{e(t["all_versions"])} ({n}) →</a></p>')
+    faq = faq_items(app, live, lang)
+    out.append(faq_block(faq, lang))
+    out.append(issue_links(app, live, lang))
+    extra_faq = {"@context": "https://schema.org", "@type": "FAQPage",
+                 "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+    out[0] = out[0].replace("</head>", f'<script type="application/ld+json">{json.dumps(extra_faq, ensure_ascii=False)}</script>\n</head>', 1)
     if app.get("badge") == "alpha":
         out.append(f'<p class="note alpha-note">{e(t["alpha_note"])}</p>')
     out.append(f'<p class="note">{e(t["note_android"] if app["platform"] == "android" else t["note_win"])}</p>\n</main>')
@@ -612,6 +770,45 @@ def versions_cell(info):
             f'<tr class="vers-row" hidden><td colspan="11"><ol class="vers">{rows}</ol></td></tr>')
 
 
+def daily_chart(cfg, hist):
+    """Bars of new downloads per day (Windows + Android stacked), from the daily snapshots."""
+    days = sorted(hist)[-61:]
+    if len(days) < 2:
+        return ('<section class="chart"><h2 class="section-title">Λήψεις ανά μέρα</h2>'
+                '<p class="muted">Το γράφημα θα εμφανιστεί από αύριο: χρειάζονται τουλάχιστον δύο μέρες ιστορικό.</p></section>')
+    plat = {a["id"]: a["platform"] for a in cfg["apps"]}
+    bars = []
+    for prev, cur in zip(days, days[1:]):
+        w = a_ = 0
+        for k, v in hist[cur].items():
+            d = max(0, v - hist[prev].get(k, v))
+            if plat.get(k) == "android":
+                a_ += d
+            else:
+                w += d
+        bars.append((cur, w, a_))
+    top = max(w + a for _, w, a in bars) or 1
+    W, H, pad = 720, 200, 28
+    bw = (W - pad) / len(bars)
+    parts = []
+    for i, (d, w, a) in enumerate(bars):
+        x = pad + i * bw + bw * 0.15
+        hw, ha = (H - 30) * w / top, (H - 30) * a / top
+        y = H - 20
+        tip = f"{fmt_date(d + 'T00:00:00Z', 'el')}: Windows {w}, Android {a}"
+        parts.append(f'<g><title>{e(tip)}</title>'
+                     f'<rect x="{x:.1f}" y="{y - hw:.1f}" width="{bw * 0.7:.1f}" height="{hw:.1f}" class="bw"/>'
+                     f'<rect x="{x:.1f}" y="{y - hw - ha:.1f}" width="{bw * 0.7:.1f}" height="{ha:.1f}" class="ba"/></g>')
+    labels = "".join(
+        f'<text x="{pad + i * bw + bw / 2:.1f}" y="{H - 4}" text-anchor="middle">{date.fromisoformat(d).day}/{date.fromisoformat(d).month}</text>'
+        for i, (d, _, _) in enumerate(bars) if len(bars) <= 14 or i % max(1, len(bars) // 10) == 0)
+    grid = f'<text x="0" y="14">{top}</text><line x1="{pad}" x2="{W}" y1="{H - 20 - (H - 30)}" y2="{H - 20 - (H - 30)}"/>' \
+           f'<line x1="{pad}" x2="{W}" y1="{H - 20}" y2="{H - 20}"/>'
+    return (f'<section class="chart"><h2 class="section-title">Λήψεις ανά μέρα '
+            f'<span class="legend"><i class="bw"></i>Windows <i class="ba"></i>Android</span></h2>'
+            f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Λήψεις ανά μέρα">{grid}{"".join(parts)}{labels}</svg></section>')
+
+
 def build_stats(cfg, live):
     """Private stats page: not linked anywhere, not in the sitemap, noindex. Greek only."""
     from datetime import date, timedelta
@@ -630,6 +827,7 @@ def build_stats(cfg, live):
         older = [d for d in days if d <= limit]
         return hist[older[-1]] if older else None
     h7, h30 = ago(7), ago(30)
+    chart = daily_chart(cfg, hist)
     week = h7
     if not week and len(days) > 1:  # less than a week of history: compare with the oldest day there is
         week = hist[days[0]]
@@ -692,6 +890,7 @@ def build_stats(cfg, live):
   <div><span>Αστέρια · ανοιχτά issues</span><b>{fmt(sum(live[a["id"]].get("stars", 0) for a in apps))} · {fmt(sum(live[a["id"]].get("issues", 0) for a in apps))}</b></div>
 </div>
 {f'<section class="gainers"><h2 class="section-title">Πιο πολλές λήψεις αυτή την εβδομάδα</h2><ol>{top_gain}</ol></section>' if top_gain else ""}
+{chart}
 <div class="stats-wrap"><table class="stats">
 <thead><tr><th>Εφαρμογή</th><th>Πλατφόρμα</th><th>Έκδοση</th><th class="n">Σύνολο</th><th class="n">Τελευταία έκδοση</th><th class="n">7 μέρες</th><th class="n">30 μέρες</th><th class="n">Αστέρια</th><th class="n">Forks</th><th class="n">Issues</th><th>Ανά έκδοση</th></tr></thead>
 <tbody>{"".join(rows)}</tbody>
@@ -712,8 +911,14 @@ def write(path, text):
 
 def main():
     global CFG_OWNER
+    global HISTORY
     cfg, live = load()
     CFG_OWNER = cfg["owner"]
+    try:
+        with open(os.path.join(ROOT, "data", "history.json"), encoding="utf-8") as f:
+            HISTORY = json.load(f)
+    except (FileNotFoundError, ValueError):
+        HISTORY = {}
     # start clean, so removed apps disappear
     for d in ("app", "en"):
         shutil.rmtree(os.path.join(ROOT, d), ignore_errors=True)
@@ -724,6 +929,9 @@ def main():
         for app in cfg["apps"]:
             write(app_url(app, lang) + "index.html", build_app(cfg, live, app, lang))
             urls.append(app_url(app, lang))
+            if HISTORY.get(app["id"]):
+                write(versions_url(app, lang) + "index.html", build_versions(cfg, live, HISTORY, app, lang))
+                urls.append(versions_url(app, lang))
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
@@ -743,6 +951,7 @@ def main():
 
 
 CFG_OWNER = "polemarxos"
+HISTORY = {}
 
 if __name__ == "__main__":
     main()
