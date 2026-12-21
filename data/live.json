@@ -3,8 +3,8 @@
   "created": "2026-12-20T16:33:07Z",
   "date": "2026-12-21T13:04:07Z",
   "download": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.3.0/Aigialos.apk",
-  "downloads": 11,
-  "downloadsLatest": 0,
+  "downloads": 14,
+  "downloadsLatest": 3,
   "file": "Aigialos.apk",
   "forks": 0,
   "issues": 0,
@@ -24,7 +24,7 @@
   "versions": [
    {
     "d": "2026-12-21T13:04:07Z",
-    "n": 0,
+    "n": 3,
     "v": "v1.3.0"
    },
    {
@@ -1166,15 +1166,15 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-21T09:46:24Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.62/Evolution-Windows.zip",
-  "downloads": 83,
+  "date": "2026-12-21T13:37:26Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.63/Evolution-Windows.zip",
+  "downloads": 84,
   "downloadsLatest": 1,
   "file": "Evolution-Windows.zip",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.62",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.63",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-child-copying.jpg",
@@ -1185,10 +1185,15 @@
    "docs/screenshots/07-maglev.jpg",
    "docs/screenshots/08-spacewalk.jpg"
   ],
-  "size": 173115756,
+  "size": 173127705,
   "stars": 0,
-  "version": "v0.1.62",
+  "version": "v0.1.63",
   "versions": [
+   {
+    "d": "2026-12-21T13:37:26Z",
+    "n": 1,
+    "v": "v0.1.63"
+   },
    {
     "d": "2026-12-21T09:46:24Z",
     "n": 1,
@@ -1383,11 +1388,6 @@
     "d": "2026-11-30T04:35:09Z",
     "n": 1,
     "v": "v0.1.24"
-   },
-   {
-    "d": "2026-11-29T21:10:12Z",
-    "n": 3,
-    "v": "v0.1.23"
    }
   ]
  },

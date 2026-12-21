@@ -1886,6 +1886,15 @@
  ],
  "evolution": [
   {
+   "d": "2026-12-21T13:37:26Z",
+   "file": "Evolution-Windows.zip",
+   "notes": "",
+   "pre": false,
+   "size": 173127705,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.63/Evolution-Windows.zip",
+   "v": "v0.1.63"
+  },
+  {
    "d": "2026-12-21T09:46:24Z",
    "file": "Evolution-Windows.zip",
    "notes": "",
@@ -3182,11 +3191,11 @@
   },
   {
    "d": "2026-11-25T01:56:11Z",
-   "file": "sd-master-1269-91cca69-r17-bin-win-cuda13-x64.zip",
+   "file": "sd-master-1278-f5917dd-r18-bin-win-cuda13-x64.zip",
    "notes": "stable-diffusion.cpp and whisper.cpp built for CUDA 13. LocalMind downloads these by itself when the GPU backend is CUDA 13; you don't need to download anything here.",
    "pre": true,
-   "size": 768022533,
-   "url": "https://github.com/polemarxos/LocalMind/releases/download/engines-cuda13/sd-master-1269-91cca69-r17-bin-win-cuda13-x64.zip",
+   "size": 768058625,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/engines-cuda13/sd-master-1278-f5917dd-r18-bin-win-cuda13-x64.zip",
    "v": "engines-cuda13"
   }
  ],
