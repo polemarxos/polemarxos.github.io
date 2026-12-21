@@ -1,4 +1,33 @@
 {
+ "adbait": {
+  "created": "2026-12-21T17:12:38Z",
+  "date": "2026-12-21T17:20:07Z",
+  "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.0.0/AdBait.apk",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "AdBait.apk",
+  "forks": 0,
+  "issues": 0,
+  "minSdk": 29,
+  "notes": "## What's new\n- First version: ad blocker test with a score (0–100) and a text report.\n- Tests ad networks, trackers, in-app ads (Google test ads), ads in web pages (WebView) and the tricks apps use to get past VPN ad blockers: DNS over HTTPS, plain DNS to public servers, DNS over TLS, IPv6, QUIC, going around the VPN, plain HTTP, and ad scripts on ordinary servers.\n- Ads tab full of live ads (banners, full-screen, rewarded, web ads) with a warning not to trust them.\n- Reports tab with the last 20 tests; copy or share any report.\n- Greek and English, light and dark theme, error log, in-app updates.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-AdBait/releases/tag/v1.0.0",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png"
+  ],
+  "size": 6554176,
+  "stars": 0,
+  "version": "v1.0.0",
+  "versions": [
+   {
+    "d": "2026-12-21T17:20:07Z",
+    "n": 0,
+    "v": "v1.0.0"
+   }
+  ]
+ },
  "aigialos": {
   "created": "2026-12-20T16:33:07Z",
   "date": "2026-12-21T13:04:07Z",
@@ -338,26 +367,31 @@
  },
  "aspida": {
   "created": "2026-12-14T23:43:05Z",
-  "date": "2026-12-21T09:12:16Z",
-  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.1/Aspida.apk",
-  "downloads": 215,
+  "date": "2026-12-21T15:11:34Z",
+  "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.2/Aspida.apk",
+  "downloads": 220,
   "downloadsLatest": 5,
   "file": "Aspida.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- **Fixed: connections Aspida stopped (ad servers, blocked apps) stayed in its connection table for up to 30 minutes.** After heavy browsing that meant thousands of dead entries, more memory and a little more work for every packet. They now leave within about a minute.\n- **Mobile data that doesn't tell its packet size**: Aspida now assumes a safe size (1280), so the tunnel can't stall with \"message too long\".\n- **Home: \"Keep Aspida running\"**: turns off battery limits (Allow) and, on Xiaomi phones, opens the Autostart list to turn Aspida on. Each step shows \"Done\" once done; the card goes away when both are done (some phones reset the battery setting after a restart, so allowing it once is enough).\n- Turning Aspida on (or changing a setting) while a restart was already waiting no longer builds the VPN twice.\n- Firefox account and sync connections (no ads) go straight through instead of being filtered.\n- Debug log: the same problem repeated is shown once with a count; open connections are broken down (finished, stopped by Aspida).\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- **Video ads before videos**: some players, when they think an ad blocker is on, ask a different ad server each time (a new name every day), so no list can name it. Aspida now blocks the video-ad request itself (`/v1/vast.php?` to another site's server), whatever server it goes to.\n- **Pop-under ad tabs** from the same rotating servers are blocked too (also when opened through a hidden link), and a blocked page that a site opened by itself closes on its own.\n- **Tab-unders stopped**: some sites, when you tap a link, open that link in a new tab and send the tab you were on to an ad. Aspida now spots this and simply opens the link in the same tab; the trip to the ad is cancelled.\n- **Pop-up ad tabs are not opened at all** (like uBlock): Aspida's page script checks every new tab a page tries to open (`window.open`, or a hidden link clicked by a script) against the lists' pop-up rules and does nothing for ads. Before, the ad was blocked but an empty \"Blocked\" tab could stay open, because a browser lets a page close only tabs it opened itself.\n- **Pop-up ad rules now work**: rules written for pop-up and pop-under ad tabs (2,700+ in EasyList, more in other lists) are used when a site opens a new tab or sends you to another site. Before, Aspida skipped them all. Pages you open yourself are never affected, and rules too broad to be safe (e.g. \"every pop-up from this site\") are still skipped.\n- **Sites no longer notice the ad blocker as easily**: hiding rules meant for every site now switch on a moment after the page starts, as uBlock does. Many sites check for a blocker in their first instant; until now they saw Aspida, and some then served ads from servers that change every day (no list can block those). Rules written for a specific site still apply at once.\n- **Advanced hiding** (like uBlock): rules that hide boxes by their text (\"Sponsored\", \"Advertisement\"), go up to a parent box, check a style, or use XPath (`#?#`, `#$?#`, `:has-text()`, `:contains()`, `:upward()`, `:matches-css()`, `:min-text-length()`, `:xpath()`) now work, also for boxes that appear later. About 2,000 more rules in your lists.\n- Hiding rules with `{` inside quotes, `denyallow=` rules (block a site's scripts except from listed servers), `$popunder`, and HTML rules with `:contains()` are used.\n- New page scripts: no-eval, no-WebRTC, anti-adblock-detector fakes (BlockAdBlock, FuckAdBlock, PopAds), and hiding inside shadow DOM parts of pages.\n- **Pattern rules** (`/regular expression/` rules in the lists) are used.\n- Site CSS rules written as `##element {style}` are used.\n- **New list: uBlock filters** (uBlock Origin's own ad list), on by default under Ads.\n- **New list: Greek AdBlock Filter** (ads on Greek and Cypriot sites), under Ads; on by default when the phone is in Greek.\n- Rules meant only for some browsers or blockers (`!#if … !#endif` in a list) are skipped as they should be, and uBlock's `:style()` and `:remove()` rules are used.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.6.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-Aspida/releases/tag/v1.6.2",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 37262489,
+  "size": 37562513,
   "stars": 0,
-  "version": "v1.6.1",
+  "version": "v1.6.2",
   "versions": [
+   {
+    "d": "2026-12-21T15:11:34Z",
+    "n": 5,
+    "v": "v1.6.2"
+   },
    {
     "d": "2026-12-21T09:12:16Z",
     "n": 5,
