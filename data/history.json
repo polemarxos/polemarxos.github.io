@@ -2448,6 +2448,15 @@
  ],
  "faros": [
   {
+   "d": "2026-12-21T18:22:07Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Pharmacy areas: each area's point is now where its own pharmacies are (median of up to 6 of them on vrisko's maps; the town's map point only settles pharmacies that disagree) — 375 of 379 areas, the other 4 have no pharmacy position yet\n- The area list is rebuilt every week (workflow \"Pharmacy areas\") and the app downloads it once a week, so changes reach phones without a new version\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 5032970,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.21.0/Faros.apk",
+   "v": "v1.21.0"
+  },
+  {
    "d": "2026-12-21T17:52:17Z",
    "file": "Faros.apk",
    "notes": "## What's new\n- Pharmacies: with the automatic area off, nearby areas are searched around the first area you added (shown as \"+ N nearby\" on it)\n- Area list checked against the real positions of each area's pharmacies: 369 of 374 were right, 5 fixed (Λεωνίδι, Τραγανό, Παραλία Πατρών, Καστελλάνοι Μέσης, Πευκοχώρι); areas vrisko lists only on some days are kept\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",

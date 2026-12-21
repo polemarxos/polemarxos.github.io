@@ -3,8 +3,8 @@
   "created": "2026-12-21T17:12:38Z",
   "date": "2026-12-21T18:09:56Z",
   "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.1.0/AdBait.apk",
-  "downloads": 3,
-  "downloadsLatest": 0,
+  "downloads": 7,
+  "downloadsLatest": 4,
   "file": "AdBait.apk",
   "forks": 0,
   "issues": 0,
@@ -23,7 +23,7 @@
   "versions": [
    {
     "d": "2026-12-21T18:09:56Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.1.0"
    },
    {
@@ -888,8 +888,8 @@
   "created": "2026-12-15T00:35:28Z",
   "date": "2026-12-21T01:39:41Z",
   "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.9.0-build63/DungeonDraft.apk",
-  "downloads": 91,
-  "downloadsLatest": 1,
+  "downloads": 92,
+  "downloadsLatest": 2,
   "file": "DungeonDraft.apk",
   "forks": 0,
   "issues": 0,
@@ -909,7 +909,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:39:41Z",
-    "n": 1,
+    "n": 2,
     "v": "v0.9.0-build63"
    },
    {
@@ -1432,17 +1432,17 @@
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-21T17:52:17Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.20.1/Faros.apk",
+  "date": "2026-12-21T18:22:07Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.21.0/Faros.apk",
   "downloads": 112,
-  "downloadsLatest": 2,
+  "downloadsLatest": 0,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Pharmacies: with the automatic area off, nearby areas are searched around the first area you added (shown as \"+ N nearby\" on it)\n- Area list checked against the real positions of each area's pharmacies: 369 of 374 were right, 5 fixed (Λεωνίδι, Τραγανό, Παραλία Πατρών, Καστελλάνοι Μέσης, Πευκοχώρι); areas vrisko lists only on some days are kept\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Pharmacy areas: each area's point is now where its own pharmacies are (median of up to 6 of them on vrisko's maps; the town's map point only settles pharmacies that disagree) — 375 of 379 areas, the other 4 have no pharmacy position yet\n- The area list is rebuilt every week (workflow \"Pharmacy areas\") and the app downloads it once a week, so changes reach phones without a new version\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.20.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.21.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -1453,10 +1453,15 @@
    "store/screenshots/7.png",
    "store/screenshots/8.png"
   ],
-  "size": 5016366,
+  "size": 5032970,
   "stars": 0,
-  "version": "v1.20.1",
+  "version": "v1.21.0",
   "versions": [
+   {
+    "d": "2026-12-21T18:22:07Z",
+    "n": 0,
+    "v": "v1.21.0"
+   },
    {
     "d": "2026-12-21T17:52:17Z",
     "n": 2,
@@ -1976,8 +1981,8 @@
   "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-21T00:54:39Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.10.0-build50/MeadowSnake.apk",
-  "downloads": 141,
-  "downloadsLatest": 4,
+  "downloads": 142,
+  "downloadsLatest": 5,
   "file": "MeadowSnake.apk",
   "forks": 0,
   "issues": 0,
@@ -2000,7 +2005,7 @@
   "versions": [
    {
     "d": "2026-12-21T00:54:39Z",
-    "n": 4,
+    "n": 5,
     "v": "v2.10.0-build50"
    },
    {
