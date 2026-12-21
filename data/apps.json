@@ -954,35 +954,44 @@
       "category": "tools",
       "icon": "icons/faros.png",
       "tagline": {
-        "el": "Εφημερεύοντα φαρμακεία, νοσοκομεία και ειδοποιήσεις για σεισμούς και φωτιές.",
-        "en": "On-duty pharmacies, hospitals and earthquake and fire alerts."
+        "el": "Εφημερεύοντα φαρμακεία και νοσοκομεία, ειδοποιήσεις για σεισμούς, φωτιές και απεργίες, και ζωντανές κάμερες.",
+        "en": "On-duty pharmacies and hospitals, alerts for earthquakes, fires and strikes, and live cameras."
       },
       "description": {
-        "el": "Ό,τι επείγον μπορεί να χρειαστείς στην Ελλάδα, σε μία εφαρμογή. Ποιο φαρμακείο είναι ανοιχτό πιο κοντά σου, ποιο νοσοκομείο εφημερεύει, και ειδοποίηση αν γίνει σεισμός ή ξεσπάσει φωτιά κοντά σου. Μόνο για Ελλάδα.",
-        "en": "Everything urgent you might need in Greece, in one app. Which pharmacy is open nearest to you, which hospital is on duty, and an alert if there's an earthquake or a fire near you. Greece only."
+        "el": "Ό,τι επείγον μπορεί να χρειαστείς στην Ελλάδα, σε μία εφαρμογή. Ποιο φαρμακείο είναι ανοιχτό πιο κοντά σου, ποιο νοσοκομείο εφημερεύει, και ειδοποίηση αν γίνει σεισμός, ξεσπάσει φωτιά κοντά σου ή έχει απεργία. Βλέπεις ακόμα πού έχει χιόνι, τιμές καυσίμων και ζωντανές κάμερες από όλη τη χώρα. Μόνο για Ελλάδα.",
+        "en": "Everything urgent you might need in Greece, in one app. Which pharmacy is open nearest to you, which hospital is on duty, and an alert if there's an earthquake, a fire near you or a strike. You can also see where there's snow, fuel prices and live cameras from all over the country. Greece only."
       },
       "features": {
         "el": [
           "Φαρμακεία και νοσοκομεία, με κλήση και οδηγίες με ένα πάτημα",
-          "Σεισμοί, φωτιές και προειδοποιήσεις για τον καιρό",
+          "Σεισμοί, φωτιές και προειδοποιήσεις για τον καιρό, με χάρτη",
+          "Φωτιές με χρώμα ανάλογα με το πόσο δυνατές είναι, και τι υπάρχει στο σημείο",
+          "Ειδοποίηση για κάθε απεργία",
+          "Χάρτης με το χιόνι τώρα και τις επόμενες 24 ώρες",
+          "Ζωντανές κάμερες από όλη την Ελλάδα, που παίζουν μέσα στην εφαρμογή",
+          "Πρατήρια και τιμές καυσίμων στον χάρτη",
           "Τηλέφωνα έκτακτης ανάγκης και μήνυμα «είμαι καλά» με τη θέση σου",
-          "Τι να κάνεις σε σεισμό, φωτιά ή πλημμύρα",
-          "Ποιοι απεργούν σήμερα και αύριο"
+          "Τι να κάνεις σε σεισμό, φωτιά ή πλημμύρα"
         ],
         "en": [
           "Pharmacies and hospitals, call or get directions in one tap",
-          "Earthquakes, fires and weather warnings",
+          "Earthquakes, fires and weather warnings, on a map",
+          "Fires coloured by how strong they are, and what is at the spot",
+          "An alert for every strike",
+          "A map of the snow now and over the next 24 hours",
+          "Live cameras from all over Greece, playing inside the app",
+          "Fuel stations and prices on a map",
           "Emergency numbers and an \"I'm OK\" message with your location",
-          "What to do in an earthquake, fire or flood",
-          "Who's on strike today and tomorrow"
+          "What to do in an earthquake, fire or flood"
         ]
       },
       "screenshots": [
         "store/screenshots/1.png",
-        "store/screenshots/2.png",
+        "store/screenshots/6.png",
+        "store/screenshots/7.png",
         "store/screenshots/3.png",
-        "store/screenshots/4.png",
-        "store/screenshots/5.png"
+        "store/screenshots/5.png",
+        "store/screenshots/2.png"
       ],
       "requires": {
         "el": [
