@@ -405,7 +405,8 @@
       },
       "seo": {
         "en": "Watch movies together with friends online, free watch party app for Windows"
-      }
+      },
+      "self_update": true
     },
     {
       "id": "simple-firewall",
@@ -483,7 +484,8 @@
       "platform": "windows",
       "seo": {
         "en": "Free antivirus and firewall test for Windows"
-      }
+      },
+      "self_update": true
     },
     {
       "id": "oracle-server-dashboard",
@@ -749,7 +751,8 @@
       },
       "seo": {
         "en": "Free co-op roguelike RPG for Windows, 1 to 4 players"
-      }
+      },
+      "self_update": true
     },
     {
       "id": "evolution",
@@ -1395,7 +1398,8 @@
       ],
       "seo": {
         "en": "Free dungeon-building roguelike game for Android"
-      }
+      },
+      "self_update": true
     },
     {
       "id": "brickmates",
@@ -1446,7 +1450,8 @@
       },
       "seo": {
         "en": "Free two-player co-op brick breaker game for Android"
-      }
+      },
+      "self_update": true
     },
     {
       "id": "highway-dodge",
@@ -1488,7 +1493,8 @@
       ],
       "seo": {
         "en": "Free endless highway driving game for Android"
-      }
+      },
+      "self_update": true
     },
     {
       "id": "meadow-snake",
@@ -1524,7 +1530,8 @@
       "screenshots": [],
       "seo": {
         "en": "Free 3D snake game for Android"
-      }
+      },
+      "self_update": true
     },
     {
       "id": "balloon-siege",
@@ -1569,7 +1576,8 @@
       ],
       "seo": {
         "en": "Free balloon popping action game for Android"
-      }
+      },
+      "self_update": true
     }
   ]
 }
