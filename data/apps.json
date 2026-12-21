@@ -1667,6 +1667,27 @@
         "el": [],
         "en": []
       }
+    },
+    {
+      "id": "azs-save-editor",
+      "name": "Azeroth Survivors Save Editor",
+      "platform": "web",
+      "category": "tools",
+      "repo": "Azeroth-Survivors-Save-Editor",
+      "url": "/Azeroth-Survivors-Save-Editor/",
+      "icon": "icons/azs-save-editor.png",
+      "tagline": {
+        "el": "Επεξεργασία των saves του Azeroth Survivors, στον browser.",
+        "en": "Edit your Azeroth Survivors saves in the browser."
+      },
+      "description": {
+        "el": "Ανοίγεις το .sav του παιχνιδιού, αλλάζεις ζώνες, Heroic, εξοπλισμό, talents, achievements, pets και tabards, και κατεβάζεις το νέο αρχείο. Τρέχει εξ ολοκλήρου στον browser: το save δεν φεύγει από τον υπολογιστή σου. Πριν την αποθήκευση ελέγχει για λάθος τιμές και προτείνει διορθώσεις.",
+        "en": "Open the game's .sav, change zones, Heroic, gear, talents, achievements, pets and tabards, then download the new file. It runs entirely in your browser: the save never leaves your computer. Before saving it checks for wrong values and recommends fixes."
+      },
+      "features": {
+        "el": [],
+        "en": []
+      }
     }
   ]
 }
