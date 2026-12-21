@@ -105,16 +105,16 @@
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
-  "date": "2026-12-21T05:46:15Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.57/AshenCrown-Windows.zip",
-  "downloads": 64,
-  "downloadsLatest": 0,
+  "date": "2026-12-21T06:23:24Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.58/AshenCrown-Windows.zip",
+  "downloads": 66,
+  "downloadsLatest": 1,
   "file": "AshenCrown-Windows.zip",
   "forks": 0,
   "issues": 0,
-  "notes": "Windows build 0.3.57 from 0a859e3f1d3f2f132b714c9d4651daa26780bc7c. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+  "notes": "Windows build 0.3.58 from 685ba7f583285f81d6b3186b3ac11f581de07df0. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.57",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.58",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -125,13 +125,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 587817391,
+  "size": 587818129,
   "stars": 0,
-  "version": "v0.3.57",
+  "version": "v0.3.58",
   "versions": [
    {
+    "d": "2026-12-21T06:23:24Z",
+    "n": 1,
+    "v": "v0.3.58"
+   },
+   {
     "d": "2026-12-21T05:46:15Z",
-    "n": 0,
+    "n": 1,
     "v": "v0.3.57"
    },
    {
@@ -323,11 +328,6 @@
     "d": "2026-12-15T18:48:05Z",
     "n": 1,
     "v": "v0.2.15"
-   },
-   {
-    "d": "2026-12-15T18:25:37Z",
-    "n": 1,
-    "v": "v0.2.14"
    }
   ]
  },
@@ -1358,28 +1358,45 @@
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-21T03:53:36Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.10.0/Faros.apk",
-  "downloads": 75,
+  "date": "2026-12-21T06:36:10Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.13.0/Faros.apk",
+  "downloads": 83,
   "downloadsLatest": 3,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Cameras: webcams from all over Greece that are live on YouTube now, playing right inside Faros with YouTube's own player; the list (cams/youtube.json) is refreshed every 2 hours by GitHub Actions and keeps only streams that are live and allowed to be embedded\n- Windy cameras: \"Live\" and \"Time-lapse\" now play inside Faros (Windy's own embeddable player) instead of opening the site; the whole list of Greek Windy cameras is shown, not only the nearest 40\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Fires: one icon for every fire (white flame on a filled circle). Small spots: very light yellow at 2 MW → light amber at 9 MW; strong fires: orange at 10 MW → red → deep red at 300+ MW\n- Map: every fire dot has a white flame inside; small spots 22 dp so they are easy to see, strong ones 24 → 36 dp by MW\n- Small spots are hidden by default (switch \"Hide small spots\" in the Fires list and in Settings)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.10.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.13.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png",
    "store/screenshots/4.png",
-   "store/screenshots/5.png"
+   "store/screenshots/5.png",
+   "store/screenshots/6.png",
+   "store/screenshots/7.png"
   ],
-  "size": 4386443,
+  "size": 4389691,
   "stars": 0,
-  "version": "v1.10.0",
+  "version": "v1.13.0",
   "versions": [
+   {
+    "d": "2026-12-21T06:36:10Z",
+    "n": 3,
+    "v": "v1.13.0"
+   },
+   {
+    "d": "2026-12-21T06:13:31Z",
+    "n": 2,
+    "v": "v1.12.0"
+   },
+   {
+    "d": "2026-12-21T05:48:23Z",
+    "n": 3,
+    "v": "v1.11.0"
+   },
    {
     "d": "2026-12-21T03:53:36Z",
     "n": 3,

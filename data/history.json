@@ -104,6 +104,15 @@
  ],
  "ashen-crown": [
   {
+   "d": "2026-12-21T06:23:24Z",
+   "file": "AshenCrown-Windows.zip",
+   "notes": "Windows build 0.3.58 from 685ba7f583285f81d6b3186b3ac11f581de07df0. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+   "pre": false,
+   "size": 587818129,
+   "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.58/AshenCrown-Windows.zip",
+   "v": "v0.3.58"
+  },
+  {
    "d": "2026-12-21T05:46:15Z",
    "file": "AshenCrown-Windows.zip",
    "notes": "Windows build 0.3.57 from 0a859e3f1d3f2f132b714c9d4651daa26780bc7c. Unzip and run AshenCrown.exe (Steam must be running for invites).",
@@ -603,7 +612,7 @@
   {
    "d": "2026-12-19T11:12:38Z",
    "file": "Aspida.apk",
-   "notes": "## What's new\n- **Open Settings** opens Android's Settings and copies the search word (\"CA certificate\" in the phone's language): paste it in the search box at the top to get to the certificate screen.\n- **HTTPS filtering has its own switch now** (on). Turn it off if you don't want to install the certificate: the steps and the Home hint go away. Once the certificate is installed, filtering starts by itself.\n- Fixed: WebSockets (live chats, notifications on sites) in filtered pages could stop.\n- Firefox: a browser is set aside only when it refuses the certificate on several sites and accepted it on none; one site refusing (or an older refusal) no longer stops filtering for the whole browser. \"Try again\" button on the warning.\n- Now on by default (unless you turned them off yourself): AdGuard Tracking Protection (blocks error trackers like Sentry and Bugsnag) and AdGuard Cookie Notices (cookie pop-ups).\n- Fixed: some sites (like pornhub) lost their whole look (no styles or pictures), because a rule meant only for pop-up windows was used as a rule for every file.\n- **Home:** the \"HTTPS ad blocking\" switch is now on the Home screen. The \"More blocking\" card is gone, and so are \"Block QUIC\" (not needed: ads over QUIC are blocked by name) and \"Stop apps' own DNS\" (browsers like Firefox stopped loading pages with it).\n- Settings: the title is readable again in dark mode.\n- Debug log: shows step by step what happens to filtered browser connections, with the last 40 one by one.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "notes": "## What's new\n- **Open Settings** opens Android's Settings and copies the search word (\"CA certificate\" in the phone's language): paste it in the search box at the top to get to the certificate screen.\n- **HTTPS filtering has its own switch now** (on). Turn it off if you don't want to install the certificate: the steps and the Home hint go away. Once the certificate is installed, filtering starts by itself.\n- Fixed: WebSockets (live chats, notifications on sites) in filtered pages could stop.\n- Firefox: a browser is set aside only when it refuses the certificate on several sites and accepted it on none; one site refusing (or an older refusal) no longer stops filtering for the whole browser. \"Try again\" button on the warning.\n- Now on by default (unless you turned them off yourself): AdGuard Tracking Protection (blocks error trackers like Sentry and Bugsnag) and AdGuard Cookie Notices (cookie pop-ups).\n- Fixed: some sites lost their whole look (no styles or pictures), because a rule meant only for pop-up windows was used as a rule for every file.\n- **Home:** the \"HTTPS ad blocking\" switch is now on the Home screen. The \"More blocking\" card is gone, and so are \"Block QUIC\" (not needed: ads over QUIC are blocked by name) and \"Stop apps' own DNS\" (browsers like Firefox stopped loading pages with it).\n- Settings: the title is readable again in dark mode.\n- Debug log: shows step by step what happens to filtered browser connections, with the last 40 one by one.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
    "pre": false,
    "size": 37001657,
    "url": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.5.4/Aspida.apk",
@@ -2319,6 +2328,33 @@
   }
  ],
  "faros": [
+  {
+   "d": "2026-12-21T06:36:10Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Fires: one icon for every fire (white flame on a filled circle). Small spots: very light yellow at 2 MW → light amber at 9 MW; strong fires: orange at 10 MW → red → deep red at 300+ MW\n- Map: every fire dot has a white flame inside; small spots 22 dp so they are easy to see, strong ones 24 → 36 dp by MW\n- Small spots are hidden by default (switch \"Hide small spots\" in the Fires list and in Settings)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4389691,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.13.0/Faros.apk",
+   "v": "v1.13.0"
+  },
+  {
+   "d": "2026-12-21T06:13:31Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Cameras: the YouTube tab is gone again; the Cameras tab now has three sections by provider (YouTube, mountains and ski resorts, Windy), each with its own icon and colour that the map uses too: YouTube red play, Windy blue camera, mountains green landscape (grey when off air)\n- YouTube list leaves out shows that switch between many cameras (Snow Report TV)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4389003,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.12.0/Faros.apk",
+   "v": "v1.12.0"
+  },
+  {
+   "d": "2026-12-21T05:48:23Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Fires: small spots are one quiet grey (list and map); strong fires go 10 MW orange → 25 → 50 → 100 → 300+ MW deep red; on the map every spot takes the colour and size of its whole fire\n- New YouTube tab (8th tab) with the Greek webcams live on YouTube, nearest first, showing their place and channel; the Cameras tab keeps the mountain streams and Windy\n- Better YouTube checks: really on air, public, not blocked in Greece, not news/music/church/games, not about another country; geotag first, else the town in the title made exact with OpenStreetMap; streams from the last run checked again; cams/youtube_fix.json to hide or place a stream by hand\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4388263,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.11.0/Faros.apk",
+   "v": "v1.11.0"
+  },
   {
    "d": "2026-12-21T03:53:36Z",
    "file": "Faros.apk",
