@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AdBait · Ad blocker test for your browser</title>
+<meta name="description" content="Free ad blocker test in your browser: ad networks, trackers, ad scripts, hidden ad boxes and encrypted DNS. Score from 0 to 100 and a report. Same tests as AdBait for Android.">
+<link rel="icon" href="../icons/adbait.png">
+<style>
+:root{--bg:#0b0f15;--card:#151c27;--hi:#1b2432;--line:#243041;--text:#e8edf4;--muted:#8d9bb0;--amber:#ffb020;--red:#e5383b;--green:#2e9d5b;--olive:#7da83a;--orange:#e08a00;color-scheme:dark}
+:root.light{--bg:#f5f6f8;--card:#fff;--hi:#eef1f5;--line:#dde3ea;--text:#18202b;--muted:#5d6b7e;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:880px;margin:0 auto;padding:20px 16px 60px}
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header img{width:56px;height:56px}
+h1{font-size:26px;margin:0}h2{font-size:19px;margin:0}.sub{color:var(--muted);margin:2px 0 0}
+.top{margin-left:auto;display:flex;gap:8px}
+button,.btn{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:8px 16px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+button:hover,.btn:hover{background:var(--hi)}button:disabled{opacity:.5;cursor:default}
+.primary{background:var(--amber);color:#2a1700;border-color:var(--amber);font-weight:600;padding:12px 26px;font-size:17px}.primary:hover{background:#ffc04d}
+.warn{background:var(--red);color:#fff;border-radius:14px;padding:14px 16px;margin:18px 0;display:flex;gap:12px;font-weight:500}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.bar{height:8px;background:var(--hi);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--amber);width:0;transition:width .2s}
+.muted{color:var(--muted);font-size:14px}
+.ring{width:110px;height:110px;flex:none}
+.grade{font-size:26px;font-weight:700}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:0 16px}
+summary{cursor:pointer;padding:14px 0;display:flex;align-items:center;gap:12px;list-style:none}summary::-webkit-details-marker{display:none}
+summary .n{margin-left:auto;font-variant-numeric:tabular-nums}
+.res{display:flex;gap:10px;padding:7px 0;border-top:1px solid var(--line);align-items:center}
+.res .t{flex:1;min-width:0}.res .h{color:var(--muted);font-size:13px;word-break:break-all}
+.pill{font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px;color:#fff;white-space:nowrap}
+.b{background:var(--green)}.g{background:var(--red)}.s{background:#68758a}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--hi);border-radius:10px;padding:12px;font-size:13px;max-height:420px;overflow:auto}
+.tabs{display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap}.tabs .on{background:var(--amber);color:#2a1700;border-color:var(--amber)}
+.baits{position:absolute;left:-9999px;top:0}
+footer{margin-top:30px;color:var(--muted);font-size:14px}a{color:var(--amber)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="../icons/adbait.png" alt="">
+  <div><h1>AdBait</h1><p class="sub" data-t="subtitle"></p></div>
+  <div class="top"><button id="lang"></button><button id="theme" aria-label="theme">☾ / ☀</button></div>
+</header>
+
+<div class="warn"><span>⚠</span><span data-t="warn"></span></div>
+
+<div class="card">
+  <p data-t="intro" style="margin-top:0"></p>
+  <div class="row"><button class="primary" id="start"></button><span class="muted" id="ver"></span></div>
+  <div id="prog" hidden style="margin-top:14px"><div class="bar"><i id="barfill"></i></div><p class="muted" id="progtext"></p></div>
+  <p id="err" style="color:var(--red)" hidden></p>
+</div>
+
+<section id="out" hidden>
+  <div class="card row">
+    <svg class="ring" viewBox="0 0 110 110"><circle cx="55" cy="55" r="47" fill="none" stroke="var(--hi)" stroke-width="10"/><circle id="arc" cx="55" cy="55" r="47" fill="none" stroke-width="10" stroke-linecap="round" transform="rotate(-90 55 55)" stroke-dasharray="0 999"/><text id="num" x="55" y="66" text-anchor="middle" font-size="32" font-weight="700"></text></svg>
+    <div><div class="muted" data-t="score"></div><div class="grade" id="grade"></div><div class="muted" id="when"></div></div>
+  </div>
+  <div id="groups"></div>
+  <div class="card">
+    <div class="tabs"><button id="tabText" class="on" data-t="report"></button><button id="tabAi" data-t="reportAi"></button></div>
+    <p class="muted" id="aihint" hidden data-t="aiHint"></p>
+    <pre id="report"></pre>
+    <div class="row"><button id="copy" data-t="copy"></button><button id="download" data-t="download"></button></div>
+  </div>
+</section>
+
+<div class="card">
+  <h2 data-t="phoneTitle"></h2>
+  <p data-t="phoneText"></p>
+  <a class="btn" href="../app/adbait/" data-t="getApp"></a>
+</div>
+
+<footer><span data-t="footer"></span> · <a href="../">polemarxos.github.io</a></footer>
+<div class="baits" id="baits" aria-hidden="true"></div>
+</main>
+<script>
+const SRC="https://raw.githubusercontent.com/polemarxos/Android-AdBait/main/targets.json";
+const FALLBACK={"app":"AdBait","version":"1.1.0","controls":[{"id":"c-gstatic","name":"Google connectivity check","url":"https://www.gstatic.com/generate_204"},{"id":"c-wikipedia","name":"Wikipedia","url":"https://www.wikipedia.org/"}],"groups":{"AD_NETWORKS":[{"id":"ad-adsense","name":"Google AdSense","url":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"},{"id":"ad-gpt","name":"Google Ad Manager (GPT)","url":"https://securepubads.g.doubleclick.net/tag/js/gpt.js"},{"id":"ad-dclk","name":"DoubleClick","url":"https://googleads.g.doubleclick.net/pagead/id"},{"id":"ad-dclk-static","name":"DoubleClick static","url":"https://static.doubleclick.net/instream/ad_status.js"},{"id":"ad-gts","name":"Google Tag Services","url":"https://www.googletagservices.com/tag/js/gpt.js"},{"id":"ad-adservice","name":"Google Ad Service","url":"https://adservice.google.com/adsid/integrator.js"},{"id":"ad-gas","name":"Google Ads conversion","url":"https://www.googleadservices.com/pagead/conversion.js"},{"id":"ad-amazon","name":"Amazon Ads","url":"https://c.amazon-adsystem.com/aax2/apstag.js"},{"id":"ad-adnxs","name":"Xandr / AppNexus","url":"https://ib.adnxs.com/"},{"id":"ad-criteo","name":"Criteo","url":"https://static.criteo.net/js/ld/publishertag.js"},{"id":"ad-taboola","name":"Taboola","url":"https://cdn.taboola.com/"},{"id":"ad-outbrain","name":"Outbrain","url":"https://widgets.outbrain.com/outbrain.js"},{"id":"ad-pubmatic","name":"PubMatic","url":"https://ads.pubmatic.com/"},{"id":"ad-rubicon","name":"Magnite / Rubicon","url":"https://fastlane.rubiconproject.com/"},{"id":"ad-yahoo","name":"Yahoo Ads","url":"https://ads.yahoo.com/"},{"id":"ad-medianet","name":"Media.net","url":"https://contextual.media.net/"},{"id":"ad-popads","name":"PopAds","url":"https://www.popads.net/"},{"id":"ad-propeller","name":"PropellerAds","url":"https://propellerads.com/"},{"id":"ad-mgid","name":"MGID","url":"https://jsc.mgid.com/"},{"id":"ad-fban","name":"Meta Audience Network","url":"https://an.facebook.com/"},{"id":"ad-applovin","name":"AppLovin","url":"https://d.applovin.com/"},{"id":"ad-unity","name":"Unity Ads","url":"https://auction.unityads.unity3d.com/"},{"id":"ad-ironsource","name":"ironSource","url":"https://init.supersonicads.com/"},{"id":"ad-vungle","name":"Liftoff / Vungle","url":"https://api.vungle.com/"},{"id":"ad-chartboost","name":"Chartboost","url":"https://live.chartboost.com/"},{"id":"ad-inmobi","name":"InMobi","url":"https://ads.inmobi.com/"},{"id":"ad-adcolony","name":"AdColony","url":"https://adc3-launch.adcolony.com/"},{"id":"ad-startio","name":"Start.io","url":"https://init.startappservice.com/"},{"id":"ad-smaato","name":"Smaato","url":"https://soma.smaato.net/"},{"id":"ad-mintegral","name":"Mintegral","url":"https://analytics.rayjump.com/"}],"TRACKERS":[{"id":"tr-ga","name":"Google Analytics","url":"https://www.google-analytics.com/analytics.js"},{"id":"tr-gtm","name":"Google Tag Manager","url":"https://www.googletagmanager.com/gtag/js"},{"id":"tr-firebase","name":"Firebase Analytics","url":"https://app-measurement.com/"},{"id":"tr-crashlytics","name":"Crashlytics settings","url":"https://settings.crashlytics.com/"},{"id":"tr-fbpixel","name":"Meta Pixel","url":"https://connect.facebook.net/en_US/fbevents.js"},{"id":"tr-branch","name":"Branch","url":"https://api2.branch.io/"},{"id":"tr-adjust","name":"Adjust","url":"https://app.adjust.com/"},{"id":"tr-appsflyer","name":"AppsFlyer","url":"https://inapps.appsflyer.com/"},{"id":"tr-mixpanel","name":"Mixpanel","url":"https://api.mixpanel.com/"},{"id":"tr-segment","name":"Segment","url":"https://api.segment.io/"},{"id":"tr-amplitude","name":"Amplitude","url":"https://api2.amplitude.com/"},{"id":"tr-hotjar","name":"Hotjar","url":"https://script.hotjar.com/"},{"id":"tr-comscore","name":"Comscore","url":"https://sb.scorecardresearch.com/"},{"id":"tr-quantcast","name":"Quantcast","url":"https://pixel.quantserve.com/"},{"id":"tr-bing","name":"Microsoft UET","url":"https://bat.bing.com/bat.js"},{"id":"tr-yandex","name":"Yandex Metrica","url":"https://mc.yandex.ru/metrika/tag.js"},{"id":"tr-tiktok","name":"TikTok Pixel","url":"https://analytics.tiktok.com/i18n/pixel/events.js"},{"id":"tr-clarity","name":"Microsoft Clarity","url":"https://www.clarity.ms/tag/"},{"id":"tr-newrelic","name":"New Relic browser","url":"https://js-agent.newrelic.com/"},{"id":"tr-onesignal","name":"OneSignal","url":"https://onesignal.com/api/v1/sync/"}],"WEB_ADS":[{"id":"w-adsense","name":"AdSense in a web page","url":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"},{"id":"w-gpt","name":"Google Ad Manager in a web page","url":"https://securepubads.g.doubleclick.net/tag/js/gpt.js"},{"id":"w-ima","name":"Video ads (Google IMA)","url":"https://imasdk.googleapis.com/js/sdkloader/ima3.js"},{"id":"w-amazon","name":"Amazon Ads in a web page","url":"https://c.amazon-adsystem.com/aax2/apstag.js"},{"id":"w-criteo","name":"Criteo in a web page","url":"https://static.criteo.net/js/ld/publishertag.js"},{"id":"w-outbrain","name":"Outbrain widget","url":"https://widgets.outbrain.com/outbrain.js"},{"id":"w-taboola","name":"Taboola widget","url":"https://cdn.taboola.com/libtrc/loader.js"},{"id":"w-mgid","name":"MGID widget","url":"https://jsc.mgid.com/"},{"id":"w-popads","name":"Pop-under ads","url":"https://c1.popads.net/pop.js"},{"id":"w-fbpixel","name":"Meta Pixel in a web page","url":"https://connect.facebook.net/en_US/fbevents.js"},{"id":"w-ga","name":"Google Analytics in a web page","url":"https://www.google-analytics.com/analytics.js"},{"id":"w-gtm","name":"Google Tag Manager in a web page","url":"https://www.googletagmanager.com/gtag/js"}],"HTTPS_ONLY":[{"id":"h-prebid","name":"Prebid.js on jsDelivr","url":"https://cdn.jsdelivr.net/npm/prebid.js@11.60.0/dist/chunks/prebid-core.js"},{"id":"h-fab","name":"Anti-adblock script (FuckAdBlock)","url":"https://cdn.jsdelivr.net/npm/fuckadblock@3.2.1/fuckadblock.js"},{"id":"h-bab","name":"Anti-adblock script (BlockAdBlock)","url":"https://cdn.jsdelivr.net/npm/blockadblock@3.2.1/blockadblock.js"}]},"shares":{"AD_NETWORKS":25,"TRACKERS":15,"APP_ADS":15,"WEB_ADS":15,"BYPASS":25,"HTTPS_ONLY":5}};
+const TX={
+el:{subtitle:"Έλεγχος ad blocker για τον browser σου",warn:"Οι διαφημίσεις και οι trackers που φορτώνει η σελίδα είναι δόλωμα για το ad blocker σου. Η σελίδα δεν τους εκτελεί και δεν δείχνει τίποτα από αυτούς, αλλά αν δεις κάπου διαφήμιση, μην την πατάς και μην εγκαθιστάς, πληρώνεις ή γράφεις τίποτα από όσα ζητά.",
+intro:"Ελέγχει αν ο browser σου (και ό,τι ad blocker έχεις: επέκταση, DNS φίλτρο, Pi-hole, VPN) σταματά δίκτυα διαφημίσεων, trackers, scripts διαφημίσεων σε κοινούς servers, κρυφά κουτιά διαφημίσεων και κρυπτογραφημένο DNS. Είναι οι ίδιοι έλεγχοι με την εφαρμογή AdBait για Android και ενημερώνονται μαζί της.",
+start:"Έναρξη ελέγχου",again:"Νέος έλεγχος",ver:"Λίστες AdBait {v}",running:"Έλεγχος… {d} από {t}",offline:"Δεν υπάρχει σύνδεση: ο έλεγχος χρειάζεται internet.",
+score:"Βαθμός",EXCELLENT:"Άριστα",GOOD:"Καλά",FAIR:"Μέτρια",POOR:"Αδύναμα",blocked:"{b} από {n} μπλοκαρίστηκαν",B:"Μπλοκαρίστηκε",G:"Πέρασε",S:"Παραλείφθηκε",
+report:"Αναφορά",reportAi:"Αναφορά για AI",aiHint:"Για developers: επικόλλησέ τη σε μια συνομιλία με AI για να πάρεις ακριβείς διορθώσεις. Είναι στα αγγλικά.",copy:"Αντιγραφή",copied:"Αντιγράφηκε",download:"Λήψη .txt",
+phoneTitle:"Και στο κινητό",phoneText:"Το AdBait για Android κάνει τους ίδιους ελέγχους και επιπλέον όσους μόνο μια εφαρμογή μπορεί: διαφημίσεις μέσα σε εφαρμογές, DNS απευθείας στη θύρα 53, DNS over TLS, IPv6, QUIC και παράκαμψη του VPN.",getApp:"AdBait για Android",footer:"Η σελίδα δεν στέλνει πουθενά τα αποτελέσματα",
+AD_NETWORKS:"Δίκτυα διαφημίσεων",TRACKERS:"Trackers",WEB_ADS:"Scripts διαφημίσεων σε σελίδες",HTTPS_ONLY:"Διαφημίσεις σε κοινούς servers",COSMETIC:"Κρυφά κουτιά διαφημίσεων",DOH:"Κρυπτογραφημένο DNS (DoH)"},
+en:{subtitle:"Ad blocker test for your browser",warn:"The ads and trackers this page loads are bait for your ad blocker. The page doesn't run or show them, but if you ever see an ad, don't click it, and don't install, pay or type anything it asks for.",
+intro:"Checks whether your browser (and any ad blocker you use: extension, DNS filter, Pi-hole, VPN) stops ad networks, trackers, ad scripts on ordinary servers, hidden ad boxes and encrypted DNS. These are the same tests as the AdBait Android app, and they update with it.",
+start:"Start test",again:"Test again",ver:"AdBait lists {v}",running:"Testing… {d} of {t}",offline:"No connection: the test needs the internet.",
+score:"Score",EXCELLENT:"Excellent",GOOD:"Good",FAIR:"Fair",POOR:"Poor",blocked:"{b} of {n} blocked",B:"Blocked",G:"Got through",S:"Skipped",
+report:"Report",reportAi:"Report for AI",aiHint:"For developers: paste it into an AI chat to get exact fixes.",copy:"Copy",copied:"Copied",download:"Download .txt",
+phoneTitle:"On your phone too",phoneText:"AdBait for Android runs the same tests plus the ones only an app can do: in-app ads, DNS straight to port 53, DNS over TLS, IPv6, QUIC and going around the VPN.",getApp:"AdBait for Android",footer:"This page sends your results nowhere",
+AD_NETWORKS:"Ad networks",TRACKERS:"Trackers",WEB_ADS:"Ad scripts in pages",HTTPS_ONLY:"Ads on ordinary servers",COSMETIC:"Hidden ad boxes",DOH:"Encrypted DNS (DoH)"}};
+const SHARES={AD_NETWORKS:30,TRACKERS:20,WEB_ADS:15,HTTPS_ONLY:10,COSMETIC:15,DOH:10};
+const ORDER=["AD_NETWORKS","TRACKERS","WEB_ADS","HTTPS_ONLY","COSMETIC","DOH"];
+const METHOD={
+ AD_NETWORKS:"fetch(url,{mode:'no-cors',cache:'no-store',credentials:'omit'}) from this page; resolved = got through, rejected (blocked by extension, DNS 0.0.0.0, connection failure) or 10 s timeout = blocked.",
+ TRACKERS:"same as ad networks.",WEB_ADS:"same as ad networks (the script is downloaded, never run).",
+ HTTPS_ONLY:"same fetch; these files are on a clean public CDN, so only URL/path filtering (extension or HTTPS filtering) can block them, not DNS.",
+ COSMETIC:"a <div> with typical ad class/id names is added to the page; hidden by the blocker's element rules (display:none / zero size) after 1.5 s = blocked.",
+ DOH:"fetch of a DoH JSON query with CORS; an answer = got through (apps and browsers can resolve ad servers past a DNS blocker).",
+};
+const BAITS=[["c-adsbygoogle","ins","adsbygoogle"],["c-adbanner","div","ad-banner"],["c-adsbox","div","adsbox"],["c-adslot","div","",'ad_slot'],["c-sponsored","div","sponsored-content"],["c-textads","div","textads banner-ads"],["c-advert","div","advertisement"],["c-gptad","div","","div-gpt-ad-1234567890"]];
+const DOHS=[["doh-google","dns.google","https://dns.google/resolve?name=example.com&type=A"],["doh-cloudflare","cloudflare-dns.com","https://cloudflare-dns.com/dns-query?name=example.com&type=A"],["doh-quad9","dns.quad9.net","https://dns.quad9.net:5053/dns-query?name=example.com&type=A"]];
+let lang=(localStorage.getItem("ab-lang")||(navigator.language||"en").slice(0,2))==="el"?"el":"en",data=FALLBACK,last=null,aiMode=false;
+const $=id=>document.getElementById(id),t=(k,v={})=>(TX[lang][k]||k).replace(/\{(\w)\}/g,(_,x)=>v[x]);
+function paint(){document.documentElement.lang=lang;document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));$("lang").textContent=lang==="el"?"English":"Ελληνικά";$("start").textContent=t(last?"again":"start");$("ver").textContent=t("ver",{v:data.version});if(last)show(last)}
+$("lang").onclick=()=>{lang=lang==="el"?"en":"el";localStorage.setItem("ab-lang",lang);paint()};
+if(localStorage.getItem("ab-theme")==="light"||(!localStorage.getItem("ab-theme")&&matchMedia("(prefers-color-scheme: light)").matches))document.documentElement.classList.add("light");
+$("theme").onclick=()=>{const l=document.documentElement.classList.toggle("light");localStorage.setItem("ab-theme",l?"light":"dark")};
+fetch(SRC,{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{if(j&&j.groups){data=j;paint()}}).catch(()=>{});
+function probe(url,cors){const c=new AbortController(),s=performance.now(),tm=setTimeout(()=>c.abort(),10000);
+ return fetch(url+(url.includes("?")?"&":"?")+"_="+Date.now(),{mode:cors?"cors":"no-cors",cache:"no-store",credentials:"omit",signal:c.signal})
+  .then(()=>({ok:true,ms:Math.round(performance.now()-s)})).catch(e=>({ok:false,ms:Math.round(performance.now()-s),err:e.name==="AbortError"?"timeout":"blocked"})).finally(()=>clearTimeout(tm))}
+function host(u){try{return new URL(u).host}catch(e){return u}}
+function browser(){const u=navigator.userAgent,b=[["Edg/","Edge"],["OPR/","Opera"],["Brave",""],["Vivaldi","Vivaldi"],["Firefox/","Firefox"],["Chrome/","Chrome"],["Safari/","Safari"]];
+ let name="Browser";for(const [k,n] of b){if(u.includes(k)){name=n||k;break}}if(navigator.brave)name="Brave";
+ const v=(u.match(new RegExp((name==="Edge"?"Edg":name==="Opera"?"OPR":name)+"\\/([\\d.]+)"))||[])[1]||"";
+ const os=/Windows/.test(u)?"Windows":/Mac OS/.test(u)?"macOS":/Android/.test(u)?"Android":/iPhone|iPad/.test(u)?"iOS":/Linux/.test(u)?"Linux":"";
+ return `${name} ${v}`.trim()+(os?` on ${os}`:"")}
+async function run(){
+ $("start").disabled=true;$("err").hidden=true;$("prog").hidden=false;
+ const ctl=await Promise.all(data.controls.map(c=>probe(c.url)));
+ if(!ctl.some(r=>r.ok)){$("err").textContent=t("offline");$("err").hidden=false;$("prog").hidden=true;$("start").disabled=false;return}
+ const jobs=[];for(const g of ["AD_NETWORKS","TRACKERS","WEB_ADS","HTTPS_ONLY"])for(const x of data.groups[g]||[])jobs.push({g,id:x.id,name:x.name,url:x.url,w:1});
+ for(const [id,n,u] of DOHS)jobs.push({g:"DOH",id,name:n,url:u,w:2,cors:true});
+ const total=jobs.length+BAITS.length;let done=0;const step=()=>{done++;$("barfill").style.width=(done*100/total)+"%";$("progtext").textContent=t("running",{d:done,t:total})};step();done=0;
+ const box=$("baits");box.innerHTML="";const els=BAITS.map(([id,tag,cls,eid])=>{const e=document.createElement(tag);if(cls)e.className=cls;if(eid)e.id=eid;e.style.cssText="display:block;width:300px;height:250px";e.innerHTML="&nbsp;";box.appendChild(e);return [id,e,cls||"#"+eid]});
+ const res=[];let i=0;
+ async function worker(){while(i<jobs.length){const j=jobs[i++];const r=await probe(j.url,j.cors);res.push({...j,o:r.ok?"G":"B",d:r.ok?(j.g==="DOH"?"DoH answered":"loaded"):r.err,ms:r.ms});step()}}
+ await Promise.all(Array.from({length:8},worker));
+ await new Promise(r=>setTimeout(r,1500));
+ for(const [id,e,sel] of els){const cs=getComputedStyle(e),hid=cs.display==="none"||cs.visibility==="hidden"||e.offsetHeight===0||e.offsetParent===null;
+  res.push({g:"COSMETIC",id,name:"Ad box "+sel,url:sel,w:1,o:hid?"B":"G",d:hid?"hidden by blocker":"still visible",ms:0});step()}
+ box.innerHTML="";
+ const order=new Map();jobs.forEach((j,k)=>order.set(j.id+j.g,k));res.sort((a,b)=>ORDER.indexOf(a.g)-ORDER.indexOf(b.g)||(order.get(a.id+a.g)??0)-(order.get(b.id+b.g)??0));
+ last={time:new Date(),browser:browser(),version:data.version,res};$("prog").hidden=true;$("start").disabled=false;$("start").textContent=t("again");show(last);$("out").hidden=false;$("out").scrollIntoView({behavior:"smooth"})}
+function gscore(res,g){const c=res.filter(r=>r.g===g&&r.o!=="S"),tw=c.reduce((a,r)=>a+r.w,0);return tw?Math.round(c.filter(r=>r.o==="B").reduce((a,r)=>a+r.w,0)*100/tw):null}
+function total(res){let s=0,w=0;for(const g of ORDER){const x=gscore(res,g);if(x!=null){s+=x*SHARES[g];w+=SHARES[g]}}return w?Math.round(s/w):0}
+const grade=s=>s>=90?"EXCELLENT":s>=70?"GOOD":s>=50?"FAIR":"POOR",col=s=>({EXCELLENT:"var(--green)",GOOD:"var(--olive)",FAIR:"var(--orange)",POOR:"var(--red)"})[grade(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+const DET={el:{"loaded":"φόρτωσε","blocked":"μπλοκαρίστηκε","timeout":"χωρίς απάντηση","DoH answered":"ο DoH server απάντησε","hidden by blocker":"κρύφτηκε από το blocker","still visible":"φαίνεται ακόμα"}};const det=d=>(DET[lang]||{})[d]||d;
+function show(L){const s=total(L.res);$("num").textContent=s;$("num").setAttribute("fill",col(s));$("arc").setAttribute("stroke",col(s));$("arc").setAttribute("stroke-dasharray",(2*Math.PI*47*s/100)+" 999");
+ $("grade").textContent=t(grade(s));$("grade").style.color=col(s);$("when").textContent=L.time.toLocaleString(lang==="el"?"el-GR":"en-GB")+" · "+L.browser;
+ $("groups").innerHTML=ORDER.map(g=>{const l=L.res.filter(r=>r.g===g);if(!l.length)return"";const c=l.filter(r=>r.o!=="S"),gs=gscore(L.res,g);
+  return `<details${g!=="COSMETIC"&&l.some(r=>r.o==="G")?" open":""}><summary><b>${esc(t(g))}</b><span class="muted">${t("blocked",{b:c.filter(r=>r.o==="B").length,n:c.length})}</span><span class="n" style="color:${gs==null?"inherit":col(gs)}">${gs??"–"}/100</span></summary>`+
+  l.map(r=>`<div class="res"><div class="t">${esc(r.name)}<div class="h">${esc(host(r.url))} · ${esc(det(r.d))}</div></div><span class="pill ${r.o.toLowerCase()==="b"?"b":r.o==="G"?"g":"s"}">${t(r.o)}</span></div>`).join("")+"</details>"}).join("");
+ $("report").textContent=aiMode?aiReport(L):textReport(L);$("aihint").hidden=!aiMode}
+function textReport(L){const s=total(L.res),out=[t("subtitle")+" — AdBait","=".repeat(30),`${L.time.toLocaleString(lang==="el"?"el-GR":"en-GB")}`,`Browser: ${L.browser}`,`AdBait lists: ${L.version}`,"",`${t("score").toUpperCase()}: ${s}/100 (${t(grade(s))})`,"","✔ "+t("B")+"   ✘ "+t("G")+"   – "+t("S")];
+ for(const g of ORDER){const l=L.res.filter(r=>r.g===g);if(!l.length)continue;const c=l.filter(r=>r.o!=="S");out.push("",`■ ${t(g)}: ${t("blocked",{b:c.filter(r=>r.o==="B").length,n:c.length})} — ${gscore(L.res,g)}/100`);
+  for(const r of l)out.push(`  ${r.o==="B"?"✔":r.o==="G"?"✘":"–"} ${r.name} (${host(r.url)}) — ${r.d}`)}
+ out.push("","⚠ "+t("warn"));return out.join("\n")}
+function aiReport(L){const s=total(L.res),G=L.res.filter(r=>r.o==="G"),o=[`# Browser ad blocker test results (AdBait web, lists ${L.version}) — please help me improve my ad blocking`,"",
+ "I tested ad blocking in my browser with the AdBait web test. Please:","1. For every test that GOT THROUGH, explain why my setup most likely missed it (browser extension rules, DNS filter, missing list entries, no element-hiding rules, browser using its own DNS over HTTPS…).","2. Give concrete fixes: filter lists or custom rules (uBlock Origin / AdGuard syntax where it fits), DNS blocklist entries, browser settings.","3. Order the fixes by impact and say which ones could break normal sites.","4. If you need my filter lists or settings to be sure, tell me exactly what to send.","",
+ "## Environment",`- Browser: ${L.browser}`,`- User agent: ${navigator.userAgent}`,`- Date: ${L.time.toISOString()}`,"",
+ "## Score",`Overall: ${s}/100 (${grade(s).toLowerCase()}). Group shares: `+ORDER.map(g=>`${TX.en[g]} ${SHARES[g]}%`).join(", ")+"."];
+ for(const g of ORDER){const l=L.res.filter(r=>r.g===g);if(l.length)o.push(`- ${TX.en[g]}: ${gscore(L.res,g)}/100 (${l.filter(r=>r.o==="B").length} of ${l.length} blocked)`)}
+ o.push("",`## Got through (${G.length}) — these need fixing`);if(!G.length)o.push("Nothing got through.");
+ for(const r of G)o.push("",`### ${r.name} [${r.id}]`,`- Group: ${TX.en[r.g]}`,`- Target: ${r.url}`,`- How it was tested: ${METHOD[r.g]}`,`- Result: ${r.d} (${r.ms} ms)`);
+ o.push("","## Blocked (for reference)");for(const r of L.res.filter(r=>r.o==="B"))o.push(`- [${r.id}] ${r.name} — ${r.url} — ${r.d}`);
+ o.push("","## How the tests decide");for(const g of ORDER)o.push(`- ${TX.en[g]}: ${METHOD[g]}`);
+ o.push("- Before testing, two normal sites (www.gstatic.com/generate_204, www.wikipedia.org) must load, otherwise the test stops as offline.");return o.join("\n")}
+$("start").onclick=run;
+$("tabText").onclick=()=>{aiMode=false;$("tabText").classList.add("on");$("tabAi").classList.remove("on");if(last)show(last)};
+$("tabAi").onclick=()=>{aiMode=true;$("tabAi").classList.add("on");$("tabText").classList.remove("on");if(last)show(last)};
+$("copy").onclick=()=>navigator.clipboard.writeText($("report").textContent).then(()=>{$("copy").textContent=t("copied");setTimeout(()=>$("copy").textContent=t("copy"),1500)});
+$("download").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([$("report").textContent],{type:"text/plain"}));a.download=aiMode?"adbait-report-ai.txt":"adbait-report.txt";a.click()};
+paint();
+</script>
+</body>
+</html>

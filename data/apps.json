@@ -968,7 +968,8 @@
           "Βαθμός ανά κατηγορία και συνολικός, από 0 έως 100",
           "Αναφορά κειμένου για αντιγραφή ή κοινοποίηση, με προτάσεις διόρθωσης",
           "Σελίδα γεμάτη ζωντανές διαφημίσεις: κόκκινο ό,τι πέρασε, πράσινο ό,τι μπλοκαρίστηκε",
-          "Ιστορικό με τους τελευταίους 20 ελέγχους"
+          "Ιστορικό με τους τελευταίους 20 ελέγχους",
+          "Έλεγχος και για τον browser του υπολογιστή: polemarxos.github.io/adbait"
         ],
         "en": [
           "78 checks: ad networks, trackers, in-app and web page ads",
@@ -976,7 +977,8 @@
           "Score per group and overall, from 0 to 100",
           "Text report to copy or share, with what to fix",
           "A page full of live ads: red got through, green was blocked",
-          "History of the last 20 tests"
+          "History of the last 20 tests",
+          "Browser test for your computer too: polemarxos.github.io/adbait"
         ]
       },
       "screenshots": [
