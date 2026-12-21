@@ -734,8 +734,8 @@
   "created": "2026-12-16T12:22:17Z",
   "date": "2026-12-21T01:36:13Z",
   "download": "https://github.com/polemarxos/Android-Brickmates/releases/download/v0.4.2-build23/Brickmates.apk",
-  "downloads": 15,
-  "downloadsLatest": 4,
+  "downloads": 16,
+  "downloadsLatest": 5,
   "file": "Brickmates.apk",
   "forks": 0,
   "issues": 0,
@@ -758,7 +758,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:36:13Z",
-    "n": 4,
+    "n": 5,
     "v": "v0.4.2-build23"
    },
    {
@@ -1434,8 +1434,8 @@
   "created": "2026-12-15T22:08:48Z",
   "date": "2026-12-21T18:22:07Z",
   "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.21.0/Faros.apk",
-  "downloads": 112,
-  "downloadsLatest": 0,
+  "downloads": 114,
+  "downloadsLatest": 2,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
@@ -1459,7 +1459,7 @@
   "versions": [
    {
     "d": "2026-12-21T18:22:07Z",
-    "n": 0,
+    "n": 2,
     "v": "v1.21.0"
    },
    {
@@ -1981,8 +1981,8 @@
   "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-21T00:54:39Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.10.0-build50/MeadowSnake.apk",
-  "downloads": 142,
-  "downloadsLatest": 5,
+  "downloads": 143,
+  "downloadsLatest": 6,
   "file": "MeadowSnake.apk",
   "forks": 0,
   "issues": 0,
@@ -2005,7 +2005,7 @@
   "versions": [
    {
     "d": "2026-12-21T00:54:39Z",
-    "n": 5,
+    "n": 6,
     "v": "v2.10.0-build50"
    },
    {
@@ -2894,8 +2894,8 @@
   "created": "2026-12-15T01:11:50Z",
   "date": "2026-12-21T18:30:45Z",
   "download": "https://github.com/polemarxos/Android-PhoneVitals/releases/download/v1.19.0/PhoneVitals.apk",
-  "downloads": 237,
-  "downloadsLatest": 0,
+  "downloads": 248,
+  "downloadsLatest": 11,
   "file": "PhoneVitals.apk",
   "forks": 0,
   "issues": 0,
@@ -2914,7 +2914,7 @@
   "versions": [
    {
     "d": "2026-12-21T18:30:45Z",
-    "n": 0,
+    "n": 11,
     "v": "v1.19.0"
    },
    {
