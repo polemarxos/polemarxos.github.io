@@ -1688,6 +1688,27 @@
         "el": [],
         "en": []
       }
+    },
+    {
+      "id": "hordes-of-azeroth-save-editor",
+      "name": "Hordes of Azeroth Save Editor",
+      "platform": "web",
+      "category": "tools",
+      "repo": "Hords-of-Azeroth-Save-Editor",
+      "url": "/Hords-of-Azeroth-Save-Editor/",
+      "icon": "icons/hordes-of-azeroth.png",
+      "tagline": {
+        "el": "Επεξεργαστής save για το Hordes of Azeroth, μέσα στον browser.",
+        "en": "Save editor for Hordes of Azeroth, right in your browser."
+      },
+      "description": {
+        "el": "Ανοίγει το αντίγραφο ασφαλείας που φτιάχνει ο launcher του Hordes of Azeroth και αλλάζει χρυσό, Darkmoon Tickets και scrap, ολοκληρώνει όλα τα quests και τα achievements, ξεκλειδώνει όλες τις εμφανίσεις, ανεβάζει Mastery, fortunes και upgrades στο μέγιστο και βάζει στο σακίδιο όλα τα epic και legendary αντικείμενα. Όλα γίνονται στον browser, το save δεν φεύγει από τον υπολογιστή σου.",
+        "en": "Opens the save backup made by the Hordes of Azeroth launcher and edits gold, Darkmoon Tickets and scrap, completes every quest and achievement, unlocks every appearance, maxes Mastery, fortunes and upgrades, and puts every epic and legendary item in your backpack. Everything runs in your browser; your save never leaves your computer."
+      },
+      "features": {
+        "el": [],
+        "en": []
+      }
     }
   ]
 }
