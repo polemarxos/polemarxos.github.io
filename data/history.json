@@ -4528,6 +4528,15 @@
  ],
  "phonevitals": [
   {
+   "d": "2026-12-21T18:30:45Z",
+   "file": "PhoneVitals.apk",
+   "notes": "## What's new\n- Battery usage: a **Share** button on the *Since last charge* card shares the stats as an image (title, period, phone model, every tile and the date), to any app from Android's share sheet.\n\n### Install\nDownload **PhoneVitals.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 2756762,
+   "url": "https://github.com/polemarxos/Android-PhoneVitals/releases/download/v1.19.0/PhoneVitals.apk",
+   "v": "v1.19.0"
+  },
+  {
    "d": "2026-12-21T11:42:07Z",
    "file": "PhoneVitals.apk",
    "notes": "## What's new\n- Battery usage: **Screen on** now counts all the time the screen was on off the charger, lock screen included, the same way as the widget and the overlay (it added up only the time an app was known to be on screen, so it was lower than the widget). The apps' own total is still in the note under it.\n\n### Install\nDownload **PhoneVitals.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",

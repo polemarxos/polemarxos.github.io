@@ -3,8 +3,8 @@
   "created": "2026-12-21T17:12:38Z",
   "date": "2026-12-21T18:09:56Z",
   "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.1.0/AdBait.apk",
-  "downloads": 7,
-  "downloadsLatest": 4,
+  "downloads": 8,
+  "downloadsLatest": 5,
   "file": "AdBait.apk",
   "forks": 0,
   "issues": 0,
@@ -23,7 +23,7 @@
   "versions": [
    {
     "d": "2026-12-21T18:09:56Z",
-    "n": 4,
+    "n": 5,
     "v": "v1.1.0"
    },
    {
@@ -2892,17 +2892,17 @@
  },
  "phonevitals": {
   "created": "2026-12-15T01:11:50Z",
-  "date": "2026-12-21T11:42:07Z",
-  "download": "https://github.com/polemarxos/Android-PhoneVitals/releases/download/v1.18.1/PhoneVitals.apk",
+  "date": "2026-12-21T18:30:45Z",
+  "download": "https://github.com/polemarxos/Android-PhoneVitals/releases/download/v1.19.0/PhoneVitals.apk",
   "downloads": 237,
-  "downloadsLatest": 9,
+  "downloadsLatest": 0,
   "file": "PhoneVitals.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Battery usage: **Screen on** now counts all the time the screen was on off the charger, lock screen included, the same way as the widget and the overlay (it added up only the time an app was known to be on screen, so it was lower than the widget). The apps' own total is still in the note under it.\n\n### Install\nDownload **PhoneVitals.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Battery usage: a **Share** button on the *Since last charge* card shares the stats as an image (title, period, phone model, every tile and the date), to any app from Android's share sheet.\n\n### Install\nDownload **PhoneVitals.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-PhoneVitals/releases/tag/v1.18.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-PhoneVitals/releases/tag/v1.19.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -2910,8 +2910,13 @@
   ],
   "size": 2756762,
   "stars": 0,
-  "version": "v1.18.1",
+  "version": "v1.19.0",
   "versions": [
+   {
+    "d": "2026-12-21T18:30:45Z",
+    "n": 0,
+    "v": "v1.19.0"
+   },
    {
     "d": "2026-12-21T11:42:07Z",
     "n": 9,
@@ -3140,8 +3145,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-20T00:54:29Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.1/SimpleFirewall-Setup-2.14.1.exe",
-  "downloads": 245,
-  "downloadsLatest": 17,
+  "downloads": 247,
+  "downloadsLatest": 19,
   "file": "SimpleFirewall-Setup-2.14.1.exe",
   "forks": 0,
   "issues": 0,
@@ -3160,7 +3165,7 @@
   "versions": [
    {
     "d": "2026-12-20T00:54:29Z",
-    "n": 17,
+    "n": 19,
     "v": "2.14.1"
    },
    {
