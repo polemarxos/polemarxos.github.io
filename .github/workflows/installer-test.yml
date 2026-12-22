@@ -1,0 +1,57 @@
+name: Installer test
+
+# Manual check of an app's Setup on a clean Windows runner: downloads <App>-Setup-*.exe from the
+# latest release of the given repo, installs it silently for the current user, checks the exe,
+# the Start menu entry, the uninstall entry and that the folder is writable (self-update needs it),
+# starts the app for a few seconds, then uninstalls and checks the exe is gone.
+on:
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: "Repository (owner/name)"
+        required: true
+      app:
+        description: "App name as in the Setup (folder, Start menu entry)"
+        required: true
+      exe:
+        description: "Main exe file name"
+        required: true
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - name: Install, run, uninstall
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ inputs.repo }}
+          APP: ${{ inputs.app }}
+          EXE: ${{ inputs.exe }}
+        run: |
+          $ErrorActionPreference = "Stop"
+          gh release download --repo $env:REPO --pattern "*-Setup-*.exe" --dir setup
+          $setup = (Get-ChildItem setup\*.exe)[0].FullName
+          Write-Host "Setup: $setup ($((Get-Item $setup).Length) bytes)"
+          $p = Start-Process $setup -ArgumentList "/VERYSILENT","/SUPPRESSMSGBOXES","/CURRENTUSER","/NORESTART","/LOG=install.log" -Wait -PassThru
+          if ($p.ExitCode -ne 0) { Get-Content install.log; throw "Setup exit code $($p.ExitCode)" }
+          $dir = Join-Path $env:LOCALAPPDATA "Programs\$env:APP"
+          $exe = Join-Path $dir $env:EXE
+          if (!(Test-Path $exe)) { Get-ChildItem $dir -Recurse -Depth 1 -ErrorAction SilentlyContinue | Select -First 30 | % FullName; throw "$env:EXE not installed in $dir" }
+          Write-Host "OK installed: $exe"
+          $lnk = Join-Path $env:APPDATA "Microsoft\Windows\Start Menu\Programs\$env:APP\$env:APP.lnk"
+          if (!(Test-Path $lnk)) { throw "Start menu shortcut missing: $lnk" } else { Write-Host "OK Start menu shortcut" }
+          $key = Get-ChildItem HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall | Where-Object { (Get-ItemProperty $_.PSPath).DisplayName -like "$env:APP*" }
+          if (!$key) { throw "Uninstall entry missing" }
+          Write-Host "OK uninstall entry: $((Get-ItemProperty $key.PSPath).DisplayName)"
+          Set-Content (Join-Path $dir "write-test.tmp") "x"; Remove-Item (Join-Path $dir "write-test.tmp")
+          Write-Host "OK folder is writable"
+          $app = Start-Process $exe -PassThru
+          Start-Sleep 10
+          if ($app.HasExited) { throw "The app closed by itself (exit code $($app.ExitCode))" }
+          Write-Host "OK the app is running"
+          Get-Process | Where-Object { $_.Path -like "$dir*" } | Stop-Process -Force; Start-Sleep 3
+          $u = Start-Process (Join-Path $dir "unins000.exe") -ArgumentList "/VERYSILENT","/SUPPRESSMSGBOXES","/NORESTART" -Wait -PassThru
+          Start-Sleep 5
+          if (Test-Path $exe) { throw "Uninstall left $env:EXE behind" }
+          Write-Host "OK uninstalled (exit $($u.ExitCode))"
