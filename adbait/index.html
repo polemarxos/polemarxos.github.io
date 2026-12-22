@@ -109,7 +109,7 @@ const METHOD={
 const BAITS=[["c-adsbox","div","adsbox_300x250"],["c-adslot","div","","ad_slot"],["c-gptad","div","","div-gpt-ad-1234567890"],["c-adsbygoogle","div","adsbygoogle-wrapper"],["c-adbanner","div","ad-banner-container"],["c-sponsored","div","sponsored-ads"],["c-googleslot","div","","google_ad_slot"],["c-advert","div","advertisement-block"]];
 // The boxes are tested in a frame on another domain: EasyList and AdGuard turn off generic element hiding on
 // github.io and github.com ($generichide), so on this page no box could ever be hidden. Empty = not set up yet.
-const BOX_FRAME_DEFAULT="";
+const BOX_FRAME_DEFAULT="https://adbait-frame.pages.dev/";
 const BOX_FRAME=(()=>{const q=new URLSearchParams(location.search).get("boxframe")||BOX_FRAME_DEFAULT;try{const u=new URL(q);return u.protocol==="https:"||/^(localhost|127\.0\.0\.1)$/.test(u.hostname)?u.href:""}catch(e){return ""}})();
 // Builds the boxes inside the frame, which answers after 3 s with postMessage which ones the blocker hid.
 function boxTest(){if(!BOX_FRAME)return Promise.resolve({why:"no test frame yet"});const origin=new URL(BOX_FRAME).origin,key=Math.random().toString(36).slice(2);
