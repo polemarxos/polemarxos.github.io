@@ -174,16 +174,16 @@
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
-  "date": "2026-12-22T16:55:10Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.63/AshenCrown-Setup-0.3.63.exe",
-  "downloads": 84,
+  "date": "2026-12-22T19:35:20Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.64/AshenCrown-Setup-0.3.64.exe",
+  "downloads": 88,
   "downloadsLatest": 4,
-  "file": "AshenCrown-Setup-0.3.63.exe",
+  "file": "AshenCrown-Setup-0.3.64.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "Windows build 0.3.63 from 33f0bd0d9a13539ac7bdb4522dbe24ad3d9f5b65. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+  "notes": "Windows build 0.3.64 from 74bc60e18dd607e4381b98ed597c79c05efdc9b0. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.63",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.64",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -194,10 +194,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 486493894,
+  "size": 486458213,
   "stars": 0,
-  "version": "v0.3.63",
+  "version": "v0.3.64",
   "versions": [
+   {
+    "d": "2026-12-22T19:35:20Z",
+    "n": 4,
+    "v": "v0.3.64"
+   },
    {
     "d": "2026-12-22T16:55:10Z",
     "n": 4,
@@ -392,11 +397,6 @@
     "d": "2026-12-15T23:24:12Z",
     "n": 1,
     "v": "v0.3.21"
-   },
-   {
-    "d": "2026-12-15T22:49:46Z",
-    "n": 1,
-    "v": "v0.3.20"
    }
   ]
  },
@@ -664,25 +664,35 @@
  },
  "board-game-studio": {
   "created": "2026-12-15T09:23:40Z",
-  "date": "2026-12-22T17:32:33Z",
-  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.17.0/BoardGameStudio-Setup-1.17.0.exe",
-  "downloads": 83,
-  "downloadsLatest": 5,
-  "file": "BoardGameStudio-Setup-1.17.0.exe",
+  "date": "2026-12-22T20:49:26Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.17.2/BoardGameStudio-Setup-1.17.2.exe",
+  "downloads": 88,
+  "downloadsLatest": 0,
+  "file": "BoardGameStudio-Setup-1.17.2.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- **Game sheet.** In step 2 the AI fills in one page: every component with its copies for each number of players\n  (e.g. Guard \"2-4: 5; 5-8: 8\"), the set-up, a turn, the end of a round and of the game. You check it once in a\n  table and fix what is wrong; the rules, the rulebook check and every fix follow it, and the card numbers you checked\n  become rule tests without the AI. (A sheet nobody checked is only a hint; a sheet that is mostly junk is not used.)\n- **Card scenario tests.** A rule test can now set up an exact situation and play one card in it (\"P1 holds a Baron and\n  a Priest, P2 a Guard; P1 plays the Baron at P2 → P2 is out\"), checked the moment the card's effect has finished.\n  The AI writes one for each special card — random games may never reach such a case.\n- **Explorer test players.** Every third test game, the computer players go for the cards played least and the options\n  never chosen, so rules that random players hardly ever reach get tested too.\n- **Overnight benchmark** (Help → Benchmark the AI): 8 known games (Samples\\bench) are built from their rulebooks with\n  your AI and every step is scored — the kind of game, players, card numbers, whether the test games end, rule tests —\n  with a report and a history to compare models and versions (`--benchmark` on the command line).\n- **\"This rule is wrong…\"** in the game's menu: say what should have happened; from a game played on this PC it goes\n  straight to the Studio's Home screen (Fix this / Not a problem) with the last moves; on a phone it is copied or shared\n  to paste into the Studio.\n- **Learning from your games:** after a game passes its tests, every special card rule that was really played is kept\n  as an example; your next games get the matching ones (data folder, learned-patterns.json).\n- **Speed tip:** when the built-in AI writes slowly (under 6 words a second), the log says what would make it faster\n  for this PC (the 35B-A3B model, the online AI for the rules, closing programs that use the graphics card).\n- **New game type: routes** (Ticket to Ride-like: claim routes on a map with train cards, tickets for connected cities).\n  15 game types in all.\n- Rule tests can read `cardCount` and `typeCount.<card id>`.\n- Fixed: \"setup\" rule tests were checked at the first choice — by then the first player may already have drawn (a\n  right test like \"every player has 1 card\" failed). They are checked when the set-up is done, before the first turn.\n- Fixed: the same rule test written twice is kept once.\n- Fixed: the example game of the Bluff type was made by an older version and had a mistake (`zone('brs')`); all 15\n  game-type examples are made again by the current generators and pass the rules check.",
+  "notes": "### Changed\n- **Build my game clears the old \"rules may differ from the rulebook\" list.** Those differences were about the old rules. The new rules get their own check, and its list appears when the build ends. Reports from playing (\"From play: …\") are kept.\n- While the Studio is building or fixing, the list is hidden, so its Fix buttons cannot be pressed during a build.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.17.0",
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.17.2",
   "screenshots": [
    "docs/screenshots/home.png",
    "docs/screenshots/phone-games.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 55395112,
+  "size": 55378198,
   "stars": 0,
-  "version": "1.17.0",
+  "version": "1.17.2",
   "versions": [
+   {
+    "d": "2026-12-22T20:49:26Z",
+    "n": 0,
+    "v": "1.17.2"
+   },
+   {
+    "d": "2026-12-22T19:40:10Z",
+    "n": 5,
+    "v": "1.17.1"
+   },
    {
     "d": "2026-12-22T17:32:33Z",
     "n": 5,
@@ -897,8 +907,8 @@
   "created": "2026-12-20T01:01:32Z",
   "date": "2026-12-22T10:21:33Z",
   "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.3.1/DiskSentry-Setup-1.3.1.exe",
-  "downloads": 32,
-  "downloadsLatest": 4,
+  "downloads": 34,
+  "downloadsLatest": 6,
   "file": "DiskSentry-Setup-1.3.1.exe",
   "forks": 0,
   "issues": 0,
@@ -919,7 +929,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:21:33Z",
-    "n": 4,
+    "n": 6,
     "v": "1.3.1"
    },
    {
@@ -1188,8 +1198,8 @@
   "created": "2026-12-15T10:00:23Z",
   "date": "2026-12-19T12:55:58Z",
   "download": "https://github.com/polemarxos/Android-Eortologio/releases/download/v1.10.0/Eortologio.apk",
-  "downloads": 45,
-  "downloadsLatest": 5,
+  "downloads": 47,
+  "downloadsLatest": 7,
   "file": "Eortologio.apk",
   "forks": 0,
   "issues": 0,
@@ -1208,7 +1218,7 @@
   "versions": [
    {
     "d": "2026-12-19T12:55:58Z",
-    "n": 5,
+    "n": 7,
     "v": "v1.10.0"
    },
    {
@@ -1282,8 +1292,8 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2026-12-22T10:38:26Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.64/Evolution-Setup-0.1.64.exe",
-  "downloads": 90,
-  "downloadsLatest": 4,
+  "downloads": 91,
+  "downloadsLatest": 5,
   "file": "Evolution-Setup-0.1.64.exe",
   "forks": 0,
   "issues": 0,
@@ -1305,7 +1315,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:38:26Z",
-    "n": 4,
+    "n": 5,
     "v": "v0.1.64"
    },
    {
@@ -1509,8 +1519,8 @@
   "created": "2026-12-15T22:08:48Z",
   "date": "2026-12-22T09:36:53Z",
   "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.22.2/Faros.apk",
-  "downloads": 128,
-  "downloadsLatest": 3,
+  "downloads": 130,
+  "downloadsLatest": 5,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
@@ -1534,7 +1544,7 @@
   "versions": [
    {
     "d": "2026-12-22T09:36:53Z",
-    "n": 3,
+    "n": 5,
     "v": "v1.22.2"
    },
    {
@@ -1857,18 +1867,56 @@
    }
   ]
  },
+ "gyros": {
+  "created": "2026-12-22T19:40:12Z",
+  "date": "2026-12-22T20:26:04Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.1/GyrosOfTheWorld.apk",
+  "downloads": 4,
+  "downloadsLatest": 1,
+  "file": "GyrosOfTheWorld.apk",
+  "forks": 0,
+  "issues": 0,
+  "minSdk": 26,
+  "notes": "Voices: elevenlabs.io\n\n**Ελληνικά:** Το εικονίδιο είναι πια διάφανο στην αρχική οθόνη, χωρίς φόντο από πίσω. Πιο ανθεκτικό cloud save.\n\n**English:** The icon is now see-through on the home screen, with no plate behind it. Sturdier cloud save.\n\nAndroid 8 or newer. The voices are for non-commercial use only.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v0.9.1",
+  "screenshots": [
+   "hub/screens/1.jpg",
+   "hub/screens/2.jpg",
+   "hub/screens/3.jpg",
+   "hub/screens/4.jpg",
+   "hub/screens/5.jpg",
+   "hub/screens/6.jpg",
+   "hub/screens/7.jpg"
+  ],
+  "size": 17502171,
+  "stars": 0,
+  "version": "v0.9.1",
+  "versions": [
+   {
+    "d": "2026-12-22T20:26:04Z",
+    "n": 1,
+    "v": "v0.9.1"
+   },
+   {
+    "d": "2026-12-22T20:14:13Z",
+    "n": 3,
+    "v": "v0.9.0"
+   }
+  ]
+ },
  "highway-dodge": {
   "created": "2026-12-14T21:49:57Z",
-  "date": "2026-12-21T01:30:58Z",
-  "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.6-build53/HighwayDodge.apk",
-  "downloads": 63,
-  "downloadsLatest": 3,
+  "date": "2026-12-22T19:43:19Z",
+  "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.7-build57/HighwayDodge.apk",
+  "downloads": 65,
+  "downloadsLatest": 2,
   "file": "HighwayDodge.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "Auto update: the game now checks for new versions by itself. A new version downloads in the background, then TAP TO INSTALL appears above DRIVE. The first time, Android asks you to allow installs from Highway Dodge.",
+  "notes": "New engine sounds: every car type (4-cylinder, V8, diesel, sports, electric) now has its own engine, made from pistons, exhaust pipe and muffler. You hear real gear changes: pulling away through the gears, upshifts as you speed up and a kick-down when nitro fires. Sporty cars pop on fast shifts. The engine is quieter and settles down when you cruise. The electric car is almost silent. New Engine volume setting in Settings (LOW / NORMAL / HIGH). After a daily challenge, ghost race or test drive, your own car is back when you go to the menu or the garage.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/tag/v0.8.6-build53",
+  "releaseUrl": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/tag/v0.8.7-build57",
   "screenshots": [
    "hub/shots/1.jpg",
    "hub/shots/2.jpg",
@@ -1879,10 +1927,15 @@
    "hub/shots/event.jpg",
    "hub/shots/fest1.jpg"
   ],
-  "size": 25719319,
+  "size": 25728583,
   "stars": 0,
-  "version": "v0.8.6-build53",
+  "version": "v0.8.7-build57",
   "versions": [
+   {
+    "d": "2026-12-22T19:43:19Z",
+    "n": 2,
+    "v": "v0.8.7-build57"
+   },
    {
     "d": "2026-12-21T01:30:58Z",
     "n": 3,
@@ -2892,8 +2945,8 @@
   "created": "2026-12-16T21:32:06Z",
   "date": "2026-12-22T10:16:31Z",
   "download": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/download/1.5.1/OracleServerDashboard-Setup-1.5.1.exe",
-  "downloads": 68,
-  "downloadsLatest": 8,
+  "downloads": 70,
+  "downloadsLatest": 10,
   "file": "OracleServerDashboard-Setup-1.5.1.exe",
   "forks": 0,
   "issues": 0,
@@ -2911,7 +2964,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:16:31Z",
-    "n": 8,
+    "n": 10,
     "v": "1.5.1"
    },
    {
@@ -2999,8 +3052,8 @@
   "created": "2026-12-15T01:11:50Z",
   "date": "2026-12-21T18:30:45Z",
   "download": "https://github.com/polemarxos/Android-PhoneVitals/releases/download/v1.19.0/PhoneVitals.apk",
-  "downloads": 253,
-  "downloadsLatest": 16,
+  "downloads": 256,
+  "downloadsLatest": 19,
   "file": "PhoneVitals.apk",
   "forks": 0,
   "issues": 0,
@@ -3019,7 +3072,7 @@
   "versions": [
    {
     "d": "2026-12-21T18:30:45Z",
-    "n": 16,
+    "n": 19,
     "v": "v1.19.0"
    },
    {

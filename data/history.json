@@ -187,6 +187,15 @@
  ],
  "ashen-crown": [
   {
+   "d": "2026-12-22T19:35:20Z",
+   "file": "AshenCrown-Setup-0.3.64.exe",
+   "notes": "Windows build 0.3.64 from 74bc60e18dd607e4381b98ed597c79c05efdc9b0. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+   "pre": false,
+   "size": 486458213,
+   "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.64/AshenCrown-Setup-0.3.64.exe",
+   "v": "v0.3.64"
+  },
+  {
    "d": "2026-12-22T16:55:10Z",
    "file": "AshenCrown-Setup-0.3.63.exe",
    "notes": "Windows build 0.3.63 from 33f0bd0d9a13539ac7bdb4522dbe24ad3d9f5b65. Unzip and run AshenCrown.exe (Steam must be running for invites).",
@@ -1101,6 +1110,24 @@
   }
  ],
  "board-game-studio": [
+  {
+   "d": "2026-12-22T20:49:26Z",
+   "file": "BoardGameStudio-Setup-1.17.2.exe",
+   "notes": "### Changed\n- **Build my game clears the old \"rules may differ from the rulebook\" list.** Those differences were about the old rules. The new rules get their own check, and its list appears when the build ends. Reports from playing (\"From play: …\") are kept.\n- While the Studio is building or fixing, the list is hidden, so its Fix buttons cannot be pressed during a build.",
+   "pre": false,
+   "size": 55378198,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.17.2/BoardGameStudio-Setup-1.17.2.exe",
+   "v": "1.17.2"
+  },
+  {
+   "d": "2026-12-22T19:40:10Z",
+   "file": "BoardGameStudio-Setup-1.17.1.exe",
+   "notes": "### Fixed\n- **The Studio closed by itself (no error) at \"Write the rules\"** with the built-in AI on the graphics card. The AI's reading memory (two text slots plus guessing-ahead snapshots) did not fit next to other programs, and the graphics driver ended the program before an error could be written.\n  - The memory test at start now tries the same memory the AI really uses, so the right size is chosen from the start.\n  - The memory planner keeps more room on the graphics card for working buffers.\n  - If the reading memory still does not fit, the AI tries once more with less working memory and no guessing ahead, instead of closing.\n  - Models with experts kept in RAM keep them in RAM for the reading memory too.\n\n### Added\n- **Settings → AI → Safer AI memory**: a little less text at once, no guessing ahead, 1.5 GB more left free on the graphics card.\n- **The Studio notices when it closed by itself.** At the next start the log says what the AI was doing at that moment, and when it was the AI's memory, Safer AI memory is turned on automatically.",
+   "pre": false,
+   "size": 55379994,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.17.1/BoardGameStudio-Setup-1.17.1.exe",
+   "v": "1.17.1"
+  },
   {
    "d": "2026-12-22T17:32:33Z",
    "file": "BoardGameStudio-Setup-1.17.0.exe",
@@ -3188,7 +3215,36 @@
    "v": "1.0.0"
   }
  ],
+ "gyros": [
+  {
+   "d": "2026-12-22T20:26:04Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "Voices: elevenlabs.io\n\n**Ελληνικά:** Το εικονίδιο είναι πια διάφανο στην αρχική οθόνη, χωρίς φόντο από πίσω. Πιο ανθεκτικό cloud save.\n\n**English:** The icon is now see-through on the home screen, with no plate behind it. Sturdier cloud save.\n\nAndroid 8 or newer. The voices are for non-commercial use only.",
+   "pre": false,
+   "size": 17502171,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.1/GyrosOfTheWorld.apk",
+   "v": "v0.9.1"
+  },
+  {
+   "d": "2026-12-22T20:14:13Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "Voices: elevenlabs.io\n\n**Ελληνικά:** Η πρώτη έκδοση για Android. 24 μέρη της Ελλάδας, 8 συγγενείς, φωνές και ήχοι δρόμου, cloud save με όνομα και κωδικό, ειδοποιήσεις στο κινητό.\n\n**English:** The first Android version. 24 places in Greece, 8 relatives, voices and street sounds, cloud save with a name and password, phone notifications.\n\nAndroid 8 or newer. The voices are for non-commercial use only.",
+   "pre": false,
+   "size": 17238123,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.0/GyrosOfTheWorld.apk",
+   "v": "v0.9.0"
+  }
+ ],
  "highway-dodge": [
+  {
+   "d": "2026-12-22T19:43:19Z",
+   "file": "HighwayDodge.apk",
+   "notes": "New engine sounds: every car type (4-cylinder, V8, diesel, sports, electric) now has its own engine, made from pistons, exhaust pipe and muffler. You hear real gear changes: pulling away through the gears, upshifts as you speed up and a kick-down when nitro fires. Sporty cars pop on fast shifts. The engine is quieter and settles down when you cruise. The electric car is almost silent. New Engine volume setting in Settings (LOW / NORMAL / HIGH). After a daily challenge, ghost race or test drive, your own car is back when you go to the menu or the garage.",
+   "pre": false,
+   "size": 25728583,
+   "url": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.7-build57/HighwayDodge.apk",
+   "v": "v0.8.7-build57"
+  },
   {
    "d": "2026-12-21T01:30:58Z",
    "file": "HighwayDodge.apk",
