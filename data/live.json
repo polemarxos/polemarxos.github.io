@@ -3372,25 +3372,30 @@
  },
  "spectrogram": {
   "created": "2026-12-01T19:47:05Z",
-  "date": "2026-12-02T05:56:16Z",
-  "download": "https://github.com/polemarxos/Spectrogram/releases/download/v1.2.0/Spectrogram.exe",
+  "date": "2026-12-22T10:01:43Z",
+  "download": "https://github.com/polemarxos/Spectrogram/releases/download/v1.2.1/Spectrogram-Setup-1.2.1.exe",
   "downloads": 9,
-  "downloadsLatest": 6,
-  "file": "Spectrogram.exe",
+  "downloadsLatest": 0,
+  "file": "Spectrogram-Setup-1.2.1.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "## What's new in 1.2.0\n\n- **Longer sounds:** Image >> Sound can now make sounds up to 10 minutes long (was 2 minutes).\n- **Stretch picture to a song:** \"Hide in song...\" asks whether to stretch the picture over the whole song. Choose Yes and the picture is converted again to the exact length of the song, so it fills the whole track.\n- **Update notes:** the app now shows what is new before it installs an update, and only downloads after you press \"Update now\".\n- The \"Updates\" menu item is now called \"Check for updates at start\".",
+  "notes": "- New: an installer, `Spectrogram-Setup-1.2.1.exe`. It puts Spectrogram in its own folder (only for you, no administrator needed), adds it to the Start menu and to Windows' list of installed apps.\n- The single `Spectrogram.exe` is still here for anyone who prefers it. Both update themselves as before.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spectrogram/releases/tag/v1.2.0",
+  "releaseUrl": "https://github.com/polemarxos/Spectrogram/releases/tag/v1.2.1",
   "screenshots": [
    "docs/screenshots/image-to-sound.png",
    "docs/screenshots/live-input.png",
    "docs/screenshots/sound-to-image.png"
   ],
-  "size": 61574834,
+  "size": 56534107,
   "stars": 0,
-  "version": "v1.2.0",
+  "version": "v1.2.1",
   "versions": [
+   {
+    "d": "2026-12-22T10:01:43Z",
+    "n": 0,
+    "v": "v1.2.1"
+   },
    {
     "d": "2026-12-02T05:56:16Z",
     "n": 6,
