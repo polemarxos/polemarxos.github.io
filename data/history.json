@@ -187,6 +187,15 @@
  ],
  "ashen-crown": [
   {
+   "d": "2026-12-22T16:55:10Z",
+   "file": "AshenCrown-Setup-0.3.63.exe",
+   "notes": "Windows build 0.3.63 from 33f0bd0d9a13539ac7bdb4522dbe24ad3d9f5b65. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+   "pre": false,
+   "size": 486493894,
+   "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.63/AshenCrown-Setup-0.3.63.exe",
+   "v": "v0.3.63"
+  },
+  {
    "d": "2026-12-22T16:30:52Z",
    "file": "AshenCrown-Setup-0.3.62.exe",
    "notes": "Windows build 0.3.62 from 86caf264e9f2bd12800dc7631c84eec106303eab. Unzip and run AshenCrown.exe (Steam must be running for invites).",
@@ -1092,6 +1101,15 @@
   }
  ],
  "board-game-studio": [
+  {
+   "d": "2026-12-22T17:32:33Z",
+   "file": "BoardGameStudio-Setup-1.17.0.exe",
+   "notes": "- **Game sheet.** In step 2 the AI fills in one page: every component with its copies for each number of players\n  (e.g. Guard \"2-4: 5; 5-8: 8\"), the set-up, a turn, the end of a round and of the game. You check it once in a\n  table and fix what is wrong; the rules, the rulebook check and every fix follow it, and the card numbers you checked\n  become rule tests without the AI. (A sheet nobody checked is only a hint; a sheet that is mostly junk is not used.)\n- **Card scenario tests.** A rule test can now set up an exact situation and play one card in it (\"P1 holds a Baron and\n  a Priest, P2 a Guard; P1 plays the Baron at P2 → P2 is out\"), checked the moment the card's effect has finished.\n  The AI writes one for each special card — random games may never reach such a case.\n- **Explorer test players.** Every third test game, the computer players go for the cards played least and the options\n  never chosen, so rules that random players hardly ever reach get tested too.\n- **Overnight benchmark** (Help → Benchmark the AI): 8 known games (Samples\\bench) are built from their rulebooks with\n  your AI and every step is scored — the kind of game, players, card numbers, whether the test games end, rule tests —\n  with a report and a history to compare models and versions (`--benchmark` on the command line).\n- **\"This rule is wrong…\"** in the game's menu: say what should have happened; from a game played on this PC it goes\n  straight to the Studio's Home screen (Fix this / Not a problem) with the last moves; on a phone it is copied or shared\n  to paste into the Studio.\n- **Learning from your games:** after a game passes its tests, every special card rule that was really played is kept\n  as an example; your next games get the matching ones (data folder, learned-patterns.json).\n- **Speed tip:** when the built-in AI writes slowly (under 6 words a second), the log says what would make it faster\n  for this PC (the 35B-A3B model, the online AI for the rules, closing programs that use the graphics card).\n- **New game type: routes** (Ticket to Ride-like: claim routes on a map with train cards, tickets for connected cities).\n  15 game types in all.\n- Rule tests can read `cardCount` and `typeCount.<card id>`.\n- Fixed: \"setup\" rule tests were checked at the first choice — by then the first player may already have drawn (a\n  right test like \"every player has 1 card\" failed). They are checked when the set-up is done, before the first turn.\n- Fixed: the same rule test written twice ",
+   "pre": false,
+   "size": 55395112,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.17.0/BoardGameStudio-Setup-1.17.0.exe",
+   "v": "1.17.0"
+  },
   {
    "d": "2026-12-22T15:28:23Z",
    "file": "BoardGameStudio-Setup-1.16.0.exe",

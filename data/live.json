@@ -3,8 +3,8 @@
   "created": "2026-12-21T17:12:38Z",
   "date": "2026-12-22T16:50:07Z",
   "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.3.3/AdBait.apk",
-  "downloads": 31,
-  "downloadsLatest": 0,
+  "downloads": 36,
+  "downloadsLatest": 5,
   "file": "AdBait.apk",
   "forks": 0,
   "issues": 0,
@@ -23,7 +23,7 @@
   "versions": [
    {
     "d": "2026-12-22T16:50:07Z",
-    "n": 0,
+    "n": 5,
     "v": "v1.3.3"
    },
    {
@@ -174,16 +174,16 @@
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
-  "date": "2026-12-22T16:30:52Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.62/AshenCrown-Setup-0.3.62.exe",
-  "downloads": 80,
-  "downloadsLatest": 3,
-  "file": "AshenCrown-Setup-0.3.62.exe",
+  "date": "2026-12-22T16:55:10Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.63/AshenCrown-Setup-0.3.63.exe",
+  "downloads": 84,
+  "downloadsLatest": 4,
+  "file": "AshenCrown-Setup-0.3.63.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "Windows build 0.3.62 from 86caf264e9f2bd12800dc7631c84eec106303eab. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+  "notes": "Windows build 0.3.63 from 33f0bd0d9a13539ac7bdb4522dbe24ad3d9f5b65. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.62",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.63",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -194,10 +194,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 486489986,
+  "size": 486493894,
   "stars": 0,
-  "version": "v0.3.62",
+  "version": "v0.3.63",
   "versions": [
+   {
+    "d": "2026-12-22T16:55:10Z",
+    "n": 4,
+    "v": "v0.3.63"
+   },
    {
     "d": "2026-12-22T16:30:52Z",
     "n": 3,
@@ -392,11 +397,6 @@
     "d": "2026-12-15T22:49:46Z",
     "n": 1,
     "v": "v0.3.20"
-   },
-   {
-    "d": "2026-12-15T22:42:55Z",
-    "n": 1,
-    "v": "v0.3.19"
    }
   ]
  },
@@ -664,28 +664,33 @@
  },
  "board-game-studio": {
   "created": "2026-12-15T09:23:40Z",
-  "date": "2026-12-22T15:28:23Z",
-  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.16.0/BoardGameStudio-Setup-1.16.0.exe",
-  "downloads": 76,
-  "downloadsLatest": 3,
-  "file": "BoardGameStudio-Setup-1.16.0.exe",
+  "date": "2026-12-22T17:32:33Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.17.0/BoardGameStudio-Setup-1.17.0.exe",
+  "downloads": 83,
+  "downloadsLatest": 5,
+  "file": "BoardGameStudio-Setup-1.17.0.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- **Rule tests from the rulebook.** After writing the rules, the AI writes checks that every computer test game must\n  pass: the number of cards for each number of players, the set-up, hand limits, how a round and the game end, who\n  wins, and that every special card really does something. A failed check is a problem the fix rounds work on, just\n  like a game that never ends; a check that does not work itself is taken out by itself (`autobuild\\rule-tests.json`).\n- **The AI looks for the cause before it fixes.** In every fix round the AI first uses test tools: play games with a\n  chosen number of players, search what happened in their logs, look at a game at any turn (all zones, variables,\n  the open choice, the values of its own expressions), read any part of the rules, and try out its own checks. Then it\n  changes the rules with what it found. It can also find that a rule test is itself wrong.\n- **Better reports when a test game fails:** the last log lines before it went wrong, the choice that was open, a\n  choice that keeps coming back (a game that never ends), and the parts of the rules that never happened in any game.\n- **One card at a time:** when the problem is inside one special card of a Game Maker game, only that card's rule is\n  written again.\n- **A rule that keeps failing is asked about.** After two fix rounds on the same problem the Studio shows it with what\n  the AI found, its proposed fix and the 📖 rulebook page: fix it like this, the check is wrong, leave it, or type what\n  the rule really says. (Untick *Ask me when the rulebook is unclear* to let the AI decide.)\n- **A separate AI for the rules** (Settings → AI): the built-in AI keeps reading the rulebook, the pictures and doing\n  the checks, while an online AI (your key) writes and fixes the rules — a few cents per game for much better rules.\n- **Tested examples for the AI:** 26 small rule examples, each taken from a sample game that passes the computer\n  tests (guess a card, compare hands, swap hands, reactions, skip/reverse, wild colour, drafting, keep-and-reroll dice,\n  score sheets, markets and trading, team votes, monsters that chase, dice combat, lines on a grid, routes…). The AI\n  gets the 2–3 that fit the card or problem it is writing (`docs\\patterns.json`).\n- **Four new ready-made game types:** lines on a grid (tic-tac-toe, Connect Four, Gomoku), dice with a score sheet\n  (Yahtzee), drafting (Sushi Go), hidden teams with missions (The Resistance). 14 game types in all.\n- The built-in AI's answers can now have a length limit (shorter, faster answers while it investigates).\n- Rule tests that name things the rules do not have (a piece, zone or card id, a function) are left out when they are\n  written, so no fix round chases a problem that is not there.\n- When the rulebook clearly reads like one of the new game types (in a row / column / diagonal; score sheet / reroll;\n  pass the rest; mission / vote / team) and the AI chose another type, the Studio uses the right one and says so.\n- Fixed: the example picker of 1.15 matched parts of words (\"route\" in \"throughout\", \"city\" in \"CityState\") — it gave\n  the Love Letter Premium rulebook a train-routes example. Whole words only now.\n- Fixed: a changes-only design answer that put \"remove\" or \"cards\" inside \"set\" changed nothing (now understood).\n- The special-card writer's question is about a third shorter (no full Love Letter game in it any more — it gets the\n  matching tested examples instead): faster, and it fits a smaller AI memory.",
+  "notes": "- **Game sheet.** In step 2 the AI fills in one page: every component with its copies for each number of players\n  (e.g. Guard \"2-4: 5; 5-8: 8\"), the set-up, a turn, the end of a round and of the game. You check it once in a\n  table and fix what is wrong; the rules, the rulebook check and every fix follow it, and the card numbers you checked\n  become rule tests without the AI. (A sheet nobody checked is only a hint; a sheet that is mostly junk is not used.)\n- **Card scenario tests.** A rule test can now set up an exact situation and play one card in it (\"P1 holds a Baron and\n  a Priest, P2 a Guard; P1 plays the Baron at P2 → P2 is out\"), checked the moment the card's effect has finished.\n  The AI writes one for each special card — random games may never reach such a case.\n- **Explorer test players.** Every third test game, the computer players go for the cards played least and the options\n  never chosen, so rules that random players hardly ever reach get tested too.\n- **Overnight benchmark** (Help → Benchmark the AI): 8 known games (Samples\\bench) are built from their rulebooks with\n  your AI and every step is scored — the kind of game, players, card numbers, whether the test games end, rule tests —\n  with a report and a history to compare models and versions (`--benchmark` on the command line).\n- **\"This rule is wrong…\"** in the game's menu: say what should have happened; from a game played on this PC it goes\n  straight to the Studio's Home screen (Fix this / Not a problem) with the last moves; on a phone it is copied or shared\n  to paste into the Studio.\n- **Learning from your games:** after a game passes its tests, every special card rule that was really played is kept\n  as an example; your next games get the matching ones (data folder, learned-patterns.json).\n- **Speed tip:** when the built-in AI writes slowly (under 6 words a second), the log says what would make it faster\n  for this PC (the 35B-A3B model, the online AI for the rules, closing programs that use the graphics card).\n- **New game type: routes** (Ticket to Ride-like: claim routes on a map with train cards, tickets for connected cities).\n  15 game types in all.\n- Rule tests can read `cardCount` and `typeCount.<card id>`.\n- Fixed: \"setup\" rule tests were checked at the first choice — by then the first player may already have drawn (a\n  right test like \"every player has 1 card\" failed). They are checked when the set-up is done, before the first turn.\n- Fixed: the same rule test written twice is kept once.\n- Fixed: the example game of the Bluff type was made by an older version and had a mistake (`zone('brs')`); all 15\n  game-type examples are made again by the current generators and pass the rules check.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.16.0",
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.17.0",
   "screenshots": [
    "docs/screenshots/home.png",
    "docs/screenshots/phone-games.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 55365444,
+  "size": 55395112,
   "stars": 0,
-  "version": "1.16.0",
+  "version": "1.17.0",
   "versions": [
    {
+    "d": "2026-12-22T17:32:33Z",
+    "n": 5,
+    "v": "1.17.0"
+   },
+   {
     "d": "2026-12-22T15:28:23Z",
-    "n": 3,
+    "n": 5,
     "v": "1.16.0"
    },
    {
@@ -2029,7 +2034,7 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-22T10:18:44Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.93/LocalMind-x64-Setup-2.26.93.exe",
-  "downloads": 11,
+  "downloads": 12,
   "downloadsLatest": 6,
   "file": "LocalMind-x64-Setup-2.26.93.exe",
   "forks": 0,
@@ -2057,7 +2062,7 @@
    },
    {
     "d": "2026-11-25T01:56:11Z",
-    "n": 1,
+    "n": 2,
     "v": "engines-cuda13"
    }
   ]
@@ -3250,8 +3255,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-20T00:54:29Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.1/SimpleFirewall-Setup-2.14.1.exe",
-  "downloads": 249,
-  "downloadsLatest": 21,
+  "downloads": 251,
+  "downloadsLatest": 23,
   "file": "SimpleFirewall-Setup-2.14.1.exe",
   "forks": 0,
   "issues": 0,
@@ -3270,7 +3275,7 @@
   "versions": [
    {
     "d": "2026-12-20T00:54:29Z",
-    "n": 21,
+    "n": 23,
     "v": "2.14.1"
    },
    {
