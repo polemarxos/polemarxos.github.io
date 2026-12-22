@@ -35,7 +35,9 @@ jobs:
           Write-Host "Setup: $setup ($((Get-Item $setup).Length) bytes)"
           $p = Start-Process $setup -ArgumentList "/VERYSILENT","/SUPPRESSMSGBOXES","/CURRENTUSER","/NORESTART","/LOG=install.log" -Wait -PassThru
           if ($p.ExitCode -ne 0) { Get-Content install.log; throw "Setup exit code $($p.ExitCode)" }
-          $dir = Join-Path $env:LOCALAPPDATA "Programs\$env:APP"
+          # the install folder from the uninstall entry (it can differ from the app name, e.g. BoardGameStudio)
+          $key0 = Get-ChildItem HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall | Where-Object { (Get-ItemProperty $_.PSPath).DisplayName -like "$env:APP*" }
+          $dir = if ($key0) { (Get-ItemProperty $key0.PSPath).InstallLocation.TrimEnd('\') } else { Join-Path $env:LOCALAPPDATA "Programs\$env:APP" }
           $exe = Join-Path $dir $env:EXE
           if (!(Test-Path $exe)) { Get-ChildItem $dir -Recurse -Depth 1 -ErrorAction SilentlyContinue | Select -First 30 | % FullName; throw "$env:EXE not installed in $dir" }
           Write-Host "OK installed: $exe"
