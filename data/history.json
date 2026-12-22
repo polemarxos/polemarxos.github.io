@@ -187,6 +187,15 @@
  ],
  "ashen-crown": [
   {
+   "d": "2026-12-22T21:53:13Z",
+   "file": "AshenCrown-Setup-0.3.65.exe",
+   "notes": "Windows build 0.3.65 from 64f7e8e75dea158867fb326b0c326adab2616d3b. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+   "pre": false,
+   "size": 486490711,
+   "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.65/AshenCrown-Setup-0.3.65.exe",
+   "v": "v0.3.65"
+  },
+  {
    "d": "2026-12-22T19:35:20Z",
    "file": "AshenCrown-Setup-0.3.64.exe",
    "notes": "Windows build 0.3.64 from 74bc60e18dd607e4381b98ed597c79c05efdc9b0. Unzip and run AshenCrown.exe (Steam must be running for invites).",
@@ -1111,6 +1120,33 @@
  ],
  "board-game-studio": [
   {
+   "d": "2026-12-22T22:50:35Z",
+   "file": "BoardGameStudio-Setup-1.19.0.exe",
+   "notes": "### Added\n- **Delete a game:** right-click a game on the Home screen → 🗑 Delete this game…\n  - The game's folder goes to the Recycle Bin, so it can be brought back.\n  - It asks first. If the game has a signing key, it warns that the app already on phones could then never be updated, and points to \"Back up the signing key\".\n  - If the game is open, it is closed first. It also leaves the recent list.\n  - If the folder cannot go to the Recycle Bin, the Studio asks before deleting it for good.\n  - It cannot be used while a build is running.",
+   "pre": false,
+   "size": 55377960,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.19.0/BoardGameStudio-Setup-1.19.0.exe",
+   "v": "1.19.0"
+  },
+  {
+   "d": "2026-12-22T22:16:46Z",
+   "file": "BoardGameStudio-Setup-1.18.1.exe",
+   "notes": "### Fixed\n- **Stop did nothing for a long time.** Stop used to wait until the current AI step finished, and with a big model a step can take minutes. It now works at once.\n  - **AI answers:** the built-in AI stops within a second. It finishes its last internal step in the background, so the next question never runs on top of it.\n  - **Test games:** the browser that plays the test games is closed at once, instead of after up to 4 minutes.\n  - **Programs the Studio runs** (PDF reading, building the app) are closed at once.\n  - **The Stop button** changes to \"Stopping…\" and the log says so.\n- The AI self-test now checks Stop too: an answer stopped after 1 second must end at once, and the AI must answer the next question.",
+   "pre": false,
+   "size": 55389230,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.18.1/BoardGameStudio-Setup-1.18.1.exe",
+   "v": "1.18.1"
+  },
+  {
+   "d": "2026-12-22T21:56:20Z",
+   "file": "BoardGameStudio-Setup-1.18.0.exe",
+   "notes": "Fixes for rule mistakes found in a real Love Letter Premium build. Each fix works for every game, not only that one.\n\n### Fixed\n- **Cards used only with more players were in every game.** \"1 copy, 1 from 5 players\" now means \"only from 5 players on\".\n- **Card copies now follow the game sheet.** After the AI writes the cards, every card gets the copies on the game sheet, for every number of players. Your own \"Change it\" requests about copies are left alone.\n- **Cards named by name instead of id** (`typeOf(by) == 'guard'` where the card is `c1_guard`) never matched, so the Assassin never worked. These are now corrected automatically. The rules check reports the ones it cannot correct.\n- The Assassin example given to the AI said 'guard' without explaining that it is a card id; it now explains this.\n\n### Added\n- **Choosing players in a card's effect follows the usual rules automatically.** Players who are out of the round are never offered. Players protected by another card (the Handmaid) are never offered either, except the one choosing. `\"anyone\": true` turns this off.\n- **`forceTarget` (the Sycophant):** the next card that chooses players must choose that player. The AI learns it from a new tested example.\n- **The game sheet shows how many cards are in play** for every number of players, and it warns when that adds up to less than the rulebook says (for example 26 instead of 32 because the reference cards were not read).",
+   "pre": false,
+   "size": 55401969,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.18.0/BoardGameStudio-Setup-1.18.0.exe",
+   "v": "1.18.0"
+  },
+  {
    "d": "2026-12-22T20:49:26Z",
    "file": "BoardGameStudio-Setup-1.17.2.exe",
    "notes": "### Changed\n- **Build my game clears the old \"rules may differ from the rulebook\" list.** Those differences were about the old rules. The new rules get their own check, and its list appears when the build ends. Reports from playing (\"From play: …\") are kept.\n- While the Studio is building or fixing, the list is hidden, so its Fix buttons cannot be pressed during a build.",
@@ -1356,6 +1392,26 @@
    "v": "v0.4.0-build16"
   }
  ],
+ "cinescout": [
+  {
+   "d": "2026-12-22T21:47:40Z",
+   "file": "CineScout-win-x64.zip",
+   "notes": "- New setting \"Remove blank movies\", on from the start: movies and series that nobody has a poster for are not shown in Discover. My list always shows everything.\n- Windows: Install on Android, in the side menu above Connect Android. A QR code downloads the newest APK on a phone. For a TV there is a short address to type, which is this computer's own and leads to the APK on GitHub.",
+   "pre": false,
+   "size": 141434901,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.10.0/CineScout-win-x64.zip",
+   "v": "v1.10.0"
+  },
+  {
+   "d": "2026-12-22T20:56:10Z",
+   "file": "CineScout-win-x64.zip",
+   "notes": "- The lists are really in order now. Popular: the most watched first. Newest first: by day, this year and then the years before it, also inside a genre. Best rated: among the 500 most watched titles. A search can be ordered by best match, newest or oldest. Before, they came in the mixed order of the source.\n- Searching starts by itself when you open a title or an episode, and while you type in Discover. The Search and Search all buttons are gone. Only releases of the right title are shown.\n- Windows: a loading screen at the start. CineScout waits until its Prowlarr has started, connects, and then loads the titles. If something does not work, or if you press \"Open without waiting\", the app opens anyway and goes on trying by itself.\n- My list is a wall of posters with the state of every title, filters for movies and series, and an order.\n- Windows: Downloads is a page of the main window, with posters and progress.\n- Downloads show under which IP address and country your torrents are seen, and for every torrent the address that the other people in it really see, as they report it themselves.\n- Connect Android, in the side menu of Windows: besides the QR code, four digits that work for five minutes and for one device. For a TV, which has no camera.\n- Android TV: CineScout appears among the TV's apps and works with the remote control, also in the player.\n- New versions install themselves. Windows: when CineScout closes, or when nothing goes on while it runs without a window. Android 12 and later: over Wi-Fi while you don't use the app, after you allow it once. It can be turned off in Settings.\n- The TMDB key is hidden until its box is used.\n- Removing a finished download no longer writes a harmless error to the log.",
+   "pre": false,
+   "size": 141432697,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.9.0/CineScout-win-x64.zip",
+   "v": "v1.9.0"
+  }
+ ],
  "crashscope": [
   {
    "d": "2026-12-22T10:21:35Z",
@@ -1487,6 +1543,24 @@
   }
  ],
  "dungeon-draft": [
+  {
+   "d": "2026-12-22T21:37:44Z",
+   "file": "DungeonDraft.apk",
+   "notes": "Fixed: the game could crash when you closed it completely. It now saves and shuts down its online connection, microphone and voice before it quits. Leaving the app no longer opens a new connection just to upload your cloud save; it uploads right away if already online, otherwise when you come back.",
+   "pre": false,
+   "size": 34800765,
+   "url": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.9.1-build65/DungeonDraft.apk",
+   "v": "v0.9.1-build65"
+  },
+  {
+   "d": "2026-12-22T21:07:41Z",
+   "file": "DungeonDraft-test.apk",
+   "notes": "Test build of the rpg-gear branch. Not in Agora.",
+   "pre": true,
+   "size": 34800737,
+   "url": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/test-rpg-gear-build64/DungeonDraft-test.apk",
+   "v": "test-rpg-gear-build64"
+  },
   {
    "d": "2026-12-21T01:39:41Z",
    "file": "DungeonDraft.apk",
@@ -3035,6 +3109,15 @@
  ],
  "fotogramma": [
   {
+   "d": "2026-12-22T22:31:06Z",
+   "file": "Fotogramma-Setup-2.9.0.exe",
+   "notes": "- **Αυτόματη ενημέρωση όπως στο LocalMind:** δεν κατεβαίνει πια το Setup κάθε φορά. Η εφαρμογή κατεβάζει μόνο το φορητό zip της νέας έκδοσης (με έλεγχο SHA-256), αντικαθιστά τα αρχεία της στη θέση τους στο παρασκήνιο, χωρίς ερωτήσεις και χωρίς UAC, και η νέα έκδοση ανοίγει στην επόμενη εκκίνηση. Κάτω δεξιά εμφανίζεται «🔄 Επανεκκίνηση για την έκδοση x» για να ανοίξει αμέσως. Ο φάκελος tools (ffmpeg) και οι ρυθμίσεις μένουν όπως είναι. Αν κάτι αποτύχει στη μέση, τα αρχεία επανέρχονται.\n- Το Setup χρησιμοποιείται μόνο όταν ο φάκελος της εφαρμογής δεν είναι εγγράψιμος (παλιές εγκαταστάσεις «για όλους» στο Program Files). Η νέα εγκατάσταση κάνει τον φάκελο εγγράψιμο, οπότε από εκεί και πέρα κι αυτές ενημερώνονται μόνες τους.\n\n**Λήψη:** `Fotogramma-Setup-2.9.0.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.9.0.zip` (φορητό).",
+   "pre": false,
+   "size": 62870441,
+   "url": "https://github.com/polemarxos/Fotogramma/releases/download/2.9.0/Fotogramma-Setup-2.9.0.exe",
+   "v": "2.9.0"
+  },
+  {
    "d": "2026-12-21T08:12:24Z",
    "file": "Fotogramma-Setup-2.8.1.exe",
    "notes": "- Το κουμπί εισαγωγής δίπλα στα «Αρχεία»/«FX» έγινε εικονίδιο «+», ώστε να χωρά στη στενή στήλη (κοβόταν).\n\n**Λήψη:** `Fotogramma-Setup-2.8.1.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.8.1.zip` (φορητό).",
@@ -3216,6 +3299,24 @@
   }
  ],
  "gyros": [
+  {
+   "d": "2026-12-22T23:45:17Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "Voices: elevenlabs.io\n\n**Ελληνικά:** Πολύ πιο ομαλή εικόνα, κυρίως τη νύχτα. Μέρα και νύχτα αλλάζουν πάντα κάθε 4 λεπτά.\n\n**English:** Much smoother picture, above all at night. Day and night always change every 4 minutes.\n\nFrom 0.9.2 the game updates itself; older versions install this one by hand (or from Agora) once. Android 8 or newer. The voices are for non-commercial use only.",
+   "pre": false,
+   "size": 17508893,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.3/GyrosOfTheWorld.apk",
+   "v": "v0.9.3"
+  },
+  {
+   "d": "2026-12-22T23:01:41Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "Voices: elevenlabs.io\n\n**Ελληνικά:** Αυτόματη ενημέρωση, και κουμπί ελέγχου στις Ρυθμίσεις. Ο ήχος ξεκινά μόλις ανοίγει το παιχνίδι. Διορθώσεις.\n\n**English:** Self update, and a check button in the settings. Sound starts as soon as the game opens. Fixes.\n\nFrom 0.9.1 you install this one by hand (or from Agora) once; after that the game updates itself. Android 8 or newer. The voices are for non-commercial use only.",
+   "pre": false,
+   "size": 17508745,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.2/GyrosOfTheWorld.apk",
+   "v": "v0.9.2"
+  },
   {
    "d": "2026-12-22T20:26:04Z",
    "file": "GyrosOfTheWorld.apk",
@@ -4541,6 +4642,33 @@
   }
  ],
  "nipsis": [
+  {
+   "d": "2026-12-22T23:41:18Z",
+   "file": "Nipsis-Setup-1.11.2.exe",
+   "notes": "- Updates write about a third of what they did: the download is kept in memory and checked there, only Nipsis.exe is written (once, next to the running exe, and checked against the release), and putting it in place is a rename. Before, the zip, the extracted exe and a copy of it were all written (about 150 MB per update; the installer-based updates before 1.11.0 wrote even more).\n\n---\n\n**Download:** `Nipsis-Setup-1.11.2.exe` (installer, recommended) or `Nipsis-win-x64.zip` (standalone, no .NET needed).",
+   "pre": false,
+   "size": 46857792,
+   "url": "https://github.com/polemarxos/Nipsis/releases/download/1.11.2/Nipsis-Setup-1.11.2.exe",
+   "v": "1.11.2"
+  },
+  {
+   "d": "2026-12-22T23:03:55Z",
+   "file": "Nipsis-Setup-1.11.1.exe",
+   "notes": "- The log now records how much Nipsis writes to disk: at each start, for every job that wrote 5 MB or more (with the tool and the job), and in total when Nipsis closes. This shows which tool caused heavy writing.\n\n---\n\n**Download:** `Nipsis-Setup-1.11.1.exe` (installer, recommended) or `Nipsis-win-x64.zip` (standalone, no .NET needed).",
+   "pre": false,
+   "size": 46857121,
+   "url": "https://github.com/polemarxos/Nipsis/releases/download/1.11.1/Nipsis-Setup-1.11.1.exe",
+   "v": "1.11.1"
+  },
+  {
+   "d": "2026-12-22T22:28:14Z",
+   "file": "Nipsis-Setup-1.11.0.exe",
+   "notes": "- Updates no longer download and run the installer. Every copy, installed with Setup or not, downloads the small standalone zip, checks its SHA-256 against the release and replaces Nipsis.exe in place (the previous exe is kept as Nipsis.old.exe until the next start), then restarts. Windows' \"Installed apps\" shows the new version.\n- New \"Update test\" workflow: builds the current code as an old version, installs it like Setup, lets it update itself from the newest release and checks that the new exe runs and matches the release's checksum.\n\n---\n\n**Download:** `Nipsis-Setup-1.11.0.exe` (installer, recommended) or `Nipsis-win-x64.zip` (standalone, no .NET needed).",
+   "pre": false,
+   "size": 46857130,
+   "url": "https://github.com/polemarxos/Nipsis/releases/download/1.11.0/Nipsis-Setup-1.11.0.exe",
+   "v": "1.11.0"
+  },
   {
    "d": "2026-12-20T00:23:12Z",
    "file": "Nipsis-Setup-1.10.0.exe",

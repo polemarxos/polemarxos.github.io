@@ -3,8 +3,8 @@
   "created": "2026-12-21T17:12:38Z",
   "date": "2026-12-22T16:50:07Z",
   "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.3.3/AdBait.apk",
-  "downloads": 36,
-  "downloadsLatest": 5,
+  "downloads": 38,
+  "downloadsLatest": 7,
   "file": "AdBait.apk",
   "forks": 0,
   "issues": 0,
@@ -23,7 +23,7 @@
   "versions": [
    {
     "d": "2026-12-22T16:50:07Z",
-    "n": 5,
+    "n": 7,
     "v": "v1.3.3"
    },
    {
@@ -174,16 +174,16 @@
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
-  "date": "2026-12-22T19:35:20Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.64/AshenCrown-Setup-0.3.64.exe",
-  "downloads": 88,
-  "downloadsLatest": 4,
-  "file": "AshenCrown-Setup-0.3.64.exe",
+  "date": "2026-12-22T21:53:13Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.65/AshenCrown-Setup-0.3.65.exe",
+  "downloads": 96,
+  "downloadsLatest": 6,
+  "file": "AshenCrown-Setup-0.3.65.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "Windows build 0.3.64 from 74bc60e18dd607e4381b98ed597c79c05efdc9b0. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+  "notes": "Windows build 0.3.65 from 64f7e8e75dea158867fb326b0c326adab2616d3b. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.64",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.65",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -194,13 +194,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 486458213,
+  "size": 486490711,
   "stars": 0,
-  "version": "v0.3.64",
+  "version": "v0.3.65",
   "versions": [
    {
+    "d": "2026-12-22T21:53:13Z",
+    "n": 6,
+    "v": "v0.3.65"
+   },
+   {
     "d": "2026-12-22T19:35:20Z",
-    "n": 4,
+    "n": 6,
     "v": "v0.3.64"
    },
    {
@@ -392,11 +397,6 @@
     "d": "2026-12-15T23:35:06Z",
     "n": 1,
     "v": "v0.3.22"
-   },
-   {
-    "d": "2026-12-15T23:24:12Z",
-    "n": 1,
-    "v": "v0.3.21"
    }
   ]
  },
@@ -404,8 +404,8 @@
   "created": "2026-12-14T23:43:05Z",
   "date": "2026-12-22T11:14:48Z",
   "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.7/Aspida.apk",
-  "downloads": 246,
-  "downloadsLatest": 5,
+  "downloads": 251,
+  "downloadsLatest": 10,
   "file": "Aspida.apk",
   "forks": 0,
   "issues": 0,
@@ -424,7 +424,7 @@
   "versions": [
    {
     "d": "2026-12-22T11:14:48Z",
-    "n": 5,
+    "n": 10,
     "v": "v1.6.7"
    },
    {
@@ -664,28 +664,43 @@
  },
  "board-game-studio": {
   "created": "2026-12-15T09:23:40Z",
-  "date": "2026-12-22T20:49:26Z",
-  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.17.2/BoardGameStudio-Setup-1.17.2.exe",
-  "downloads": 88,
-  "downloadsLatest": 0,
-  "file": "BoardGameStudio-Setup-1.17.2.exe",
+  "date": "2026-12-22T22:50:35Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.19.0/BoardGameStudio-Setup-1.19.0.exe",
+  "downloads": 114,
+  "downloadsLatest": 5,
+  "file": "BoardGameStudio-Setup-1.19.0.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "### Changed\n- **Build my game clears the old \"rules may differ from the rulebook\" list.** Those differences were about the old rules. The new rules get their own check, and its list appears when the build ends. Reports from playing (\"From play: …\") are kept.\n- While the Studio is building or fixing, the list is hidden, so its Fix buttons cannot be pressed during a build.",
+  "notes": "### Added\n- **Delete a game:** right-click a game on the Home screen → 🗑 Delete this game…\n  - The game's folder goes to the Recycle Bin, so it can be brought back.\n  - It asks first. If the game has a signing key, it warns that the app already on phones could then never be updated, and points to \"Back up the signing key\".\n  - If the game is open, it is closed first. It also leaves the recent list.\n  - If the folder cannot go to the Recycle Bin, the Studio asks before deleting it for good.\n  - It cannot be used while a build is running.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.17.2",
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.19.0",
   "screenshots": [
    "docs/screenshots/home.png",
    "docs/screenshots/phone-games.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 55378198,
+  "size": 55377960,
   "stars": 0,
-  "version": "1.17.2",
+  "version": "1.19.0",
   "versions": [
    {
+    "d": "2026-12-22T22:50:35Z",
+    "n": 5,
+    "v": "1.19.0"
+   },
+   {
+    "d": "2026-12-22T22:16:46Z",
+    "n": 5,
+    "v": "1.18.1"
+   },
+   {
+    "d": "2026-12-22T21:56:20Z",
+    "n": 8,
+    "v": "1.18.0"
+   },
+   {
     "d": "2026-12-22T20:49:26Z",
-    "n": 0,
+    "n": 8,
     "v": "1.17.2"
    },
    {
@@ -848,12 +863,41 @@
    }
   ]
  },
+ "cinescout": {
+  "created": "2026-12-22T09:26:58Z",
+  "date": "2026-12-22T21:47:40Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.10.0/CineScout-win-x64.zip",
+  "downloads": 27,
+  "downloadsLatest": 13,
+  "file": "CineScout-win-x64.zip",
+  "forks": 0,
+  "issues": 0,
+  "notes": "- New setting \"Remove blank movies\", on from the start: movies and series that nobody has a poster for are not shown in Discover. My list always shows everything.\n- Windows: Install on Android, in the side menu above Connect Android. A QR code downloads the newest APK on a phone. For a TV there is a short address to type, which is this computer's own and leads to the APK on GitHub.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.10.0",
+  "screenshots": [],
+  "size": 141434901,
+  "stars": 0,
+  "version": "v1.10.0",
+  "versions": [
+   {
+    "d": "2026-12-22T21:47:40Z",
+    "n": 13,
+    "v": "v1.10.0"
+   },
+   {
+    "d": "2026-12-22T20:56:10Z",
+    "n": 14,
+    "v": "v1.9.0"
+   }
+  ]
+ },
  "crashscope": {
   "created": "2026-12-19T05:29:57Z",
   "date": "2026-12-22T10:21:35Z",
   "download": "https://github.com/polemarxos/CrashScope/releases/download/1.3.2/CrashScope-Setup-1.3.2.exe",
-  "downloads": 26,
-  "downloadsLatest": 4,
+  "downloads": 29,
+  "downloadsLatest": 7,
   "file": "CrashScope-Setup-1.3.2.exe",
   "forks": 0,
   "issues": 0,
@@ -873,7 +917,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:21:35Z",
-    "n": 4,
+    "n": 7,
     "v": "1.3.2"
    },
    {
@@ -907,8 +951,8 @@
   "created": "2026-12-20T01:01:32Z",
   "date": "2026-12-22T10:21:33Z",
   "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.3.1/DiskSentry-Setup-1.3.1.exe",
-  "downloads": 34,
-  "downloadsLatest": 6,
+  "downloads": 37,
+  "downloadsLatest": 9,
   "file": "DiskSentry-Setup-1.3.1.exe",
   "forks": 0,
   "issues": 0,
@@ -929,7 +973,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:21:33Z",
-    "n": 6,
+    "n": 9,
     "v": "1.3.1"
    },
    {
@@ -971,16 +1015,16 @@
  },
  "dungeon-draft": {
   "created": "2026-12-15T00:35:28Z",
-  "date": "2026-12-21T01:39:41Z",
-  "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.9.0-build63/DungeonDraft.apk",
-  "downloads": 95,
-  "downloadsLatest": 5,
+  "date": "2026-12-22T21:37:44Z",
+  "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.9.1-build65/DungeonDraft.apk",
+  "downloads": 100,
+  "downloadsLatest": 3,
   "file": "DungeonDraft.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "Auto update: when a new version is out, the title screen offers it with what's new, downloads it and opens Android's installer. The first time, Android asks you to allow installs from Dungeon Draft. Your progress stays. Until you update, Play together and the Daily leaderboard are locked; solo play still works, and offline nothing is locked.",
+  "notes": "Fixed: the game could crash when you closed it completely. It now saves and shuts down its online connection, microphone and voice before it quits. Leaving the app no longer opens a new connection just to upload your cloud save; it uploads right away if already online, otherwise when you come back.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/tag/v0.9.0-build63",
+  "releaseUrl": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/tag/v0.9.1-build65",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -988,13 +1032,23 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 34797253,
+  "size": 34800765,
   "stars": 0,
-  "version": "v0.9.0-build63",
+  "version": "v0.9.1-build65",
   "versions": [
    {
+    "d": "2026-12-22T21:37:44Z",
+    "n": 3,
+    "v": "v0.9.1-build65"
+   },
+   {
+    "d": "2026-12-22T21:07:41Z",
+    "n": 1,
+    "v": "test-rpg-gear-build64"
+   },
+   {
     "d": "2026-12-21T01:39:41Z",
-    "n": 5,
+    "n": 6,
     "v": "v0.9.0-build63"
    },
    {
@@ -1181,16 +1235,6 @@
     "d": "2026-12-15T19:07:21Z",
     "n": 4,
     "v": "v0.5.0-build20"
-   },
-   {
-    "d": "2026-12-15T18:51:05Z",
-    "n": 1,
-    "v": "v0.5.0-build19"
-   },
-   {
-    "d": "2026-12-15T18:31:48Z",
-    "n": 3,
-    "v": "v0.5.0-build18"
    }
   ]
  },
@@ -1292,8 +1336,8 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2026-12-22T10:38:26Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.64/Evolution-Setup-0.1.64.exe",
-  "downloads": 91,
-  "downloadsLatest": 5,
+  "downloads": 93,
+  "downloadsLatest": 7,
   "file": "Evolution-Setup-0.1.64.exe",
   "forks": 0,
   "issues": 0,
@@ -1315,7 +1359,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:38:26Z",
-    "n": 5,
+    "n": 7,
     "v": "v0.1.64"
    },
    {
@@ -1519,8 +1563,8 @@
   "created": "2026-12-15T22:08:48Z",
   "date": "2026-12-22T09:36:53Z",
   "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.22.2/Faros.apk",
-  "downloads": 130,
-  "downloadsLatest": 5,
+  "downloads": 132,
+  "downloadsLatest": 7,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
@@ -1544,7 +1588,7 @@
   "versions": [
    {
     "d": "2026-12-22T09:36:53Z",
-    "n": 5,
+    "n": 7,
     "v": "v1.22.2"
    },
    {
@@ -1746,25 +1790,30 @@
  },
  "fotogramma": {
   "created": "2026-12-16T21:07:20Z",
-  "date": "2026-12-21T08:12:24Z",
-  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.8.1/Fotogramma-Setup-2.8.1.exe",
-  "downloads": 99,
-  "downloadsLatest": 8,
-  "file": "Fotogramma-Setup-2.8.1.exe",
+  "date": "2026-12-22T22:31:06Z",
+  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.9.0/Fotogramma-Setup-2.9.0.exe",
+  "downloads": 108,
+  "downloadsLatest": 9,
+  "file": "Fotogramma-Setup-2.9.0.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Το κουμπί εισαγωγής δίπλα στα «Αρχεία»/«FX» έγινε εικονίδιο «+», ώστε να χωρά στη στενή στήλη (κοβόταν).\n\n**Λήψη:** `Fotogramma-Setup-2.8.1.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.8.1.zip` (φορητό).",
+  "notes": "- **Αυτόματη ενημέρωση όπως στο LocalMind:** δεν κατεβαίνει πια το Setup κάθε φορά. Η εφαρμογή κατεβάζει μόνο το φορητό zip της νέας έκδοσης (με έλεγχο SHA-256), αντικαθιστά τα αρχεία της στη θέση τους στο παρασκήνιο, χωρίς ερωτήσεις και χωρίς UAC, και η νέα έκδοση ανοίγει στην επόμενη εκκίνηση. Κάτω δεξιά εμφανίζεται «🔄 Επανεκκίνηση για την έκδοση x» για να ανοίξει αμέσως. Ο φάκελος tools (ffmpeg) και οι ρυθμίσεις μένουν όπως είναι. Αν κάτι αποτύχει στη μέση, τα αρχεία επανέρχονται.\n- Το Setup χρησιμοποιείται μόνο όταν ο φάκελος της εφαρμογής δεν είναι εγγράψιμος (παλιές εγκαταστάσεις «για όλους» στο Program Files). Η νέα εγκατάσταση κάνει τον φάκελο εγγράψιμο, οπότε από εκεί και πέρα κι αυτές ενημερώνονται μόνες τους.\n\n**Λήψη:** `Fotogramma-Setup-2.9.0.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.9.0.zip` (φορητό).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.8.1",
+  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.9.0",
   "screenshots": [
    "docs/screenshots/1-editor.png",
    "docs/screenshots/2-batch.png",
    "docs/screenshots/3-preset.png"
   ],
-  "size": 62867904,
+  "size": 62870441,
   "stars": 0,
-  "version": "2.8.1",
+  "version": "2.9.0",
   "versions": [
+   {
+    "d": "2026-12-22T22:31:06Z",
+    "n": 9,
+    "v": "2.9.0"
+   },
    {
     "d": "2026-12-21T08:12:24Z",
     "n": 8,
@@ -1869,17 +1918,17 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-22T20:26:04Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.1/GyrosOfTheWorld.apk",
-  "downloads": 4,
-  "downloadsLatest": 1,
+  "date": "2026-12-22T23:45:17Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.3/GyrosOfTheWorld.apk",
+  "downloads": 13,
+  "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "Voices: elevenlabs.io\n\n**Ελληνικά:** Το εικονίδιο είναι πια διάφανο στην αρχική οθόνη, χωρίς φόντο από πίσω. Πιο ανθεκτικό cloud save.\n\n**English:** The icon is now see-through on the home screen, with no plate behind it. Sturdier cloud save.\n\nAndroid 8 or newer. The voices are for non-commercial use only.",
+  "notes": "Voices: elevenlabs.io\n\n**Ελληνικά:** Πολύ πιο ομαλή εικόνα, κυρίως τη νύχτα. Μέρα και νύχτα αλλάζουν πάντα κάθε 4 λεπτά.\n\n**English:** Much smoother picture, above all at night. Day and night always change every 4 minutes.\n\nFrom 0.9.2 the game updates itself; older versions install this one by hand (or from Agora) once. Android 8 or newer. The voices are for non-commercial use only.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v0.9.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v0.9.3",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -1889,13 +1938,23 @@
    "hub/screens/6.jpg",
    "hub/screens/7.jpg"
   ],
-  "size": 17502171,
+  "size": 17508893,
   "stars": 0,
-  "version": "v0.9.1",
+  "version": "v0.9.3",
   "versions": [
    {
+    "d": "2026-12-22T23:45:17Z",
+    "n": 0,
+    "v": "v0.9.3"
+   },
+   {
+    "d": "2026-12-22T23:01:41Z",
+    "n": 4,
+    "v": "v0.9.2"
+   },
+   {
     "d": "2026-12-22T20:26:04Z",
-    "n": 1,
+    "n": 6,
     "v": "v0.9.1"
    },
    {
@@ -1909,8 +1968,8 @@
   "created": "2026-12-14T21:49:57Z",
   "date": "2026-12-22T19:43:19Z",
   "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.7-build57/HighwayDodge.apk",
-  "downloads": 65,
-  "downloadsLatest": 2,
+  "downloads": 66,
+  "downloadsLatest": 3,
   "file": "HighwayDodge.apk",
   "forks": 0,
   "issues": 0,
@@ -1933,7 +1992,7 @@
   "versions": [
    {
     "d": "2026-12-22T19:43:19Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.8.7-build57"
    },
    {
@@ -2087,8 +2146,8 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-22T10:18:44Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.93/LocalMind-x64-Setup-2.26.93.exe",
-  "downloads": 12,
-  "downloadsLatest": 6,
+  "downloads": 14,
+  "downloadsLatest": 8,
   "file": "LocalMind-x64-Setup-2.26.93.exe",
   "forks": 0,
   "issues": 0,
@@ -2105,7 +2164,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:18:44Z",
-    "n": 6,
+    "n": 8,
     "v": "v2.26.93"
    },
    {
@@ -2352,8 +2411,8 @@
   "created": "2026-12-12T23:01:20Z",
   "date": "2026-12-14T23:59:11Z",
   "download": "https://github.com/polemarxos/Android-Media-Downloader/releases/download/v1.8.0/MediaDownloader.apk",
-  "downloads": 303,
-  "downloadsLatest": 23,
+  "downloads": 254,
+  "downloadsLatest": 20,
   "file": "MediaDownloader.apk",
   "forks": 0,
   "issues": 0,
@@ -2374,57 +2433,57 @@
   "versions": [
    {
     "d": "2026-12-14T23:59:11Z",
-    "n": 23,
+    "n": 20,
     "v": "v1.8.0"
    },
    {
     "d": "2026-12-14T23:36:15Z",
-    "n": 11,
+    "n": 7,
     "v": "v1.7.2"
    },
    {
     "d": "2026-12-14T23:16:27Z",
-    "n": 11,
+    "n": 7,
     "v": "v1.7.1"
    },
    {
     "d": "2026-12-14T22:52:45Z",
-    "n": 11,
+    "n": 7,
     "v": "v1.7.0"
    },
    {
     "d": "2026-12-14T22:33:39Z",
-    "n": 11,
+    "n": 7,
     "v": "v1.6.6"
    },
    {
     "d": "2026-12-14T22:27:55Z",
-    "n": 12,
+    "n": 8,
     "v": "v1.6.5"
    },
    {
     "d": "2026-12-14T20:39:20Z",
-    "n": 11,
+    "n": 7,
     "v": "v1.6.4"
    },
    {
     "d": "2026-12-13T16:53:41Z",
-    "n": 13,
+    "n": 8,
     "v": "v1.6.3"
    },
    {
     "d": "2026-12-13T16:40:36Z",
-    "n": 11,
+    "n": 7,
     "v": "v1.6.2"
    },
    {
     "d": "2026-12-13T16:18:19Z",
-    "n": 12,
+    "n": 7,
     "v": "v1.6.1"
    },
    {
     "d": "2026-12-13T14:22:56Z",
-    "n": 18,
+    "n": 10,
     "v": "v1.6.0"
    },
    {
@@ -2532,8 +2591,8 @@
   "created": "2026-12-19T06:21:26Z",
   "date": "2026-12-22T10:28:52Z",
   "download": "https://github.com/polemarxos/MovieRoom/releases/download/1.3.4/MovieRoom-Setup-1.3.4.exe",
-  "downloads": 47,
-  "downloadsLatest": 4,
+  "downloads": 50,
+  "downloadsLatest": 7,
   "file": "MovieRoom-Setup-1.3.4.exe",
   "forks": 0,
   "issues": 0,
@@ -2556,7 +2615,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:28:52Z",
-    "n": 4,
+    "n": 7,
     "v": "1.3.4"
    },
    {
@@ -2645,8 +2704,8 @@
   "created": "2026-12-01T21:50:38Z",
   "date": "2026-12-22T10:15:51Z",
   "download": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.7.3/MusicDownloader-Setup-2.7.3.exe",
-  "downloads": 55,
-  "downloadsLatest": 4,
+  "downloads": 58,
+  "downloadsLatest": 7,
   "file": "MusicDownloader-Setup-2.7.3.exe",
   "forks": 0,
   "issues": 0,
@@ -2663,7 +2722,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:15:51Z",
-    "n": 4,
+    "n": 7,
     "v": "v2.7.3"
    },
    {
@@ -2819,26 +2878,41 @@
  },
  "nipsis": {
   "created": "2026-12-16T21:43:40Z",
-  "date": "2026-12-20T00:23:12Z",
-  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.10.0/Nipsis-Setup-1.10.0.exe",
-  "downloads": 93,
-  "downloadsLatest": 8,
-  "file": "Nipsis-Setup-1.10.0.exe",
+  "date": "2026-12-22T23:41:18Z",
+  "download": "https://github.com/polemarxos/Nipsis/releases/download/1.11.2/Nipsis-Setup-1.11.2.exe",
+  "downloads": 103,
+  "downloadsLatest": 0,
+  "file": "Nipsis-Setup-1.11.2.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Duplicate Files: new \"Similar pictures\" mode in Options. It finds the same photo even when a copy was resized, saved with more compression, rotated by the camera or converted (jpg, png, bmp, gif, tif), by comparing how the pictures look instead of their bytes. Three levels: very close, close (recommended), loose. The best copy (most pixels, then the biggest file) stays unticked, the size column shows each picture's resolution, and a preview on the right shows the selected picture. Fingerprints are remembered, so a second search of the same folders is fast.\n\n---\n\n**Download:** `Nipsis-Setup-1.10.0.exe` (installer, recommended) or `Nipsis-win-x64.zip` (standalone, no .NET needed).",
+  "notes": "- Updates write about a third of what they did: the download is kept in memory and checked there, only Nipsis.exe is written (once, next to the running exe, and checked against the release), and putting it in place is a rename. Before, the zip, the extracted exe and a copy of it were all written (about 150 MB per update; the installer-based updates before 1.11.0 wrote even more).\n\n---\n\n**Download:** `Nipsis-Setup-1.11.2.exe` (installer, recommended) or `Nipsis-win-x64.zip` (standalone, no .NET needed).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.10.0",
+  "releaseUrl": "https://github.com/polemarxos/Nipsis/releases/tag/1.11.2",
   "screenshots": [
    "docs/screenshots/1-disk-cleaner.png",
    "docs/screenshots/2-uninstall-manager.png",
    "docs/screenshots/3-drive-health.png",
    "docs/screenshots/4-windows-repair.png"
   ],
-  "size": 46856928,
+  "size": 46857792,
   "stars": 0,
-  "version": "1.10.0",
+  "version": "1.11.2",
   "versions": [
+   {
+    "d": "2026-12-22T23:41:18Z",
+    "n": 0,
+    "v": "1.11.2"
+   },
+   {
+    "d": "2026-12-22T23:03:55Z",
+    "n": 3,
+    "v": "1.11.1"
+   },
+   {
+    "d": "2026-12-22T22:28:14Z",
+    "n": 7,
+    "v": "1.11.0"
+   },
    {
     "d": "2026-12-20T00:23:12Z",
     "n": 8,
@@ -2945,8 +3019,8 @@
   "created": "2026-12-16T21:32:06Z",
   "date": "2026-12-22T10:16:31Z",
   "download": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/download/1.5.1/OracleServerDashboard-Setup-1.5.1.exe",
-  "downloads": 70,
-  "downloadsLatest": 10,
+  "downloads": 78,
+  "downloadsLatest": 18,
   "file": "OracleServerDashboard-Setup-1.5.1.exe",
   "forks": 0,
   "issues": 0,
@@ -2964,7 +3038,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:16:31Z",
-    "n": 10,
+    "n": 18,
     "v": "1.5.1"
    },
    {
@@ -3241,8 +3315,8 @@
   "created": "2026-12-19T19:42:13Z",
   "date": "2026-12-22T10:17:49Z",
   "download": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/download/1.5.1/SecureBrowsing-Setup-1.5.1.exe",
-  "downloads": 37,
-  "downloadsLatest": 6,
+  "downloads": 41,
+  "downloadsLatest": 10,
   "file": "SecureBrowsing-Setup-1.5.1.exe",
   "forks": 0,
   "issues": 0,
@@ -3262,7 +3336,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:17:49Z",
-    "n": 6,
+    "n": 10,
     "v": "1.5.1"
    },
    {
@@ -3507,8 +3581,8 @@
   "created": "2026-12-01T19:47:05Z",
   "date": "2026-12-22T10:01:43Z",
   "download": "https://github.com/polemarxos/Spectrogram/releases/download/v1.2.1/Spectrogram-Setup-1.2.1.exe",
-  "downloads": 15,
-  "downloadsLatest": 6,
+  "downloads": 18,
+  "downloadsLatest": 9,
   "file": "Spectrogram-Setup-1.2.1.exe",
   "forks": 0,
   "issues": 0,
@@ -3526,7 +3600,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:01:43Z",
-    "n": 6,
+    "n": 9,
     "v": "v1.2.1"
    },
    {
@@ -3584,8 +3658,8 @@
   "created": "2026-05-29T15:14:53Z",
   "date": "2026-12-22T10:16:55Z",
   "download": "https://github.com/polemarxos/Subtitle-Machine/releases/download/v1.9.5/SubtitleMachine-Setup-1.9.5.exe",
-  "downloads": 76,
-  "downloadsLatest": 4,
+  "downloads": 79,
+  "downloadsLatest": 7,
   "file": "SubtitleMachine-Setup-1.9.5.exe",
   "forks": 0,
   "issues": 0,
@@ -3602,7 +3676,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:16:55Z",
-    "n": 4,
+    "n": 7,
     "v": "v1.9.5"
    },
    {
