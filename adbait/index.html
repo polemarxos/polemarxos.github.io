@@ -97,7 +97,8 @@ phoneTitle:"On your phone too",phoneText:"AdBait for Android runs the same tests
 AD_NETWORKS:"Ad networks",TRACKERS:"Trackers",WEB_ADS:"Ad scripts in pages",HTTPS_ONLY:"Ads on ordinary servers",COSMETIC:"Hidden ad boxes",DOH:"Encrypted DNS (DoH)"}};
 const SHARES={AD_NETWORKS:30,TRACKERS:20,WEB_ADS:15,HTTPS_ONLY:10,COSMETIC:15,DOH:10};
 const ORDER=["AD_NETWORKS","TRACKERS","WEB_ADS","HTTPS_ONLY","COSMETIC","DOH"];
-const SCRIPT_METHOD="the ad script runs for real in its own sandboxed iframe (sandbox=allow-scripts only: no same-origin access, no pop-ups, no navigation). It got through only if it loaded AND left its real fingerprint (e.g. googletag.getEventLog for GPT, gaplugins for analytics.js, goog_pvsid + google_srt for AdSense); a harmless stand-in from the blocker (uBlock Origin / AdGuard redirect resources, noop.js), a load error or a 15 s timeout counts as blocked.";
+const SCRIPT_METHOD="the ad script runs for real in its own sandboxed iframe (sandbox=allow-scripts only: no same-origin access, no pop-ups, no navigation). It got through only if it loaded AND left a fingerprint that only the real script makes and no stand-in of uBlock Origin or AdGuard defines (checked against all of their redirect resources), e.g. googletag.getEventLog for GPT, gaplugins for analytics.js, goog_pvsid + google_srt for AdSense, OB_releaseVer + OB_PROXY for Outbrain, google_tag_manager + google_tag_data.tidr for gtag.js; a harmless stand-in from the blocker (uBlock Origin / AdGuard redirect resources, noop.js), a load error or a 15 s timeout counts as blocked.";
+const IMG_METHOD="loaded as a picture from this page (not with fetch: uBlock filters answer every fetch to doubleclick.net with an empty file). Got through only if the real 16x16 DoubleClick icon arrived; a stand-in picture (1x1, 2x2, 3x2 or 32x32), a load error or a 10 s timeout counts as blocked.";
 const METHOD={
  AD_NETWORKS:"fetch(url,{mode:'no-cors',cache:'no-store',credentials:'omit'}) from this page; resolved = got through, rejected (blocked by extension, DNS 0.0.0.0, connection failure) or 10 s timeout = blocked.",
  TRACKERS:"same as ad networks.",WEB_ADS:"same as ad networks (the script is downloaded, never run).",
@@ -133,13 +134,12 @@ const STUB={fb:"window.fbq=function(){fbq.callMethod?fbq.callMethod.apply(fbq,ar
 const CHECKS=[
  [/googlesyndication\.com\/.*adsbygoogle\.js/,"typeof goog_pvsid==='number'&&typeof google_srt==='number'"],
  [/\/tag\/js\/gpt\.js/,"typeof googletag==='object'&&typeof googletag.getEventLog==='function'"],
- [/\/instream\/ad_status\.js/,"typeof google_ad_status==='number'"],
  [/googleadservices\.com\/pagead\/conversion\.js/,"'google_conversion_id' in window&&typeof google_tag_data==='object'"],
  [/amazon-adsystem\.com\/.*apstag\.js/,"typeof _aps==='object'&&typeof apstag.renderImp==='function'"],
  [/criteo\.net\/.*publishertag\.js/,"typeof Criteo==='object'&&typeof Criteo.RequestBids==='function'"],
- [/outbrain\.com\/outbrain\.js/,"typeof OBR==='object'"],
+ [/outbrain\.com\/outbrain\.js/,"typeof OB_releaseVer==='string'&&typeof OB_PROXY==='object'"],
  [/google-analytics\.com\/analytics\.js/,"typeof gaplugins==='object'"],
- [/googletagmanager\.com\/gtag\/js/,"typeof google_tag_manager==='object'"],
+ [/googletagmanager\.com\/gtag\/js/,"typeof google_tag_manager==='object'&&typeof google_tag_data==='object'&&!!google_tag_data.tidr"],
  [/connect\.facebook\.net\/.*fbevents\.js/,"typeof fbq.callMethod==='function'","fb"],
  [/bat\.bing\.com\/bat\.js/,"typeof UET==='function'"],
  [/mc\.yandex\.ru\/metrika\/tag\.js/,"typeof Ya==='object'&&!!Ya._metrika"],
@@ -152,6 +152,20 @@ const CHECKS=[
  [/blockadblock\.js/,"typeof BlockAdBlock==='function'&&String(BlockAdBlock).length>200"],
 ];
 const checkFor=u=>CHECKS.find(c=>c[0].test(u));
+// Browser test only (the app keeps its own list):
+// - ad-dclk: uBlock filters answer every request to doubleclick.net made by fetch with an empty file
+//   (||doubleclick.net^$xhr,redirect=noop.txt) and the real /pagead/id is an empty 204 without CORS, so the
+//   two can't be told apart. The DoubleClick icon is loaded as a picture instead: the real one is 16×16,
+//   the blockers' stand-in pictures are 1×1, 2×2, 3×2 or 32×32.
+// - ad-dclk-static: the real ad_status.js only sets google_ad_status = 1, exactly like uBlock's stand-in
+//   doubleclick_instream_ad_status.js, so nothing tells them apart: left out.
+const BROWSER_OVERRIDE={"ad-dclk":{url:"https://googleads.g.doubleclick.net/favicon.ico",img:[16,16]}};
+const BROWSER_SKIP=new Set(["ad-dclk-static"]);
+function imgProbe(url,[w,h]){const s=performance.now();return new Promise(done=>{const im=new Image();im.referrerPolicy="no-referrer";
+ const finish=r=>{clearTimeout(tm);im.onload=im.onerror=null;im.src="";done({...r,ms:Math.round(performance.now()-s)})};
+ const tm=setTimeout(()=>finish({o:"B",d:"timeout"}),10000);
+ im.onload=()=>finish(im.naturalWidth===w&&im.naturalHeight===h?{o:"G",d:"loaded (real "+w+"×"+h+" icon)"}:{o:"B",d:"replaced by a stand-in"});
+ im.onerror=()=>finish({o:"B",d:"blocked"});im.src=url+(url.includes("?")?"&":"?")+"_="+Date.now()})}
 // In the closed frame cookies and storage throw, and some real scripts stop early because of it:
 // give them in-memory stand-ins (nothing is kept) so they behave as on a normal site.
 const SANDBOX_PRELUDE="(function(){var c='';try{Object.defineProperty(document,'cookie',{get:function(){return c},set:function(v){c=(c?c+'; ':'')+String(v).split(';')[0]},configurable:true})}catch(e){}"+
@@ -170,7 +184,8 @@ function runScript(url){if(runs.has(url))return runs.get(url);const [,check,stub
    document.head.appendChild(s)})();`;
   f.srcdoc="<!doctype html><html><head><script>"+js.replace(/<\/script/gi,"<\\/script")+"<\/script></head><body></body></html>";document.body.appendChild(f)});
  runs.set(url,p);return p}
-async function probeJob(j){if(j.g!=="DOH"&&checkFor(j.url)){const r=await runScript(j.url);
+async function probeJob(j){if(j.img)return imgProbe(j.url,j.img);
+ if(j.g!=="DOH"&&checkFor(j.url)){const r=await runScript(j.url);
   return r.r==="real"?{o:"G",d:"ran (real script)",ms:r.ms}:{o:"B",d:r.r==="replaced"?"replaced by a stand-in":r.r==="error"?"blocked":"timeout",ms:r.ms}}
  const r=await probe(j.url,j.cors);return {o:r.ok?"G":"B",d:r.ok?(j.g==="DOH"?"DoH answered":"loaded"):r.err,ms:r.ms}}
 function probe(url,cors){const c=new AbortController(),s=performance.now(),tm=setTimeout(()=>c.abort(),10000);
@@ -186,12 +201,12 @@ async function run(){
  $("start").disabled=true;$("err").hidden=true;$("prog").hidden=false;runs.clear();
  const ctl=await Promise.all(data.controls.map(c=>probe(c.url)));
  if(!ctl.some(r=>r.ok)){$("err").textContent=t("offline");$("err").hidden=false;$("prog").hidden=true;$("start").disabled=false;return}
- const jobs=[];for(const g of ["AD_NETWORKS","TRACKERS","WEB_ADS","HTTPS_ONLY"])for(const x of data.groups[g]||[])jobs.push({g,id:x.id,name:x.name,url:x.url,w:1});
+ const jobs=[];for(const g of ["AD_NETWORKS","TRACKERS","WEB_ADS","HTTPS_ONLY"])for(const x of data.groups[g]||[]){if(BROWSER_SKIP.has(x.id))continue;const o=BROWSER_OVERRIDE[x.id]||{};jobs.push({g,id:x.id,name:x.name,url:o.url||x.url,img:o.img,w:1})}
  for(const [id,n,u] of DOHS)jobs.push({g:"DOH",id,name:n,url:u,w:2,cors:true});
  const total=jobs.length+BAITS.length;let done=0;const step=()=>{done++;$("barfill").style.width=(done*100/total)+"%";$("progtext").textContent=t("running",{d:done,t:total})};step();done=0;
  const boxes=boxTest();
  const res=[];let i=0;
- async function worker(){while(i<jobs.length){const j=jobs[i++];const r=await probeJob(j);res.push({...j,...r,script:j.g!=="DOH"&&!!checkFor(j.url)});step()}}
+ async function worker(){while(i<jobs.length){const j=jobs[i++];const r=await probeJob(j);res.push({...j,...r,script:!j.img&&j.g!=="DOH"&&!!checkFor(j.url)});step()}}
  await Promise.all(Array.from({length:8},worker));
  const bx=await boxes;
  for(const [id,,cls,eid] of BAITS){const sel=cls||"#"+eid,hid=bx.map?bx.map.get(id):undefined;
@@ -202,7 +217,7 @@ function gscore(res,g){const c=res.filter(r=>r.g===g&&r.o!=="S"),tw=c.reduce((a,
 function total(res){let s=0,w=0;for(const g of ORDER){const x=gscore(res,g);if(x!=null){s+=x*SHARES[g];w+=SHARES[g]}}return w?Math.round(s/w):0}
 const grade=s=>s>=90?"EXCELLENT":s>=70?"GOOD":s>=50?"FAIR":"POOR",col=s=>({EXCELLENT:"var(--green)",GOOD:"var(--olive)",FAIR:"var(--orange)",POOR:"var(--red)"})[grade(s)];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
-const DET={el:{"loaded":"φόρτωσε","blocked":"μπλοκαρίστηκε","timeout":"χωρίς απάντηση","DoH answered":"ο DoH server απάντησε","hidden by blocker":"κρύφτηκε από το blocker","still visible":"φαίνεται ακόμα","ran (real script)":"έτρεξε (το πραγματικό script)","replaced by a stand-in":"το blocker έβαλε ακίνδυνο αντικαταστάτη","no test frame yet":"δεν υπάρχει ακόμα το πλαίσιο ελέγχου","test frame not reachable":"το πλαίσιο ελέγχου δεν απάντησε"}};const det=d=>(DET[lang]||{})[d]||d;
+const DET={el:{"loaded":"φόρτωσε","blocked":"μπλοκαρίστηκε","timeout":"χωρίς απάντηση","DoH answered":"ο DoH server απάντησε","hidden by blocker":"κρύφτηκε από το blocker","still visible":"φαίνεται ακόμα","ran (real script)":"έτρεξε (το πραγματικό script)","replaced by a stand-in":"το blocker έβαλε ακίνδυνο αντικαταστάτη","loaded (real 16×16 icon)":"φόρτωσε (το αληθινό εικονίδιο 16×16)","no test frame yet":"δεν υπάρχει ακόμα το πλαίσιο ελέγχου","test frame not reachable":"το πλαίσιο ελέγχου δεν απάντησε"}};const det=d=>(DET[lang]||{})[d]||d;
 function show(L){const s=total(L.res);$("num").textContent=s;$("num").setAttribute("fill",col(s));$("arc").setAttribute("stroke",col(s));$("arc").setAttribute("stroke-dasharray",(2*Math.PI*47*s/100)+" 999");
  $("grade").textContent=t(grade(s));$("grade").style.color=col(s);$("when").textContent=L.time.toLocaleString(lang==="el"?"el-GR":"en-GB")+" · "+L.browser;
  $("groups").innerHTML=ORDER.map(g=>{const l=L.res.filter(r=>r.g===g);if(!l.length)return"";const c=l.filter(r=>r.o!=="S"),gs=gscore(L.res,g);
@@ -219,9 +234,9 @@ function aiReport(L){const s=total(L.res),G=L.res.filter(r=>r.o==="G"),o=[`# Bro
  "## Score",`Overall: ${s}/100 (${grade(s).toLowerCase()}). Group shares: `+ORDER.map(g=>`${TX.en[g]} ${SHARES[g]}%`).join(", ")+"."];
  for(const g of ORDER){const l=L.res.filter(r=>r.g===g);if(l.length)o.push(`- ${TX.en[g]}: ${gscore(L.res,g)==null?"not tested (skipped)":gscore(L.res,g)+"/100"} (${l.filter(r=>r.o==="B").length} of ${l.filter(r=>r.o!=="S").length} blocked)`)}
  o.push("",`## Got through (${G.length}) — these need fixing`);if(!G.length)o.push("Nothing got through.");
- for(const r of G)o.push("",`### ${r.name} [${r.id}]`,`- Group: ${TX.en[r.g]}`,`- Target: ${r.url}`,`- How it was tested: ${r.script?SCRIPT_METHOD:METHOD[r.g]}`,`- Result: ${r.d} (${r.ms} ms)`);
+ for(const r of G)o.push("",`### ${r.name} [${r.id}]`,`- Group: ${TX.en[r.g]}`,`- Target: ${r.url}`,`- How it was tested: ${r.img?IMG_METHOD:r.script?SCRIPT_METHOD:METHOD[r.g]}`,`- Result: ${r.d} (${r.ms} ms)`);
  o.push("","## Blocked (for reference)");for(const r of L.res.filter(r=>r.o==="B"))o.push(`- [${r.id}] ${r.name} — ${r.url} — ${r.d}`);
- o.push("","## How the tests decide");o.push(`- Known ad/tracker scripts (${CHECKS.length} kinds): ${SCRIPT_METHOD}`);for(const g of ORDER)o.push(`- ${TX.en[g]}${g==="DOH"||g==="COSMETIC"?"":" (other addresses)"}: ${METHOD[g]}`);
+ o.push("","## How the tests decide");o.push(`- Known ad/tracker scripts (${CHECKS.length} kinds): ${SCRIPT_METHOD}`);o.push(`- DoubleClick (ad-dclk): ${IMG_METHOD}`);o.push("- Left out in the browser: ad-dclk-static (static.doubleclick.net/instream/ad_status.js), because uBlock's stand-in does exactly what the real file does.");for(const g of ORDER)o.push(`- ${TX.en[g]}${g==="DOH"||g==="COSMETIC"?"":" (other addresses)"}: ${METHOD[g]}`);
  o.push("- Before testing, two normal sites (www.gstatic.com/generate_204, www.wikipedia.org) must load, otherwise the test stops as offline.");return o.join("\n")}
 $("start").onclick=run;
 $("tabText").onclick=()=>{aiMode=false;$("tabText").classList.add("on");$("tabAi").classList.remove("on");if(last)show(last)};
