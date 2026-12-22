@@ -675,6 +675,15 @@
  ],
  "aspida": [
   {
+   "d": "2026-12-22T11:14:48Z",
+   "file": "Aspida.apk",
+   "notes": "## What's new\n- **Apps and phone** (AdGuard DNS filter) now works in browsers too, not only in apps. Its exceptions still never undo the other lists' blocks, and servers browsers need for harmless stand-ins keep working.\n- **Hidden trackers (CNAME)**: in browsers Aspida filters, a site's own name that really points to a tracker company (e.g. \"data.shop.com\" → a tracking company's server) is now caught, as uBlock Origin does in Firefox. Only the files a page loads from it are blocked, never the page you open, so links in emails and offer pages still work.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 39061862,
+   "url": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.7/Aspida.apk",
+   "v": "v1.6.7"
+  },
+  {
    "d": "2026-12-22T10:43:51Z",
    "file": "Aspida.apk",
    "notes": "## What's new\n- **New group \"Apps and phone\"** with the **AdGuard DNS filter** (on): blocks ad servers used by apps and games, trackers, and the phone maker's usage data (Xiaomi, Samsung, OPPO, vivo and others). It works in apps and in browsers Aspida doesn't filter; browsers whose pages Aspida filters keep exactly uBlock Origin's lists. Its own exceptions never undo a block from the other lists.\n- **Plain web (HTTP, port 80)**: ad servers are now stopped by the name in the request too, as encrypted connections already were, even when an app found the address on its own.\n- **Fixed**: right after a browser had reached an ad server (to get a harmless stand-in), other apps could reach the real server for a minute or two, because Android shares DNS answers between apps. Such answers are no longer kept.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
