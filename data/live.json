@@ -865,21 +865,60 @@
  },
  "cinescout": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-22T21:47:40Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.10.0/CineScout-win-x64.zip",
+  "date": "2026-12-22T23:55:00Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.11.0/CineScout-Setup-1.11.0.exe",
   "downloads": 27,
-  "downloadsLatest": 13,
-  "file": "CineScout-win-x64.zip",
+  "downloadsLatest": 0,
+  "file": "CineScout-Setup-1.11.0.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- New setting \"Remove blank movies\", on from the start: movies and series that nobody has a poster for are not shown in Discover. My list always shows everything.\n- Windows: Install on Android, in the side menu above Connect Android. A QR code downloads the newest APK on a phone. For a TV there is a short address to type, which is this computer's own and leads to the APK on GitHub.",
+  "notes": "- A video starts sooner. Most addresses in a torrent are switched off, and each of them used to block a place for seconds. Now about 30 are tried a second, as other torrent programs do. In a test with mostly dead addresses the first 6 MB came in half the time.\n- After a jump the picture comes back sooner. At the beginning and after every jump the next parts are loaded in order, instead of parts from all over the next 48 MB. While it runs, more and more is kept in store, as before. In a test with a slow torrent the picture stood still for 3 to 10 s after a jump; before, up to 33 s.\n- When the picture has to wait for its data, the bar comes up and says Loading, with the speed.\n- When the table of contents of a video stands at its end, it is asked for at once and not only after the beginning.\n- With a chosen network interface or WireGuard, people are now also reached over uTP. It uses only the chosen network, like everything else.\n- Prowlarr server: **Save Indexers** and **Import Indexers**, for only the indexers, with their keys, tags and FlareSolverr. Import takes that file, or only the indexers out of a whole Prowlarr backup. One with the same name is replaced, the others stay, and no other setting changes.\n- Prowlarr server: **Start Prowlarr with Windows**. From the next sign-in Prowlarr starts by itself, with its own network if one was chosen, and goes on without CineScout. The same button stops it again. \"Server for another PC…\" is gone; the indexers move with Save Indexers and Import Indexers.\n- Windows: there is now also a Setup (`CineScout-Setup-1.11.0.exe`), without administrator rights. The zip stays, and the updates by themselves go on exactly as before, with the zip. Choosing the folder of a portable copy in the Setup keeps its list, settings and Prowlarr.\n- While a video opens, the player says how many people it is connected to and how much has come.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.10.0",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.11.0",
   "screenshots": [],
-  "size": 141434901,
+  "size": 91503623,
   "stars": 0,
-  "version": "v1.10.0",
+  "version": "v1.11.0",
   "versions": [
+   {
+    "d": "2026-12-22T23:55:00Z",
+    "n": 0,
+    "v": "v1.11.0"
+   },
+   {
+    "d": "2026-12-22T21:47:40Z",
+    "n": 13,
+    "v": "v1.10.0"
+   },
+   {
+    "d": "2026-12-22T20:56:10Z",
+    "n": 14,
+    "v": "v1.9.0"
+   }
+  ]
+ },
+ "cinescout-android": {
+  "created": "2026-12-22T09:26:58Z",
+  "date": "2026-12-22T23:55:00Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.11.0/CineScout.apk",
+  "downloads": 27,
+  "downloadsLatest": 0,
+  "file": "CineScout.apk",
+  "forks": 0,
+  "issues": 0,
+  "notes": "- A video starts sooner. Most addresses in a torrent are switched off, and each of them used to block a place for seconds. Now about 30 are tried a second, as other torrent programs do. In a test with mostly dead addresses the first 6 MB came in half the time.\n- After a jump the picture comes back sooner. At the beginning and after every jump the next parts are loaded in order, instead of parts from all over the next 48 MB. While it runs, more and more is kept in store, as before. In a test with a slow torrent the picture stood still for 3 to 10 s after a jump; before, up to 33 s.\n- When the picture has to wait for its data, the bar comes up and says Loading, with the speed.\n- When the table of contents of a video stands at its end, it is asked for at once and not only after the beginning.\n- With a chosen network interface or WireGuard, people are now also reached over uTP. It uses only the chosen network, like everything else.\n- Prowlarr server: **Save Indexers** and **Import Indexers**, for only the indexers, with their keys, tags and FlareSolverr. Import takes that file, or only the indexers out of a whole Prowlarr backup. One with the same name is replaced, the others stay, and no other setting changes.\n- Prowlarr server: **Start Prowlarr with Windows**. From the next sign-in Prowlarr starts by itself, with its own network if one was chosen, and goes on without CineScout. The same button stops it again. \"Server for another PC…\" is gone; the indexers move with Save Indexers and Import Indexers.\n- Windows: there is now also a Setup (`CineScout-Setup-1.11.0.exe`), without administrator rights. The zip stays, and the updates by themselves go on exactly as before, with the zip. Choosing the folder of a portable copy in the Setup keeps its list, settings and Prowlarr.\n- While a video opens, the player says how many people it is connected to and how much has come.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.11.0",
+  "screenshots": [],
+  "size": 65429932,
+  "stars": 0,
+  "version": "v1.11.0",
+  "versions": [
+   {
+    "d": "2026-12-22T23:55:00Z",
+    "n": 0,
+    "v": "v1.11.0"
+   },
    {
     "d": "2026-12-22T21:47:40Z",
     "n": 13,
@@ -2885,8 +2924,8 @@
   "created": "2026-12-16T21:43:40Z",
   "date": "2026-12-22T23:41:18Z",
   "download": "https://github.com/polemarxos/Nipsis/releases/download/1.11.2/Nipsis-Setup-1.11.2.exe",
-  "downloads": 103,
-  "downloadsLatest": 0,
+  "downloads": 107,
+  "downloadsLatest": 4,
   "file": "Nipsis-Setup-1.11.2.exe",
   "forks": 0,
   "issues": 0,
@@ -2905,7 +2944,7 @@
   "versions": [
    {
     "d": "2026-12-22T23:41:18Z",
-    "n": 0,
+    "n": 4,
     "v": "1.11.2"
    },
    {
