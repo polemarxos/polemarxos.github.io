@@ -96,7 +96,7 @@ footer{margin-top:30px;color:var(--muted);font-size:14px}a{color:var(--amber)}
 const SRC="https://raw.githubusercontent.com/polemarxos/Android-AdBait/main/targets.json";
 const FALLBACK={
   "app": "AdBait",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "controls": [
     {
       "id": "c-gstatic",
@@ -398,13 +398,6 @@ const FALLBACK={
         "url": "https://settings.crashlytics.com/"
       },
       {
-        "id": "tr-fbpixel",
-        "name": "Meta Pixel",
-        "url": "https://connect.facebook.net/en_US/fbevents.js",
-        "check": "typeof fbq.callMethod==='function'",
-        "setup": "fb"
-      },
-      {
         "id": "tr-branch",
         "name": "Branch",
         "url": "https://api2.branch.io/"
@@ -539,13 +532,6 @@ const FALLBACK={
         "check": "typeof _pao==='object'&&typeof detectZoom==='object'"
       },
       {
-        "id": "w-fbpixel",
-        "name": "Meta Pixel in a web page",
-        "url": "https://connect.facebook.net/en_US/fbevents.js",
-        "check": "typeof fbq.callMethod==='function'",
-        "setup": "fb"
-      },
-      {
         "id": "w-ga",
         "name": "Google Analytics in a web page",
         "url": "https://www.google-analytics.com/analytics.js",
@@ -615,17 +601,24 @@ const FALLBACK={
         "url": "https://*.everesttech.net/"
       },
       {
-        "id": "hd-rnd-appsflyer",
-        "name": "Random name under AppsFlyer SDK (appsflyersdk.com)",
-        "url": "https://*.appsflyersdk.com/"
+        "id": "hd-rnd-adsmeasurement",
+        "name": "Random name under ad measurement (adsmeasurement.com)",
+        "url": "https://*.adsmeasurement.com/"
       },
       {
-        "id": "hd-rnd-kochava",
-        "name": "Random name under Kochava (kochava.com)",
-        "url": "https://*.kochava.com/"
+        "id": "hd-rnd-voluum",
+        "name": "Random name under Voluum ad tracking (trackvoluum.com)",
+        "url": "https://*.trackvoluum.com/"
       }
     ],
     "HTTPS_ONLY": [
+      {
+        "id": "h-fbpixel",
+        "name": "Meta Pixel (fbevents.js on connect.facebook.net)",
+        "url": "https://connect.facebook.net/en_US/fbevents.js",
+        "check": "typeof fbq.callMethod==='function'",
+        "setup": "fb"
+      },
       {
         "id": "h-prebid",
         "name": "Prebid.js on jsDelivr",
@@ -688,8 +681,8 @@ const IMG_METHOD="loaded as a picture from this page (not with fetch: uBlock fil
 const METHOD={
  AD_NETWORKS:"fetch(url,{mode:'no-cors',cache:'no-store',credentials:'omit'}) from this page; resolved = got through, rejected (blocked by extension, DNS 0.0.0.0, connection failure) or 10 s timeout = blocked.",
  TRACKERS:"same as ad networks.",WEB_ADS:"same as ad networks (the script is downloaded, never run).",
- HIDDEN:"same fetch. CNAME cloaking: a site's own name that is a CNAME to a tracker company (blocked by the AdGuard CNAME list, or by extensions that follow CNAMEs, e.g. uBlock Origin on Firefox). Names starting with a random label are new on every test (the domain answers any name): only blocking the whole domain stops them, not a list of known names.",
- HTTPS_ONLY:"same fetch; these files are on a clean public CDN, so only URL/path filtering (extension or HTTPS filtering) can block them, not DNS.",
+ HIDDEN:"same fetch. CNAME cloaking: a site's own name that is a CNAME to a tracker company (blocked by the AdGuard CNAME list, or by extensions that follow CNAMEs, e.g. uBlock Origin on Firefox). Names starting with a random label are new on every test (the domain answers any name): only blocking the whole domain stops them, not a list of known names; every domain used is blocked whole (||domain^) by AdGuard DNS filter and at least one of EasyPrivacy, HaGeZi Pro, OISD, Peter Lowe.",
+ HTTPS_ONLY:"same fetch; these files are on servers the lists can't block as a whole (a public CDN, and connect.facebook.net, which also serves Facebook Login, Like/Share buttons and comments, so only its fbevents.js is blocked), so only URL/path filtering (extension or HTTPS filtering) can block them, not DNS.",
  COSMETIC:"8 boxes (300x250, inline display:block) whose class/id is a generic element-hiding rule (##selector with no domain) in EasyList and AdGuard Base: .adsbox_300x250, #ad_slot, [id^=\"div-gpt-ad\"], .adsbygoogle-wrapper, .ad-banner-container, .sponsored-ads, #google_ad_slot, .advertisement-block. They are built in a frame on another domain, because EasyList and AdGuard exempt github.io and github.com from generic element hiding ($generichide), so on the test page itself nothing could be hidden. After 3 s the frame reports via postMessage which boxes are hidden (display:none, visibility:hidden or zero size) = blocked; still visible = got through. Without the frame the group is skipped and not counted.",
  DOH:"fetch of a DoH JSON query with CORS; an answer = got through (apps and browsers can resolve ad servers past a DNS blocker).",
 };
