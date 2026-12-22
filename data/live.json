@@ -3,8 +3,8 @@
   "created": "2026-12-21T17:12:38Z",
   "date": "2026-12-22T09:12:57Z",
   "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.2.0/AdBait.apk",
-  "downloads": 15,
-  "downloadsLatest": 0,
+  "downloads": 19,
+  "downloadsLatest": 4,
   "file": "AdBait.apk",
   "forks": 0,
   "issues": 0,
@@ -23,7 +23,7 @@
   "versions": [
    {
     "d": "2026-12-22T09:12:57Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.2.0"
    },
    {
@@ -1452,17 +1452,17 @@
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-22T04:48:54Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.22.1/Faros.apk",
+  "date": "2026-12-22T09:36:53Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.22.2/Faros.apk",
   "downloads": 125,
-  "downloadsLatest": 4,
+  "downloadsLatest": 0,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Instant earthquake alerts follow the source chosen in Settings: University of Athens (topic faros_q_uoa, new on the server) or EMSC (faros_q). The server helper must be reinstalled once to send the University of Athens alerts\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Earthquakes are described from the nearest well-known city (54 cities), not the nearest village: \"87 km ΝΔ από Κω\" instead of \"57 km ΝΔ από Κέφαλος\"; city names in the right Greek form after \"από\"\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.22.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.22.2",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -1475,8 +1475,13 @@
   ],
   "size": 5035602,
   "stars": 0,
-  "version": "v1.22.1",
+  "version": "v1.22.2",
   "versions": [
+   {
+    "d": "2026-12-22T09:36:53Z",
+    "n": 0,
+    "v": "v1.22.2"
+   },
    {
     "d": "2026-12-22T04:48:54Z",
     "n": 4,
@@ -1671,11 +1676,6 @@
     "d": "2026-12-16T06:29:43Z",
     "n": 4,
     "v": "v1.1.0"
-   },
-   {
-    "d": "2026-12-15T23:17:27Z",
-    "n": 3,
-    "v": "v1.0.0"
    }
   ]
  },
