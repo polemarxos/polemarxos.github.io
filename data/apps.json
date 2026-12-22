@@ -414,6 +414,64 @@
       "self_update": true
     },
     {
+      "id": "cinescout",
+      "repo": "CineScout",
+      "name": "CineScout",
+      "platform": "windows",
+      "category": "media",
+      "icon": "icons/cinescout.png",
+      "tagline": {
+        "el": "Βρες τι να δεις και παρακολούθησέ το αμέσως, από τον δικό σου διακομιστή Prowlarr.",
+        "en": "Find something to watch and start it right away, from your own Prowlarr server."
+      },
+      "description": {
+        "el": "Βλέπεις τι είναι δημοφιλές, νέο ή με την καλύτερη βαθμολογία, και διαλέγεις ταινία ή επεισόδιο. Την παρακολουθείς όσο κατεβαίνει ή την κρατάς στον υπολογιστή, με υπότιτλους. Το Prowlarr στήνεται μόνο του στο πρώτο άνοιγμα και τους indexers τους βάζεις εσύ, η εφαρμογή δεν έχει κανέναν. Το κινητό και η τηλεόραση συνδέονται με QR ή με 4 ψηφία.",
+        "en": "See what's popular, new or best rated, and pick a movie or an episode. Watch it while it downloads, or keep it on your computer with subtitles. Prowlarr sets itself up the first time you open the app. You add your own indexers, the app comes with none. Your phone and TV connect with a QR code or 4 digits."
+      },
+      "features": {
+        "el": [
+          "Ταινίες και σειρές με αφίσες, περιγραφή, trailer και κριτικές",
+          "Σειρές ανά σεζόν και επεισόδιο, και συνεχίζεις από εκεί που σταμάτησες",
+          "Ελληνικοί και αγγλικοί υπότιτλοι που φορτώνουν μόνοι τους",
+          "Όλα μόνο από την κάρτα δικτύου ή το WireGuard που διαλέγεις, και βλέπεις πάντα ποια IP φαίνεται",
+          "Στέλνεις το βίντεο στην τηλεόραση",
+          "Το Prowlarr μπορεί να ξεκινά με τα Windows, χωρίς να είναι ανοιχτή η εφαρμογή",
+          "Αποθηκεύεις τους indexers σου σε ένα αρχείο και τους επαναφέρεις"
+        ],
+        "en": [
+          "Movies and series with posters, descriptions, trailers and reviews",
+          "Series by season and episode, and you carry on where you stopped",
+          "Greek and English subtitles that load by themselves",
+          "Everything goes only through the network card or WireGuard you choose, and you always see which IP is showing",
+          "Send the video to your TV",
+          "Prowlarr can start with Windows without the app being open",
+          "Save your indexers in one file and bring them back"
+        ]
+      },
+      "screenshots": [
+        "docs/windows-el.png",
+        "docs/windows-series-el.png",
+        "docs/windows-player-el.png",
+        "docs/windows-downloads-el.png",
+        "docs/windows-list-el.png",
+        "docs/windows-network-el.png"
+      ],
+      "requires": {
+        "el": [
+          "Internet",
+          "Δικοί σου indexers για το Prowlarr"
+        ],
+        "en": [
+          "Internet",
+          "Your own indexers for Prowlarr"
+        ]
+      },
+      "seo": {
+        "en": "Browse, stream and download movies and series from your own Prowlarr server, free app for Windows"
+      },
+      "self_update": true
+    },
+    {
       "id": "simple-firewall",
       "repo": "Simple-Firewall",
       "name": "Simple Firewall",
@@ -1429,6 +1487,62 @@
       },
       "seo": {
         "en": "Watch movies together with friends, free watch party app for Android"
+      },
+      "self_update": true
+    },
+    {
+      "id": "cinescout-android",
+      "repo": "CineScout",
+      "name": "CineScout",
+      "platform": "android",
+      "category": "media",
+      "icon": "icons/cinescout.png",
+      "tagline": {
+        "el": "Ταινίες και σειρές στο κινητό και στην τηλεόραση, από τον δικό σου διακομιστή.",
+        "en": "Movies and series on your phone and TV, from your own server."
+      },
+      "description": {
+        "el": "Διαλέγεις ταινία ή επεισόδιο και το βλέπεις αμέσως, ή το κατεβάζεις για αργότερα μαζί με υπότιτλους. Στο σπίτι βρίσκει μόνο του τον υπολογιστή με το CineScout ή το Prowlarr σου. Στην τηλεόραση δουλεύει με το τηλεχειριστήριο και συνδέεται με 4 ψηφία, χωρίς κάμερα.",
+        "en": "Pick a movie or an episode and watch it right away, or download it for later with subtitles. At home it finds the computer with CineScout or your Prowlarr by itself. On a TV it works with the remote control and connects with 4 digits, no camera needed."
+      },
+      "features": {
+        "el": [
+          "Δημοφιλή, νέα και καλύτερα σε βαθμολογία, με αφίσες και trailer",
+          "Ελληνικοί και αγγλικοί υπότιτλοι που φορτώνουν μόνοι τους",
+          "Συνεχίζεις από το λεπτό που σταμάτησες, και στο κινητό και στον υπολογιστή",
+          "Λήψεις με παύση και συνέχεια, ακόμα κι αν αλλάξει το δίκτυο",
+          "WireGuard μέσα στην εφαρμογή, μόνο για αυτήν",
+          "Στέλνεις το βίντεο στην τηλεόραση",
+          "Ειδοποίηση για νέα επεισόδια"
+        ],
+        "en": [
+          "Popular, new and best rated titles, with posters and trailers",
+          "Greek and English subtitles that load by themselves",
+          "Carry on from the minute you stopped, on the phone or the computer",
+          "Downloads you can pause and continue, even if the network changes",
+          "WireGuard inside the app, only for the app",
+          "Send the video to your TV",
+          "An alert for new episodes"
+        ]
+      },
+      "screenshots": [
+        "docs/android-discover.png",
+        "docs/android-results.png",
+        "docs/android-episodes-el.png",
+        "docs/android-downloads.png",
+        "docs/android-list.png",
+        "docs/android-server.png"
+      ],
+      "requires": {
+        "el": [
+          "Prowlarr με δικούς σου indexers (στα Windows το στήνει το CineScout)"
+        ],
+        "en": [
+          "Prowlarr with your own indexers (CineScout for Windows sets it up)"
+        ]
+      },
+      "seo": {
+        "en": "Stream and download movies and series from your own Prowlarr server, free app for Android and Android TV"
       },
       "self_update": true
     },
