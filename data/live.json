@@ -1,26 +1,31 @@
 {
  "adbait": {
   "created": "2026-12-21T17:12:38Z",
-  "date": "2026-12-22T09:12:57Z",
-  "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.2.0/AdBait.apk",
+  "date": "2026-12-22T10:21:34Z",
+  "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.3.0/AdBait.apk",
   "downloads": 19,
-  "downloadsLatest": 4,
+  "downloadsLatest": 0,
   "file": "AdBait.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- The blocker you test is now recorded correctly. Android doesn't tell other apps which app runs the VPN, so before a test you pick it on the Test tab (installed blockers first, or any name); a blocker that filters HTTPS is also recognised from its certificate. Until now every report said \"Aspida\" when Aspida was just installed.\n- You can change the blocker of an old report, and every report card shows its blocker.\n- Tap a report to open it on the Test and Ads tabs, with the Report and Report for AI buttons there.\n- Compare two reports: score and groups side by side, and only the tests whose result changed. Copy or share it.\n- \"Where points were lost\": the groups that cost the most points, also in both reports.\n- The browser test page can keep its last 20 results (in that browser only), open them again and compare two, and you can write the blocker you test there too.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- New group \"Hidden names\": 8 trackers hidden under a big site's own name (CNAME cloaking) and 5 ad/tracker domains reached under a new random name on every test, which only a blocker that blocks whole domains can stop.\n- New group \"Phone maker telemetry\": 18 telemetry and system-ad servers of Xiaomi, Samsung, Huawei, OPPO/realme/OnePlus and vivo; your own phone's maker counts double.\n- Ad networks: 21 more ad kits of mobile games (AppLovin MAX, Unity Ads and LevelPlay, ironSource, Pangle, Mintegral, Moloco, Digital Turbine, Tapjoy, Chartboost, Liftoff/Vungle, InMobi, Yandex and others).\n- \"Ads on ordinary servers\" is now tested and shown only when HTTPS filtering is seen: a DNS or VPN blocker can't block these without breaking apps.\n- New score shares: ad networks 20 %, trackers 15 %, in-app ads 10 %, ads in web pages 10 %, tricks 20 %, hidden names 10 %, phone maker telemetry 10 %, ads on ordinary servers 5 %.\n- A server that answers with a certificate for another name counts as got through only if public DNS gives the same address; otherwise it was a blocker's block page.\n- The browser test page also tests hidden names.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-AdBait/releases/tag/v1.2.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-AdBait/releases/tag/v1.3.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 6824915,
+  "size": 6846827,
   "stars": 0,
-  "version": "v1.2.0",
+  "version": "v1.3.0",
   "versions": [
+   {
+    "d": "2026-12-22T10:21:34Z",
+    "n": 0,
+    "v": "v1.3.0"
+   },
    {
     "d": "2026-12-22T09:12:57Z",
     "n": 4,
@@ -795,16 +800,16 @@
  },
  "crashscope": {
   "created": "2026-12-19T05:29:57Z",
-  "date": "2026-12-19T12:09:14Z",
-  "download": "https://github.com/polemarxos/CrashScope/releases/download/1.3.1/CrashScope-win-x64.zip",
+  "date": "2026-12-22T10:21:35Z",
+  "download": "https://github.com/polemarxos/CrashScope/releases/download/1.3.2/CrashScope-Setup-1.3.2.exe",
   "downloads": 22,
-  "downloadsLatest": 7,
-  "file": "CrashScope-win-x64.zip",
+  "downloadsLatest": 0,
+  "file": "CrashScope-Setup-1.3.2.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Fixed: when the debugger has no matching Windows symbols (common on Windows Insider builds), its placeholder results (\"ntdll.wrong.symbols.dll\", a fake stop code) are ignored. CrashScope uses what the dump itself says: the real error code and the module the crash happened in, and notes that a later re-analysis may give more detail.\n- Fixed: app crashes no longer show a \"Stop code\".\n\n---\n\n**Download:** `CrashScope-win-x64.zip` - unzip and run `CrashScope.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- New installer, `CrashScope-Setup-1.3.2.exe`: puts CrashScope in its own folder (only for you, no administrator needed for the install), with a Start menu entry and an uninstaller. The zip is still there; both update themselves.\n\n---\n\n**Download:** `CrashScope-Setup-<version>.exe` (installer, recommended) or `CrashScope-win-x64.zip` - unzip and run `CrashScope.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CrashScope/releases/tag/1.3.1",
+  "releaseUrl": "https://github.com/polemarxos/CrashScope/releases/tag/1.3.2",
   "screenshots": [
    "docs/screenshots/1-crashes.png",
    "docs/screenshots/2-event-logs.png",
@@ -812,10 +817,15 @@
    "docs/screenshots/4-live-activity.png",
    "docs/screenshots/5-ask-ai.png"
   ],
-  "size": 48995530,
+  "size": 49351991,
   "stars": 0,
-  "version": "1.3.1",
+  "version": "1.3.2",
   "versions": [
+   {
+    "d": "2026-12-22T10:21:35Z",
+    "n": 0,
+    "v": "1.3.2"
+   },
    {
     "d": "2026-12-19T12:09:14Z",
     "n": 7,
@@ -845,16 +855,16 @@
  },
  "disksentry": {
   "created": "2026-12-20T01:01:32Z",
-  "date": "2026-12-20T12:01:43Z",
-  "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.3.0/DiskSentry-win-x64.zip",
+  "date": "2026-12-22T10:21:33Z",
+  "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.3.1/DiskSentry-Setup-1.3.1.exe",
   "downloads": 28,
-  "downloadsLatest": 7,
-  "file": "DiskSentry-win-x64.zip",
+  "downloadsLatest": 0,
+  "file": "DiskSentry-Setup-1.3.1.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Alerts: choose which disks get write alerts (Settings > Alerts, untick a disk) and keep a list of programs that never alert, for example your browser.\n- Right-click a program on \"What writes\" to stop (or restart) alerts about it.\n\n---\n\n**Download:** `DiskSentry-win-x64.zip` - unzip and run `DiskSentry.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- New installer, `DiskSentry-Setup-1.3.1.exe`: puts DiskSentry in its own folder (only for you, no administrator needed for the install), with a Start menu entry and an uninstaller. The zip is still there; both update themselves.\n\n---\n\n**Download:** `DiskSentry-Setup-<version>.exe` (installer, recommended) or `DiskSentry-win-x64.zip` - unzip and run `DiskSentry.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/DiskSentry/releases/tag/1.3.0",
+  "releaseUrl": "https://github.com/polemarxos/DiskSentry/releases/tag/1.3.1",
   "screenshots": [
    "docs/screenshots/1-disks.png",
    "docs/screenshots/2-what-writes.png",
@@ -863,10 +873,15 @@
    "docs/screenshots/5-check-repair.png",
    "docs/screenshots/6-smart-dark.png"
   ],
-  "size": 49177136,
+  "size": 49560012,
   "stars": 0,
-  "version": "1.3.0",
+  "version": "1.3.1",
   "versions": [
+   {
+    "d": "2026-12-22T10:21:33Z",
+    "n": 0,
+    "v": "1.3.1"
+   },
    {
     "d": "2026-12-20T12:01:43Z",
     "n": 7,
@@ -1977,24 +1992,29 @@
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-20T00:19:06Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.92/LocalMind-win-x64.zip",
+  "date": "2026-12-22T10:18:44Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.93/LocalMind-x64-Setup-2.26.93.exe",
   "downloads": 6,
-  "downloadsLatest": 4,
-  "file": "LocalMind-win-x64.zip",
+  "downloadsLatest": 0,
+  "file": "LocalMind-x64-Setup-2.26.93.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Fixed: Save image as… still opened a second save window\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.26.92/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- New: Installer\n- Changed: Updates download LocalMind-win-x64.zip by its exact name, so the installer in the same release is never tak…\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.26.93/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.26.92",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.26.93",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76225294,
+  "size": 76407291,
   "stars": 0,
-  "version": "v2.26.92",
+  "version": "v2.26.93",
   "versions": [
+   {
+    "d": "2026-12-22T10:18:44Z",
+    "n": 0,
+    "v": "v2.26.93"
+   },
    {
     "d": "2026-12-20T00:19:06Z",
     "n": 4,
@@ -2525,24 +2545,29 @@
  },
  "music-downloader": {
   "created": "2026-12-01T21:50:38Z",
-  "date": "2026-12-12T23:41:05Z",
-  "download": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.7.2/MusicDownloader-standalone.exe",
+  "date": "2026-12-22T10:15:51Z",
+  "download": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.7.3/MusicDownloader-Setup-2.7.3.exe",
   "downloads": 51,
-  "downloadsLatest": 8,
-  "file": "MusicDownloader-standalone.exe",
+  "downloadsLatest": 0,
+  "file": "MusicDownloader-Setup-2.7.3.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "## What's new\n\n- Back to the previous app icon.\n\n**Which file?** `MusicDownloader-standalone.exe` runs on any Windows 10/11 PC (x64), nothing to install. `MusicDownloader.exe` is smaller but needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Put the exe in a folder you can write to. Installed copies update themselves.",
+  "notes": "## What's new\n\n- **Installer**: `MusicDownloader-Setup-2.7.3.exe` puts the app in its own folder (only for you, no administrator needed), with a Start menu entry and an uninstaller. The single exe is still there; both update themselves.\n\n**Which file?** `MusicDownloader-Setup-2.7.3.exe` installs it in its own folder (recommended, no administrator needed). `MusicDownloader-standalone.exe` runs on any Windows 10/11 PC (x64), nothing to install. `MusicDownloader.exe` is smaller but needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Put the exe in a folder you can write to. Installed copies update themselves.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Music-Downloader/releases/tag/v2.7.2",
+  "releaseUrl": "https://github.com/polemarxos/Music-Downloader/releases/tag/v2.7.3",
   "screenshots": [
    "docs/screenshots/main-window.png",
    "docs/screenshots/search.png"
   ],
-  "size": 52283506,
+  "size": 47219107,
   "stars": 0,
-  "version": "v2.7.2",
+  "version": "v2.7.3",
   "versions": [
+   {
+    "d": "2026-12-22T10:15:51Z",
+    "n": 0,
+    "v": "v2.7.3"
+   },
    {
     "d": "2026-12-12T23:41:05Z",
     "n": 8,
@@ -2820,25 +2845,30 @@
  },
  "oracle-server-dashboard": {
   "created": "2026-12-16T21:32:06Z",
-  "date": "2026-12-19T18:20:43Z",
-  "download": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/download/1.5.0/OracleServerDashboard-standalone.exe",
+  "date": "2026-12-22T10:16:31Z",
+  "download": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/download/1.5.1/OracleServerDashboard-Setup-1.5.1.exe",
   "downloads": 60,
-  "downloadsLatest": 15,
-  "file": "OracleServerDashboard-standalone.exe",
+  "downloadsLatest": 0,
+  "file": "OracleServerDashboard-Setup-1.5.1.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- **Αυτόματες ενημερώσεις πρόσθετων**: ένα πρόσθετο δηλώνει στο `addon.json` (`update`) το repo του GitHub όπου βγαίνουν οι εκδόσεις του. Η εφαρμογή ελέγχει στην εκκίνηση, το λέει στις Ειδοποιήσεις και στο ⋯ → Πρόσθετα…, και ενημερώνει με ένα κλικ. Το αρχείο ελέγχεται με SHA-256 και πρέπει να είναι το ίδιο πρόσθετο στην έκδοση που λέει το release.\n- **Ιδιωτικά repos**: ⋯ → Πρόσθετα… → «Κλειδί GitHub…» για ένα fine-grained token (Contents: Read-only). Αποθηκεύεται κρυπτογραφημένο και στέλνεται μόνο στο GitHub.\n- Οδηγός για όσους φτιάχνουν πρόσθετα: ενότητα «Automatic updates» στο `docs/ADDONS.md`.\n\n**Λήψη:** `OracleServerDashboard.exe` (χρειάζεται .NET 10 Desktop Runtime) ή `OracleServerDashboard-standalone.exe` (χωρίς εγκατάσταση .NET).",
+  "notes": "- **Πρόγραμμα εγκατάστασης**: το `OracleServerDashboard-Setup-1.5.1.exe` βάζει την εφαρμογή σε δικό της φάκελο (μόνο για σένα, χωρίς διαχειριστή), με συντόμευση στο μενού Έναρξη και απεγκατάσταση από τις Ρυθμίσεις. Το μεμονωμένο exe υπάρχει όπως πριν· και τα δύο ενημερώνονται μόνα τους.\n\n**Λήψη:** `OracleServerDashboard.exe` (χρειάζεται .NET 10 Desktop Runtime) ή `OracleServerDashboard-standalone.exe` (χωρίς εγκατάσταση .NET).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/tag/1.5.0",
+  "releaseUrl": "https://github.com/polemarxos/Oracle-Server-Dashboard/releases/tag/1.5.1",
   "screenshots": [
    "docs/screenshots/commands.png",
    "docs/screenshots/overview.png",
    "docs/screenshots/services.png"
   ],
-  "size": 54798975,
+  "size": 49649577,
   "stars": 0,
-  "version": "1.5.0",
+  "version": "1.5.1",
   "versions": [
+   {
+    "d": "2026-12-22T10:16:31Z",
+    "n": 0,
+    "v": "1.5.1"
+   },
    {
     "d": "2026-12-19T18:20:43Z",
     "n": 15,
@@ -3111,16 +3141,16 @@
  },
  "secure-browsing": {
   "created": "2026-12-19T19:42:13Z",
-  "date": "2026-12-20T11:50:26Z",
-  "download": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/download/1.5.0/SecureBrowsing-standalone.exe",
+  "date": "2026-12-22T10:17:49Z",
+  "download": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/download/1.5.1/SecureBrowsing-Setup-1.5.1.exe",
   "downloads": 28,
-  "downloadsLatest": 8,
-  "file": "SecureBrowsing-standalone.exe",
+  "downloadsLatest": 0,
+  "file": "SecureBrowsing-Setup-1.5.1.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Ad blocker with a list of about 90,000 ad domains, kept up to date. The shield button turns it off everywhere or for one site.\n- Tracker blocking is now its own switch.\n- Allowing the physical keyboard in pages hides the on-screen keyboard; blocking it again shows it.\n- The update check at start no longer depends on the browser starting and retries when there's no internet. About shows the last check.\n- Fixed: after switching tabs the address bar could show the other tab's address.\n- Settings drop-downs and lists match the dark theme.\n\n**Download:** `SecureBrowsing.exe` needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0); `SecureBrowsing-standalone.exe` runs without it (bigger file). Both need the Microsoft Edge WebView2 Runtime (built into Windows 11).\n\nInstalled copies update themselves.",
+  "notes": "- New installer, `SecureBrowsing-Setup-1.5.1.exe`: puts Secure Browsing in its own folder (only for you, no administrator needed), with a Start menu entry and an uninstaller. The single exe is still there; both update themselves.\n\n**Download:** `SecureBrowsing.exe` needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0); `SecureBrowsing-standalone.exe` runs without it (bigger file). Both need the Microsoft Edge WebView2 Runtime (built into Windows 11).\n\nInstalled copies update themselves.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/tag/1.5.0",
+  "releaseUrl": "https://github.com/polemarxos/Secure-Browsing-Releases/releases/tag/1.5.1",
   "screenshots": [
    "docs/screenshots/1-start-page.png",
    "docs/screenshots/2-browsing.png",
@@ -3128,10 +3158,15 @@
    "docs/screenshots/4-settings.png",
    "docs/screenshots/5-bookmarks.png"
   ],
-  "size": 52299986,
+  "size": 47226100,
   "stars": 0,
-  "version": "1.5.0",
+  "version": "1.5.1",
   "versions": [
+   {
+    "d": "2026-12-22T10:17:49Z",
+    "n": 0,
+    "v": "1.5.1"
+   },
    {
     "d": "2026-12-20T11:50:26Z",
     "n": 8,
@@ -3374,8 +3409,8 @@
   "created": "2026-12-01T19:47:05Z",
   "date": "2026-12-22T10:01:43Z",
   "download": "https://github.com/polemarxos/Spectrogram/releases/download/v1.2.1/Spectrogram-Setup-1.2.1.exe",
-  "downloads": 9,
-  "downloadsLatest": 0,
+  "downloads": 15,
+  "downloadsLatest": 6,
   "file": "Spectrogram-Setup-1.2.1.exe",
   "forks": 0,
   "issues": 0,
@@ -3393,7 +3428,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:01:43Z",
-    "n": 0,
+    "n": 6,
     "v": "v1.2.1"
    },
    {
@@ -3449,24 +3484,29 @@
  },
  "subtitle-machine": {
   "created": "2026-05-29T15:14:53Z",
-  "date": "2026-12-01T19:43:40Z",
-  "download": "https://github.com/polemarxos/Subtitle-Machine/releases/download/v1.9.4/SubtitleMachine-standalone.exe",
+  "date": "2026-12-22T10:16:55Z",
+  "download": "https://github.com/polemarxos/Subtitle-Machine/releases/download/v1.9.5/SubtitleMachine-Setup-1.9.5.exe",
   "downloads": 72,
-  "downloadsLatest": 6,
-  "file": "SubtitleMachine-standalone.exe",
+  "downloadsLatest": 0,
+  "file": "SubtitleMachine-Setup-1.9.5.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "**Which file?**\n- `SubtitleMachine-standalone.exe` – works on any Windows 10/11 x64 PC, nothing else to install.\n- `SubtitleMachine.exe` – smaller; needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0).\n\nFFmpeg, Whisper, llama.cpp and the TranslateGemma model are downloaded by the app on first start.\n\n[Privacy](https://github.com/polemarxos/Subtitle-Machine#privacy)",
+  "notes": "**Which file?**\n- `SubtitleMachine-Setup-1.9.5.exe` – installer (recommended): own folder, Start menu, uninstall; no administrator needed.\n- `SubtitleMachine-standalone.exe` – works on any Windows 10/11 x64 PC, nothing else to install.\n- `SubtitleMachine.exe` – smaller; needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0).\n\nFFmpeg, Whisper, llama.cpp and the TranslateGemma model are downloaded by the app on first start.\n\n[Privacy](https://github.com/polemarxos/Subtitle-Machine#privacy)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Subtitle-Machine/releases/tag/v1.9.4",
+  "releaseUrl": "https://github.com/polemarxos/Subtitle-Machine/releases/tag/v1.9.5",
   "screenshots": [
    "docs/screenshots/components-and-settings.png",
    "docs/screenshots/main-window.png"
   ],
-  "size": 58309921,
+  "size": 52753201,
   "stars": 0,
-  "version": "v1.9.4",
+  "version": "v1.9.5",
   "versions": [
+   {
+    "d": "2026-12-22T10:16:55Z",
+    "n": 0,
+    "v": "v1.9.5"
+   },
    {
     "d": "2026-12-01T19:43:40Z",
     "n": 6,
