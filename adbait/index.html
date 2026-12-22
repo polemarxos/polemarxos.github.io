@@ -89,6 +89,12 @@ footer{margin-top:30px;color:var(--muted);font-size:14px}a{color:var(--amber)}
   <a class="btn" href="../app/adbait/" data-t="getApp"></a>
 </div>
 
+<div class="card">
+  <h2 data-t="aspidaTitle"></h2>
+  <p data-t="aspidaText"></p>
+  <a class="btn" id="aspidaLink" href="../app/aspida/" data-t="aspidaLink"></a>
+</div>
+
 <footer><span data-t="footer"></span> · <a href="../#web">polemarxos.github.io</a></footer>
 <div class="baits" id="baits" aria-hidden="true"></div>
 </main>
@@ -96,7 +102,7 @@ footer{margin-top:30px;color:var(--muted);font-size:14px}a{color:var(--amber)}
 const SRC="https://raw.githubusercontent.com/polemarxos/Android-AdBait/main/targets.json";
 const FALLBACK={
   "app": "AdBait",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "controls": [
     {
       "id": "c-gstatic",
@@ -657,7 +663,7 @@ intro:"Ελέγχει αν ο browser σου (και ό,τι ad blocker έχει
 start:"Έναρξη ελέγχου",again:"Νέος έλεγχος",ver:"Λίστες AdBait {v}",running:"Έλεγχος… {d} από {t}",offline:"Δεν υπάρχει σύνδεση: ο έλεγχος χρειάζεται internet.",
 score:"Βαθμός",EXCELLENT:"Άριστα",GOOD:"Καλά",FAIR:"Μέτρια",POOR:"Αδύναμα",blocked:"{b} από {n} μπλοκαρίστηκαν",B:"Μπλοκαρίστηκε",G:"Πέρασε",S:"Παραλείφθηκε",
 report:"Αναφορά",reportAi:"Αναφορά για AI",aiHint:"Για developers: επικόλλησέ τη σε μια συνομιλία με AI για να πάρεις ακριβείς διορθώσεις. Είναι στα αγγλικά.",copy:"Αντιγραφή",copied:"Αντιγράφηκε",download:"Λήψη .txt",
-phoneTitle:"Και στο κινητό",phoneText:"Το AdBait για Android κάνει τους ίδιους ελέγχους και επιπλέον όσους μόνο μια εφαρμογή μπορεί: διαφημίσεις μέσα σε εφαρμογές, DNS απευθείας στη θύρα 53, DNS over TLS, IPv6, QUIC και παράκαμψη του VPN.",getApp:"AdBait για Android",footer:"Η σελίδα δεν στέλνει πουθενά τα αποτελέσματα",
+aspidaTitle:"Προτεινόμενο blocker για Android: Aspida",aspidaText:"Δωρεάν firewall, μπλοκάρισμα διαφημίσεων και WireGuard VPN σε μία εφαρμογή, χωρίς root. Κόβει διαφημίσεις και trackers για όλες τις εφαρμογές του κινητού.",aspidaLink:"Κατέβασε το Aspida",phoneTitle:"Και στο κινητό",phoneText:"Το AdBait για Android κάνει τους ίδιους ελέγχους και επιπλέον όσους μόνο μια εφαρμογή μπορεί: διαφημίσεις μέσα σε εφαρμογές, DNS απευθείας στη θύρα 53, DNS over TLS, IPv6, QUIC και παράκαμψη του VPN.",getApp:"AdBait για Android",footer:"Η σελίδα δεν στέλνει πουθενά τα αποτελέσματα",
 blockerQ:"Τι blocker δοκιμάζεις; (π.χ. uBlock Origin, AdGuard, Pi-hole — προαιρετικό)",blockerPh:"Όνομα blocker",leaks:"Πού χάθηκαν πόντοι",leakRow:"−{p} πόντοι · πέρασαν {n}",leakRow1:"−{p} πόντος · πέρασαν {n}",
 saved:"Αποθηκευμένες αναφορές",savedNote:"Μένουν μόνο σε αυτόν τον browser, δεν στέλνονται πουθενά.",open:"Άνοιγμα",del:"Διαγραφή",compare:"Σύγκριση",cancel:"Άκυρο",comparePick:"Διάλεξε δύο αναφορές για σύγκριση.",
 cmpTitle:"Σύγκριση",before:"Πριν",after:"Μετά",changed:"Τι άλλαξε ({n})",same:"Όλοι οι έλεγχοι είχαν το ίδιο αποτέλεσμα και στις δύο αναφορές.",points:"{p} πόντοι",missing:"δεν υπάρχει",close:"Κλείσιμο",
@@ -668,7 +674,7 @@ intro:"Checks whether your browser (and any ad blocker you use: extension, DNS f
 start:"Start test",again:"Test again",ver:"AdBait lists {v}",running:"Testing… {d} of {t}",offline:"No connection: the test needs the internet.",
 score:"Score",EXCELLENT:"Excellent",GOOD:"Good",FAIR:"Fair",POOR:"Poor",blocked:"{b} of {n} blocked",B:"Blocked",G:"Got through",S:"Skipped",
 report:"Report",reportAi:"Report for AI",aiHint:"For developers: paste it into an AI chat to get exact fixes.",copy:"Copy",copied:"Copied",download:"Download .txt",
-phoneTitle:"On your phone too",phoneText:"AdBait for Android runs the same tests plus the ones only an app can do: in-app ads, DNS straight to port 53, DNS over TLS, IPv6, QUIC and going around the VPN.",getApp:"AdBait for Android",footer:"This page sends your results nowhere",
+aspidaTitle:"Recommended ad blocker for Android: Aspida",aspidaText:"A free firewall, ad blocker and WireGuard VPN in one app, without root. It blocks ads and trackers for every app on the phone.",aspidaLink:"Get Aspida",phoneTitle:"On your phone too",phoneText:"AdBait for Android runs the same tests plus the ones only an app can do: in-app ads, DNS straight to port 53, DNS over TLS, IPv6, QUIC and going around the VPN.",getApp:"AdBait for Android",footer:"This page sends your results nowhere",
 blockerQ:"Which blocker are you testing? (e.g. uBlock Origin, AdGuard, Pi-hole — optional)",blockerPh:"Blocker name",leaks:"Where points were lost",leakRow:"−{p} points · {n} got through",leakRow1:"−{p} point · {n} got through",
 saved:"Saved reports",savedNote:"They stay in this browser only and are never sent anywhere.",open:"Open",del:"Delete",compare:"Compare",cancel:"Cancel",comparePick:"Pick two reports to compare.",
 cmpTitle:"Comparison",before:"Before",after:"After",changed:"What changed ({n})",same:"Every test had the same result in both reports.",points:"{p} points",missing:"not there",close:"Close",
@@ -703,7 +709,7 @@ function boxTest(){if(!BOX_FRAME)return Promise.resolve({why:"no test frame yet"
 const DOHS=[["doh-google","dns.google","https://dns.google/resolve?name=example.com&type=A"],["doh-cloudflare","cloudflare-dns.com","https://cloudflare-dns.com/dns-query?name=example.com&type=A"],["doh-quad9","dns.quad9.net","https://dns.quad9.net:5053/dns-query?name=example.com&type=A"]];
 let lang=(new URLSearchParams(location.search).get("lang")||localStorage.getItem("ab-lang")||(navigator.language||"en").slice(0,2))==="el"?"el":"en",data=FALLBACK,last=null,shown=null,aiMode=false,cmpPair=null,picking=null;
 const $=id=>document.getElementById(id),t=(k,v={})=>(TX[lang][k]||k).replace(/\{(\w)\}/g,(_,x)=>v[x]);
-function paint(){document.documentElement.lang=lang;document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));$("lang").textContent=lang==="el"?"English":"Ελληνικά";$("start").textContent=t(last?"again":"start");$("ver").textContent=t("ver",{v:data.version});$("blk").placeholder=t("blockerPh");if(shown)show(shown);renderSaved();if(cmpPair)compareView(...cmpPair)}
+function paint(){document.documentElement.lang=lang;document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));$("lang").textContent=lang==="el"?"English":"Ελληνικά";$("start").textContent=t(last?"again":"start");$("ver").textContent=t("ver",{v:data.version});$("blk").placeholder=t("blockerPh");$("aspidaLink").href=lang==="el"?"../app/aspida/":"../en/app/aspida/";if(shown)show(shown);renderSaved();if(cmpPair)compareView(...cmpPair)}
 $("lang").onclick=()=>{lang=lang==="el"?"en":"el";localStorage.setItem("ab-lang",lang);paint()};
 if(localStorage.getItem("ab-theme")==="light"||(!localStorage.getItem("ab-theme")&&matchMedia("(prefers-color-scheme: light)").matches))document.documentElement.classList.add("light");
 $("theme").onclick=()=>{const l=document.documentElement.classList.toggle("light");localStorage.setItem("ab-theme",l?"light":"dark")};
