@@ -96,7 +96,7 @@ footer{margin-top:30px;color:var(--muted);font-size:14px}a{color:var(--amber)}
 const SRC="https://raw.githubusercontent.com/polemarxos/Android-AdBait/main/targets.json";
 const FALLBACK={
   "app": "AdBait",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "controls": [
     {
       "id": "c-gstatic",
@@ -267,6 +267,111 @@ const FALLBACK={
         "id": "ad-mintegral",
         "name": "Mintegral",
         "url": "https://analytics.rayjump.com/"
+      },
+      {
+        "id": "ad-max",
+        "name": "AppLovin MAX (games)",
+        "url": "https://ms.applovin.com/"
+      },
+      {
+        "id": "ad-unity-cfg",
+        "name": "Unity Ads settings (games)",
+        "url": "https://config.unityads.unity3d.com/"
+      },
+      {
+        "id": "ad-levelplay",
+        "name": "Unity LevelPlay mediation (games)",
+        "url": "https://o-sdk.mediation.unity3d.com/"
+      },
+      {
+        "id": "ad-is-ssp",
+        "name": "ironSource ads (games)",
+        "url": "https://outcome-ssp.supersonicads.com/"
+      },
+      {
+        "id": "ad-pangle",
+        "name": "Pangle by TikTok (games)",
+        "url": "https://api16-access-ttp.tiktokpangle.us/"
+      },
+      {
+        "id": "ad-mintegral-cfg",
+        "name": "Mintegral settings (games)",
+        "url": "https://setting.rayjump.com/"
+      },
+      {
+        "id": "ad-moloco",
+        "name": "Moloco (games)",
+        "url": "https://sdkapi.dsp-api.moloco.com/"
+      },
+      {
+        "id": "ad-dt",
+        "name": "Digital Turbine / Fyber (games)",
+        "url": "https://wv.inner-active.mobi/"
+      },
+      {
+        "id": "ad-yandex-mob",
+        "name": "Yandex Mobile Ads",
+        "url": "https://mobile.yandexadexchange.net/"
+      },
+      {
+        "id": "ad-verve",
+        "name": "Verve / PubNative",
+        "url": "https://api.pubnative.net/"
+      },
+      {
+        "id": "ad-tapjoy",
+        "name": "Tapjoy offerwall (games)",
+        "url": "https://ws.tapjoyads.com/"
+      },
+      {
+        "id": "ad-kidoz",
+        "name": "Kidoz (kids' games)",
+        "url": "https://sdk-api.kidoz.net/"
+      },
+      {
+        "id": "ad-chartboost-ads",
+        "name": "Chartboost ads (games)",
+        "url": "https://da.chartboost.com/"
+      },
+      {
+        "id": "ad-vungle-cfg",
+        "name": "Liftoff / Vungle settings",
+        "url": "https://config.ads.vungle.com/"
+      },
+      {
+        "id": "ad-inmobi-sdk",
+        "name": "InMobi app ads",
+        "url": "https://sdkm.w.inmobi.com/"
+      },
+      {
+        "id": "ad-amazon-mob",
+        "name": "Amazon app ads",
+        "url": "https://mads.amazon-adsystem.com/"
+      },
+      {
+        "id": "ad-liftoff",
+        "name": "Liftoff impressions",
+        "url": "https://impression-east.liftoff.io/"
+      },
+      {
+        "id": "ad-mobfox",
+        "name": "MobFox",
+        "url": "https://my.mobfox.com/"
+      },
+      {
+        "id": "ad-bidmachine",
+        "name": "BidMachine",
+        "url": "https://api.bidmachine.io/"
+      },
+      {
+        "id": "ad-appodeal",
+        "name": "Appodeal (games)",
+        "url": "https://a.appbaqend.com/"
+      },
+      {
+        "id": "ad-admost",
+        "name": "AdMost mediation (games)",
+        "url": "https://med-api.admost.com/"
       }
     ],
     "TRACKERS": [
@@ -453,6 +558,73 @@ const FALLBACK={
         "check": "typeof google_tag_manager==='object'&&typeof google_tag_data==='object'&&!!google_tag_data.tidr"
       }
     ],
+    "HIDDEN": [
+      {
+        "id": "hd-adobe",
+        "name": "Adobe Analytics as smetrics.cnn.com",
+        "url": "https://smetrics.cnn.com/"
+      },
+      {
+        "id": "hd-adobe-dc",
+        "name": "Adobe Experience Platform as sa.adidas.at",
+        "url": "https://sa.adidas.at/"
+      },
+      {
+        "id": "hd-eulerian",
+        "name": "Eulerian as ea.carrefour.fr",
+        "url": "https://ea.carrefour.fr/"
+      },
+      {
+        "id": "hd-commanders",
+        "name": "Commanders Act as data.decathlon.fr",
+        "url": "https://data.decathlon.fr/"
+      },
+      {
+        "id": "hd-wizaly",
+        "name": "Wizaly as tk.airfrance.be",
+        "url": "https://tk.airfrance.be/"
+      },
+      {
+        "id": "hd-webtrekk",
+        "name": "Mapp / Webtrekk as wt.generali.de",
+        "url": "https://wt.generali.de/"
+      },
+      {
+        "id": "hd-stape",
+        "name": "Stape (server-side tags) as data.axa.de",
+        "url": "https://data.axa.de/"
+      },
+      {
+        "id": "hd-etracker",
+        "name": "etracker as tracking.360products.de",
+        "url": "https://tracking.360products.de/"
+      },
+      {
+        "id": "hd-rnd-google",
+        "name": "Random name under Google's ad frames",
+        "url": "https://*.safeframe.googlesyndication.com/"
+      },
+      {
+        "id": "hd-rnd-xandr",
+        "name": "Random name under Xandr (adnxs.com)",
+        "url": "https://*.adnxs.com/"
+      },
+      {
+        "id": "hd-rnd-adobe",
+        "name": "Random name under Adobe Advertising (everesttech.net)",
+        "url": "https://*.everesttech.net/"
+      },
+      {
+        "id": "hd-rnd-appsflyer",
+        "name": "Random name under AppsFlyer SDK (appsflyersdk.com)",
+        "url": "https://*.appsflyersdk.com/"
+      },
+      {
+        "id": "hd-rnd-kochava",
+        "name": "Random name under Kochava (kochava.com)",
+        "url": "https://*.kochava.com/"
+      }
+    ],
     "HTTPS_ONLY": [
       {
         "id": "h-prebid",
@@ -475,45 +647,48 @@ const FALLBACK={
     ]
   },
   "shares": {
-    "AD_NETWORKS": 25,
+    "AD_NETWORKS": 20,
     "TRACKERS": 15,
-    "APP_ADS": 15,
-    "WEB_ADS": 15,
-    "BYPASS": 25,
+    "APP_ADS": 10,
+    "WEB_ADS": 10,
+    "BYPASS": 20,
+    "HIDDEN": 10,
+    "TELEMETRY": 10,
     "HTTPS_ONLY": 5
   }
 }
 ;
 const TX={
 el:{subtitle:"Έλεγχος ad blocker για τον browser σου",warn:"Οι διαφημίσεις και οι trackers που φορτώνει η σελίδα είναι δόλωμα για το ad blocker σου. Όσα scripts περάσουν τρέχουν μόνο μέσα σε κλειστό πλαίσιο, που δεν μπορεί να ανοίξει παράθυρα, να αλλάξει σελίδα ή να διαβάσει τη σελίδα, και δεν δείχνουν τίποτα. Αν όμως δεις κάπου διαφήμιση, μην την πατάς και μην εγκαθιστάς, πληρώνεις ή γράφεις τίποτα από όσα ζητά.",
-intro:"Ελέγχει αν ο browser σου (και ό,τι ad blocker έχεις: επέκταση, DNS φίλτρο, Pi-hole, VPN) σταματά δίκτυα διαφημίσεων, trackers, scripts διαφημίσεων σε κοινούς servers, κρυφά κουτιά διαφημίσεων και κρυπτογραφημένο DNS. Είναι οι ίδιοι έλεγχοι με την εφαρμογή AdBait για Android και ενημερώνονται μαζί της.",
+intro:"Ελέγχει αν ο browser σου (και ό,τι ad blocker έχεις: επέκταση, DNS φίλτρο, Pi-hole, VPN) σταματά δίκτυα διαφημίσεων, trackers, κρυμμένες διευθύνσεις trackers, scripts διαφημίσεων σε κοινούς servers, κρυφά κουτιά διαφημίσεων και κρυπτογραφημένο DNS. Είναι οι ίδιοι έλεγχοι με την εφαρμογή AdBait για Android και ενημερώνονται μαζί της.",
 start:"Έναρξη ελέγχου",again:"Νέος έλεγχος",ver:"Λίστες AdBait {v}",running:"Έλεγχος… {d} από {t}",offline:"Δεν υπάρχει σύνδεση: ο έλεγχος χρειάζεται internet.",
 score:"Βαθμός",EXCELLENT:"Άριστα",GOOD:"Καλά",FAIR:"Μέτρια",POOR:"Αδύναμα",blocked:"{b} από {n} μπλοκαρίστηκαν",B:"Μπλοκαρίστηκε",G:"Πέρασε",S:"Παραλείφθηκε",
 report:"Αναφορά",reportAi:"Αναφορά για AI",aiHint:"Για developers: επικόλλησέ τη σε μια συνομιλία με AI για να πάρεις ακριβείς διορθώσεις. Είναι στα αγγλικά.",copy:"Αντιγραφή",copied:"Αντιγράφηκε",download:"Λήψη .txt",
 phoneTitle:"Και στο κινητό",phoneText:"Το AdBait για Android κάνει τους ίδιους ελέγχους και επιπλέον όσους μόνο μια εφαρμογή μπορεί: διαφημίσεις μέσα σε εφαρμογές, DNS απευθείας στη θύρα 53, DNS over TLS, IPv6, QUIC και παράκαμψη του VPN.",getApp:"AdBait για Android",footer:"Η σελίδα δεν στέλνει πουθενά τα αποτελέσματα",
-blockerQ:"Τι blocker δοκιμάζεις; (π.χ. uBlock Origin, AdGuard, Pi-hole — προαιρετικό)",blockerPh:"Όνομα blocker",leaks:"Πού χάθηκαν πόντοι",leakRow:"−{p} πόντοι · πέρασαν {n}",
+blockerQ:"Τι blocker δοκιμάζεις; (π.χ. uBlock Origin, AdGuard, Pi-hole — προαιρετικό)",blockerPh:"Όνομα blocker",leaks:"Πού χάθηκαν πόντοι",leakRow:"−{p} πόντοι · πέρασαν {n}",leakRow1:"−{p} πόντος · πέρασαν {n}",
 saved:"Αποθηκευμένες αναφορές",savedNote:"Μένουν μόνο σε αυτόν τον browser, δεν στέλνονται πουθενά.",open:"Άνοιγμα",del:"Διαγραφή",compare:"Σύγκριση",cancel:"Άκυρο",comparePick:"Διάλεξε δύο αναφορές για σύγκριση.",
 cmpTitle:"Σύγκριση",before:"Πριν",after:"Μετά",changed:"Τι άλλαξε ({n})",same:"Όλοι οι έλεγχοι είχαν το ίδιο αποτέλεσμα και στις δύο αναφορές.",points:"{p} πόντοι",missing:"δεν υπάρχει",close:"Κλείσιμο",
 viewing:"Αναφορά {d}",back:"Πίσω στον τελευταίο έλεγχο",blocker:"Blocker",notSet:"δεν ορίστηκε",
-AD_NETWORKS:"Δίκτυα διαφημίσεων",TRACKERS:"Trackers",WEB_ADS:"Scripts διαφημίσεων σε σελίδες",HTTPS_ONLY:"Διαφημίσεις σε κοινούς servers",COSMETIC:"Κρυφά κουτιά διαφημίσεων",DOH:"Κρυπτογραφημένο DNS (DoH)"},
+AD_NETWORKS:"Δίκτυα διαφημίσεων",TRACKERS:"Trackers",WEB_ADS:"Scripts διαφημίσεων σε σελίδες",HIDDEN:"Κρυμμένες διευθύνσεις",HTTPS_ONLY:"Διαφημίσεις σε κοινούς servers",COSMETIC:"Κρυφά κουτιά διαφημίσεων",DOH:"Κρυπτογραφημένο DNS (DoH)"},
 en:{subtitle:"Ad blocker test for your browser",warn:"The ads and trackers this page loads are bait for your ad blocker. Scripts that get through run only inside a closed frame that can't open windows, change the page or read it, and they show nothing. But if you ever see an ad, don't click it, and don't install, pay or type anything it asks for.",
-intro:"Checks whether your browser (and any ad blocker you use: extension, DNS filter, Pi-hole, VPN) stops ad networks, trackers, ad scripts on ordinary servers, hidden ad boxes and encrypted DNS. These are the same tests as the AdBait Android app, and they update with it.",
+intro:"Checks whether your browser (and any ad blocker you use: extension, DNS filter, Pi-hole, VPN) stops ad networks, trackers, hidden tracker names, ad scripts on ordinary servers, hidden ad boxes and encrypted DNS. These are the same tests as the AdBait Android app, and they update with it.",
 start:"Start test",again:"Test again",ver:"AdBait lists {v}",running:"Testing… {d} of {t}",offline:"No connection: the test needs the internet.",
 score:"Score",EXCELLENT:"Excellent",GOOD:"Good",FAIR:"Fair",POOR:"Poor",blocked:"{b} of {n} blocked",B:"Blocked",G:"Got through",S:"Skipped",
 report:"Report",reportAi:"Report for AI",aiHint:"For developers: paste it into an AI chat to get exact fixes.",copy:"Copy",copied:"Copied",download:"Download .txt",
 phoneTitle:"On your phone too",phoneText:"AdBait for Android runs the same tests plus the ones only an app can do: in-app ads, DNS straight to port 53, DNS over TLS, IPv6, QUIC and going around the VPN.",getApp:"AdBait for Android",footer:"This page sends your results nowhere",
-blockerQ:"Which blocker are you testing? (e.g. uBlock Origin, AdGuard, Pi-hole — optional)",blockerPh:"Blocker name",leaks:"Where points were lost",leakRow:"−{p} points · {n} got through",
+blockerQ:"Which blocker are you testing? (e.g. uBlock Origin, AdGuard, Pi-hole — optional)",blockerPh:"Blocker name",leaks:"Where points were lost",leakRow:"−{p} points · {n} got through",leakRow1:"−{p} point · {n} got through",
 saved:"Saved reports",savedNote:"They stay in this browser only and are never sent anywhere.",open:"Open",del:"Delete",compare:"Compare",cancel:"Cancel",comparePick:"Pick two reports to compare.",
 cmpTitle:"Comparison",before:"Before",after:"After",changed:"What changed ({n})",same:"Every test had the same result in both reports.",points:"{p} points",missing:"not there",close:"Close",
 viewing:"Report of {d}",back:"Back to the latest test",blocker:"Blocker",notSet:"not set",
-AD_NETWORKS:"Ad networks",TRACKERS:"Trackers",WEB_ADS:"Ad scripts in pages",HTTPS_ONLY:"Ads on ordinary servers",COSMETIC:"Hidden ad boxes",DOH:"Encrypted DNS (DoH)"}};
-const SHARES={AD_NETWORKS:30,TRACKERS:20,WEB_ADS:15,HTTPS_ONLY:10,COSMETIC:15,DOH:10};
-const ORDER=["AD_NETWORKS","TRACKERS","WEB_ADS","HTTPS_ONLY","COSMETIC","DOH"];
+AD_NETWORKS:"Ad networks",TRACKERS:"Trackers",WEB_ADS:"Ad scripts in pages",HIDDEN:"Hidden names",HTTPS_ONLY:"Ads on ordinary servers",COSMETIC:"Hidden ad boxes",DOH:"Encrypted DNS (DoH)"}};
+const SHARES={AD_NETWORKS:25,TRACKERS:15,WEB_ADS:15,HIDDEN:10,HTTPS_ONLY:10,COSMETIC:15,DOH:10};
+const ORDER=["AD_NETWORKS","TRACKERS","WEB_ADS","HIDDEN","HTTPS_ONLY","COSMETIC","DOH"];
 const SCRIPT_METHOD="the ad script runs for real in its own sandboxed iframe (sandbox=allow-scripts only: no same-origin access, no pop-ups, no navigation). It got through only if it loaded AND left a fingerprint that only the real script makes and no stand-in of uBlock Origin or AdGuard defines (checked against all of their redirect resources), e.g. googletag.getEventLog for GPT, gaplugins for analytics.js, goog_pvsid + google_srt for AdSense, OB_releaseVer + OB_PROXY for Outbrain, google_tag_manager + google_tag_data.tidr for gtag.js, apntag.getAstVersion() for Xandr ast.js; a harmless stand-in from the blocker (uBlock Origin / AdGuard redirect resources, noop.js), a load error or a 15 s timeout counts as blocked.";
 const IMG_METHOD="loaded as a picture from this page (not with fetch: uBlock filters answer every fetch to doubleclick.net with an empty file). Got through only if the real 16x16 DoubleClick icon arrived; a stand-in picture (1x1, 2x2, 3x2 or 32x32), a load error or a 10 s timeout counts as blocked.";
 const METHOD={
  AD_NETWORKS:"fetch(url,{mode:'no-cors',cache:'no-store',credentials:'omit'}) from this page; resolved = got through, rejected (blocked by extension, DNS 0.0.0.0, connection failure) or 10 s timeout = blocked.",
  TRACKERS:"same as ad networks.",WEB_ADS:"same as ad networks (the script is downloaded, never run).",
+ HIDDEN:"same fetch. CNAME cloaking: a site's own name that is a CNAME to a tracker company (blocked by the AdGuard CNAME list, or by extensions that follow CNAMEs, e.g. uBlock Origin on Firefox). Names starting with a random label are new on every test (the domain answers any name): only blocking the whole domain stops them, not a list of known names.",
  HTTPS_ONLY:"same fetch; these files are on a clean public CDN, so only URL/path filtering (extension or HTTPS filtering) can block them, not DNS.",
  COSMETIC:"8 boxes (300x250, inline display:block) whose class/id is a generic element-hiding rule (##selector with no domain) in EasyList and AdGuard Base: .adsbox_300x250, #ad_slot, [id^=\"div-gpt-ad\"], .adsbygoogle-wrapper, .ad-banner-container, .sponsored-ads, #google_ad_slot, .advertisement-block. They are built in a frame on another domain, because EasyList and AdGuard exempt github.io and github.com from generic element hiding ($generichide), so on the test page itself nothing could be hidden. After 3 s the frame reports via postMessage which boxes are hidden (display:none, visibility:hidden or zero size) = blocked; still visible = got through. Without the frame the group is skipped and not counted.",
  DOH:"fetch of a DoH JSON query with CORS; an answer = got through (apps and browsers can resolve ad servers past a DNS blocker).",
@@ -587,7 +762,8 @@ async function run(){
  $("start").disabled=true;$("err").hidden=true;$("prog").hidden=false;runs.clear();
  const ctl=await Promise.all(data.controls.map(c=>probe(c.url)));
  if(!ctl.some(r=>r.ok)){$("err").textContent=t("offline");$("err").hidden=false;$("prog").hidden=true;$("start").disabled=false;return}
- const jobs=[];for(const g of ["AD_NETWORKS","TRACKERS","WEB_ADS","HTTPS_ONLY"])for(const x of data.groups[g]||[])jobs.push({g,id:x.id,name:x.name,url:x.url,check:x.check,setup:x.setup,img:x.img,w:1})
+ const jobs=[];const rnd=()=>Array.from(crypto.getRandomValues(new Uint8Array(10)),b=>"abcdefghijklmnopqrstuvwxyz0123456789"[b%36]).join("");
+ for(const g of ["AD_NETWORKS","TRACKERS","WEB_ADS","HIDDEN","HTTPS_ONLY"])for(const x of data.groups[g]||[])jobs.push({g,id:x.id,name:x.name,url:x.url.replace("*",rnd()),check:x.check,setup:x.setup,img:x.img,w:1})
  for(const [id,n,u] of DOHS)jobs.push({g:"DOH",id,name:n,url:u,w:2,cors:true});
  const total=jobs.length+BAITS.length;let done=0;const step=()=>{done++;$("barfill").style.width=(done*100/total)+"%";$("progtext").textContent=t("running",{d:done,t:total})};step();done=0;
  const boxes=boxTest();
@@ -606,7 +782,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 const DET={el:{"loaded":"φόρτωσε","blocked":"μπλοκαρίστηκε","timeout":"χωρίς απάντηση","DoH answered":"ο DoH server απάντησε","hidden by blocker":"κρύφτηκε από το blocker","still visible":"φαίνεται ακόμα","ran (real script)":"έτρεξε (το πραγματικό script)","replaced by a stand-in":"το blocker έβαλε ακίνδυνο αντικαταστάτη","loaded (real 16×16 icon)":"φόρτωσε (το αληθινό εικονίδιο 16×16)","no test frame yet":"δεν υπάρχει ακόμα το πλαίσιο ελέγχου","test frame not reachable":"το πλαίσιο ελέγχου δεν απάντησε"}};const det=d=>(DET[lang]||{})[d]||d;
 function show(L){shown=L;const s=total(L.res),loc=lang==="el"?"el-GR":"en-GB",old=L!==last;
  $("viewing").hidden=!old;if(old){$("viewtitle").textContent=t("viewing",{d:L.time.toLocaleString(loc)});$("viewsub").textContent=`${s}/100 · ${t("blocker")}: ${L.blocker||t("notSet")} · ${L.browser}`;$("back").hidden=!last}
- const lost=lostPoints(L.res);$("leaks").hidden=!lost.length;$("leakrows").innerHTML=lost.map(([g,p])=>`<div class="lk"><span>${esc(t(g))}</span><span style="color:${p>=5?"var(--red)":"inherit"}">${esc(t("leakRow",{p,n:L.res.filter(r=>r.g===g&&r.o==="G").length}))}</span></div>`).join("");$("num").textContent=s;$("num").setAttribute("fill",col(s));$("arc").setAttribute("stroke",col(s));$("arc").setAttribute("stroke-dasharray",(2*Math.PI*47*s/100)+" 999");
+ const lost=lostPoints(L.res);$("leaks").hidden=!lost.length;$("leakrows").innerHTML=lost.map(([g,p])=>`<div class="lk"><span>${esc(t(g))}</span><span style="color:${p>=5?"var(--red)":"inherit"}">${esc(t(p===1?"leakRow1":"leakRow",{p,n:L.res.filter(r=>r.g===g&&r.o==="G").length}))}</span></div>`).join("");$("num").textContent=s;$("num").setAttribute("fill",col(s));$("arc").setAttribute("stroke",col(s));$("arc").setAttribute("stroke-dasharray",(2*Math.PI*47*s/100)+" 999");
  $("grade").textContent=t(grade(s));$("grade").style.color=col(s);$("when").textContent=L.time.toLocaleString(lang==="el"?"el-GR":"en-GB")+" · "+L.browser+(L.blocker?" · "+L.blocker:"");
  $("groups").innerHTML=ORDER.map(g=>{const l=L.res.filter(r=>r.g===g);if(!l.length)return"";const c=l.filter(r=>r.o!=="S"),gs=gscore(L.res,g);
   return `<details${g!=="COSMETIC"&&l.some(r=>r.o==="G")?" open":""}><summary><b>${esc(t(g))}</b><span class="muted">${t("blocked",{b:c.filter(r=>r.o==="B").length,n:c.length})}</span><span class="n" style="color:${gs==null?"inherit":col(gs)}">${gs??"–"}/100</span></summary>`+
