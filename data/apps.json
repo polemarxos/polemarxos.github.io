@@ -1650,6 +1650,50 @@
       "self_update": true
     },
     {
+      "id": "gyros",
+      "repo": "Android-Gyros-of-the-World",
+      "name": "Ο Γύρος του Κόσμου",
+      "platform": "android",
+      "category": "games",
+      "icon": "icons/gyros.png",
+      "tagline": {
+        "el": "Βάλε τους συγγενείς να δουλέψουν και φτάσε από το Πάπιγκο ως τη Μύκονο.",
+        "en": "Gyros of the World: put your relatives to work and go from Papingo to Mykonos."
+      },
+      "description": {
+        "el": "Ξεκινάς με μια καντίνα στο βουνό. Νοικιάζεις μαγαζιά, προσλαμβάνεις τη γιαγιά, τον ξάδερφο και την πεθερά, κι αυτοί δουλεύουν όσο το κινητό είναι στην τσέπη. Μαζεύεις τις συνταγές της γιαγιάς και ταξιδεύεις σε 24 αληθινά μέρη της Ελλάδας. Στον δρόμο ακούς τον κόσμο να λέει τα δικά του. Οι φωνές φτιάχτηκαν με το elevenlabs.io.",
+        "en": "You start with a food truck in the mountains. Rent shops, hire Grandma, the cousin and the mother-in-law, and they work while the phone is in your pocket. Collect Grandma's recipes and travel through 24 real places in Greece. People in the street speak their mind, in Greek. Voices made with elevenlabs.io."
+      },
+      "features": {
+        "el": [
+          "24 μέρη, το καθένα με δικά του μαγαζιά, κανόνα και ήχο",
+          "8 συγγενείς με χαρακτήρα, που τσακώνονται δυνατά",
+          "Χάρτης της Ελλάδας και η ιστορία ενός τετραδίου από το 1962",
+          "Κρατάει περίπου έναν χρόνο, λίγα λεπτά τη φορά",
+          "Cloud save και ειδοποιήσεις, ποτέ τη νύχτα"
+        ],
+        "en": [
+          "24 places, each with its own shops, rule and sound",
+          "8 relatives with character who argue out loud",
+          "A map of Greece and the story of a notebook from 1962",
+          "Lasts about a year, a few minutes at a time",
+          "Cloud save and notifications, never at night"
+        ]
+      },
+      "screenshots": [
+        "hub/screens/1.jpg",
+        "hub/screens/2.jpg",
+        "hub/screens/3.jpg",
+        "hub/screens/4.jpg",
+        "hub/screens/5.jpg",
+        "hub/screens/6.jpg",
+        "hub/screens/7.jpg"
+      ],
+      "seo": {
+        "en": "Free Greek idle tycoon game for Android"
+      }
+    },
+    {
       "id": "adbait-web",
       "name": "AdBait Web",
       "platform": "web",
