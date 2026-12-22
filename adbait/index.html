@@ -97,7 +97,7 @@ phoneTitle:"On your phone too",phoneText:"AdBait for Android runs the same tests
 AD_NETWORKS:"Ad networks",TRACKERS:"Trackers",WEB_ADS:"Ad scripts in pages",HTTPS_ONLY:"Ads on ordinary servers",COSMETIC:"Hidden ad boxes",DOH:"Encrypted DNS (DoH)"}};
 const SHARES={AD_NETWORKS:30,TRACKERS:20,WEB_ADS:15,HTTPS_ONLY:10,COSMETIC:15,DOH:10};
 const ORDER=["AD_NETWORKS","TRACKERS","WEB_ADS","HTTPS_ONLY","COSMETIC","DOH"];
-const SCRIPT_METHOD="the ad script runs for real in its own sandboxed iframe (sandbox=allow-scripts only: no same-origin access, no pop-ups, no navigation). It got through only if it loaded AND left a fingerprint that only the real script makes and no stand-in of uBlock Origin or AdGuard defines (checked against all of their redirect resources), e.g. googletag.getEventLog for GPT, gaplugins for analytics.js, goog_pvsid + google_srt for AdSense, OB_releaseVer + OB_PROXY for Outbrain, google_tag_manager + google_tag_data.tidr for gtag.js; a harmless stand-in from the blocker (uBlock Origin / AdGuard redirect resources, noop.js), a load error or a 15 s timeout counts as blocked.";
+const SCRIPT_METHOD="the ad script runs for real in its own sandboxed iframe (sandbox=allow-scripts only: no same-origin access, no pop-ups, no navigation). It got through only if it loaded AND left a fingerprint that only the real script makes and no stand-in of uBlock Origin or AdGuard defines (checked against all of their redirect resources), e.g. googletag.getEventLog for GPT, gaplugins for analytics.js, goog_pvsid + google_srt for AdSense, OB_releaseVer + OB_PROXY for Outbrain, google_tag_manager + google_tag_data.tidr for gtag.js, apntag.getAstVersion() for Xandr ast.js; a harmless stand-in from the blocker (uBlock Origin / AdGuard redirect resources, noop.js), a load error or a 15 s timeout counts as blocked.";
 const IMG_METHOD="loaded as a picture from this page (not with fetch: uBlock filters answer every fetch to doubleclick.net with an empty file). Got through only if the real 16x16 DoubleClick icon arrived; a stand-in picture (1x1, 2x2, 3x2 or 32x32), a load error or a 10 s timeout counts as blocked.";
 const METHOD={
  AD_NETWORKS:"fetch(url,{mode:'no-cors',cache:'no-store',credentials:'omit'}) from this page; resolved = got through, rejected (blocked by extension, DNS 0.0.0.0, connection failure) or 10 s timeout = blocked.",
@@ -136,6 +136,7 @@ const CHECKS=[
  [/\/tag\/js\/gpt\.js/,"typeof googletag==='object'&&typeof googletag.getEventLog==='function'"],
  [/googleadservices\.com\/pagead\/conversion\.js/,"'google_conversion_id' in window&&typeof google_tag_data==='object'"],
  [/amazon-adsystem\.com\/.*apstag\.js/,"typeof _aps==='object'&&typeof apstag.renderImp==='function'"],
+ [/acdn\.adnxs\.com\/ast\/ast\.js/,"typeof apntag==='object'&&typeof apntag.getAstVersion==='function'&&/^\\d+\\./.test(apntag.getAstVersion())"],
  [/criteo\.net\/.*publishertag\.js/,"typeof Criteo==='object'&&typeof Criteo.RequestBids==='function'"],
  [/outbrain\.com\/outbrain\.js/,"typeof OB_releaseVer==='string'&&typeof OB_PROXY==='object'"],
  [/google-analytics\.com\/analytics\.js/,"typeof gaplugins==='object'"],
@@ -157,9 +158,13 @@ const checkFor=u=>CHECKS.find(c=>c[0].test(u));
 //   (||doubleclick.net^$xhr,redirect=noop.txt) and the real /pagead/id is an empty 204 without CORS, so the
 //   two can't be told apart. The DoubleClick icon is loaded as a picture instead: the real one is 16×16,
 //   the blockers' stand-in pictures are 1×1, 2×2, 3×2 or 32×32.
+// - ad-adnxs: AdGuard answers every request to adnxs.com with an empty file (||adnxs.com^$redirect=noop.txt),
+//   which a fetch can't tell from a real answer: Xandr's real ad script ast.js runs instead (apntag fingerprint).
+// - ad-propeller: uBlock filters answer exactly "propellerads.com/" with an empty file; robots.txt on the same
+//   blocked domain has no redirect in any list, so only a real answer gets through.
 // - ad-dclk-static: the real ad_status.js only sets google_ad_status = 1, exactly like uBlock's stand-in
 //   doubleclick_instream_ad_status.js, so nothing tells them apart: left out.
-const BROWSER_OVERRIDE={"ad-dclk":{url:"https://googleads.g.doubleclick.net/favicon.ico",img:[16,16]}};
+const BROWSER_OVERRIDE={"ad-dclk":{url:"https://googleads.g.doubleclick.net/favicon.ico",img:[16,16]},"ad-adnxs":{url:"https://acdn.adnxs.com/ast/ast.js"},"ad-propeller":{url:"https://propellerads.com/robots.txt"}};
 const BROWSER_SKIP=new Set(["ad-dclk-static"]);
 function imgProbe(url,[w,h]){const s=performance.now();return new Promise(done=>{const im=new Image();im.referrerPolicy="no-referrer";
  const finish=r=>{clearTimeout(tm);im.onload=im.onerror=null;im.src="";done({...r,ms:Math.round(performance.now()-s)})};
@@ -236,7 +241,7 @@ function aiReport(L){const s=total(L.res),G=L.res.filter(r=>r.o==="G"),o=[`# Bro
  o.push("",`## Got through (${G.length}) — these need fixing`);if(!G.length)o.push("Nothing got through.");
  for(const r of G)o.push("",`### ${r.name} [${r.id}]`,`- Group: ${TX.en[r.g]}`,`- Target: ${r.url}`,`- How it was tested: ${r.img?IMG_METHOD:r.script?SCRIPT_METHOD:METHOD[r.g]}`,`- Result: ${r.d} (${r.ms} ms)`);
  o.push("","## Blocked (for reference)");for(const r of L.res.filter(r=>r.o==="B"))o.push(`- [${r.id}] ${r.name} — ${r.url} — ${r.d}`);
- o.push("","## How the tests decide");o.push(`- Known ad/tracker scripts (${CHECKS.length} kinds): ${SCRIPT_METHOD}`);o.push(`- DoubleClick (ad-dclk): ${IMG_METHOD}`);o.push("- Left out in the browser: ad-dclk-static (static.doubleclick.net/instream/ad_status.js), because uBlock's stand-in does exactly what the real file does.");for(const g of ORDER)o.push(`- ${TX.en[g]}${g==="DOH"||g==="COSMETIC"?"":" (other addresses)"}: ${METHOD[g]}`);
+ o.push("","## How the tests decide");o.push(`- Known ad/tracker scripts (${CHECKS.length} kinds): ${SCRIPT_METHOD}`);o.push(`- DoubleClick (ad-dclk): ${IMG_METHOD}`);o.push("- Browser targets that differ from the app: ad-adnxs uses Xandr's ast.js script (AdGuard answers every adnxs.com request with an empty file) and ad-propeller uses propellerads.com/robots.txt (uBlock answers propellerads.com/ with an empty file); the DoubleClick icon is described above.");o.push("- Left out in the browser: ad-dclk-static (static.doubleclick.net/instream/ad_status.js), because uBlock's stand-in does exactly what the real file does.");for(const g of ORDER)o.push(`- ${TX.en[g]}${g==="DOH"||g==="COSMETIC"?"":" (other addresses)"}: ${METHOD[g]}`);
  o.push("- Before testing, two normal sites (www.gstatic.com/generate_204, www.wikipedia.org) must load, otherwise the test stops as offline.");return o.join("\n")}
 $("start").onclick=run;
 $("tabText").onclick=()=>{aiMode=false;$("tabText").classList.add("on");$("tabAi").classList.remove("on");if(last)show(last)};
