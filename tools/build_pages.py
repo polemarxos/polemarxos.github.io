@@ -394,7 +394,7 @@ def new_apps_block(cfg, live, lang):
     rss = "/feed.xml" if lang == "el" else "/en/feed.xml"
     blocks = []
     for p in cfg["platforms"]:
-        have_release = [a for a in cfg["apps"] if a["platform"] == p["id"]
+        have_release = [a for a in cfg["apps"] if a["platform"] == p["id"] and not a.get("moved")
                         and (live.get(a["id"]) or {}).get("version") and added_date(a, live)]
         newest = sorted(have_release, key=lambda a: added_date(a, live), reverse=True)[:NEW_COUNT]
         if newest:
@@ -894,13 +894,14 @@ def build_stats(cfg, live):
         gain = tot - week[a["id"]] if week and a["id"] in week else None
         plat_tot[a["platform"]][0] += tot
         plat_tot[a["platform"]][1] += gain or 0
-        if gain:
+        if gain and not a.get("moved"):
             gains.append((gain, a))
         for i, v in enumerate([tot, info.get("downloadsLatest", 0), d7, d30]):
             sums[i] += v or 0
         plat = "Windows" if a["platform"] == "windows" else "Android"
         vc = versions_cell(info) or ("", "")
-        rows.append(f'<tr><td><a href="{app_url(a, "el")}">{icon_html(a, live)}{e(a["name"])}</a></td><td>{plat}</td>'
+        moved = f' <small class="moved">→ {e(L(a["moved"]["name"], "el"))}</small>' if a.get("moved") else ""
+        rows.append(f'<tr><td><a href="{app_url(a, "el")}">{icon_html(a, live)}{e(a["name"])}</a>{moved}</td><td>{plat}</td>'
                     f'<td>{e(info.get("version", ""))}</td><td class="n"><b>{fmt(tot)}</b></td>'
                     f'<td class="n">{fmt(info.get("downloadsLatest"))}</td><td class="n">{fmt(d7)}</td><td class="n">{fmt(d30)}</td>'
                     f'<td class="n">{gh_cell(a, info, "stars")}</td><td class="n">{gh_cell(a, info, "forks")}</td>'
@@ -929,7 +930,7 @@ def build_stats(cfg, live):
   <div><span>Σύνολο λήψεων</span><b>{fmt(sums[0])}</b></div>
   <div><span>Τελευταίες 7 μέρες</span><b>{s7}</b></div>
   <div><span>Τελευταίες 30 μέρες</span><b>{s30}</b></div>
-  <div><span>Εφαρμογές</span><b>{len(apps)}</b></div>
+  <div><span>Εφαρμογές</span><b>{sum(1 for a in apps if not a.get("moved"))}</b></div>
 </div>
 <div class="stat-cards">
   <div><span>Windows</span><b>{fmt(plat_tot["windows"][0])}</b>{wk(plat_tot["windows"][1])}</div>

@@ -427,3 +427,4 @@ ol.vers { margin: 2px 0; padding: 0; list-style: none; columns: 2 340px; column-
 .legend { margin-left: 12px; text-transform: none; letter-spacing: 0; font-weight: 500; }
 .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin: 0 4px 0 10px; vertical-align: -1px; }
 .muted { color: var(--muted); }
+.stats small.moved { margin-left: 6px; color: var(--muted); font-size: 12px; }
