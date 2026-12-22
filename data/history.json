@@ -178,6 +178,15 @@
  ],
  "ashen-crown": [
   {
+   "d": "2026-12-22T15:41:06Z",
+   "file": "AshenCrown-Setup-0.3.61.exe",
+   "notes": "Windows build 0.3.61 from 1ed600cd0b3766ea089b772304c5148085fbbfa1. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+   "pre": false,
+   "size": 486477518,
+   "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.61/AshenCrown-Setup-0.3.61.exe",
+   "v": "v0.3.61"
+  },
+  {
    "d": "2026-12-22T10:34:07Z",
    "file": "AshenCrown-Setup-0.3.60.exe",
    "notes": "Windows build 0.3.60 from 570c4b8433056ac12576d8ff7052ce06c3a531b6. Unzip and run AshenCrown.exe (Steam must be running for invites).",
@@ -1065,6 +1074,15 @@
   }
  ],
  "board-game-studio": [
+  {
+   "d": "2026-12-22T15:28:23Z",
+   "file": "BoardGameStudio-Setup-1.16.0.exe",
+   "notes": "- **Rule tests from the rulebook.** After writing the rules, the AI writes checks that every computer test game must\n  pass: the number of cards for each number of players, the set-up, hand limits, how a round and the game end, who\n  wins, and that every special card really does something. A failed check is a problem the fix rounds work on, just\n  like a game that never ends; a check that does not work itself is taken out by itself (`autobuild\\rule-tests.json`).\n- **The AI looks for the cause before it fixes.** In every fix round the AI first uses test tools: play games with a\n  chosen number of players, search what happened in their logs, look at a game at any turn (all zones, variables,\n  the open choice, the values of its own expressions), read any part of the rules, and try out its own checks. Then it\n  changes the rules with what it found. It can also find that a rule test is itself wrong.\n- **Better reports when a test game fails:** the last log lines before it went wrong, the choice that was open, a\n  choice that keeps coming back (a game that never ends), and the parts of the rules that never happened in any game.\n- **One card at a time:** when the problem is inside one special card of a Game Maker game, only that card's rule is\n  written again.\n- **A rule that keeps failing is asked about.** After two fix rounds on the same problem the Studio shows it with what\n  the AI found, its proposed fix and the 📖 rulebook page: fix it like this, the check is wrong, leave it, or type what\n  the rule really says. (Untick *Ask me when the rulebook is unclear* to let the AI decide.)\n- **A separate AI for the rules** (Settings → AI): the built-in AI keeps reading the rulebook, the pictures and doing\n  the checks, while an online AI (your key) writes and fixes the rules — a few cents per game for much better rules.\n- **Tested examples for the AI:** 26 small rule examples, each taken from a sample game that passes the computer\n  tests (guess a card, compare hands, swap hands, reactions, skip/reverse, wild colour, drafting, keep-and-reroll dice,\n  score sheets, markets and trading, team votes, monsters that chase, dice combat, lines on a grid, routes…). The AI\n  gets the 2–3 that fit the card or problem it is writing (`docs\\patterns.json`).\n- **Four new ready-made game types:** lines on a grid (tic-tac-toe, Connect Four, Gomoku), dice with a score sheet\n  (Yahtzee), drafting (Sushi Go), hidden teams with missions (The Resistance). 14 game types in all.\n- The built-",
+   "pre": false,
+   "size": 55365444,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.16.0/BoardGameStudio-Setup-1.16.0.exe",
+   "v": "1.16.0"
+  },
   {
    "d": "2026-12-22T10:52:57Z",
    "file": "BoardGameStudio-Setup-1.15.2.exe",
@@ -3418,11 +3436,11 @@
   },
   {
    "d": "2026-11-25T01:56:11Z",
-   "file": "sd-master-1278-f5917dd-r18-bin-win-cuda13-x64.zip",
+   "file": "sd-master-1282-96eeca1-r19-bin-win-cuda13-x64.zip",
    "notes": "stable-diffusion.cpp and whisper.cpp built for CUDA 13. LocalMind downloads these by itself when the GPU backend is CUDA 13; you don't need to download anything here.",
    "pre": true,
-   "size": 768058625,
-   "url": "https://github.com/polemarxos/LocalMind/releases/download/engines-cuda13/sd-master-1278-f5917dd-r18-bin-win-cuda13-x64.zip",
+   "size": 771270043,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/engines-cuda13/sd-master-1282-96eeca1-r19-bin-win-cuda13-x64.zip",
    "v": "engines-cuda13"
   }
  ],

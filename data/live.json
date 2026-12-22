@@ -169,16 +169,16 @@
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
-  "date": "2026-12-22T10:34:07Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.60/AshenCrown-Setup-0.3.60.exe",
+  "date": "2026-12-22T15:41:06Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.61/AshenCrown-Setup-0.3.61.exe",
   "downloads": 74,
-  "downloadsLatest": 4,
-  "file": "AshenCrown-Setup-0.3.60.exe",
+  "downloadsLatest": 0,
+  "file": "AshenCrown-Setup-0.3.61.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "Windows build 0.3.60 from 570c4b8433056ac12576d8ff7052ce06c3a531b6. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+  "notes": "Windows build 0.3.61 from 1ed600cd0b3766ea089b772304c5148085fbbfa1. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.60",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.61",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -189,10 +189,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 486450808,
+  "size": 486477518,
   "stars": 0,
-  "version": "v0.3.60",
+  "version": "v0.3.61",
   "versions": [
+   {
+    "d": "2026-12-22T15:41:06Z",
+    "n": 0,
+    "v": "v0.3.61"
+   },
    {
     "d": "2026-12-22T10:34:07Z",
     "n": 4,
@@ -387,11 +392,6 @@
     "d": "2026-12-15T20:46:35Z",
     "n": 2,
     "v": "v0.3.18"
-   },
-   {
-    "d": "2026-12-15T19:34:40Z",
-    "n": 1,
-    "v": "v0.3.17"
    }
   ]
  },
@@ -659,25 +659,30 @@
  },
  "board-game-studio": {
   "created": "2026-12-15T09:23:40Z",
-  "date": "2026-12-22T10:52:57Z",
-  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.15.2/BoardGameStudio-Setup-1.15.2.exe",
-  "downloads": 73,
-  "downloadsLatest": 5,
-  "file": "BoardGameStudio-Setup-1.15.2.exe",
+  "date": "2026-12-22T15:28:23Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.16.0/BoardGameStudio-Setup-1.16.0.exe",
+  "downloads": 76,
+  "downloadsLatest": 3,
+  "file": "BoardGameStudio-Setup-1.16.0.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- **Fix / Fix all / Tell the AI what's wrong / the test-fix rounds are much faster on Game Maker games.** The AI used to\n  write the whole design again for every change (all cards with their special rules, thousands of words: 30–40 minutes\n  with a 27B model on a PC). Now it answers with only what changes (e.g. 5 card counts), which the Studio merges into\n  the design; the special rules of cards it does not touch are kept. The log shows what changed.\n- **Fewer false \"differs from the rulebook\" items about card counts:** the checker read \"0 (1 from 5 players)\" as \"no\n  copies\". The game is now described in plain words (\"0 copies with 2–4 players, 1 copy with 5–8 players\").\n- **Reaction cards in Game Maker games** (Love Letter's Assassin: \"if a player chooses you with a Guard…\"): a special\n  card whose rule uses `chooser` / `by` now runs when its holder is chosen (`onChosen`) instead of crashing every game\n  with \"Unknown name 'chooser'\" (the games never ended). The AI is told how to write such cards, the quick fixer moves\n  them without the AI, and the rules check says where `chooser` / `by` may be used.",
+  "notes": "- **Rule tests from the rulebook.** After writing the rules, the AI writes checks that every computer test game must\n  pass: the number of cards for each number of players, the set-up, hand limits, how a round and the game end, who\n  wins, and that every special card really does something. A failed check is a problem the fix rounds work on, just\n  like a game that never ends; a check that does not work itself is taken out by itself (`autobuild\\rule-tests.json`).\n- **The AI looks for the cause before it fixes.** In every fix round the AI first uses test tools: play games with a\n  chosen number of players, search what happened in their logs, look at a game at any turn (all zones, variables,\n  the open choice, the values of its own expressions), read any part of the rules, and try out its own checks. Then it\n  changes the rules with what it found. It can also find that a rule test is itself wrong.\n- **Better reports when a test game fails:** the last log lines before it went wrong, the choice that was open, a\n  choice that keeps coming back (a game that never ends), and the parts of the rules that never happened in any game.\n- **One card at a time:** when the problem is inside one special card of a Game Maker game, only that card's rule is\n  written again.\n- **A rule that keeps failing is asked about.** After two fix rounds on the same problem the Studio shows it with what\n  the AI found, its proposed fix and the 📖 rulebook page: fix it like this, the check is wrong, leave it, or type what\n  the rule really says. (Untick *Ask me when the rulebook is unclear* to let the AI decide.)\n- **A separate AI for the rules** (Settings → AI): the built-in AI keeps reading the rulebook, the pictures and doing\n  the checks, while an online AI (your key) writes and fixes the rules — a few cents per game for much better rules.\n- **Tested examples for the AI:** 26 small rule examples, each taken from a sample game that passes the computer\n  tests (guess a card, compare hands, swap hands, reactions, skip/reverse, wild colour, drafting, keep-and-reroll dice,\n  score sheets, markets and trading, team votes, monsters that chase, dice combat, lines on a grid, routes…). The AI\n  gets the 2–3 that fit the card or problem it is writing (`docs\\patterns.json`).\n- **Four new ready-made game types:** lines on a grid (tic-tac-toe, Connect Four, Gomoku), dice with a score sheet\n  (Yahtzee), drafting (Sushi Go), hidden teams with missions (The Resistance). 14 game types in all.\n- The built-in AI's answers can now have a length limit (shorter, faster answers while it investigates).\n- Rule tests that name things the rules do not have (a piece, zone or card id, a function) are left out when they are\n  written, so no fix round chases a problem that is not there.\n- When the rulebook clearly reads like one of the new game types (in a row / column / diagonal; score sheet / reroll;\n  pass the rest; mission / vote / team) and the AI chose another type, the Studio uses the right one and says so.\n- Fixed: the example picker of 1.15 matched parts of words (\"route\" in \"throughout\", \"city\" in \"CityState\") — it gave\n  the Love Letter Premium rulebook a train-routes example. Whole words only now.\n- Fixed: a changes-only design answer that put \"remove\" or \"cards\" inside \"set\" changed nothing (now understood).\n- The special-card writer's question is about a third shorter (no full Love Letter game in it any more — it gets the\n  matching tested examples instead): faster, and it fits a smaller AI memory.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.15.2",
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.16.0",
   "screenshots": [
    "docs/screenshots/home.png",
    "docs/screenshots/phone-games.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 55297741,
+  "size": 55365444,
   "stars": 0,
-  "version": "1.15.2",
+  "version": "1.16.0",
   "versions": [
+   {
+    "d": "2026-12-22T15:28:23Z",
+    "n": 3,
+    "v": "1.16.0"
+   },
    {
     "d": "2026-12-22T10:52:57Z",
     "n": 5,
@@ -2019,7 +2024,7 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-22T10:18:44Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.93/LocalMind-x64-Setup-2.26.93.exe",
-  "downloads": 13,
+  "downloads": 11,
   "downloadsLatest": 6,
   "file": "LocalMind-x64-Setup-2.26.93.exe",
   "forks": 0,
@@ -2047,7 +2052,7 @@
    },
    {
     "d": "2026-11-25T01:56:11Z",
-    "n": 3,
+    "n": 1,
     "v": "engines-cuda13"
    }
   ]
