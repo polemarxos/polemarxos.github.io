@@ -1,6 +1,15 @@
 {
  "adbait": [
   {
+   "d": "2026-12-22T10:57:41Z",
+   "file": "AdBait.apk",
+   "notes": "## What's new\n- Meta Pixel (fbevents.js on connect.facebook.net) moved from Trackers and Ads in web pages to \"Ads on ordinary servers\": the big lists block only that file, not the whole server, because Facebook Login, Like/Share buttons and comments load from it. Only HTTPS filtering can block it.\n- Hidden names: the random names under appsflyersdk.com and kochava.com were replaced by adsmeasurement.com and trackvoluum.com (Voluum). A random-name test now only uses domains that answer DNS for any name and that AdGuard DNS filter plus at least one more big list (EasyPrivacy, HaGeZi Pro, OISD, Peter Lowe) block as a whole.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 6846827,
+   "url": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.3.2/AdBait.apk",
+   "v": "v1.3.2"
+  },
+  {
    "d": "2026-12-22T10:36:27Z",
    "file": "AdBait.apk",
    "notes": "## What's new\n- Appodeal is now tested at rri.appodeal.com: the old address didn't answer even without an ad blocker, so it always looked blocked.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
@@ -1047,6 +1056,15 @@
   }
  ],
  "board-game-studio": [
+  {
+   "d": "2026-12-22T10:52:57Z",
+   "file": "BoardGameStudio-Setup-1.15.2.exe",
+   "notes": "- **Fix / Fix all / Tell the AI what's wrong / the test-fix rounds are much faster on Game Maker games.** The AI used to\n  write the whole design again for every change (all cards with their special rules, thousands of words: 30–40 minutes\n  with a 27B model on a PC). Now it answers with only what changes (e.g. 5 card counts), which the Studio merges into\n  the design; the special rules of cards it does not touch are kept. The log shows what changed.\n- **Fewer false \"differs from the rulebook\" items about card counts:** the checker read \"0 (1 from 5 players)\" as \"no\n  copies\". The game is now described in plain words (\"0 copies with 2–4 players, 1 copy with 5–8 players\").\n- **Reaction cards in Game Maker games** (Love Letter's Assassin: \"if a player chooses you with a Guard…\"): a special\n  card whose rule uses `chooser` / `by` now runs when its holder is chosen (`onChosen`) instead of crashing every game\n  with \"Unknown name 'chooser'\" (the games never ended). The AI is told how to write such cards, the quick fixer moves\n  them without the AI, and the rules check says where `chooser` / `by` may be used.",
+   "pre": false,
+   "size": 55297741,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.15.2/BoardGameStudio-Setup-1.15.2.exe",
+   "v": "1.15.2"
+  },
   {
    "d": "2026-12-22T10:27:40Z",
    "file": "BoardGameStudio-Setup-1.15.1.exe",
