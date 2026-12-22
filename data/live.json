@@ -1,29 +1,34 @@
 {
  "adbait": {
   "created": "2026-12-21T17:12:38Z",
-  "date": "2026-12-22T08:36:21Z",
-  "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.1.1/AdBait.apk",
-  "downloads": 11,
+  "date": "2026-12-22T09:12:57Z",
+  "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.2.0/AdBait.apk",
+  "downloads": 15,
   "downloadsLatest": 0,
   "file": "AdBait.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- An answer that the ad blocker writes itself no longer counts as \"got through\". Blockers with HTTPS filtering (AdGuard, Aspida) can answer for an ad server with a harmless stand-in file, an empty answer or a refusal: AdBait now reads the answer and counts these as blocked. It knows the stand-in files of uBlock Origin and AdGuard (99 files).\n- Ads in web pages: known ad scripts now really run, each in a closed frame (no pop-ups, no navigation, no access to the page), and count as \"got through\" only when the real script ran; a stand-in counts as blocked.\n- DoubleClick is now tested with its 16×16 icon (blockers answer other DoubleClick requests with an empty file, which can't be told apart), Xandr with its ad script ast.js and PropellerAds with robots.txt. The DoubleClick ad_status.js check was removed: a stand-in does exactly what the real file does.\n- The browser test page uses exactly the same list and the same checks as the app.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- The blocker you test is now recorded correctly. Android doesn't tell other apps which app runs the VPN, so before a test you pick it on the Test tab (installed blockers first, or any name); a blocker that filters HTTPS is also recognised from its certificate. Until now every report said \"Aspida\" when Aspida was just installed.\n- You can change the blocker of an old report, and every report card shows its blocker.\n- Tap a report to open it on the Test and Ads tabs, with the Report and Report for AI buttons there.\n- Compare two reports: score and groups side by side, and only the tests whose result changed. Copy or share it.\n- \"Where points were lost\": the groups that cost the most points, also in both reports.\n- The browser test page can keep its last 20 results (in that browser only), open them again and compare two, and you can write the blocker you test there too.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-AdBait/releases/tag/v1.1.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-AdBait/releases/tag/v1.2.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 6597047,
+  "size": 6824915,
   "stars": 0,
-  "version": "v1.1.1",
+  "version": "v1.2.0",
   "versions": [
    {
-    "d": "2026-12-22T08:36:21Z",
+    "d": "2026-12-22T09:12:57Z",
     "n": 0,
+    "v": "v1.2.0"
+   },
+   {
+    "d": "2026-12-22T08:36:21Z",
+    "n": 4,
     "v": "v1.1.1"
    },
    {
