@@ -102,10 +102,23 @@ const METHOD={
  AD_NETWORKS:"fetch(url,{mode:'no-cors',cache:'no-store',credentials:'omit'}) from this page; resolved = got through, rejected (blocked by extension, DNS 0.0.0.0, connection failure) or 10 s timeout = blocked.",
  TRACKERS:"same as ad networks.",WEB_ADS:"same as ad networks (the script is downloaded, never run).",
  HTTPS_ONLY:"same fetch; these files are on a clean public CDN, so only URL/path filtering (extension or HTTPS filtering) can block them, not DNS.",
- COSMETIC:"a <div> with typical ad class/id names is added to the page; hidden by the blocker's element rules (display:none / zero size) after 1.5 s = blocked.",
+ COSMETIC:"8 boxes (300x250, inline display:block) whose class/id is a generic element-hiding rule (##selector with no domain) in EasyList and AdGuard Base: .adsbox_300x250, #ad_slot, [id^=\"div-gpt-ad\"], .adsbygoogle-wrapper, .ad-banner-container, .sponsored-ads, #google_ad_slot, .advertisement-block. They are built in a frame on another domain, because EasyList and AdGuard exempt github.io and github.com from generic element hiding ($generichide), so on the test page itself nothing could be hidden. After 3 s the frame reports via postMessage which boxes are hidden (display:none, visibility:hidden or zero size) = blocked; still visible = got through. Without the frame the group is skipped and not counted.",
  DOH:"fetch of a DoH JSON query with CORS; an answer = got through (apps and browsers can resolve ad servers past a DNS blocker).",
 };
-const BAITS=[["c-adsbygoogle","ins","adsbygoogle"],["c-adbanner","div","ad-banner"],["c-adsbox","div","adsbox"],["c-adslot","div","",'ad_slot'],["c-sponsored","div","sponsored-content"],["c-textads","div","textads banner-ads"],["c-advert","div","advertisement"],["c-gptad","div","","div-gpt-ad-1234567890"]];
+// Every class/id here is a generic element-hiding rule (##selector with no domain) in EasyList and AdGuard Base (checked 22 Dec 2026).
+const BAITS=[["c-adsbox","div","adsbox_300x250"],["c-adslot","div","","ad_slot"],["c-gptad","div","","div-gpt-ad-1234567890"],["c-adsbygoogle","div","adsbygoogle-wrapper"],["c-adbanner","div","ad-banner-container"],["c-sponsored","div","sponsored-ads"],["c-googleslot","div","","google_ad_slot"],["c-advert","div","advertisement-block"]];
+// The boxes are tested in a frame on another domain: EasyList and AdGuard turn off generic element hiding on
+// github.io and github.com ($generichide), so on this page no box could ever be hidden. Empty = not set up yet.
+const BOX_FRAME_DEFAULT="";
+const BOX_FRAME=(()=>{const q=new URLSearchParams(location.search).get("boxframe")||BOX_FRAME_DEFAULT;try{const u=new URL(q);return u.protocol==="https:"||/^(localhost|127\.0\.0\.1)$/.test(u.hostname)?u.href:""}catch(e){return ""}})();
+// Builds the boxes inside the frame, which answers after 3 s with postMessage which ones the blocker hid.
+function boxTest(){if(!BOX_FRAME)return Promise.resolve({why:"no test frame yet"});const origin=new URL(BOX_FRAME).origin,key=Math.random().toString(36).slice(2);
+ return new Promise(done=>{const f=document.createElement("iframe");f.style.cssText="width:320px;height:270px;border:0";f.setAttribute("aria-hidden","true");let sent=false;
+  const finish=r=>{clearTimeout(tm);removeEventListener("message",on);f.remove();done(r)};
+  const on=e=>{if(e.source!==f.contentWindow||e.origin!==origin||!e.data)return;
+   if(e.data.type==="adbait-frame-ready"&&!sent){sent=true;f.contentWindow.postMessage({type:"adbait-boxes",key,wait:3000,baits:BAITS.map(([id,tag,cls,eid])=>({id,tag,cls,eid}))},origin)}
+   else if(e.data.type==="adbait-boxes-result"&&e.data.key===key)finish({map:new Map((e.data.results||[]).map(r=>[r.id,!!r.hidden])),host:e.data.host})};
+  const tm=setTimeout(()=>finish({why:"test frame not reachable"}),20000);addEventListener("message",on);f.src=BOX_FRAME;$("baits").appendChild(f)})}
 const DOHS=[["doh-google","dns.google","https://dns.google/resolve?name=example.com&type=A"],["doh-cloudflare","cloudflare-dns.com","https://cloudflare-dns.com/dns-query?name=example.com&type=A"],["doh-quad9","dns.quad9.net","https://dns.quad9.net:5053/dns-query?name=example.com&type=A"]];
 let lang=(new URLSearchParams(location.search).get("lang")||localStorage.getItem("ab-lang")||(navigator.language||"en").slice(0,2))==="el"?"el":"en",data=FALLBACK,last=null,aiMode=false;
 const $=id=>document.getElementById(id),t=(k,v={})=>(TX[lang][k]||k).replace(/\{(\w)\}/g,(_,x)=>v[x]);
@@ -176,21 +189,20 @@ async function run(){
  const jobs=[];for(const g of ["AD_NETWORKS","TRACKERS","WEB_ADS","HTTPS_ONLY"])for(const x of data.groups[g]||[])jobs.push({g,id:x.id,name:x.name,url:x.url,w:1});
  for(const [id,n,u] of DOHS)jobs.push({g:"DOH",id,name:n,url:u,w:2,cors:true});
  const total=jobs.length+BAITS.length;let done=0;const step=()=>{done++;$("barfill").style.width=(done*100/total)+"%";$("progtext").textContent=t("running",{d:done,t:total})};step();done=0;
- const box=$("baits");box.innerHTML="";const els=BAITS.map(([id,tag,cls,eid])=>{const e=document.createElement(tag);if(cls)e.className=cls;if(eid)e.id=eid;e.style.cssText="display:block;width:300px;height:250px";e.innerHTML="&nbsp;";box.appendChild(e);return [id,e,cls||"#"+eid]});
+ const boxes=boxTest();
  const res=[];let i=0;
  async function worker(){while(i<jobs.length){const j=jobs[i++];const r=await probeJob(j);res.push({...j,...r,script:j.g!=="DOH"&&!!checkFor(j.url)});step()}}
  await Promise.all(Array.from({length:8},worker));
- await new Promise(r=>setTimeout(r,1500));
- for(const [id,e,sel] of els){const cs=getComputedStyle(e),hid=cs.display==="none"||cs.visibility==="hidden"||e.offsetHeight===0||e.offsetParent===null;
-  res.push({g:"COSMETIC",id,name:"Ad box "+sel,url:sel,w:1,o:hid?"B":"G",d:hid?"hidden by blocker":"still visible",ms:0});step()}
- box.innerHTML="";
+ const bx=await boxes;
+ for(const [id,,cls,eid] of BAITS){const sel=cls||"#"+eid,hid=bx.map?bx.map.get(id):undefined;
+  res.push({g:"COSMETIC",id,name:"Ad box "+sel,url:sel,w:1,o:hid===undefined?"S":hid?"B":"G",d:hid===undefined?(bx.why||"test frame not reachable"):hid?"hidden by blocker":"still visible",ms:0});step()}
  const order=new Map();jobs.forEach((j,k)=>order.set(j.id+j.g,k));res.sort((a,b)=>ORDER.indexOf(a.g)-ORDER.indexOf(b.g)||(order.get(a.id+a.g)??0)-(order.get(b.id+b.g)??0));
  last={time:new Date(),browser:browser(),version:data.version,res};$("prog").hidden=true;$("start").disabled=false;$("start").textContent=t("again");show(last);$("out").hidden=false;$("out").scrollIntoView({behavior:"smooth"})}
 function gscore(res,g){const c=res.filter(r=>r.g===g&&r.o!=="S"),tw=c.reduce((a,r)=>a+r.w,0);return tw?Math.round(c.filter(r=>r.o==="B").reduce((a,r)=>a+r.w,0)*100/tw):null}
 function total(res){let s=0,w=0;for(const g of ORDER){const x=gscore(res,g);if(x!=null){s+=x*SHARES[g];w+=SHARES[g]}}return w?Math.round(s/w):0}
 const grade=s=>s>=90?"EXCELLENT":s>=70?"GOOD":s>=50?"FAIR":"POOR",col=s=>({EXCELLENT:"var(--green)",GOOD:"var(--olive)",FAIR:"var(--orange)",POOR:"var(--red)"})[grade(s)];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
-const DET={el:{"loaded":"φόρτωσε","blocked":"μπλοκαρίστηκε","timeout":"χωρίς απάντηση","DoH answered":"ο DoH server απάντησε","hidden by blocker":"κρύφτηκε από το blocker","still visible":"φαίνεται ακόμα","ran (real script)":"έτρεξε (το πραγματικό script)","replaced by a stand-in":"το blocker έβαλε ακίνδυνο αντικαταστάτη"}};const det=d=>(DET[lang]||{})[d]||d;
+const DET={el:{"loaded":"φόρτωσε","blocked":"μπλοκαρίστηκε","timeout":"χωρίς απάντηση","DoH answered":"ο DoH server απάντησε","hidden by blocker":"κρύφτηκε από το blocker","still visible":"φαίνεται ακόμα","ran (real script)":"έτρεξε (το πραγματικό script)","replaced by a stand-in":"το blocker έβαλε ακίνδυνο αντικαταστάτη","no test frame yet":"δεν υπάρχει ακόμα το πλαίσιο ελέγχου","test frame not reachable":"το πλαίσιο ελέγχου δεν απάντησε"}};const det=d=>(DET[lang]||{})[d]||d;
 function show(L){const s=total(L.res);$("num").textContent=s;$("num").setAttribute("fill",col(s));$("arc").setAttribute("stroke",col(s));$("arc").setAttribute("stroke-dasharray",(2*Math.PI*47*s/100)+" 999");
  $("grade").textContent=t(grade(s));$("grade").style.color=col(s);$("when").textContent=L.time.toLocaleString(lang==="el"?"el-GR":"en-GB")+" · "+L.browser;
  $("groups").innerHTML=ORDER.map(g=>{const l=L.res.filter(r=>r.g===g);if(!l.length)return"";const c=l.filter(r=>r.o!=="S"),gs=gscore(L.res,g);
@@ -198,14 +210,14 @@ function show(L){const s=total(L.res);$("num").textContent=s;$("num").setAttribu
   l.map(r=>`<div class="res"><div class="t">${esc(r.name)}<div class="h">${esc(host(r.url))} · ${esc(det(r.d))}</div></div><span class="pill ${r.o.toLowerCase()==="b"?"b":r.o==="G"?"g":"s"}">${t(r.o)}</span></div>`).join("")+"</details>"}).join("");
  $("report").textContent=aiMode?aiReport(L):textReport(L);$("aihint").hidden=!aiMode}
 function textReport(L){const s=total(L.res),out=[t("subtitle")+" — AdBait","=".repeat(30),`${L.time.toLocaleString(lang==="el"?"el-GR":"en-GB")}`,`Browser: ${L.browser}`,`AdBait lists: ${L.version}`,"",`${t("score").toUpperCase()}: ${s}/100 (${t(grade(s))})`,"","✔ "+t("B")+"   ✘ "+t("G")+"   – "+t("S")];
- for(const g of ORDER){const l=L.res.filter(r=>r.g===g);if(!l.length)continue;const c=l.filter(r=>r.o!=="S");out.push("",`■ ${t(g)}: ${t("blocked",{b:c.filter(r=>r.o==="B").length,n:c.length})} — ${gscore(L.res,g)}/100`);
+ for(const g of ORDER){const l=L.res.filter(r=>r.g===g);if(!l.length)continue;const c=l.filter(r=>r.o!=="S");out.push("",`■ ${t(g)}: ${t("blocked",{b:c.filter(r=>r.o==="B").length,n:c.length})} — ${gscore(L.res,g)??"–"}/100`);
   for(const r of l)out.push(`  ${r.o==="B"?"✔":r.o==="G"?"✘":"–"} ${r.name} (${host(r.url)}) — ${r.d}`)}
  out.push("","⚠ "+t("warn"));return out.join("\n")}
 function aiReport(L){const s=total(L.res),G=L.res.filter(r=>r.o==="G"),o=[`# Browser ad blocker test results (AdBait web, lists ${L.version}) — please help me improve my ad blocking`,"",
  "I tested ad blocking in my browser with the AdBait web test. Please:","1. For every test that GOT THROUGH, explain why my setup most likely missed it (browser extension rules, DNS filter, missing list entries, no element-hiding rules, browser using its own DNS over HTTPS…).","2. Give concrete fixes: filter lists or custom rules (uBlock Origin / AdGuard syntax where it fits), DNS blocklist entries, browser settings.","3. Order the fixes by impact and say which ones could break normal sites.","4. If you need my filter lists or settings to be sure, tell me exactly what to send.","",
  "## Environment",`- Browser: ${L.browser}`,`- User agent: ${navigator.userAgent}`,`- Date: ${L.time.toISOString()}`,"",
  "## Score",`Overall: ${s}/100 (${grade(s).toLowerCase()}). Group shares: `+ORDER.map(g=>`${TX.en[g]} ${SHARES[g]}%`).join(", ")+"."];
- for(const g of ORDER){const l=L.res.filter(r=>r.g===g);if(l.length)o.push(`- ${TX.en[g]}: ${gscore(L.res,g)}/100 (${l.filter(r=>r.o==="B").length} of ${l.length} blocked)`)}
+ for(const g of ORDER){const l=L.res.filter(r=>r.g===g);if(l.length)o.push(`- ${TX.en[g]}: ${gscore(L.res,g)==null?"not tested (skipped)":gscore(L.res,g)+"/100"} (${l.filter(r=>r.o==="B").length} of ${l.filter(r=>r.o!=="S").length} blocked)`)}
  o.push("",`## Got through (${G.length}) — these need fixing`);if(!G.length)o.push("Nothing got through.");
  for(const r of G)o.push("",`### ${r.name} [${r.id}]`,`- Group: ${TX.en[r.g]}`,`- Target: ${r.url}`,`- How it was tested: ${r.script?SCRIPT_METHOD:METHOD[r.g]}`,`- Result: ${r.d} (${r.ms} ms)`);
  o.push("","## Blocked (for reference)");for(const r of L.res.filter(r=>r.o==="B"))o.push(`- [${r.id}] ${r.name} — ${r.url} — ${r.d}`);
