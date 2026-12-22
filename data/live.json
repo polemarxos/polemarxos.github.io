@@ -1442,17 +1442,17 @@
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-21T18:22:07Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.21.0/Faros.apk",
-  "downloads": 118,
-  "downloadsLatest": 6,
+  "date": "2026-12-22T04:48:54Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.22.1/Faros.apk",
+  "downloads": 121,
+  "downloadsLatest": 0,
   "file": "Faros.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Pharmacy areas: each area's point is now where its own pharmacies are (median of up to 6 of them on vrisko's maps; the town's map point only settles pharmacies that disagree) — 375 of 379 areas, the other 4 have no pharmacy position yet\n- The area list is rebuilt every week (workflow \"Pharmacy areas\") and the app downloads it once a week, so changes reach phones without a new version\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Instant earthquake alerts follow the source chosen in Settings: University of Athens (topic faros_q_uoa, new on the server) or EMSC (faros_q). The server helper must be reinstalled once to send the University of Athens alerts\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.21.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.22.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -1463,10 +1463,20 @@
    "store/screenshots/7.png",
    "store/screenshots/8.png"
   ],
-  "size": 5032970,
+  "size": 5035602,
   "stars": 0,
-  "version": "v1.21.0",
+  "version": "v1.22.1",
   "versions": [
+   {
+    "d": "2026-12-22T04:48:54Z",
+    "n": 0,
+    "v": "v1.22.1"
+   },
+   {
+    "d": "2026-12-22T04:23:26Z",
+    "n": 3,
+    "v": "v1.22.0"
+   },
    {
     "d": "2026-12-21T18:22:07Z",
     "n": 6,
