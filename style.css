@@ -428,3 +428,4 @@ ol.vers { margin: 2px 0; padding: 0; list-style: none; columns: 2 340px; column-
 .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin: 0 4px 0 10px; vertical-align: -1px; }
 .muted { color: var(--muted); }
 .stats small.moved { margin-left: 6px; color: var(--muted); font-size: 12px; }
+.note.portable-note { border-left: 3px solid var(--accent); padding-left: 10px; color: var(--text); }

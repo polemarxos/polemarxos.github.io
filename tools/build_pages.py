@@ -43,6 +43,7 @@ T = {
         "for": "για",
         "note_win": "Οι εφαρμογές δεν έχουν ψηφιακή υπογραφή, οπότε τα Windows μπορεί να δείξουν «Τα Windows προστάτευσαν τον υπολογιστή σας». Πάτα «Περισσότερες πληροφορίες» → «Εκτέλεση οπωσδήποτε».",
         "note_android": "Για να εγκαταστήσεις το APK, άνοιξέ το από το κινητό και επίτρεψε την εγκατάσταση από αυτή την πηγή όταν σου το ζητήσει.",
+        "portable_note": "Δεν έχει εγκατάσταση: βάλ' το σε δικό του φάκελο (π.χ. C:\\Programs\\{name}) και άνοιξέ το από εκεί, όχι από τις Λήψεις. Το πρόγραμμα φτιάχνει δίπλα του τα αρχεία και τους φακέλους που χρειάζεται.",
         "alpha_note": "Έκδοση alpha: το παιχνίδι είναι σε πρώιμη ανάπτυξη, οπότε μπορεί να έχει bugs και να λείπουν πράγματα.",
         "screenshot_of": "Screenshot του",
         "other_lang": "EN",
@@ -69,8 +70,8 @@ T = {
         "a_free": "Ναι. Είναι δωρεάν, χωρίς διαφημίσεις, και ο κώδικάς της είναι ανοιχτός στο GitHub.",
         "q_install": "Πώς την εγκαθιστώ;",
         "a_install_setup": "Κατεβάζεις το {file}, το ανοίγεις και ακολουθείς τα βήματα του προγράμματος εγκατάστασης.",
-        "a_install_zip": "Κατεβάζεις το {file}, το αποσυμπιέζεις σε έναν φάκελο και ανοίγεις το πρόγραμμα από εκεί. Δεν χρειάζεται εγκατάσταση.",
-        "a_install_exe": "Κατεβάζεις το {file} και το ανοίγεις. Είναι ένα αρχείο, δεν χρειάζεται εγκατάσταση.",
+        "a_install_zip": "Κατεβάζεις το {file}, το αποσυμπιέζεις σε έναν φάκελο και ανοίγεις το πρόγραμμα από εκεί. Δεν χρειάζεται εγκατάσταση. Βάλε τον φάκελο κάπου μόνιμα, π.χ. στο C:\\Programs, όχι στις Λήψεις: το πρόγραμμα φτιάχνει δίπλα του τα αρχεία και τους φακέλους που χρειάζεται.",
+        "a_install_exe": "Κατεβάζεις το {file} και το ανοίγεις. Είναι ένα αρχείο, δεν χρειάζεται εγκατάσταση. Βάλ' το πρώτα σε δικό του φάκελο, π.χ. C:\\Programs\\{name}, όχι στις Λήψεις: το πρόγραμμα φτιάχνει δίπλα του τα αρχεία και τους φακέλους που χρειάζεται.",
         "a_install_apk": "Ανοίγεις αυτή τη σελίδα από το κινητό, πατάς «Λήψη APK» και ανοίγεις το αρχείο που κατέβηκε. Αν το κινητό ρωτήσει, επιτρέπεις την εγκατάσταση από αυτή την πηγή.",
         "q_smartscreen": "Γιατί τα Windows λένε «Τα Windows προστάτευσαν τον υπολογιστή σας»;",
         "a_smartscreen": "Γιατί το πρόγραμμα δεν έχει ψηφιακή υπογραφή, που κοστίζει. Πατάς «Περισσότερες πληροφορίες» και μετά «Εκτέλεση οπωσδήποτε». Ο κώδικας είναι δημόσιος στο GitHub για όποιον θέλει να τον ελέγξει.",
@@ -93,8 +94,8 @@ T = {
         "android_os": "Android {v} ή νεότερο",
         "android_any": "Android",
         "inst_setup": "Με πρόγραμμα εγκατάστασης",
-        "inst_exe": "Δεν χρειάζεται, ένα αρχείο που το ανοίγεις",
-        "inst_zip": "Δεν χρειάζεται, αποσυμπιέζεις τον φάκελο και το ανοίγεις",
+        "inst_exe": "Δεν χρειάζεται, ένα αρχείο που το ανοίγεις. Βάλ' το σε δικό του φάκελο",
+        "inst_zip": "Δεν χρειάζεται, αποσυμπιέζεις σε δικό του φάκελο και το ανοίγεις",
         "inst_apk": "Ανοίγεις το APK στο κινητό",
         "theme": "Αλλαγή θέματος",
         "rss_title": "polemarxos · νέες εφαρμογές και εκδόσεις",
@@ -125,6 +126,7 @@ T = {
         "for": "for",
         "note_win": "The apps aren't code-signed, so Windows may say \"Windows protected your PC\". Click \"More info\" → \"Run anyway\".",
         "note_android": "To install the APK, open it on your phone and allow installs from that source when asked.",
+        "portable_note": "No installer: put it in its own folder (e.g. C:\\Programs\\{name}) and run it from there, not from Downloads. The program creates the files and folders it needs next to itself.",
         "alpha_note": "Alpha version: the game is in early development, so expect bugs and missing content.",
         "screenshot_of": "Screenshot of",
         "other_lang": "ΕΛ",
@@ -151,8 +153,8 @@ T = {
         "a_free": "Yes. It's free, with no ads, and its source code is open on GitHub.",
         "q_install": "How do I install it?",
         "a_install_setup": "Download {file}, open it and follow the setup steps.",
-        "a_install_zip": "Download {file}, unzip it to a folder and run the program from there. No installation needed.",
-        "a_install_exe": "Download {file} and run it. It's a single file, no installation needed.",
+        "a_install_zip": "Download {file}, unzip it to a folder and run the program from there. No installation needed. Keep the folder somewhere permanent, e.g. C:\\Programs, not in Downloads: the program creates the files and folders it needs next to itself.",
+        "a_install_exe": "Download {file} and run it. It's a single file, no installation needed. Put it in its own folder first, e.g. C:\\Programs\\{name}, not in Downloads: the program creates the files and folders it needs next to itself.",
         "a_install_apk": "Open this page on your phone, tap \"Download APK\" and open the downloaded file. If the phone asks, allow installs from that source.",
         "q_smartscreen": "Why does Windows say \"Windows protected your PC\"?",
         "a_smartscreen": "Because the program isn't code-signed, which costs money. Click \"More info\" and then \"Run anyway\". The source code is public on GitHub for anyone who wants to check it.",
@@ -175,8 +177,8 @@ T = {
         "android_os": "Android {v} or newer",
         "android_any": "Android",
         "inst_setup": "Setup program",
-        "inst_exe": "Not needed, a single file you run",
-        "inst_zip": "Not needed, unzip the folder and run it",
+        "inst_exe": "Not needed, a single file you run. Put it in its own folder",
+        "inst_zip": "Not needed, unzip it to its own folder and run it",
         "inst_apk": "Open the APK on your phone",
         "theme": "Switch theme",
         "rss_title": "polemarxos · new apps and releases",
@@ -613,7 +615,7 @@ def faq_items(app, live, lang):
             inst = t["a_install_zip"]
         else:
             inst = t["a_install_exe"]
-        items.append((t["q_install"], inst.format(file=file)))
+        items.append((t["q_install"], inst.format(file=file, name=app["name"])))
     if win:
         items.append((t["q_smartscreen"], t["a_smartscreen"]))
     for qa in app.get("faq") or []:
@@ -758,6 +760,9 @@ def build_app(cfg, live, app, lang):
     extra_faq = {"@context": "https://schema.org", "@type": "FAQPage",
                  "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
     out[0] = out[0].replace("</head>", f'<script type="application/ld+json">{json.dumps(extra_faq, ensure_ascii=False)}</script>\n</head>', 1)
+    pf = ((live.get(app["id"]) or {}).get("file") or "").lower()
+    if app["platform"] == "windows" and pf and not (pf.endswith(".msi") or "setup" in pf or "install" in pf):
+        out.append(f'<p class="note portable-note">{e(t["portable_note"].format(name=app["name"].split(" (")[0]))}</p>')
     if app.get("badge") == "alpha":
         out.append(f'<p class="note alpha-note">{e(t["alpha_note"])}</p>')
     out.append(f'<p class="note">{e(t["note_android"] if app["platform"] == "android" else t["note_win"])}</p>\n</main>')
