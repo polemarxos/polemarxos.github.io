@@ -176,6 +176,9 @@ def discover(owner, known, hidden):
             break
         for r in repos:
             name = r["name"]
+            # "unlisted" or "wip" topic on GitHub = not finished yet, keep it off the site
+            if set(t.lower() for t in r.get("topics") or []) & {"unlisted", "wip"}:
+                continue
             if r.get("private") or r.get("fork") or r.get("archived") or name in known or name in hidden:
                 continue
             rel = api(f"/repos/{owner}/{name}/releases/latest")
