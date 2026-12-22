@@ -1014,7 +1014,7 @@
       "features": {
         "el": [
           "Φαρμακεία και νοσοκομεία, με κλήση και οδηγίες με ένα πάτημα· αν στην περιοχή σου είναι ανοιχτά λίγα, προστίθενται αυτόματα οι κοντινές",
-          "Σεισμοί από το Πανεπιστήμιο Αθηνών (ή το EMSC), μεγάλες φωτιές και προειδοποιήσεις για τον καιρό, με χάρτη, για όλη την Ελλάδα ή μόνο κοντά σου",
+          "Σεισμοί από το Πανεπιστήμιο Αθηνών (ή το EMSC), με την απόσταση από την πιο κοντινή πόλη, μεγάλες φωτιές και προειδοποιήσεις για τον καιρό, με χάρτη, για όλη την Ελλάδα ή μόνο κοντά σου",
           "Φωτιές με χρώμα ανάλογα με το πόσο δυνατές είναι, και τι υπάρχει στο σημείο",
           "Όλες οι παραλίες με Γαλάζια Σημαία, με μποφόρ, κύμα και πρόταση πού να πας",
           "Ειδοποίηση για κάθε απεργία",
@@ -1026,7 +1026,7 @@
         ],
         "en": [
           "Pharmacies and hospitals, call or get directions in one tap; if few are open in your area, nearby areas are added by themselves",
-          "Earthquakes from the University of Athens (or EMSC), big fires and weather warnings, on a map, for all of Greece or only near you",
+          "Earthquakes from the University of Athens (or EMSC), with the distance from the nearest city, big fires and weather warnings, on a map, for all of Greece or only near you",
           "Fires coloured by how strong they are, and what is at the spot",
           "All Blue Flag beaches with Beaufort wind, waves and a suggestion of where to go",
           "An alert for every strike",
