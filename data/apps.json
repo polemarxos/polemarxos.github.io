@@ -1691,6 +1691,11 @@
       ],
       "seo": {
         "en": "Free Greek idle tycoon game for Android"
+      },
+      "video": {
+        "src": "videos/gyros.mp4",
+        "poster": "videos/gyros.jpg",
+        "tall": true
       }
     },
     {

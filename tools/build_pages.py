@@ -734,6 +734,12 @@ def build_app(cfg, live, app, lang):
 </section>''')
     if app.get("moved"):
         out.append(f'<p class="note moved-note">{e(L(app["moved"], lang))}</p>')
+    vid = app.get("video")
+    if vid and not app.get("moved"):
+        v = vid.get(lang) or vid.get("el") if isinstance(vid.get("el"), dict) else vid
+        vcls = "video" + (" tall" if v.get("tall") else "")
+        out.append(f'<section class="{vcls}"><video controls playsinline preload="none" poster="/{e(v["poster"])}" '
+                   f'aria-label="{e(app["name"])} video"><source src="/{e(v["src"])}" type="video/mp4"></video></section>')
     if app.get("moved"):
         pass
     elif shots:
