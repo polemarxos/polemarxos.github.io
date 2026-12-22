@@ -1,26 +1,31 @@
 {
  "adbait": {
   "created": "2026-12-21T17:12:38Z",
-  "date": "2026-12-22T10:57:41Z",
-  "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.3.2/AdBait.apk",
+  "date": "2026-12-22T16:50:07Z",
+  "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.3.3/AdBait.apk",
   "downloads": 31,
-  "downloadsLatest": 4,
+  "downloadsLatest": 0,
   "file": "AdBait.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Meta Pixel (fbevents.js on connect.facebook.net) moved from Trackers and Ads in web pages to \"Ads on ordinary servers\": the big lists block only that file, not the whole server, because Facebook Login, Like/Share buttons and comments load from it. Only HTTPS filtering can block it.\n- Hidden names: the random names under appsflyersdk.com and kochava.com were replaced by adsmeasurement.com and trackvoluum.com (Voluum). A random-name test now only uses domains that answer DNS for any name and that AdGuard DNS filter plus at least one more big list (EasyPrivacy, HaGeZi Pro, OISD, Peter Lowe) block as a whole.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Recommends Aspida, a free firewall, ad blocker and VPN for Android, with a link to it on the Test and Settings tabs (or a button that opens it, if it is installed). The browser test page recommends it too.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-AdBait/releases/tag/v1.3.2",
+  "releaseUrl": "https://github.com/polemarxos/Android-AdBait/releases/tag/v1.3.3",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
    "store/screenshots/3.png"
   ],
-  "size": 6846827,
+  "size": 6848583,
   "stars": 0,
-  "version": "v1.3.2",
+  "version": "v1.3.3",
   "versions": [
+   {
+    "d": "2026-12-22T16:50:07Z",
+    "n": 0,
+    "v": "v1.3.3"
+   },
    {
     "d": "2026-12-22T10:57:41Z",
     "n": 4,
@@ -169,16 +174,16 @@
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
-  "date": "2026-12-22T15:41:06Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.61/AshenCrown-Setup-0.3.61.exe",
-  "downloads": 74,
-  "downloadsLatest": 0,
-  "file": "AshenCrown-Setup-0.3.61.exe",
+  "date": "2026-12-22T16:30:52Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.62/AshenCrown-Setup-0.3.62.exe",
+  "downloads": 80,
+  "downloadsLatest": 3,
+  "file": "AshenCrown-Setup-0.3.62.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "Windows build 0.3.61 from 1ed600cd0b3766ea089b772304c5148085fbbfa1. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+  "notes": "Windows build 0.3.62 from 86caf264e9f2bd12800dc7631c84eec106303eab. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.61",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.62",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -189,13 +194,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 486477518,
+  "size": 486489986,
   "stars": 0,
-  "version": "v0.3.61",
+  "version": "v0.3.62",
   "versions": [
    {
+    "d": "2026-12-22T16:30:52Z",
+    "n": 3,
+    "v": "v0.3.62"
+   },
+   {
     "d": "2026-12-22T15:41:06Z",
-    "n": 0,
+    "n": 3,
     "v": "v0.3.61"
    },
    {
@@ -387,11 +397,6 @@
     "d": "2026-12-15T22:42:55Z",
     "n": 1,
     "v": "v0.3.19"
-   },
-   {
-    "d": "2026-12-15T20:46:35Z",
-    "n": 2,
-    "v": "v0.3.18"
    }
   ]
  },
