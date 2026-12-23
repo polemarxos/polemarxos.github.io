@@ -176,8 +176,8 @@
   "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-23T12:50:30Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.69/AshenCrown-Setup-0.3.69.exe",
-  "downloads": 109,
-  "downloadsLatest": 0,
+  "downloads": 111,
+  "downloadsLatest": 2,
   "file": "AshenCrown-Setup-0.3.69.exe",
   "forks": 0,
   "issues": 0,
@@ -200,7 +200,7 @@
   "versions": [
    {
     "d": "2026-12-23T12:50:30Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.3.69"
    },
    {
@@ -880,21 +880,26 @@
  },
  "cinescout": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-23T11:02:10Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.13.0/CineScout-Setup-1.13.0.exe",
-  "downloads": 81,
-  "downloadsLatest": 25,
-  "file": "CineScout-Setup-1.13.0.exe",
+  "date": "2026-12-23T13:10:52Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.13.1/CineScout-Setup-1.13.1.exe",
+  "downloads": 95,
+  "downloadsLatest": 13,
+  "file": "CineScout-Setup-1.13.1.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Movies that are bigger than the free space can be watched, for example 4 GB on an Android TV with 500 MB free. CineScout sees by itself that the movie does not fit and keeps only a part of it around the place you are watching: at most half of the free space, never more than 1 GB. The rest is loaded again if you jump back. It needs about 160 MB free. Works on Windows too.\n- Android 11: downloads get their subtitles. This version of Android refused the files in the Download folder; they are kept inside the app now.\n- A download whose subtitles could not be fetched at that moment asks for them again.\n- Android 8 and 9, for older TVs; there, downloads are kept inside the app. The same CineScout.apk is for phones, tablets and Android TV.",
+  "notes": "- Android TV: watching no longer fills the storage. The first movie after installing could be loaded whole, although it did not fit, because the free space was not known yet; then the TV warned about its storage and the movie stopped. The space is now measured again right before the movie starts, taken at once, and with little space only about 160 MB are used.\n- If something else fills the storage, the movie waits and goes on by itself when there is room again. Before, it ended.\n- Android: the question \"Is this your computer?\" comes reliably. The app looked for the computer only once, when it opened. Now it goes on looking until it finds it, also when the Wi-Fi connects late or CineScout is opened on the computer afterwards.\n- When Prowlarr answers on the computer but CineScout does not, the app says what to do: open CineScout there, or let this device through the firewall.\n- Windows: CineScout notices when a firewall rule keeps your phone and TV out, and names the rule. Such a rule can appear after an update, because some firewall programs block a program whose file changed. **Connect Android → It doesn't connect** removes it, and says so if another program puts it back.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.13.0",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.13.1",
   "screenshots": [],
-  "size": 91525697,
+  "size": 91524529,
   "stars": 0,
-  "version": "v1.13.0",
+  "version": "v1.13.1",
   "versions": [
+   {
+    "d": "2026-12-23T13:10:52Z",
+    "n": 13,
+    "v": "v1.13.1"
+   },
    {
     "d": "2026-12-23T11:02:10Z",
     "n": 25,
@@ -912,7 +917,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 15,
+    "n": 16,
     "v": "v1.10.0"
    },
    {
@@ -924,21 +929,26 @@
  },
  "cinescout-android": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-23T11:02:10Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.13.0/CineScout.apk",
-  "downloads": 81,
-  "downloadsLatest": 25,
+  "date": "2026-12-23T13:10:52Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.13.1/CineScout.apk",
+  "downloads": 95,
+  "downloadsLatest": 13,
   "file": "CineScout.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "- Movies that are bigger than the free space can be watched, for example 4 GB on an Android TV with 500 MB free. CineScout sees by itself that the movie does not fit and keeps only a part of it around the place you are watching: at most half of the free space, never more than 1 GB. The rest is loaded again if you jump back. It needs about 160 MB free. Works on Windows too.\n- Android 11: downloads get their subtitles. This version of Android refused the files in the Download folder; they are kept inside the app now.\n- A download whose subtitles could not be fetched at that moment asks for them again.\n- Android 8 and 9, for older TVs; there, downloads are kept inside the app. The same CineScout.apk is for phones, tablets and Android TV.",
+  "notes": "- Android TV: watching no longer fills the storage. The first movie after installing could be loaded whole, although it did not fit, because the free space was not known yet; then the TV warned about its storage and the movie stopped. The space is now measured again right before the movie starts, taken at once, and with little space only about 160 MB are used.\n- If something else fills the storage, the movie waits and goes on by itself when there is room again. Before, it ended.\n- Android: the question \"Is this your computer?\" comes reliably. The app looked for the computer only once, when it opened. Now it goes on looking until it finds it, also when the Wi-Fi connects late or CineScout is opened on the computer afterwards.\n- When Prowlarr answers on the computer but CineScout does not, the app says what to do: open CineScout there, or let this device through the firewall.\n- Windows: CineScout notices when a firewall rule keeps your phone and TV out, and names the rule. Such a rule can appear after an update, because some firewall programs block a program whose file changed. **Connect Android → It doesn't connect** removes it, and says so if another program puts it back.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.13.0",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.13.1",
   "screenshots": [],
-  "size": 63752560,
+  "size": 63766172,
   "stars": 0,
-  "version": "v1.13.0",
+  "version": "v1.13.1",
   "versions": [
+   {
+    "d": "2026-12-23T13:10:52Z",
+    "n": 13,
+    "v": "v1.13.1"
+   },
    {
     "d": "2026-12-23T11:02:10Z",
     "n": 25,
@@ -956,7 +966,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 15,
+    "n": 16,
     "v": "v1.10.0"
    },
    {
@@ -1994,8 +2004,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-23T11:56:04Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.8/GyrosOfTheWorld.apk",
-  "downloads": 32,
-  "downloadsLatest": 8,
+  "downloads": 34,
+  "downloadsLatest": 10,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
@@ -2018,7 +2028,7 @@
   "versions": [
    {
     "d": "2026-12-23T11:56:04Z",
-    "n": 8,
+    "n": 10,
     "v": "v0.9.8"
    },
    {
@@ -2250,7 +2260,7 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-22T10:18:44Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.93/LocalMind-x64-Setup-2.26.93.exe",
-  "downloads": 14,
+  "downloads": 13,
   "downloadsLatest": 8,
   "file": "LocalMind-x64-Setup-2.26.93.exe",
   "forks": 0,
@@ -2278,7 +2288,7 @@
    },
    {
     "d": "2026-11-25T01:56:11Z",
-    "n": 2,
+    "n": 1,
     "v": "engines-cuda13"
    }
   ]
@@ -3486,8 +3496,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-20T00:54:29Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.1/SimpleFirewall-Setup-2.14.1.exe",
-  "downloads": 253,
-  "downloadsLatest": 25,
+  "downloads": 255,
+  "downloadsLatest": 27,
   "file": "SimpleFirewall-Setup-2.14.1.exe",
   "forks": 0,
   "issues": 0,
@@ -3506,7 +3516,7 @@
   "versions": [
    {
     "d": "2026-12-20T00:54:29Z",
-    "n": 25,
+    "n": 27,
     "v": "2.14.1"
    },
    {
