@@ -2012,17 +2012,17 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-23T18:29:48Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.0.0/GyrosOfTheWorld.apk",
+  "date": "2026-12-23T20:01:18Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.0.1/GyrosOfTheWorld.apk",
   "downloads": 39,
-  "downloadsLatest": 4,
+  "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Η πρώτη ολόκληρη έκδοση. Ήρθαν η Χαρά στο ταμείο και ο Ηλίας, ο ηλεκτρολόγος που διπλασιάζει τα κέρδη ενός μαγαζιού. Κάθε συγγενής έχει δέκα χαιρετισμούς, η ιστορία διαβάζεται δυνατά, και μπορείς να παίξεις σε παρέα με φίλους με κοινή κατάταξη.\n\n**English:** The first full version. Hara now runs the till, and Ilias the electrician doubles the earnings of a shop. Every relative has ten greetings, the story is read aloud, and you can share a ranking with friends.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Νέος οδηγός για όποιον ξεκινά: η γιαγιά Τασούλα εξηγεί τα βασικά με τη φωνή της, κι ένα βελάκι δείχνει πού να πατήσεις. Όλες οι συμβουλές υπάρχουν και στις Ρυθμίσεις, στο «Πώς παίζεται».\n\n**English:** A new guide for beginners: Grandma Tasoula explains the basics in her own voice, and an arrow shows what to tap. All the tips are also in the settings, under “How to play”.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.0.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.0.1",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2032,10 +2032,15 @@
    "hub/screens/6.jpg",
    "hub/screens/7.jpg"
   ],
-  "size": 31487118,
+  "size": 32485161,
   "stars": 0,
-  "version": "v1.0.0",
+  "version": "v1.0.1",
   "versions": [
+   {
+    "d": "2026-12-23T20:01:18Z",
+    "n": 0,
+    "v": "v1.0.1"
+   },
    {
     "d": "2026-12-23T18:29:48Z",
     "n": 4,
