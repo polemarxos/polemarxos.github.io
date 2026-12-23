@@ -187,6 +187,15 @@
  ],
  "ashen-crown": [
   {
+   "d": "2026-12-23T22:03:33Z",
+   "file": "AshenCrown-Setup-0.3.71.exe",
+   "notes": "Windows build 0.3.71 from 6fe8f8069641076ec26da0012117e5e3ec6f11fb. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+   "pre": false,
+   "size": 574743307,
+   "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.71/AshenCrown-Setup-0.3.71.exe",
+   "v": "v0.3.71"
+  },
+  {
    "d": "2026-12-23T16:12:05Z",
    "file": "AshenCrown-Setup-0.3.70.exe",
    "notes": "Windows build 0.3.70 from 1dcaca3e8cae0530707a64557558ba2bcfe60a09. Unzip and run AshenCrown.exe (Steam must be running for invites).",
@@ -716,15 +725,6 @@
    "size": 141397765,
    "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.1.8/AshenCrown-Windows.zip",
    "v": "v0.1.8"
-  },
-  {
-   "d": "2026-12-15T16:42:02Z",
-   "file": "AshenCrown-Windows.zip",
-   "notes": "Windows build 0.1.7 from 46f1777e096596b35ae22c6149519062b6a97b7d. Unzip and run AshenCrown.exe (Steam must be running for invites).",
-   "pre": false,
-   "size": 121238723,
-   "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.1.7/AshenCrown-Windows.zip",
-   "v": "v0.1.7"
   }
  ],
  "aspida": [
@@ -1421,6 +1421,15 @@
  ],
  "cinescout": [
   {
+   "d": "2026-12-23T21:55:26Z",
+   "file": "CineScout-Setup-1.14.0.exe",
+   "notes": "Android TV, for the remote control:\n\n- A bright frame shows where you are, and the pictures no longer disappear behind a grey veil.\n- The app starts on Continue watching, and Back returns to the same poster.\n- The menu is at the left side, so it is always one step away.\n- In a video the arrows move 10 seconds for each press. Held down, the steps grow to 30 seconds and one minute, and the video jumps once, when you let go.\n- Down opens a large list of subtitles and audio beside the picture. Back closes what lies over the picture first.\n- The keyboard only opens when you press OK on the search.\n\nFor phones too:\n\n- At the end of an episode there is a button for the next one. It comes from the same torrent when that is a whole season, otherwise the best release is looked for.\n- Search by voice, where the device can listen.\n- Back from a title, the wall of posters stands where it was. Back also clears a search.",
+   "pre": false,
+   "size": 91520855,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.14.0/CineScout-Setup-1.14.0.exe",
+   "v": "v1.14.0"
+  },
+  {
    "d": "2026-12-23T19:06:56Z",
    "file": "CineScout-Setup-1.13.2.exe",
    "notes": "- Watching freezes less. The video used to start with the first few seconds it got, while people were still connecting, and then it stood still. Now some seconds of video are collected first: about 6 with a quick torrent, up to 25 with a slow one. A slow torrent therefore starts a little later. The same happens after a jump.\n- When the picture stands still all the same, enough is collected before it goes on, instead of stopping again a moment later.\n- Android TV: a title can be taken out of Continue watching with the remote control. The question that a long press on OK opens went away as soon as OK was let go.\n- Android TV: updates need much less room. The new version was kept up to three times while it was installed, about 250 MB in all, and with little storage Android refused it. Now it goes straight to Android's installer, and TVs get a file of half the size (`CineScout-armeabi-v7a.apk`). CineScout also clears its own temporary files first, and what a video left behind when the TV ended the app. If there is still too little room, the app says so.\n- The debug log notes jumps and, on Windows, pictures that the computer was too slow to show.",
@@ -1485,6 +1494,15 @@
   }
  ],
  "cinescout-android": [
+  {
+   "d": "2026-12-23T21:55:26Z",
+   "file": "CineScout.apk",
+   "notes": "Android TV, for the remote control:\n\n- A bright frame shows where you are, and the pictures no longer disappear behind a grey veil.\n- The app starts on Continue watching, and Back returns to the same poster.\n- The menu is at the left side, so it is always one step away.\n- In a video the arrows move 10 seconds for each press. Held down, the steps grow to 30 seconds and one minute, and the video jumps once, when you let go.\n- Down opens a large list of subtitles and audio beside the picture. Back closes what lies over the picture first.\n- The keyboard only opens when you press OK on the search.\n\nFor phones too:\n\n- At the end of an episode there is a button for the next one. It comes from the same torrent when that is a whole season, otherwise the best release is looked for.\n- Search by voice, where the device can listen.\n- Back from a title, the wall of posters stands where it was. Back also clears a search.",
+   "pre": false,
+   "size": 63809672,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.14.0/CineScout.apk",
+   "v": "v1.14.0"
+  },
   {
    "d": "2026-12-23T19:06:56Z",
    "file": "CineScout.apk",
