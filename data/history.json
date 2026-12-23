@@ -1412,6 +1412,15 @@
  ],
  "cinescout": [
   {
+   "d": "2026-12-23T09:46:14Z",
+   "file": "CineScout-Setup-1.12.0.exe",
+   "notes": "- Subtitles from more places. Files that come inside the torrent are used first, because their timing fits. OpenSubtitles is searched as before, and SubDL too if you put your own free key in Settings. The best match of all is shown by itself, and the Subtitles menu says where each one comes from.\n- If one site is down or gives a broken file, the next one is used.\n- Downloads keep the subtitles of the torrent next to the video, in your two languages.\n- Subtitles from a file: a zip can be opened directly. For Greek there is also a shortcut to subs4free, which opens in the browser with the title copied.\n- New guide, How to add indexers: in Server… on Windows, on the Prowlarr page on Android, and in docs/indexers.md.",
+   "pre": false,
+   "size": 91505215,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.12.0/CineScout-Setup-1.12.0.exe",
+   "v": "v1.12.0"
+  },
+  {
    "d": "2026-12-22T23:55:00Z",
    "file": "CineScout-Setup-1.11.0.exe",
    "notes": "- A video starts sooner. Most addresses in a torrent are switched off, and each of them used to block a place for seconds. Now about 30 are tried a second, as other torrent programs do. In a test with mostly dead addresses the first 6 MB came in half the time.\n- After a jump the picture comes back sooner. At the beginning and after every jump the next parts are loaded in order, instead of parts from all over the next 48 MB. While it runs, more and more is kept in store, as before. In a test with a slow torrent the picture stood still for 3 to 10 s after a jump; before, up to 33 s.\n- When the picture has to wait for its data, the bar comes up and says Loading, with the speed.\n- When the table of contents of a video stands at its end, it is asked for at once and not only after the beginning.\n- With a chosen network interface or WireGuard, people are now also reached over uTP. It uses only the chosen network, like everything else.\n- Prowlarr server: **Save Indexers** and **Import Indexers**, for only the indexers, with their keys, tags and FlareSolverr. Import takes that file, or only the indexers out of a whole Prowlarr backup. One with the same name is replaced, the others stay, and no other setting changes.\n- Prowlarr server: **Start Prowlarr with Windows**. From the next sign-in Prowlarr starts by itself, with its own network if one was chosen, and goes on without CineScout. The same button stops it again. \"Server for another PC…\" is gone; the indexers move with Save Indexers and Import Indexers.\n- Windows: there is now also a Setup (`CineScout-Setup-1.11.0.exe`), without administrator rights. The zip stays, and the updates by themselves go on exactly as before, with the zip. Choosing the folder of a portable copy in the Setup keeps its list, settings and Prowlarr.\n- While a video opens, the player says how many people it is connected to and how much has come.",
@@ -1440,6 +1449,15 @@
   }
  ],
  "cinescout-android": [
+  {
+   "d": "2026-12-23T09:46:14Z",
+   "file": "CineScout.apk",
+   "notes": "- Subtitles from more places. Files that come inside the torrent are used first, because their timing fits. OpenSubtitles is searched as before, and SubDL too if you put your own free key in Settings. The best match of all is shown by itself, and the Subtitles menu says where each one comes from.\n- If one site is down or gives a broken file, the next one is used.\n- Downloads keep the subtitles of the torrent next to the video, in your two languages.\n- Subtitles from a file: a zip can be opened directly. For Greek there is also a shortcut to subs4free, which opens in the browser with the title copied.\n- New guide, How to add indexers: in Server… on Windows, on the Prowlarr page on Android, and in docs/indexers.md.",
+   "pre": false,
+   "size": 65478656,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.12.0/CineScout.apk",
+   "v": "v1.12.0"
+  },
   {
    "d": "2026-12-22T23:55:00Z",
    "file": "CineScout.apk",
