@@ -1120,6 +1120,15 @@
  ],
  "board-game-studio": [
   {
+   "d": "2026-12-23T10:01:57Z",
+   "file": "BoardGameStudio-Setup-1.20.2.exe",
+   "notes": "### Faster\n- **The rulebook check is much shorter.** On the 27B it used to take 16 + 10 minutes, then the same again after the fix.\n  - With the numbered rule list, only the rule-by-rule check runs. The whole-game check is no longer asked as well; it repeated the same work and wrote pages of reasoning.\n  - After a fix, only the rules that were different are checked again, not all of them.\n  - Rules you marked as right in Rules review are not checked again.\n  - At most 15 differences go into one fix, the most important first (players, set-up, cards).\n  - Answers are kept short (at most 10 problems per batch, short sentences).\n- **The checker no longer reports what the app always does by itself.** For example: discarding a knocked-out player's hand, revealing hands at the end, protected or out players who cannot be chosen, drawing the removed card when the deck is empty, winning at once with enough tokens, details the description does not mention. These made long, useless fixes.\n\n### Fixed\n- **Deck sizes:** the game sheet now warns for every number of players (\"with 2–4 players 15 cards, the rulebook speaks of 16\"). A deck-size difference is no longer sent to the AI to fix: the copies come from the game sheet, so the log tells you to correct the sheet instead.\n- **Card pictures:** when a reference card shows other copies (\"Baron ×2\") and with them the deck size matches the rulebook, the pictures win when the AI decides.",
+   "pre": false,
+   "size": 55453068,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.20.2/BoardGameStudio-Setup-1.20.2.exe",
+   "v": "1.20.2"
+  },
+  {
    "d": "2026-12-23T08:25:54Z",
    "file": "BoardGameStudio-Setup-1.20.1.exe",
    "notes": "### Fixed\n- **The Studio closed by itself again at step 4** (27B on a 16 GB card next to other programs). The model filled the graphics card, so the AI's working memory (550 MB) did not fit, and a second try on the full card ended the program inside the graphics driver.\n  - **Room is checked before the working memory is made.** The start test measures how much of the card the working memory takes. Before it is made for real, the free room on the card is checked; if there is too little, it waits 3 seconds once (the picture reader may still be freeing its memory) and checks again.\n  - **No more risky second try.** When the working memory does not fit, the AI is loaded again with safer memory: fewer layers on the graphics card and a shorter memory. The question is then asked again and the build goes on. Safer AI memory stays on (Settings → AI).\n  - **When the model only fits by itself,** some of its layers now go to the processor, so the memory and the working buffers fit on the card. The log says how many layers are on the card.\n  - **The same applies when the model runs partly on the processor:** the room for the AI's memory on the card is counted before the layers are placed.\n  - **The crash notice now knows when the AI was answering,** so Safer AI memory is turned on at the next start.\n  - **Log lines from the AI reach the log file at once,** so they are not lost when the program is taken down.\n- **A rule test mixed up the Princess and the Prince** (\"Princess: 1 copy\" checked the Prince). Names are matched exactly first; a plural \"s\" is removed only from a single \"s\".\n- **Situation tests of cards used only with 5–8 players** were taken out as \"no card left to give\". They are now played with enough players for every card they need.\n- **Closing the Studio after its game folder was deleted outside the Studio** gave an error. Nothing is saved then.",
@@ -1412,6 +1421,15 @@
  ],
  "cinescout": [
   {
+   "d": "2026-12-23T11:02:10Z",
+   "file": "CineScout-Setup-1.13.0.exe",
+   "notes": "- Movies that are bigger than the free space can be watched, for example 4 GB on an Android TV with 500 MB free. CineScout sees by itself that the movie does not fit and keeps only a part of it around the place you are watching: at most half of the free space, never more than 1 GB. The rest is loaded again if you jump back. It needs about 160 MB free. Works on Windows too.\n- Android 11: downloads get their subtitles. This version of Android refused the files in the Download folder; they are kept inside the app now.\n- A download whose subtitles could not be fetched at that moment asks for them again.\n- Android 8 and 9, for older TVs; there, downloads are kept inside the app. The same CineScout.apk is for phones, tablets and Android TV.",
+   "pre": false,
+   "size": 91525697,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.13.0/CineScout-Setup-1.13.0.exe",
+   "v": "v1.13.0"
+  },
+  {
    "d": "2026-12-23T09:46:14Z",
    "file": "CineScout-Setup-1.12.0.exe",
    "notes": "- Subtitles from more places. Files that come inside the torrent are used first, because their timing fits. OpenSubtitles is searched as before, and SubDL too if you put your own free key in Settings. The best match of all is shown by itself, and the Subtitles menu says where each one comes from.\n- If one site is down or gives a broken file, the next one is used.\n- Downloads keep the subtitles of the torrent next to the video, in your two languages.\n- Subtitles from a file: a zip can be opened directly. For Greek there is also a shortcut to subs4free, which opens in the browser with the title copied.\n- New guide, How to add indexers: in Server… on Windows, on the Prowlarr page on Android, and in docs/indexers.md.",
@@ -1449,6 +1467,15 @@
   }
  ],
  "cinescout-android": [
+  {
+   "d": "2026-12-23T11:02:10Z",
+   "file": "CineScout.apk",
+   "notes": "- Movies that are bigger than the free space can be watched, for example 4 GB on an Android TV with 500 MB free. CineScout sees by itself that the movie does not fit and keeps only a part of it around the place you are watching: at most half of the free space, never more than 1 GB. The rest is loaded again if you jump back. It needs about 160 MB free. Works on Windows too.\n- Android 11: downloads get their subtitles. This version of Android refused the files in the Download folder; they are kept inside the app now.\n- A download whose subtitles could not be fetched at that moment asks for them again.\n- Android 8 and 9, for older TVs; there, downloads are kept inside the app. The same CineScout.apk is for phones, tablets and Android TV.",
+   "pre": false,
+   "size": 63752560,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.13.0/CineScout.apk",
+   "v": "v1.13.0"
+  },
   {
    "d": "2026-12-23T09:46:14Z",
    "file": "CineScout.apk",
