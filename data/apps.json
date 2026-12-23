@@ -1647,7 +1647,19 @@
       "seo": {
         "en": "Free two-player co-op brick breaker game for Android"
       },
-      "self_update": true
+      "self_update": true,
+      "video": {
+        "el": {
+          "src": "videos/brickmates-el.mp4",
+          "poster": "videos/brickmates-el.jpg",
+          "tall": true
+        },
+        "en": {
+          "src": "videos/brickmates-en.mp4",
+          "poster": "videos/brickmates-en.jpg",
+          "tall": true
+        }
+      }
     },
     {
       "id": "highway-dodge",
@@ -1773,7 +1785,17 @@
       "seo": {
         "en": "Free balloon popping action game for Android"
       },
-      "self_update": true
+      "self_update": true,
+      "video": {
+        "el": {
+          "src": "videos/balloon-siege-el.mp4",
+          "poster": "videos/balloon-siege-el.jpg"
+        },
+        "en": {
+          "src": "videos/balloon-siege-en.mp4",
+          "poster": "videos/balloon-siege-en.jpg"
+        }
+      }
     },
     {
       "id": "gyros",
