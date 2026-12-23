@@ -1702,7 +1702,19 @@
       "seo": {
         "en": "Free endless highway driving game for Android"
       },
-      "self_update": true
+      "self_update": true,
+      "video": {
+        "el": {
+          "src": "videos/highway-dodge-el.mp4",
+          "poster": "videos/highway-dodge-el.jpg",
+          "tall": true
+        },
+        "en": {
+          "src": "videos/highway-dodge-en.mp4",
+          "poster": "videos/highway-dodge-en.jpg",
+          "tall": true
+        }
+      }
     },
     {
       "id": "meadow-snake",
@@ -1739,7 +1751,19 @@
       "seo": {
         "en": "Free 3D snake game for Android"
       },
-      "self_update": true
+      "self_update": true,
+      "video": {
+        "el": {
+          "src": "videos/meadow-snake-el.mp4",
+          "poster": "videos/meadow-snake-el.jpg",
+          "tall": true
+        },
+        "en": {
+          "src": "videos/meadow-snake-en.mp4",
+          "poster": "videos/meadow-snake-en.jpg",
+          "tall": true
+        }
+      }
     },
     {
       "id": "balloon-siege",
