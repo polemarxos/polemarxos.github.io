@@ -1120,6 +1120,15 @@
  ],
  "board-game-studio": [
   {
+   "d": "2026-12-23T00:03:35Z",
+   "file": "BoardGameStudio-Setup-1.20.0.exe",
+   "notes": "Following the rulebook to the letter: every rule is counted, checked, tested and shown.\n\n### Added\n- **Numbered rule list.** In step 2 the rulebook is cut into numbered single rules (R1, R2, …).\n  - Special cases (\"if the deck is empty…\", ties) and every card's effect each get their own item.\n  - The list goes with every question to the AI, so no rule is forgotten.\n  - A rule list that makes a question too long for the AI's memory is left out of the questions; the rules are still checked one by one.\n- **Rule-by-rule check.** After the rules are written, every numbered rule is checked on its own against the game (done, missing or different). Missing and different rules go to the differences list with **Fix this**.\n- **Rule tests for every numbered rule.** The tests are written from the rule list by a checker that does not see how the game was made, so a mistake in the rules is not \"tested\" as right. Special cases and card effects become exact-situation tests. Each test keeps the number of its rule.\n- **An independent checker AI** (Settings → AI → \"Check the rules and write the tests with the online AI\").\n- **📋 Rules review** (Home screen):\n  - Every numbered rule appears next to what the game does: the card's rule, the deck size for each number of players, or the matching sentence of the game's rules.\n  - Each rule shows its check and tests: ✔ done and tested, ⚠ not tested, ✖ missing, different or failing.\n  - Tick **Right** or write **Your correction**; **Fix** changes only those rules and the ✖ ones.\n  - A filter shows only the problems, the untested rules or the special cases.\n  - **A sample game…** shows one computer game written out in full, from the last test games.\n- **The build result and the Health check** show the rule coverage (\"42 numbered rules: 35 ✔ · 4 ⚠ · 3 ✖\").\n- **Card pictures against the rulebook.** Before the rules are written, the text read from the card pictures is compared with the rulebook. Where they really disagree (an older edition of the cards), or a reference card shows copies the game sheet does not have (\"Guard ×8\"), you are asked which one is right. The answers go to the decisions and the game sheet.\n- **New ready-made card effects**, which the AI uses instead of writing code:\n  - higher value is out (Dowager Queen)\n  - guess a number to gain a token, and the player may redraw (Bishop)\n  - the next card must choose a player (Sycophant)\n  - look at up to n hands (Baroness)\n  - two players switch hands (Cardinal)\n  - bet on th",
+   "pre": false,
+   "size": 55440804,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.20.0/BoardGameStudio-Setup-1.20.0.exe",
+   "v": "1.20.0"
+  },
+  {
    "d": "2026-12-22T22:50:35Z",
    "file": "BoardGameStudio-Setup-1.19.0.exe",
    "notes": "### Added\n- **Delete a game:** right-click a game on the Home screen → 🗑 Delete this game…\n  - The game's folder goes to the Recycle Bin, so it can be brought back.\n  - It asks first. If the game has a signing key, it warns that the app already on phones could then never be updated, and points to \"Back up the signing key\".\n  - If the game is open, it is closed first. It also leaves the recent list.\n  - If the folder cannot go to the Recycle Bin, the Studio asks before deleting it for good.\n  - It cannot be used while a build is running.",
@@ -3338,6 +3347,33 @@
  ],
  "gyros": [
   {
+   "d": "2026-12-23T00:50:09Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "Voices: elevenlabs.io\n\n**Ελληνικά:** Πιο σίγουρες ειδοποιήσεις, ανοιχτές από την αρχή.\n\n**English:** More dependable notifications, on by default.\n\nFrom 0.9.2 the game updates itself; older versions install this one by hand (or from Agora) once. Android 8 or newer. The voices are for non-commercial use only.",
+   "pre": false,
+   "size": 17513345,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.7/GyrosOfTheWorld.apk",
+   "v": "v0.9.7"
+  },
+  {
+   "d": "2026-12-23T00:17:02Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "Voices: elevenlabs.io\n\n**Ελληνικά:** Πιο καθαρή οθόνη και διορθωμένα ελληνικά. Οι ρυθμίσεις έγιναν πιο απλές.\n\n**English:** Cleaner screen, proofread Greek texts, simpler settings.\n\nFrom 0.9.2 the game updates itself; older versions install this one by hand (or from Agora) once. Android 8 or newer. The voices are for non-commercial use only.",
+   "pre": false,
+   "size": 17510881,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.6/GyrosOfTheWorld.apk",
+   "v": "v0.9.6"
+  },
+  {
+   "d": "2026-12-23T00:00:35Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "Voices: elevenlabs.io\n\n**Ελληνικά:** Πιο αστείες ειδοποιήσεις από την οικογένεια, και για τις γιορτές. Πολύ πιο ομαλή εικόνα, κυρίως τη νύχτα. Μέρα και νύχτα αλλάζουν πάντα κάθε 4 λεπτά.\n\n**English:** Funnier notifications from the family, and for the holidays. Much smoother picture, above all at night. Day and night always change every 4 minutes.\n\nFrom 0.9.2 the game updates itself; older versions install this one by hand (or from Agora) once. Android 8 or newer. The voices are for non-commercial use only.",
+   "pre": false,
+   "size": 17510913,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.5/GyrosOfTheWorld.apk",
+   "v": "v0.9.5"
+  },
+  {
    "d": "2026-12-22T23:50:05Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "Voices: elevenlabs.io\n\n**Ελληνικά:** Πιο αστείες ειδοποιήσεις από την οικογένεια, και για τις γιορτές. Πολύ πιο ομαλή εικόνα, κυρίως τη νύχτα. Μέρα και νύχτα αλλάζουν πάντα κάθε 4 λεπτά.\n\n**English:** Funnier notifications from the family, and for the holidays. Much smoother picture, above all at night. Day and night always change every 4 minutes.\n\nFrom 0.9.2 the game updates itself; older versions install this one by hand (or from Agora) once. Android 8 or newer. The voices are for non-commercial use only.",
@@ -3384,6 +3420,15 @@
   }
  ],
  "highway-dodge": [
+  {
+   "d": "2026-12-23T00:23:40Z",
+   "file": "HighwayDodge.apk",
+   "notes": "Police can now bust you: if they stay on your bumper, the run ends. A shield (or a tough car's extra save) gets you away once. New flashing warning bar shows how long until you get busted. Fog now really works: in thick fog you can only see about 10 m ahead. Rain and storms are hazier too. Sandstorms bring thick walls of dust drifting across the road. You can still see where you're going, but it's much harder. Cloud save now uses an account: create one with a name and password, then sign in on any phone to get your progress back. Your save is encrypted on the phone before it's uploaded. Old save codes can still be used once to bring progress over.",
+   "pre": false,
+   "size": 26277187,
+   "url": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.8-build64/HighwayDodge.apk",
+   "v": "v0.8.8-build64"
+  },
   {
    "d": "2026-12-22T19:43:19Z",
    "file": "HighwayDodge.apk",
