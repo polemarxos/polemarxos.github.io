@@ -45,6 +45,7 @@ T = {
         "note_android": "Για να εγκαταστήσεις το APK, άνοιξέ το από το κινητό και επίτρεψε την εγκατάσταση από αυτή την πηγή όταν σου το ζητήσει.",
         "portable_note": "Δεν έχει εγκατάσταση: βάλ' το σε δικό του φάκελο (π.χ. C:\\Programs\\{name}) και άνοιξέ το από εκεί, όχι από τις Λήψεις. Το πρόγραμμα φτιάχνει δίπλα του τα αρχεία και τους φακέλους που χρειάζεται.",
         "alpha_note": "Έκδοση alpha: το παιχνίδι είναι σε πρώιμη ανάπτυξη, οπότε μπορεί να έχει bugs και να λείπουν πράγματα.",
+        "alpha_note_app": "Έκδοση alpha: η εφαρμογή είναι σε πρώιμη ανάπτυξη, οπότε μπορεί να έχει bugs και να λείπουν πράγματα.",
         "screenshot_of": "Screenshot του",
         "other_lang": "EN",
         "new_apps": "Νέες εφαρμογές",
@@ -128,6 +129,7 @@ T = {
         "note_android": "To install the APK, open it on your phone and allow installs from that source when asked.",
         "portable_note": "No installer: put it in its own folder (e.g. C:\\Programs\\{name}) and run it from there, not from Downloads. The program creates the files and folders it needs next to itself.",
         "alpha_note": "Alpha version: the game is in early development, so expect bugs and missing content.",
+        "alpha_note_app": "Alpha version: the app is in early development, so expect bugs and missing features.",
         "screenshot_of": "Screenshot of",
         "other_lang": "ΕΛ",
         "new_apps": "New apps",
@@ -770,7 +772,7 @@ def build_app(cfg, live, app, lang):
     if app["platform"] == "windows" and pf and not (pf.endswith(".msi") or "setup" in pf or "install" in pf):
         out.append(f'<p class="note portable-note">{e(t["portable_note"].format(name=app["name"].split(" (")[0]))}</p>')
     if app.get("badge") == "alpha":
-        out.append(f'<p class="note alpha-note">{e(t["alpha_note"])}</p>')
+        out.append(f'<p class="note alpha-note">{e(t["alpha_note"] if app.get("category") == "games" else t["alpha_note_app"])}</p>')
     out.append(f'<p class="note">{e(t["note_android"] if app["platform"] == "android" else t["note_win"])}</p>\n</main>')
     out.append(FOOT)
     return "\n".join(out)

@@ -119,6 +119,7 @@
       "repo": "AI-board-game-creator",
       "name": "Board Game Studio",
       "category": "ai",
+      "badge": "alpha",
       "icon": "icons/board-game-studio.png",
       "tagline": {
         "el": "Φτιάχνει παιχνίδι για Android από τους κανόνες ενός επιτραπέζιου.",
