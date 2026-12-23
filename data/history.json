@@ -187,6 +187,15 @@
  ],
  "ashen-crown": [
   {
+   "d": "2026-12-23T16:12:05Z",
+   "file": "AshenCrown-Setup-0.3.70.exe",
+   "notes": "Windows build 0.3.70 from 1dcaca3e8cae0530707a64557558ba2bcfe60a09. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+   "pre": false,
+   "size": 563758639,
+   "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.70/AshenCrown-Setup-0.3.70.exe",
+   "v": "v0.3.70"
+  },
+  {
    "d": "2026-12-23T12:50:30Z",
    "file": "AshenCrown-Setup-0.3.69.exe",
    "notes": "Windows build 0.3.69 from d51629197df77bf0c8c895e13a277aea9b5f5d9e. Unzip and run AshenCrown.exe (Steam must be running for invites).",
@@ -716,15 +725,6 @@
    "size": 121238723,
    "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.1.7/AshenCrown-Windows.zip",
    "v": "v0.1.7"
-  },
-  {
-   "d": "2026-12-15T14:54:14Z",
-   "file": "AshenCrown-Windows.zip",
-   "notes": "Windows build 0.1.6 from 2c687c9b752f782700f12aad045859e41e435e5c. Unzip and run AshenCrown.exe (Steam must be running for invites).",
-   "pre": false,
-   "size": 121224830,
-   "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.1.6/AshenCrown-Windows.zip",
-   "v": "v0.1.6"
   }
  ],
  "aspida": [
@@ -5475,6 +5475,15 @@
   }
  ],
  "simple-firewall": [
+  {
+   "d": "2026-12-23T16:10:05Z",
+   "file": "SimpleFirewall-Setup-2.14.2.exe",
+   "notes": "- The log now says why an incoming connection didn't bring up a popup (already covered by a rule, \"Later\", popup\n  already open, or the program file not found), and notes each incoming connection it asks about. To track down\n  incoming connections that are blocked without a popup\n\n---\n\n**Download:** `SimpleFirewall-Setup-2.14.2.exe` (installer, recommended) or `SimpleFirewall-win-x64.zip` (standalone, no .NET needed).",
+   "pre": false,
+   "size": 49821266,
+   "url": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.2/SimpleFirewall-Setup-2.14.2.exe",
+   "v": "2.14.2"
+  },
   {
    "d": "2026-12-20T00:54:29Z",
    "file": "SimpleFirewall-Setup-2.14.1.exe",
