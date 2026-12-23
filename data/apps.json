@@ -1583,7 +1583,19 @@
       "seo": {
         "en": "Free dungeon-building roguelike game for Android"
       },
-      "self_update": true
+      "self_update": true,
+      "video": {
+        "el": {
+          "src": "videos/dungeon-draft-el.mp4",
+          "poster": "videos/dungeon-draft-el.jpg",
+          "tall": true
+        },
+        "en": {
+          "src": "videos/dungeon-draft-en.mp4",
+          "poster": "videos/dungeon-draft-en.jpg",
+          "tall": true
+        }
+      }
     },
     {
       "id": "brickmates",
