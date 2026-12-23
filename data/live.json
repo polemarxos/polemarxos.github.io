@@ -1428,29 +1428,34 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-23T18:38:26Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.68/Evolution-Setup-0.1.68.exe",
+  "date": "2026-12-23T21:22:17Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.69/Evolution-Setup-0.1.69.exe",
   "downloads": 110,
-  "downloadsLatest": 5,
-  "file": "Evolution-Setup-0.1.68.exe",
+  "downloadsLatest": 0,
+  "file": "Evolution-Setup-0.1.69.exe",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.68",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.69",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
-   "docs/screenshots/02-wolf.jpg",
+   "docs/screenshots/02-stag.jpg",
    "docs/screenshots/03-town-clothes.jpg",
    "docs/screenshots/04-steam-train.jpg",
    "docs/screenshots/05-night-market.jpg",
    "docs/screenshots/06-wedding.jpg",
-   "docs/screenshots/07-beach.jpg",
+   "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138562909,
+  "size": 138594755,
   "stars": 0,
-  "version": "v0.1.68",
+  "version": "v0.1.69",
   "versions": [
+   {
+    "d": "2026-12-23T21:22:17Z",
+    "n": 0,
+    "v": "v0.1.69"
+   },
    {
     "d": "2026-12-23T18:38:26Z",
     "n": 5,
@@ -1645,11 +1650,6 @@
     "d": "2026-12-01T17:40:51Z",
     "n": 1,
     "v": "v0.1.30"
-   },
-   {
-    "d": "2026-12-01T12:24:21Z",
-    "n": 3,
-    "v": "v0.1.29"
    }
   ]
  },
@@ -2014,8 +2014,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-23T20:43:38Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.0.2/GyrosOfTheWorld.apk",
-  "downloads": 43,
-  "downloadsLatest": 0,
+  "downloads": 46,
+  "downloadsLatest": 3,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
@@ -2038,7 +2038,7 @@
   "versions": [
    {
     "d": "2026-12-23T20:43:38Z",
-    "n": 0,
+    "n": 3,
     "v": "v1.0.2"
    },
    {
