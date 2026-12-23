@@ -880,29 +880,34 @@
  },
  "cinescout": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-23T13:10:52Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.13.1/CineScout-Setup-1.13.1.exe",
-  "downloads": 117,
-  "downloadsLatest": 34,
-  "file": "CineScout-Setup-1.13.1.exe",
+  "date": "2026-12-23T19:06:56Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.13.2/CineScout-Setup-1.13.2.exe",
+  "downloads": 144,
+  "downloadsLatest": 15,
+  "file": "CineScout-Setup-1.13.2.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Android TV: watching no longer fills the storage. The first movie after installing could be loaded whole, although it did not fit, because the free space was not known yet; then the TV warned about its storage and the movie stopped. The space is now measured again right before the movie starts, taken at once, and with little space only about 160 MB are used.\n- If something else fills the storage, the movie waits and goes on by itself when there is room again. Before, it ended.\n- Android: the question \"Is this your computer?\" comes reliably. The app looked for the computer only once, when it opened. Now it goes on looking until it finds it, also when the Wi-Fi connects late or CineScout is opened on the computer afterwards.\n- When Prowlarr answers on the computer but CineScout does not, the app says what to do: open CineScout there, or let this device through the firewall.\n- Windows: CineScout notices when a firewall rule keeps your phone and TV out, and names the rule. Such a rule can appear after an update, because some firewall programs block a program whose file changed. **Connect Android → It doesn't connect** removes it, and says so if another program puts it back.",
+  "notes": "- Watching freezes less. The video used to start with the first few seconds it got, while people were still connecting, and then it stood still. Now some seconds of video are collected first: about 6 with a quick torrent, up to 25 with a slow one. A slow torrent therefore starts a little later. The same happens after a jump.\n- When the picture stands still all the same, enough is collected before it goes on, instead of stopping again a moment later.\n- Android TV: a title can be taken out of Continue watching with the remote control. The question that a long press on OK opens went away as soon as OK was let go.\n- Android TV: updates need much less room. The new version was kept up to three times while it was installed, about 250 MB in all, and with little storage Android refused it. Now it goes straight to Android's installer, and TVs get a file of half the size (`CineScout-armeabi-v7a.apk`). CineScout also clears its own temporary files first, and what a video left behind when the TV ended the app. If there is still too little room, the app says so.\n- The debug log notes jumps and, on Windows, pictures that the computer was too slow to show.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.13.1",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.13.2",
   "screenshots": [],
-  "size": 91524529,
+  "size": 91530746,
   "stars": 0,
-  "version": "v1.13.1",
+  "version": "v1.13.2",
   "versions": [
    {
+    "d": "2026-12-23T19:06:56Z",
+    "n": 15,
+    "v": "v1.13.2"
+   },
+   {
     "d": "2026-12-23T13:10:52Z",
-    "n": 34,
+    "n": 44,
     "v": "v1.13.1"
    },
    {
     "d": "2026-12-23T11:02:10Z",
-    "n": 26,
+    "n": 27,
     "v": "v1.13.0"
    },
    {
@@ -917,7 +922,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 16,
+    "n": 17,
     "v": "v1.10.0"
    },
    {
@@ -929,29 +934,34 @@
  },
  "cinescout-android": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-23T13:10:52Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.13.1/CineScout.apk",
-  "downloads": 117,
-  "downloadsLatest": 34,
+  "date": "2026-12-23T19:06:56Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.13.2/CineScout.apk",
+  "downloads": 144,
+  "downloadsLatest": 15,
   "file": "CineScout.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "- Android TV: watching no longer fills the storage. The first movie after installing could be loaded whole, although it did not fit, because the free space was not known yet; then the TV warned about its storage and the movie stopped. The space is now measured again right before the movie starts, taken at once, and with little space only about 160 MB are used.\n- If something else fills the storage, the movie waits and goes on by itself when there is room again. Before, it ended.\n- Android: the question \"Is this your computer?\" comes reliably. The app looked for the computer only once, when it opened. Now it goes on looking until it finds it, also when the Wi-Fi connects late or CineScout is opened on the computer afterwards.\n- When Prowlarr answers on the computer but CineScout does not, the app says what to do: open CineScout there, or let this device through the firewall.\n- Windows: CineScout notices when a firewall rule keeps your phone and TV out, and names the rule. Such a rule can appear after an update, because some firewall programs block a program whose file changed. **Connect Android → It doesn't connect** removes it, and says so if another program puts it back.",
+  "notes": "- Watching freezes less. The video used to start with the first few seconds it got, while people were still connecting, and then it stood still. Now some seconds of video are collected first: about 6 with a quick torrent, up to 25 with a slow one. A slow torrent therefore starts a little later. The same happens after a jump.\n- When the picture stands still all the same, enough is collected before it goes on, instead of stopping again a moment later.\n- Android TV: a title can be taken out of Continue watching with the remote control. The question that a long press on OK opens went away as soon as OK was let go.\n- Android TV: updates need much less room. The new version was kept up to three times while it was installed, about 250 MB in all, and with little storage Android refused it. Now it goes straight to Android's installer, and TVs get a file of half the size (`CineScout-armeabi-v7a.apk`). CineScout also clears its own temporary files first, and what a video left behind when the TV ended the app. If there is still too little room, the app says so.\n- The debug log notes jumps and, on Windows, pictures that the computer was too slow to show.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.13.1",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.13.2",
   "screenshots": [],
-  "size": 63766172,
+  "size": 63777564,
   "stars": 0,
-  "version": "v1.13.1",
+  "version": "v1.13.2",
   "versions": [
    {
+    "d": "2026-12-23T19:06:56Z",
+    "n": 15,
+    "v": "v1.13.2"
+   },
+   {
     "d": "2026-12-23T13:10:52Z",
-    "n": 34,
+    "n": 44,
     "v": "v1.13.1"
    },
    {
     "d": "2026-12-23T11:02:10Z",
-    "n": 26,
+    "n": 27,
     "v": "v1.13.0"
    },
    {
@@ -966,7 +976,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 16,
+    "n": 17,
     "v": "v1.10.0"
    },
    {
@@ -1101,8 +1111,8 @@
   "created": "2026-12-15T00:35:28Z",
   "date": "2026-12-22T21:37:44Z",
   "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.9.1-build65/DungeonDraft.apk",
-  "downloads": 102,
-  "downloadsLatest": 5,
+  "downloads": 104,
+  "downloadsLatest": 7,
   "file": "DungeonDraft.apk",
   "forks": 0,
   "issues": 0,
@@ -1122,7 +1132,7 @@
   "versions": [
    {
     "d": "2026-12-22T21:37:44Z",
-    "n": 5,
+    "n": 7,
     "v": "v0.9.1-build65"
    },
    {
@@ -1418,15 +1428,15 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-23T16:34:59Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.67/Evolution-Setup-0.1.67.exe",
-  "downloads": 105,
+  "date": "2026-12-23T18:38:26Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.68/Evolution-Setup-0.1.68.exe",
+  "downloads": 108,
   "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.67.exe",
+  "file": "Evolution-Setup-0.1.68.exe",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.67",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.68",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-wolf.jpg",
@@ -1437,10 +1447,15 @@
    "docs/screenshots/07-beach.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138541642,
+  "size": 138562909,
   "stars": 0,
-  "version": "v0.1.67",
+  "version": "v0.1.68",
   "versions": [
+   {
+    "d": "2026-12-23T18:38:26Z",
+    "n": 3,
+    "v": "v0.1.68"
+   },
    {
     "d": "2026-12-23T16:34:59Z",
     "n": 3,
@@ -1635,11 +1650,6 @@
     "d": "2026-12-01T12:24:21Z",
     "n": 3,
     "v": "v0.1.29"
-   },
-   {
-    "d": "2026-12-01T10:49:31Z",
-    "n": 1,
-    "v": "v0.1.28"
    }
   ]
  },
@@ -2004,8 +2014,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-23T18:29:48Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.0.0/GyrosOfTheWorld.apk",
-  "downloads": 35,
-  "downloadsLatest": 0,
+  "downloads": 39,
+  "downloadsLatest": 4,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
@@ -2028,7 +2038,7 @@
   "versions": [
    {
     "d": "2026-12-23T18:29:48Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.0.0"
    },
    {
@@ -2302,8 +2312,8 @@
   "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-21T00:54:39Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.10.0-build50/MeadowSnake.apk",
-  "downloads": 148,
-  "downloadsLatest": 11,
+  "downloads": 149,
+  "downloadsLatest": 12,
   "file": "MeadowSnake.apk",
   "forks": 0,
   "issues": 0,
@@ -2326,7 +2336,7 @@
   "versions": [
    {
     "d": "2026-12-21T00:54:39Z",
-    "n": 11,
+    "n": 12,
     "v": "v2.10.0-build50"
    },
    {

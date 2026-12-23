@@ -1421,6 +1421,15 @@
  ],
  "cinescout": [
   {
+   "d": "2026-12-23T19:06:56Z",
+   "file": "CineScout-Setup-1.13.2.exe",
+   "notes": "- Watching freezes less. The video used to start with the first few seconds it got, while people were still connecting, and then it stood still. Now some seconds of video are collected first: about 6 with a quick torrent, up to 25 with a slow one. A slow torrent therefore starts a little later. The same happens after a jump.\n- When the picture stands still all the same, enough is collected before it goes on, instead of stopping again a moment later.\n- Android TV: a title can be taken out of Continue watching with the remote control. The question that a long press on OK opens went away as soon as OK was let go.\n- Android TV: updates need much less room. The new version was kept up to three times while it was installed, about 250 MB in all, and with little storage Android refused it. Now it goes straight to Android's installer, and TVs get a file of half the size (`CineScout-armeabi-v7a.apk`). CineScout also clears its own temporary files first, and what a video left behind when the TV ended the app. If there is still too little room, the app says so.\n- The debug log notes jumps and, on Windows, pictures that the computer was too slow to show.",
+   "pre": false,
+   "size": 91530746,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.13.2/CineScout-Setup-1.13.2.exe",
+   "v": "v1.13.2"
+  },
+  {
    "d": "2026-12-23T13:10:52Z",
    "file": "CineScout-Setup-1.13.1.exe",
    "notes": "- Android TV: watching no longer fills the storage. The first movie after installing could be loaded whole, although it did not fit, because the free space was not known yet; then the TV warned about its storage and the movie stopped. The space is now measured again right before the movie starts, taken at once, and with little space only about 160 MB are used.\n- If something else fills the storage, the movie waits and goes on by itself when there is room again. Before, it ended.\n- Android: the question \"Is this your computer?\" comes reliably. The app looked for the computer only once, when it opened. Now it goes on looking until it finds it, also when the Wi-Fi connects late or CineScout is opened on the computer afterwards.\n- When Prowlarr answers on the computer but CineScout does not, the app says what to do: open CineScout there, or let this device through the firewall.\n- Windows: CineScout notices when a firewall rule keeps your phone and TV out, and names the rule. Such a rule can appear after an update, because some firewall programs block a program whose file changed. **Connect Android → It doesn't connect** removes it, and says so if another program puts it back.",
@@ -1476,6 +1485,15 @@
   }
  ],
  "cinescout-android": [
+  {
+   "d": "2026-12-23T19:06:56Z",
+   "file": "CineScout.apk",
+   "notes": "- Watching freezes less. The video used to start with the first few seconds it got, while people were still connecting, and then it stood still. Now some seconds of video are collected first: about 6 with a quick torrent, up to 25 with a slow one. A slow torrent therefore starts a little later. The same happens after a jump.\n- When the picture stands still all the same, enough is collected before it goes on, instead of stopping again a moment later.\n- Android TV: a title can be taken out of Continue watching with the remote control. The question that a long press on OK opens went away as soon as OK was let go.\n- Android TV: updates need much less room. The new version was kept up to three times while it was installed, about 250 MB in all, and with little storage Android refused it. Now it goes straight to Android's installer, and TVs get a file of half the size (`CineScout-armeabi-v7a.apk`). CineScout also clears its own temporary files first, and what a video left behind when the TV ended the app. If there is still too little room, the app says so.\n- The debug log notes jumps and, on Windows, pictures that the computer was too slow to show.",
+   "pre": false,
+   "size": 63777564,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.13.2/CineScout.apk",
+   "v": "v1.13.2"
+  },
   {
    "d": "2026-12-23T13:10:52Z",
    "file": "CineScout.apk",
@@ -2315,6 +2333,15 @@
  ],
  "evolution": [
   {
+   "d": "2026-12-23T18:38:26Z",
+   "file": "Evolution-Setup-0.1.68.exe",
+   "notes": "",
+   "pre": false,
+   "size": 138562909,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.68/Evolution-Setup-0.1.68.exe",
+   "v": "v0.1.68"
+  },
+  {
    "d": "2026-12-23T16:34:59Z",
    "file": "Evolution-Setup-0.1.67.exe",
    "notes": "",
@@ -2844,15 +2871,6 @@
    "size": 136626882,
    "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.9/Evolution-Windows.zip",
    "v": "v0.1.9"
-  },
-  {
-   "d": "2026-11-23T23:55:33Z",
-   "file": "Evolution-Windows.zip",
-   "notes": "",
-   "pre": false,
-   "size": 136582825,
-   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.8/Evolution-Windows.zip",
-   "v": "v0.1.8"
   }
  ],
  "faros": [
