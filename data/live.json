@@ -176,8 +176,8 @@
   "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-23T01:34:36Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.66/AshenCrown-Setup-0.3.66.exe",
-  "downloads": 99,
-  "downloadsLatest": 3,
+  "downloads": 100,
+  "downloadsLatest": 4,
   "file": "AshenCrown-Setup-0.3.66.exe",
   "forks": 0,
   "issues": 0,
@@ -200,7 +200,7 @@
   "versions": [
    {
     "d": "2026-12-23T01:34:36Z",
-    "n": 3,
+    "n": 4,
     "v": "v0.3.66"
    },
    {
@@ -664,28 +664,33 @@
  },
  "board-game-studio": {
   "created": "2026-12-15T09:23:40Z",
-  "date": "2026-12-23T00:03:35Z",
-  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.20.0/BoardGameStudio-Setup-1.20.0.exe",
-  "downloads": 117,
-  "downloadsLatest": 3,
-  "file": "BoardGameStudio-Setup-1.20.0.exe",
+  "date": "2026-12-23T08:25:54Z",
+  "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.20.1/BoardGameStudio-Setup-1.20.1.exe",
+  "downloads": 119,
+  "downloadsLatest": 0,
+  "file": "BoardGameStudio-Setup-1.20.1.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "Following the rulebook to the letter: every rule is counted, checked, tested and shown.\n\n### Added\n- **Numbered rule list.** In step 2 the rulebook is cut into numbered single rules (R1, R2, …).\n  - Special cases (\"if the deck is empty…\", ties) and every card's effect each get their own item.\n  - The list goes with every question to the AI, so no rule is forgotten.\n  - A rule list that makes a question too long for the AI's memory is left out of the questions; the rules are still checked one by one.\n- **Rule-by-rule check.** After the rules are written, every numbered rule is checked on its own against the game (done, missing or different). Missing and different rules go to the differences list with **Fix this**.\n- **Rule tests for every numbered rule.** The tests are written from the rule list by a checker that does not see how the game was made, so a mistake in the rules is not \"tested\" as right. Special cases and card effects become exact-situation tests. Each test keeps the number of its rule.\n- **An independent checker AI** (Settings → AI → \"Check the rules and write the tests with the online AI\").\n- **📋 Rules review** (Home screen):\n  - Every numbered rule appears next to what the game does: the card's rule, the deck size for each number of players, or the matching sentence of the game's rules.\n  - Each rule shows its check and tests: ✔ done and tested, ⚠ not tested, ✖ missing, different or failing.\n  - Tick **Right** or write **Your correction**; **Fix** changes only those rules and the ✖ ones.\n  - A filter shows only the problems, the untested rules or the special cases.\n  - **A sample game…** shows one computer game written out in full, from the last test games.\n- **The build result and the Health check** show the rule coverage (\"42 numbered rules: 35 ✔ · 4 ⚠ · 3 ✖\").\n- **Card pictures against the rulebook.** Before the rules are written, the text read from the card pictures is compared with the rulebook. Where they really disagree (an older edition of the cards), or a reference card shows copies the game sheet does not have (\"Guard ×8\"), you are asked which one is right. The answers go to the decisions and the game sheet.\n- **New ready-made card effects**, which the AI uses instead of writing code:\n  - higher value is out (Dowager Queen)\n  - guess a number to gain a token, and the player may redraw (Bishop)\n  - the next card must choose a player (Sycophant)\n  - look at up to n hands (Baroness)\n  - two players switch hands (Cardinal)\n  - bet on the round's winner (Jester)\n  - a token when knocked out with the card in front of you (Constable)\n  - a trap against guessing cards (Assassin)\n- **New card values for the end of a round:** *endValue* (the Princess beats the Bishop) and *endBonus* (+1 for each Count in front of you).\n- **Engine:** cards can react when their owner is knocked out (`onOut`).\n- **⭐ Keep as a reference game** (Rules review). An approved game is saved with its rulebook, rules and the tests that passed. It then:\n  - becomes a benchmark game (Help → Benchmark the AI builds it again and checks it)\n  - is the example for a new game with mostly the same cards\n  - has its card rules kept as learned examples\n- **The benchmark** has a 9th game, Court Premium (2–8 players, 16/32 cards, all the special cards).\n- **A Court Premium sample game** that uses all the new effects, with exact-situation tests in CI.\n\n### Fixed\n- The 1.18 check for card types reported piece types (`x.type == 'hero'` on a board) as unknown cards. Piece types now count as types, and the automatic name fix never changes them.",
+  "notes": "### Fixed\n- **The Studio closed by itself again at step 4** (27B on a 16 GB card next to other programs). The model filled the graphics card, so the AI's working memory (550 MB) did not fit, and a second try on the full card ended the program inside the graphics driver.\n  - **Room is checked before the working memory is made.** The start test measures how much of the card the working memory takes. Before it is made for real, the free room on the card is checked; if there is too little, it waits 3 seconds once (the picture reader may still be freeing its memory) and checks again.\n  - **No more risky second try.** When the working memory does not fit, the AI is loaded again with safer memory: fewer layers on the graphics card and a shorter memory. The question is then asked again and the build goes on. Safer AI memory stays on (Settings → AI).\n  - **When the model only fits by itself,** some of its layers now go to the processor, so the memory and the working buffers fit on the card. The log says how many layers are on the card.\n  - **The same applies when the model runs partly on the processor:** the room for the AI's memory on the card is counted before the layers are placed.\n  - **The crash notice now knows when the AI was answering,** so Safer AI memory is turned on at the next start.\n  - **Log lines from the AI reach the log file at once,** so they are not lost when the program is taken down.\n- **A rule test mixed up the Princess and the Prince** (\"Princess: 1 copy\" checked the Prince). Names are matched exactly first; a plural \"s\" is removed only from a single \"s\".\n- **Situation tests of cards used only with 5–8 players** were taken out as \"no card left to give\". They are now played with enough players for every card they need.\n- **Closing the Studio after its game folder was deleted outside the Studio** gave an error. Nothing is saved then.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.20.0",
+  "releaseUrl": "https://github.com/polemarxos/AI-board-game-creator/releases/tag/1.20.1",
   "screenshots": [
    "docs/screenshots/home.png",
    "docs/screenshots/phone-games.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 55440804,
+  "size": 55434788,
   "stars": 0,
-  "version": "1.20.0",
+  "version": "1.20.1",
   "versions": [
    {
+    "d": "2026-12-23T08:25:54Z",
+    "n": 0,
+    "v": "1.20.1"
+   },
+   {
     "d": "2026-12-23T00:03:35Z",
-    "n": 3,
+    "n": 5,
     "v": "1.20.0"
    },
    {
@@ -872,8 +877,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-22T23:55:00Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.11.0/CineScout-Setup-1.11.0.exe",
-  "downloads": 41,
-  "downloadsLatest": 13,
+  "downloads": 43,
+  "downloadsLatest": 15,
   "file": "CineScout-Setup-1.11.0.exe",
   "forks": 0,
   "issues": 0,
@@ -887,7 +892,7 @@
   "versions": [
    {
     "d": "2026-12-22T23:55:00Z",
-    "n": 13,
+    "n": 15,
     "v": "v1.11.0"
    },
    {
@@ -906,8 +911,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-22T23:55:00Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.11.0/CineScout.apk",
-  "downloads": 41,
-  "downloadsLatest": 13,
+  "downloads": 43,
+  "downloadsLatest": 15,
   "file": "CineScout.apk",
   "forks": 0,
   "issues": 0,
@@ -921,7 +926,7 @@
   "versions": [
    {
     "d": "2026-12-22T23:55:00Z",
-    "n": 13,
+    "n": 15,
     "v": "v1.11.0"
    },
    {
@@ -1378,15 +1383,15 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-23T00:58:13Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.65/Evolution-Setup-0.1.65.exe",
-  "downloads": 96,
-  "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.65.exe",
+  "date": "2026-12-23T07:01:50Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.66/Evolution-Setup-0.1.66.exe",
+  "downloads": 100,
+  "downloadsLatest": 4,
+  "file": "Evolution-Setup-0.1.66.exe",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.65",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.66",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-child-copying.jpg",
@@ -1397,10 +1402,15 @@
    "docs/screenshots/07-beach.jpg",
    "docs/screenshots/08-spacewalk.jpg"
   ],
-  "size": 138458872,
+  "size": 138451601,
   "stars": 0,
-  "version": "v0.1.65",
+  "version": "v0.1.66",
   "versions": [
+   {
+    "d": "2026-12-23T07:01:50Z",
+    "n": 4,
+    "v": "v0.1.66"
+   },
    {
     "d": "2026-12-23T00:58:13Z",
     "n": 3,
@@ -1595,11 +1605,6 @@
     "d": "2026-12-01T09:25:58Z",
     "n": 1,
     "v": "v0.1.27"
-   },
-   {
-    "d": "2026-12-01T00:13:54Z",
-    "n": 1,
-    "v": "v0.1.26"
    }
   ]
  },
@@ -2032,8 +2037,8 @@
   "created": "2026-12-14T21:49:57Z",
   "date": "2026-12-23T00:23:40Z",
   "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.8-build64/HighwayDodge.apk",
-  "downloads": 67,
-  "downloadsLatest": 1,
+  "downloads": 68,
+  "downloadsLatest": 2,
   "file": "HighwayDodge.apk",
   "forks": 0,
   "issues": 0,
@@ -2056,7 +2061,7 @@
   "versions": [
    {
     "d": "2026-12-23T00:23:40Z",
-    "n": 1,
+    "n": 2,
     "v": "v0.8.8-build64"
    },
    {
@@ -2949,8 +2954,8 @@
   "created": "2026-12-16T21:43:40Z",
   "date": "2026-12-22T23:41:18Z",
   "download": "https://github.com/polemarxos/Nipsis/releases/download/1.11.2/Nipsis-Setup-1.11.2.exe",
-  "downloads": 108,
-  "downloadsLatest": 5,
+  "downloads": 110,
+  "downloadsLatest": 7,
   "file": "Nipsis-Setup-1.11.2.exe",
   "forks": 0,
   "issues": 0,
@@ -2969,7 +2974,7 @@
   "versions": [
    {
     "d": "2026-12-22T23:41:18Z",
-    "n": 5,
+    "n": 7,
     "v": "1.11.2"
    },
    {
@@ -3451,8 +3456,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-20T00:54:29Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.1/SimpleFirewall-Setup-2.14.1.exe",
-  "downloads": 251,
-  "downloadsLatest": 23,
+  "downloads": 253,
+  "downloadsLatest": 25,
   "file": "SimpleFirewall-Setup-2.14.1.exe",
   "forks": 0,
   "issues": 0,
@@ -3471,7 +3476,7 @@
   "versions": [
    {
     "d": "2026-12-20T00:54:29Z",
-    "n": 23,
+    "n": 25,
     "v": "2.14.1"
    },
    {

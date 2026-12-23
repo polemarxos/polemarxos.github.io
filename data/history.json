@@ -1120,6 +1120,15 @@
  ],
  "board-game-studio": [
   {
+   "d": "2026-12-23T08:25:54Z",
+   "file": "BoardGameStudio-Setup-1.20.1.exe",
+   "notes": "### Fixed\n- **The Studio closed by itself again at step 4** (27B on a 16 GB card next to other programs). The model filled the graphics card, so the AI's working memory (550 MB) did not fit, and a second try on the full card ended the program inside the graphics driver.\n  - **Room is checked before the working memory is made.** The start test measures how much of the card the working memory takes. Before it is made for real, the free room on the card is checked; if there is too little, it waits 3 seconds once (the picture reader may still be freeing its memory) and checks again.\n  - **No more risky second try.** When the working memory does not fit, the AI is loaded again with safer memory: fewer layers on the graphics card and a shorter memory. The question is then asked again and the build goes on. Safer AI memory stays on (Settings → AI).\n  - **When the model only fits by itself,** some of its layers now go to the processor, so the memory and the working buffers fit on the card. The log says how many layers are on the card.\n  - **The same applies when the model runs partly on the processor:** the room for the AI's memory on the card is counted before the layers are placed.\n  - **The crash notice now knows when the AI was answering,** so Safer AI memory is turned on at the next start.\n  - **Log lines from the AI reach the log file at once,** so they are not lost when the program is taken down.\n- **A rule test mixed up the Princess and the Prince** (\"Princess: 1 copy\" checked the Prince). Names are matched exactly first; a plural \"s\" is removed only from a single \"s\".\n- **Situation tests of cards used only with 5–8 players** were taken out as \"no card left to give\". They are now played with enough players for every card they need.\n- **Closing the Studio after its game folder was deleted outside the Studio** gave an error. Nothing is saved then.",
+   "pre": false,
+   "size": 55434788,
+   "url": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.20.1/BoardGameStudio-Setup-1.20.1.exe",
+   "v": "1.20.1"
+  },
+  {
    "d": "2026-12-23T00:03:35Z",
    "file": "BoardGameStudio-Setup-1.20.0.exe",
    "notes": "Following the rulebook to the letter: every rule is counted, checked, tested and shown.\n\n### Added\n- **Numbered rule list.** In step 2 the rulebook is cut into numbered single rules (R1, R2, …).\n  - Special cases (\"if the deck is empty…\", ties) and every card's effect each get their own item.\n  - The list goes with every question to the AI, so no rule is forgotten.\n  - A rule list that makes a question too long for the AI's memory is left out of the questions; the rules are still checked one by one.\n- **Rule-by-rule check.** After the rules are written, every numbered rule is checked on its own against the game (done, missing or different). Missing and different rules go to the differences list with **Fix this**.\n- **Rule tests for every numbered rule.** The tests are written from the rule list by a checker that does not see how the game was made, so a mistake in the rules is not \"tested\" as right. Special cases and card effects become exact-situation tests. Each test keeps the number of its rule.\n- **An independent checker AI** (Settings → AI → \"Check the rules and write the tests with the online AI\").\n- **📋 Rules review** (Home screen):\n  - Every numbered rule appears next to what the game does: the card's rule, the deck size for each number of players, or the matching sentence of the game's rules.\n  - Each rule shows its check and tests: ✔ done and tested, ⚠ not tested, ✖ missing, different or failing.\n  - Tick **Right** or write **Your correction**; **Fix** changes only those rules and the ✖ ones.\n  - A filter shows only the problems, the untested rules or the special cases.\n  - **A sample game…** shows one computer game written out in full, from the last test games.\n- **The build result and the Health check** show the rule coverage (\"42 numbered rules: 35 ✔ · 4 ⚠ · 3 ✖\").\n- **Card pictures against the rulebook.** Before the rules are written, the text read from the card pictures is compared with the rulebook. Where they really disagree (an older edition of the cards), or a reference card shows copies the game sheet does not have (\"Guard ×8\"), you are asked which one is right. The answers go to the decisions and the game sheet.\n- **New ready-made card effects**, which the AI uses instead of writing code:\n  - higher value is out (Dowager Queen)\n  - guess a number to gain a token, and the player may redraw (Bishop)\n  - the next card must choose a player (Sycophant)\n  - look at up to n hands (Baroness)\n  - two players switch hands (Cardinal)\n  - bet on th",
@@ -2243,6 +2252,15 @@
  ],
  "evolution": [
   {
+   "d": "2026-12-23T07:01:50Z",
+   "file": "Evolution-Setup-0.1.66.exe",
+   "notes": "",
+   "pre": false,
+   "size": 138451601,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.66/Evolution-Setup-0.1.66.exe",
+   "v": "v0.1.66"
+  },
+  {
    "d": "2026-12-23T00:58:13Z",
    "file": "Evolution-Setup-0.1.65.exe",
    "notes": "",
@@ -2772,15 +2790,6 @@
    "size": 99992048,
    "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.6/Evolution-Windows.zip",
    "v": "v0.1.6"
-  },
-  {
-   "d": "2026-11-23T19:04:08Z",
-   "file": "Evolution-Windows.zip",
-   "notes": "",
-   "pre": false,
-   "size": 31674479,
-   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.5/Evolution-Windows.zip",
-   "v": "v0.1.5"
   }
  ],
  "faros": [
