@@ -1378,15 +1378,15 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-22T10:38:26Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.64/Evolution-Setup-0.1.64.exe",
+  "date": "2026-12-23T00:58:13Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.65/Evolution-Setup-0.1.65.exe",
   "downloads": 93,
-  "downloadsLatest": 7,
-  "file": "Evolution-Setup-0.1.64.exe",
+  "downloadsLatest": 0,
+  "file": "Evolution-Setup-0.1.65.exe",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.64",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.65",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-child-copying.jpg",
@@ -1397,10 +1397,15 @@
    "docs/screenshots/07-beach.jpg",
    "docs/screenshots/08-spacewalk.jpg"
   ],
-  "size": 138437162,
+  "size": 138458872,
   "stars": 0,
-  "version": "v0.1.64",
+  "version": "v0.1.65",
   "versions": [
+   {
+    "d": "2026-12-23T00:58:13Z",
+    "n": 0,
+    "v": "v0.1.65"
+   },
    {
     "d": "2026-12-22T10:38:26Z",
     "n": 7,
@@ -1595,11 +1600,6 @@
     "d": "2026-12-01T00:13:54Z",
     "n": 1,
     "v": "v0.1.26"
-   },
-   {
-    "d": "2026-11-30T17:21:30Z",
-    "n": 1,
-    "v": "v0.1.25"
    }
   ]
  },
@@ -1964,8 +1964,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-23T00:50:09Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.7/GyrosOfTheWorld.apk",
-  "downloads": 21,
-  "downloadsLatest": 0,
+  "downloads": 23,
+  "downloadsLatest": 2,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
@@ -1988,7 +1988,7 @@
   "versions": [
    {
     "d": "2026-12-23T00:50:09Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.9.7"
    },
    {
