@@ -433,7 +433,7 @@
         "el": [
           "Ταινίες και σειρές με αφίσες, περιγραφή, trailer και κριτικές",
           "Σειρές ανά σεζόν και επεισόδιο, και συνεχίζεις από εκεί που σταμάτησες",
-          "Ελληνικοί και αγγλικοί υπότιτλοι που φορτώνουν μόνοι τους",
+          "Ελληνικοί και αγγλικοί υπότιτλοι που φορτώνουν μόνοι τους, από το torrent ή το internet",
           "Όλα μόνο από την κάρτα δικτύου ή το WireGuard που διαλέγεις, και βλέπεις πάντα ποια IP φαίνεται",
           "Στέλνεις το βίντεο στην τηλεόραση",
           "Το Prowlarr μπορεί να ξεκινά με τα Windows, χωρίς να είναι ανοιχτή η εφαρμογή",
@@ -442,7 +442,7 @@
         "en": [
           "Movies and series with posters, descriptions, trailers and reviews",
           "Series by season and episode, and you carry on where you stopped",
-          "Greek and English subtitles that load by themselves",
+          "Greek and English subtitles that load by themselves, from the torrent or the internet",
           "Everything goes only through the network card or WireGuard you choose, and you always see which IP is showing",
           "Send the video to your TV",
           "Prowlarr can start with Windows without the app being open",
@@ -1509,7 +1509,8 @@
       "features": {
         "el": [
           "Δημοφιλή, νέα και καλύτερα σε βαθμολογία, με αφίσες και trailer",
-          "Ελληνικοί και αγγλικοί υπότιτλοι που φορτώνουν μόνοι τους",
+          "Σε Android TV με λίγο χώρο παίζει και ταινίες πολύ μεγαλύτερες από τον ελεύθερο χώρο",
+          "Ελληνικοί και αγγλικοί υπότιτλοι που φορτώνουν μόνοι τους, από το torrent ή το internet",
           "Συνεχίζεις από το λεπτό που σταμάτησες, και στο κινητό και στον υπολογιστή",
           "Λήψεις με παύση και συνέχεια, ακόμα κι αν αλλάξει το δίκτυο",
           "WireGuard μέσα στην εφαρμογή, μόνο για αυτήν",
@@ -1518,7 +1519,8 @@
         ],
         "en": [
           "Popular, new and best rated titles, with posters and trailers",
-          "Greek and English subtitles that load by themselves",
+          "On an Android TV with little space it also plays movies much bigger than the free space",
+          "Greek and English subtitles that load by themselves, from the torrent or the internet",
           "Carry on from the minute you stopped, on the phone or the computer",
           "Downloads you can pause and continue, even if the network changes",
           "WireGuard inside the app, only for the app",
