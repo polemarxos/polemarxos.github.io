@@ -174,16 +174,16 @@
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
-  "date": "2026-12-23T01:34:36Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.66/AshenCrown-Setup-0.3.66.exe",
-  "downloads": 100,
-  "downloadsLatest": 4,
-  "file": "AshenCrown-Setup-0.3.66.exe",
+  "date": "2026-12-23T09:24:38Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.67/AshenCrown-Setup-0.3.67.exe",
+  "downloads": 102,
+  "downloadsLatest": 0,
+  "file": "AshenCrown-Setup-0.3.67.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "Windows build 0.3.66 from 64f2e8ec89abe6276e505fdb995c16abc94a3043. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+  "notes": "Windows build 0.3.67 from 70b630a46f392381cd3d7cac04c3976f402b5188. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.66",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.67",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -194,13 +194,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 486481091,
+  "size": 486437152,
   "stars": 0,
-  "version": "v0.3.66",
+  "version": "v0.3.67",
   "versions": [
    {
+    "d": "2026-12-23T09:24:38Z",
+    "n": 0,
+    "v": "v0.3.67"
+   },
+   {
     "d": "2026-12-23T01:34:36Z",
-    "n": 4,
+    "n": 6,
     "v": "v0.3.66"
    },
    {
@@ -392,11 +397,6 @@
     "d": "2026-12-16T01:03:07Z",
     "n": 1,
     "v": "v0.3.24"
-   },
-   {
-    "d": "2026-12-16T00:16:54Z",
-    "n": 1,
-    "v": "v0.3.23"
    }
   ]
  },
@@ -666,8 +666,8 @@
   "created": "2026-12-15T09:23:40Z",
   "date": "2026-12-23T08:25:54Z",
   "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.20.1/BoardGameStudio-Setup-1.20.1.exe",
-  "downloads": 119,
-  "downloadsLatest": 0,
+  "downloads": 127,
+  "downloadsLatest": 8,
   "file": "BoardGameStudio-Setup-1.20.1.exe",
   "forks": 0,
   "issues": 0,
@@ -685,7 +685,7 @@
   "versions": [
    {
     "d": "2026-12-23T08:25:54Z",
-    "n": 0,
+    "n": 8,
     "v": "1.20.1"
    },
    {
@@ -877,8 +877,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-22T23:55:00Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.11.0/CineScout-Setup-1.11.0.exe",
-  "downloads": 43,
-  "downloadsLatest": 15,
+  "downloads": 49,
+  "downloadsLatest": 21,
   "file": "CineScout-Setup-1.11.0.exe",
   "forks": 0,
   "issues": 0,
@@ -892,7 +892,7 @@
   "versions": [
    {
     "d": "2026-12-22T23:55:00Z",
-    "n": 15,
+    "n": 21,
     "v": "v1.11.0"
    },
    {
@@ -911,8 +911,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-22T23:55:00Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.11.0/CineScout.apk",
-  "downloads": 43,
-  "downloadsLatest": 15,
+  "downloads": 49,
+  "downloadsLatest": 21,
   "file": "CineScout.apk",
   "forks": 0,
   "issues": 0,
@@ -926,7 +926,7 @@
   "versions": [
    {
     "d": "2026-12-22T23:55:00Z",
-    "n": 15,
+    "n": 21,
     "v": "v1.11.0"
    },
    {
@@ -1385,8 +1385,8 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2026-12-23T07:01:50Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.66/Evolution-Setup-0.1.66.exe",
-  "downloads": 100,
-  "downloadsLatest": 4,
+  "downloads": 102,
+  "downloadsLatest": 6,
   "file": "Evolution-Setup-0.1.66.exe",
   "forks": 0,
   "issues": 0,
@@ -1408,7 +1408,7 @@
   "versions": [
    {
     "d": "2026-12-23T07:01:50Z",
-    "n": 4,
+    "n": 6,
     "v": "v0.1.66"
    },
    {
@@ -1841,8 +1841,8 @@
   "created": "2026-12-16T21:07:20Z",
   "date": "2026-12-22T22:31:06Z",
   "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.9.0/Fotogramma-Setup-2.9.0.exe",
-  "downloads": 108,
-  "downloadsLatest": 9,
+  "downloads": 111,
+  "downloadsLatest": 12,
   "file": "Fotogramma-Setup-2.9.0.exe",
   "forks": 0,
   "issues": 0,
@@ -1860,7 +1860,7 @@
   "versions": [
    {
     "d": "2026-12-22T22:31:06Z",
-    "n": 9,
+    "n": 12,
     "v": "2.9.0"
    },
    {
@@ -1969,8 +1969,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-23T00:50:09Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v0.9.7/GyrosOfTheWorld.apk",
-  "downloads": 23,
-  "downloadsLatest": 2,
+  "downloads": 24,
+  "downloadsLatest": 3,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
@@ -1993,7 +1993,7 @@
   "versions": [
    {
     "d": "2026-12-23T00:50:09Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.9.7"
    },
    {
@@ -2037,8 +2037,8 @@
   "created": "2026-12-14T21:49:57Z",
   "date": "2026-12-23T00:23:40Z",
   "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.8-build64/HighwayDodge.apk",
-  "downloads": 68,
-  "downloadsLatest": 2,
+  "downloads": 69,
+  "downloadsLatest": 3,
   "file": "HighwayDodge.apk",
   "forks": 0,
   "issues": 0,
@@ -2061,7 +2061,7 @@
   "versions": [
    {
     "d": "2026-12-23T00:23:40Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.8.8-build64"
    },
    {
@@ -2954,8 +2954,8 @@
   "created": "2026-12-16T21:43:40Z",
   "date": "2026-12-22T23:41:18Z",
   "download": "https://github.com/polemarxos/Nipsis/releases/download/1.11.2/Nipsis-Setup-1.11.2.exe",
-  "downloads": 110,
-  "downloadsLatest": 7,
+  "downloads": 113,
+  "downloadsLatest": 10,
   "file": "Nipsis-Setup-1.11.2.exe",
   "forks": 0,
   "issues": 0,
@@ -2974,7 +2974,7 @@
   "versions": [
    {
     "d": "2026-12-22T23:41:18Z",
-    "n": 7,
+    "n": 10,
     "v": "1.11.2"
    },
    {
