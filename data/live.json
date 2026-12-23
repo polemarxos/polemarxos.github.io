@@ -1380,8 +1380,8 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2026-12-23T00:58:13Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.65/Evolution-Setup-0.1.65.exe",
-  "downloads": 93,
-  "downloadsLatest": 0,
+  "downloads": 96,
+  "downloadsLatest": 3,
   "file": "Evolution-Setup-0.1.65.exe",
   "forks": 0,
   "issues": 0,
@@ -1403,7 +1403,7 @@
   "versions": [
    {
     "d": "2026-12-23T00:58:13Z",
-    "n": 0,
+    "n": 3,
     "v": "v0.1.65"
    },
    {
