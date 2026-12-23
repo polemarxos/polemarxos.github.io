@@ -1061,8 +1061,8 @@
   "created": "2026-12-15T00:35:28Z",
   "date": "2026-12-22T21:37:44Z",
   "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.9.1-build65/DungeonDraft.apk",
-  "downloads": 100,
-  "downloadsLatest": 3,
+  "downloads": 101,
+  "downloadsLatest": 4,
   "file": "DungeonDraft.apk",
   "forks": 0,
   "issues": 0,
@@ -1082,7 +1082,7 @@
   "versions": [
    {
     "d": "2026-12-22T21:37:44Z",
-    "n": 3,
+    "n": 4,
     "v": "v0.9.1-build65"
    },
    {
@@ -2252,8 +2252,8 @@
   "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-21T00:54:39Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.10.0-build50/MeadowSnake.apk",
-  "downloads": 146,
-  "downloadsLatest": 9,
+  "downloads": 147,
+  "downloadsLatest": 10,
   "file": "MeadowSnake.apk",
   "forks": 0,
   "issues": 0,
@@ -2276,7 +2276,7 @@
   "versions": [
    {
     "d": "2026-12-21T00:54:39Z",
-    "n": 9,
+    "n": 10,
     "v": "v2.10.0-build50"
    },
    {
