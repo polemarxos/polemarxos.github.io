@@ -2139,7 +2139,12 @@
       "seo": {
         "en": "Free Greek taverna brawl action game for Android"
       },
-      "self_update": true
+      "self_update": true,
+      "video": {
+        "src": "videos/its-on-me.mp4",
+        "poster": "videos/its-on-me.jpg",
+        "tall": true
+      }
     },
     {
       "id": "adbait-web",
