@@ -2094,6 +2094,54 @@
       }
     },
     {
+      "id": "its-on-me",
+      "repo": "android-Its-on-me",
+      "name": "Κερνάω εγώ!",
+      "platform": "android",
+      "category": "games",
+      "icon": "icons/its-on-me.png",
+      "tagline": {
+        "el": "Καβγάς στην ταβέρνα για το ποιος θα πληρώσει. Ο χρόνος κυλάει μόνο όταν κουνιέσαι.",
+        "en": "It's On Me!: a taverna brawl over who gets to pay. Time only moves when you do."
+      },
+      "description": {
+        "el": "Τελείωσε το φαγητό και όλοι θέλουν να πληρώσουν. Όσο στέκεσαι, ο χρόνος σταματάει και σκέφτεσαι. Μόλις κουνηθείς, πετάνε πιάτα, χταπόδια και καρέκλες. Πιάνεις τα πιάτα στον αέρα, τα στέλνεις πίσω και αναποδογυρίζεις τραπέζια, από την ταβέρνα ως τα μπουζούκια. Όλοι μιλάνε, και κανείς δεν δέχεται να τον κεράσουν.",
+        "en": "Dinner is over and everyone wants to pay. Stand still and time stops, so you can think. Move, and plates, octopuses and chairs start flying. Catch plates in mid-air, send them back and flip tables, from the taverna to the bouzouki club. Everyone talks, and nobody lets you pay. The game is in Greek only."
+      },
+      "features": {
+        "el": [
+          "5 μαγαζιά, το καθένα με δικό του αφεντικό",
+          "24 πελάτες με φωνή, και τρεις με κόλπα",
+          "7 ήρωες, ανάμεσά τους η γιαγιά με την παντόφλα",
+          "90 αστέρια, 24 βραβεία και δύσκολη βραδιά",
+          "Παίζεται χωρίς ίντερνετ, χωρίς διαφημίσεις"
+        ],
+        "en": [
+          "5 places, each with its own boss",
+          "24 customers with voices, and three with tricks",
+          "7 heroes, among them Grandma and her slipper",
+          "90 stars, 24 awards and a hard mode",
+          "Works offline, no ads"
+        ]
+      },
+      "screenshots": [
+        "hub/screens/1.jpg",
+        "hub/screens/2.jpg",
+        "hub/screens/3.jpg",
+        "hub/screens/4.jpg",
+        "hub/screens/5.jpg",
+        "hub/screens/6.jpg",
+        "hub/screens/7.jpg",
+        "hub/screens/8.jpg",
+        "hub/screens/9.jpg",
+        "hub/screens/10.jpg"
+      ],
+      "seo": {
+        "en": "Free Greek taverna brawl action game for Android"
+      },
+      "self_update": true
+    },
+    {
       "id": "adbait-web",
       "name": "AdBait Web",
       "platform": "web",
