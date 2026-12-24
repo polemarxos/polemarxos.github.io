@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "id": "spellgrave",
+  "repo": "Spellgrave",
+  "name": "Spellgrave",
+  "platform": "windows",
+  "category": "games",
+  "icon": "",
+  "tagline": {
+   "el": "A PC horde-survival game.",
+   "en": "A PC horde-survival game."
+  },
+  "description": {
+   "el": "A PC horde-survival game. Survive fifteen minutes of the night, then face the boss. Eight heroes, each with six skills, three fusions and five talents of his own, three maps, map events, permanent upgrades, five difficulties and 22 achievements. Icons by game-icons.net (CC BY 3.0); see Assets/Spellgrave/Resources/Audio/CREDITS.txt.",
+   "en": "A PC horde-survival game. Survive fifteen minutes of the night, then face the boss. Eight heroes, each with six skills, three fusions and five talents of his own, three maps, map events, permanent upgrades, five difficulties and 22 achievements. Icons by game-icons.net (CC BY 3.0); see Assets/Spellgrave/Resources/Audio/CREDITS.txt."
+  },
+  "features": {
+   "el": [],
+   "en": []
+  },
+  "screenshots": [],
+  "auto": true
+ }
+]

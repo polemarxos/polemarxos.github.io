@@ -3,8 +3,8 @@
   "created": "2026-12-21T17:12:38Z",
   "date": "2026-12-22T16:50:07Z",
   "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.3.3/AdBait.apk",
-  "downloads": 38,
-  "downloadsLatest": 7,
+  "downloads": 39,
+  "downloadsLatest": 8,
   "file": "AdBait.apk",
   "forks": 0,
   "issues": 0,
@@ -23,7 +23,7 @@
   "versions": [
    {
     "d": "2026-12-22T16:50:07Z",
-    "n": 7,
+    "n": 8,
     "v": "v1.3.3"
    },
    {
@@ -64,6 +64,7 @@
   ]
  },
  "aigialos": {
+  "archived": true,
   "created": "2026-12-20T16:33:07Z",
   "date": "2026-12-21T13:04:07Z",
   "download": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.3.0/Aigialos.apk",
@@ -173,6 +174,7 @@
   ]
  },
  "ashen-crown": {
+  "archived": true,
   "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-24T10:33:49Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.73/AshenCrown-Setup-0.3.73.exe",
@@ -2029,8 +2031,8 @@
   "created": "2026-12-24T18:16:31Z",
   "date": "2026-12-24T18:34:06Z",
   "download": "https://github.com/polemarxos/FileRevive/releases/download/1.0.0/FileRevive-Setup-1.0.0.exe",
-  "downloads": 0,
-  "downloadsLatest": 0,
+  "downloads": 7,
+  "downloadsLatest": 7,
   "file": "FileRevive-Setup-1.0.0.exe",
   "forks": 0,
   "issues": 0,
@@ -2050,7 +2052,7 @@
   "versions": [
    {
     "d": "2026-12-24T18:34:06Z",
-    "n": 0,
+    "n": 7,
     "v": "1.0.0"
    }
   ]
@@ -2548,8 +2550,8 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-24T18:27:46Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.27.1/LocalMind-x64-Setup-2.27.1.exe",
-  "downloads": 18,
-  "downloadsLatest": 0,
+  "downloads": 22,
+  "downloadsLatest": 4,
   "file": "LocalMind-x64-Setup-2.27.1.exe",
   "forks": 0,
   "issues": 0,
@@ -2566,7 +2568,7 @@
   "versions": [
    {
     "d": "2026-12-24T18:27:46Z",
-    "n": 0,
+    "n": 4,
     "v": "v2.27.1"
    },
    {
@@ -4143,6 +4145,31 @@
     "d": "2026-12-14T23:49:11Z",
     "n": 3,
     "v": "v1.0.0"
+   }
+  ]
+ },
+ "spellgrave": {
+  "created": "2026-12-24T11:01:56Z",
+  "date": "2026-12-24T19:32:50Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.2.8/Spellgrave-Windows.zip",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "Spellgrave-Windows.zip",
+  "forks": 0,
+  "icon": "",
+  "issues": 0,
+  "notes": "Windows build 0.2.8 from 07df932b38178691fd8fd572f3f90bd59a123d8c. Unzip and run Spellgrave.exe.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.2.8",
+  "screenshots": [],
+  "size": 42799908,
+  "stars": 0,
+  "version": "v0.2.8",
+  "versions": [
+   {
+    "d": "2026-12-24T19:32:50Z",
+    "n": 0,
+    "v": "v0.2.8"
    }
   ]
  },

@@ -149,7 +149,7 @@
   "subtitle-machine": 79
  },
  "2026-12-24": {
-  "adbait": 38,
+  "adbait": 39,
   "aigialos": 16,
   "android-wifiwatch": 27,
   "ashen-crown": 132,
@@ -168,12 +168,12 @@
   "eortologio": 47,
   "evolution": 118,
   "faros": 132,
-  "filerevive": 0,
+  "filerevive": 7,
   "fotogramma": 134,
   "gyros": 66,
   "highway-dodge": 69,
   "its-on-me": 7,
-  "localmind": 18,
+  "localmind": 22,
   "meadow-snake": 152,
   "media-downloader": 254,
   "metapin": 6,
@@ -192,6 +192,7 @@
   "simple-firewall": 293,
   "spectrogram": 18,
   "spectrogram-android": 11,
+  "spellgrave": 0,
   "subtitle-machine": 79
  }
 }
