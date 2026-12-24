@@ -2034,8 +2034,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-24T00:59:28Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.0/GyrosOfTheWorld.apk",
-  "downloads": 48,
-  "downloadsLatest": 0,
+  "downloads": 49,
+  "downloadsLatest": 1,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
@@ -2050,7 +2050,8 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg",
    "hub/screens/6.jpg",
-   "hub/screens/7.jpg"
+   "hub/screens/7.jpg",
+   "hub/screens/8.jpg"
   ],
   "size": 54615113,
   "stars": 0,
@@ -2058,7 +2059,7 @@
   "versions": [
    {
     "d": "2026-12-24T00:59:28Z",
-    "n": 0,
+    "n": 1,
     "v": "v1.1.0"
    },
    {
