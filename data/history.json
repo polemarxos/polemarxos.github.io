@@ -4044,11 +4044,11 @@
   },
   {
    "d": "2026-11-25T01:56:11Z",
-   "file": "sd-master-1288-addada6-r20-bin-win-cuda13-x64.zip",
+   "file": "sd-master-1300-43c763e-r21-bin-win-cuda13-x64.zip",
    "notes": "stable-diffusion.cpp and whisper.cpp built for CUDA 13. LocalMind downloads these by itself when the GPU backend is CUDA 13; you don't need to download anything here.",
    "pre": true,
-   "size": 771311005,
-   "url": "https://github.com/polemarxos/LocalMind/releases/download/engines-cuda13/sd-master-1288-addada6-r20-bin-win-cuda13-x64.zip",
+   "size": 771313193,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/engines-cuda13/sd-master-1300-43c763e-r21-bin-win-cuda13-x64.zip",
    "v": "engines-cuda13"
   }
  ],
