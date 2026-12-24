@@ -664,6 +664,61 @@
       "self_update": true
     },
     {
+      "id": "deskreach",
+      "repo": "DeskReach",
+      "name": "DeskReach",
+      "platform": "windows",
+      "category": "tools",
+      "icon": "icons/deskreach.png",
+      "tagline": {
+        "el": "Βλέπεις και χειρίζεσαι άλλο PC ή κινητό από μακριά, για να βοηθήσεις κάποιον.",
+        "en": "See and control another PC or phone from afar, to help someone."
+      },
+      "description": {
+        "el": "Ο άλλος σου λέει 8 ψηφία, τα γράφεις, πατά Αποδοχή και βλέπεις την οθόνη του. Κινείς το ποντίκι, γράφεις, στέλνεις αρχεία και μιλάτε, σαν να κάθεσαι δίπλα του. Οι δύο συσκευές συνδέονται απευθείας και κρυπτογραφημένα, χωρίς λογαριασμό. Στα δικά σου PC μπορείς να βάλεις μόνιμο κωδικό και να μπαίνεις όποτε θέλεις. Χειρίζεσαι και κινητά Android.",
+        "en": "The other person reads you 8 digits, you type them, they press Allow and you see their screen. Move the mouse, type, send files and talk, as if you sat next to them. The two devices connect directly and encrypted, with no account. On your own PCs you can set a permanent password and get in any time. You can control Android phones too."
+      },
+      "features": {
+        "el": [
+          "Αρχεία και φάκελοι και προς τις δύο μεριές",
+          "Chat, φωνή και ο ήχος του άλλου PC",
+          "Κοινό πρόχειρο",
+          "Ο άλλος διαλέγει τι επιτρέπει και σταματά με ένα κουμπί",
+          "Ερωτήσεις διαχειριστή, οθόνη κλειδώματος και Ctrl+Alt+Del, αν το ανοίξεις",
+          "Πολλές οθόνες και πλήρης οθόνη",
+          "Χειρισμός κινητού Android με το ποντίκι και το πληκτρολόγιο"
+        ],
+        "en": [
+          "Files and folders both ways",
+          "Chat, voice and the other PC's sound",
+          "Shared clipboard",
+          "The other person chooses what to allow and can stop it with one button",
+          "Administrator questions, lock screen and Ctrl+Alt+Del, if you turn it on",
+          "Several screens and full screen",
+          "Control an Android phone with the mouse and keyboard"
+        ]
+      },
+      "screenshots": [
+        "docs/windows-main-el.png",
+        "docs/windows-viewer-el.png",
+        "docs/windows-phone-el.png",
+        "docs/windows-allow-el.png",
+        "docs/windows-settings-el.png"
+      ],
+      "requires": {
+        "el": [
+          "Internet και το DeskReach και στις δύο συσκευές"
+        ],
+        "en": [
+          "Internet, and DeskReach on both devices"
+        ]
+      },
+      "seo": {
+        "en": "Free remote desktop and remote help app for Windows, direct connection, no account"
+      },
+      "self_update": true
+    },
+    {
       "id": "oracle-server-dashboard",
       "repo": "Oracle-Server-Dashboard",
       "name": "Oracle Server Dashboard",
@@ -1273,6 +1328,59 @@
       },
       "seo": {
         "en": "Free find-my-car app for Android: remembers where you parked"
+      },
+      "self_update": true
+    },
+    {
+      "id": "deskreach-android",
+      "repo": "DeskReach",
+      "name": "DeskReach",
+      "platform": "android",
+      "category": "tools",
+      "icon": "icons/deskreach.png",
+      "tagline": {
+        "el": "Χειρίζεσαι ένα PC από το κινητό σου ή δίνεις το κινητό σου για βοήθεια.",
+        "en": "Control a PC from your phone, or let someone help you on your phone."
+      },
+      "description": {
+        "el": "Γράφεις τα 8 ψηφία του άλλου PC ή κινητού και βλέπεις την οθόνη του στο δικό σου. Το δάχτυλο κινεί τον δείκτη ή πατάει απευθείας, και με τσίμπημα μεγεθύνεις. Αν χρειάζεσαι εσύ βοήθεια, δίνεις τα δικά σου ψηφία σε κάποιον που ξέρεις, πατάς Αποδοχή και βλέπει την οθόνη σου. Για να πατά και να γράφει κι αυτός, ανοίγεις την άδεια προσβασιμότητας.",
+        "en": "Type the 8 digits of the other PC or phone and see its screen on yours. Your finger moves the pointer or taps directly, and a pinch zooms in. If you need help yourself, give your own digits to someone you know, press Allow and they see your screen. To let them tap and type too, turn on the accessibility permission."
+      },
+      "features": {
+        "el": [
+          "Σαν touchpad ή απευθείας αφή, με έναν διακόπτη",
+          "Πληκτρολόγιο με Ctrl, Alt, Win, βελάκια και F1-F12",
+          "Αρχεία και προς τις δύο μεριές",
+          "Ο ήχος του PC στο κινητό",
+          "Chat, φωνή και κοινό πρόχειρο",
+          "Κόκκινη μπάρα με Διακοπή όσο κάποιος βλέπει το κινητό σου"
+        ],
+        "en": [
+          "Like a touchpad or direct touch, with a switch",
+          "Keyboard with Ctrl, Alt, Win, arrows and F1-F12",
+          "Files both ways",
+          "The PC's sound on your phone",
+          "Chat, voice and shared clipboard",
+          "A red bar with Stop while someone sees your phone"
+        ]
+      },
+      "screenshots": [
+        "docs/android-home-el.png",
+        "docs/android-viewer-el.png",
+        "docs/android-consent-el.png",
+        "docs/android-connected-el.png",
+        "docs/android-files-el.png"
+      ],
+      "requires": {
+        "el": [
+          "Internet και το DeskReach και στις δύο συσκευές"
+        ],
+        "en": [
+          "Internet, and DeskReach on both devices"
+        ]
+      },
+      "seo": {
+        "en": "Free remote desktop app for Android: control a Windows PC from your phone, or get help on your phone"
       },
       "self_update": true
     },
