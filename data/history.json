@@ -4581,6 +4581,17 @@
    "v": "v1.0.0"
   }
  ],
+ "metapin-windows": [
+  {
+   "d": "2026-12-24T07:00:31Z",
+   "file": "MetaPin-Setup-1.0.0.exe",
+   "notes": "- First version for Windows: see and change where and when photos and videos were taken.\n- Location from the map, by search, from coordinates or a map link, from another file, or by dragging files onto the map.\n- Many files at once, locations from a GPX track, altitude and direction.\n- Set or shift the date taken; author, copyright, title and description; view, edit, add, delete and export any tag.\n- Remove the location or all metadata, or make clean copies for sharing.\n- Backup before each change, with undo.\n- Updates itself; Settings has a \"Check now\" button.\n\n---\n\n**Download:** `MetaPin-Setup-<version>.exe` (installer, recommended) or `MetaPin-win-x64.zip` - unzip and run `MetaPin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 52334464,
+   "url": "https://github.com/polemarxos/MetaPin/releases/download/1.0.0/MetaPin-Setup-1.0.0.exe",
+   "v": "1.0.0"
+  }
+ ],
  "movieroom": [
   {
    "d": "2026-12-22T10:28:52Z",

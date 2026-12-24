@@ -2034,8 +2034,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-24T06:16:48Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.2/GyrosOfTheWorld.apk",
-  "downloads": 54,
-  "downloadsLatest": 0,
+  "downloads": 58,
+  "downloadsLatest": 3,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
@@ -2059,12 +2059,12 @@
   "versions": [
    {
     "d": "2026-12-24T06:16:48Z",
-    "n": 0,
+    "n": 3,
     "v": "v1.1.2"
    },
    {
     "d": "2026-12-24T02:22:27Z",
-    "n": 3,
+    "n": 4,
     "v": "v1.1.1"
    },
    {
@@ -2764,6 +2764,37 @@
     "d": "2026-12-19T10:44:16Z",
     "n": 2,
     "v": "v1.0.0"
+   }
+  ]
+ },
+ "metapin-windows": {
+  "created": "2026-12-24T01:39:24Z",
+  "date": "2026-12-24T07:00:31Z",
+  "download": "https://github.com/polemarxos/MetaPin/releases/download/1.0.0/MetaPin-Setup-1.0.0.exe",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "MetaPin-Setup-1.0.0.exe",
+  "forks": 0,
+  "issues": 0,
+  "notes": "- First version for Windows: see and change where and when photos and videos were taken.\n- Location from the map, by search, from coordinates or a map link, from another file, or by dragging files onto the map.\n- Many files at once, locations from a GPX track, altitude and direction.\n- Set or shift the date taken; author, copyright, title and description; view, edit, add, delete and export any tag.\n- Remove the location or all metadata, or make clean copies for sharing.\n- Backup before each change, with undo.\n- Updates itself; Settings has a \"Check now\" button.\n\n---\n\n**Download:** `MetaPin-Setup-<version>.exe` (installer, recommended) or `MetaPin-win-x64.zip` - unzip and run `MetaPin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/MetaPin/releases/tag/1.0.0",
+  "screenshots": [
+   "docs/screenshots/1-pin.png",
+   "docs/screenshots/2-photos-on-the-map.png",
+   "docs/screenshots/3-many-files.png",
+   "docs/screenshots/4-gpx.png",
+   "docs/screenshots/5-tags.png",
+   "docs/screenshots/6-date.png"
+  ],
+  "size": 52334464,
+  "stars": 0,
+  "version": "1.0.0",
+  "versions": [
+   {
+    "d": "2026-12-24T07:00:31Z",
+    "n": 0,
+    "v": "1.0.0"
    }
   ]
  },
