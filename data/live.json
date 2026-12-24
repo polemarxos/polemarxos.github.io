@@ -176,8 +176,8 @@
   "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-24T02:13:06Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.72/AshenCrown-Setup-0.3.72.exe",
-  "downloads": 122,
-  "downloadsLatest": 0,
+  "downloads": 124,
+  "downloadsLatest": 2,
   "file": "AshenCrown-Setup-0.3.72.exe",
   "forks": 0,
   "issues": 0,
@@ -200,7 +200,7 @@
   "versions": [
    {
     "d": "2026-12-24T02:13:06Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.3.72"
    },
    {
@@ -2032,17 +2032,17 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-24T00:59:28Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.0/GyrosOfTheWorld.apk",
-  "downloads": 50,
-  "downloadsLatest": 2,
+  "date": "2026-12-24T02:22:27Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.1/GyrosOfTheWorld.apk",
+  "downloads": 51,
+  "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Οι γιορτές απέκτησαν φωνή! Σε κάθε γιορτή οι συγγενείς έχουν δικές τους ατάκες, και στον δρόμο βγαίνουν 33 νέοι περαστικοί. Ήρθε και η 28η Οκτωβρίου. Και η Χαρά έχει γνώμη όταν πας να πουλήσεις για λίγες συνταγές.\n\n**English:** The holidays can talk! The family has lines of its own for every holiday, and 33 new passers-by come out on the street. October 28th is here too. And Hara has an opinion when you’re about to sell for just a few recipes.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Οι συνταγές απέκτησαν μπάρα: δείχνει πόσα χρήματα θέλεις ακόμα για την επόμενη, και σε πόση ώρα περίπου θα την έχεις.\n\n**English:** The recipes window has a progress bar: it shows how much you still need for the next one, and about how long it will take.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.1",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2053,13 +2053,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 54615113,
+  "size": 54615557,
   "stars": 0,
-  "version": "v1.1.0",
+  "version": "v1.1.1",
   "versions": [
    {
+    "d": "2026-12-24T02:22:27Z",
+    "n": 0,
+    "v": "v1.1.1"
+   },
+   {
     "d": "2026-12-24T00:59:28Z",
-    "n": 2,
+    "n": 3,
     "v": "v1.1.0"
    },
    {
