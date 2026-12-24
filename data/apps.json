@@ -473,6 +473,62 @@
       "self_update": true
     },
     {
+      "id": "metapin-windows",
+      "repo": "MetaPin",
+      "name": "MetaPin",
+      "platform": "windows",
+      "category": "media",
+      "icon": "icons/metapin.png",
+      "tagline": {
+        "el": "Αλλάζεις πού και πότε τραβήχτηκαν οι φωτογραφίες και τα βίντεό σου.",
+        "en": "Change where and when your photos and videos were taken."
+      },
+      "description": {
+        "el": "Ανοίγεις έναν φάκελο και βλέπεις τις φωτογραφίες σου στον χάρτη. Για να βάλεις ή να αλλάξεις τοποθεσία, τις σέρνεις πάνω στο σημείο, και πολλές μαζί. Αν η μηχανή σου δεν έχει GPS, δίνεις τη διαδρομή που έγραψε το ρολόι ή το κινητό σου και κάθε φωτογραφία πάει στη θέση της με βάση την ώρα. Διορθώνεις ημερομηνίες, βάζεις όνομα και περιγραφή, ή σβήνεις την τοποθεσία πριν στείλεις κάτι. Η ίδια η εικόνα δεν αλλάζει.",
+        "en": "Open a folder and see your photos on the map. To set or change a location, drag them onto the spot, many at a time if you like. If your camera has no GPS, load the track your watch or phone recorded and each photo goes to its place by its time. Fix dates, add an author and description, or remove the location before you send something. The picture itself doesn't change."
+      },
+      "features": {
+        "el": [
+          "Τοποθεσία με σύρσιμο στον χάρτη, αναζήτηση, συντεταγμένες ή link",
+          "Τοποθεσίες από διαδρομή GPX",
+          "Ημερομηνίες: ορισμός ή μετατόπιση σε πολλά αρχεία μαζί",
+          "Όλα τα πεδία του αρχείου, με αναζήτηση και αλλαγή",
+          "Καθαρά αντίγραφα χωρίς τοποθεσία",
+          "JPEG, HEIC, PNG, RAW, MP4, MOV και άλλα",
+          "Αναίρεση για κάθε αλλαγή"
+        ],
+        "en": [
+          "Set a location by dragging onto the map, search, coordinates or a link",
+          "Locations from a GPX track",
+          "Set dates, or shift them for many files at once",
+          "Every tag in the file, with search and editing",
+          "Clean copies without the location",
+          "JPEG, HEIC, PNG, RAW, MP4, MOV and more",
+          "Undo for every change"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/1-pin.png",
+        "docs/screenshots/2-photos-on-the-map.png",
+        "docs/screenshots/3-many-files.png",
+        "docs/screenshots/4-gpx.png",
+        "docs/screenshots/5-tags.png",
+        "docs/screenshots/6-date.png"
+      ],
+      "requires": {
+        "el": [
+          "Internet για τον χάρτη και την αναζήτηση"
+        ],
+        "en": [
+          "Internet for the map and search"
+        ]
+      },
+      "seo": {
+        "en": "Free photo EXIF and GPS location editor for Windows"
+      },
+      "self_update": true
+    },
+    {
       "id": "simple-firewall",
       "repo": "Simple-Firewall",
       "name": "Simple Firewall",
