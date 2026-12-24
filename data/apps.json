@@ -901,6 +901,51 @@
       "self_update": true
     },
     {
+      "id": "filerevive",
+      "repo": "FileRevive",
+      "name": "FileRevive",
+      "platform": "windows",
+      "category": "system",
+      "icon": "icons/filerevive.png",
+      "tagline": {
+        "el": "Επαναφέρει διαγραμμένα αρχεία και σου τα δείχνει πριν τα αποθηκεύσεις.",
+        "en": "Brings back deleted files and shows them to you before you save them."
+      },
+      "description": {
+        "el": "Το FileRevive βρίσκει αρχεία που διαγράφηκαν από δίσκο, στικάκι ή κάρτα μνήμης, ακόμα και αφού άδειασε ο Κάδος. Η γρήγορη αναζήτηση διαβάζει τις λίστες του ίδιου του δίσκου και κρατάει ονόματα και φακέλους· η βαθιά ψάχνει όλο τον δίσκο και αναγνωρίζει τα αρχεία από το περιεχόμενό τους. Βλέπεις φωτογραφίες, βίντεο και έγγραφα πριν τα σώσεις, και σε τι κατάσταση είναι το καθένα. Τον δίσκο που ψάχνει μόνο τον διαβάζει. Ό,τι έχει ήδη γραφτεί από πάνω ή το έσβησε ο SSD (TRIM) δεν επιστρέφει.",
+        "en": "FileRevive finds files that were deleted from a disk, USB stick or memory card, even after the Recycle Bin was emptied. Quick search reads the drive's own lists and keeps names and folders; deep search goes through the whole drive and recognises files by their contents. You see photos, videos and documents before saving them, and what condition each one is in. It only reads the drive it searches. Data that was overwritten or erased by an SSD (TRIM) cannot come back."
+      },
+      "features": {
+        "el": [
+          "Γρήγορη και βαθιά αναζήτηση σε NTFS, FAT32 και exFAT",
+          "Προεπισκόπηση για φωτογραφίες, βίντεο, ήχο, PDF και έγγραφα Office",
+          "Αναγνωρίζει πάνω από 30 είδη αρχείων από το περιεχόμενό τους",
+          "Αρχεία από τα στιγμιότυπα (σημεία επαναφοράς) των Windows",
+          "Ιστορικό διαγραφών: τι σβήστηκε και πότε",
+          "Αντίγραφο δίσκου που χαλάει, με SHA-256"
+        ],
+        "en": [
+          "Quick and deep search on NTFS, FAT32 and exFAT",
+          "Preview of photos, video, sound, PDF and Office documents",
+          "Recognises more than 30 kinds of files by their contents",
+          "Files from the snapshots (restore points) of Windows",
+          "Deletion history: what was deleted and when",
+          "Copy of a failing disk, with SHA-256"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/1-results.png",
+        "docs/screenshots/2-video.png",
+        "docs/screenshots/3-history.png",
+        "docs/screenshots/4-disk-copy.png",
+        "docs/screenshots/5-dark.png"
+      ],
+      "seo": {
+        "en": "Free deleted file recovery app for Windows"
+      },
+      "self_update": true
+    },
+    {
       "id": "secure-browsing",
       "repo": "Secure-Browsing-Releases",
       "name": "Secure Browsing",
