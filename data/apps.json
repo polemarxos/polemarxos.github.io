@@ -944,6 +944,51 @@
       "self_update": true
     },
     {
+      "id": "bitbunker",
+      "repo": "BitBunker",
+      "name": "BitBunker",
+      "platform": "windows",
+      "category": "system",
+      "icon": "icons/bitbunker.png",
+      "tagline": {
+        "el": "Κρυπτογραφημένες κρύπτες που ανοίγουν σαν δίσκος, και αρχεία κρυμμένα μέσα σε φωτογραφίες, τραγούδια και βίντεο.",
+        "en": "Encrypted vaults that open as a drive, and files hidden inside photos, songs and videos."
+      },
+      "description": {
+        "el": "Το BitBunker φυλάει αρχεία σε κρύπτες με κωδικό. Μια κρύπτη είναι ένας απλός φάκελος με κρυπτογραφημένα αρχεία· με τον κωδικό ανοίγει σαν δίσκος (π.χ. V:) ή μέσα στην εφαρμογή, και κλειδώνει μόνη της όταν δεν τη χρησιμοποιείς, όταν ο υπολογιστής πάει σε αναστολή ή με ένα πλήκτρο. Μπορεί να έχει και δεύτερο κωδικό που ανοίγει άλλα, αθώα αρχεία. Κρύβει επίσης αρχεία μέσα σε μια φωτογραφία, ένα τραγούδι ή ένα βίντεο που ανοίγουν κανονικά, και ανοίγει για ανάγνωση κρυπτογραφημένους φακέλους .sec από το κινητό.",
+        "en": "BitBunker keeps files in password-protected vaults. A vault is an ordinary folder of encrypted files; with the password it opens as a drive (such as V:) or inside the app, and it locks by itself when you stop using it, when the PC goes to sleep or with a key combination. It can have a second password that opens other, harmless files. It also hides files inside a photo, a song or a video that still open normally, and opens encrypted .sec folders from a phone, read-only."
+      },
+      "features": {
+        "el": [
+          "Κρύπτες με AES-256 που ανοίγουν σαν δίσκος ή μέσα στην εφαρμογή",
+          "Αυτόματο κλείδωμα και κλείδωμα όλων με Ctrl+Alt+L",
+          "Δεύτερος κωδικός που ανοίγει άλλα αρχεία",
+          "Απόκρυψη αρχείων μέσα σε φωτογραφίες, ήχο και βίντεο",
+          "Προβολή και αντιγραφή φακέλων .sec από το κινητό",
+          "Έλεγχος για κατεστραμμένα αρχεία, μικρογραφίες, φορητή λειτουργία"
+        ],
+        "en": [
+          "AES-256 vaults that open as a drive or inside the app",
+          "Locks by itself, and everything at once with Ctrl+Alt+L",
+          "Second password that opens other files",
+          "Hides files inside photos, sound and video",
+          "Views and copies .sec folders from a phone",
+          "Damage check, thumbnails, portable mode"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/1-drives.png",
+        "docs/screenshots/2-pictures.png",
+        "docs/screenshots/3-sec-viewer.png",
+        "docs/screenshots/4-hide.png",
+        "docs/screenshots/5-settings.png"
+      ],
+      "seo": {
+        "en": "Free folder encryption and steganography app for Windows"
+      },
+      "self_update": true
+    },
+    {
       "id": "ashen-crown",
       "repo": "Ashen-Crown",
       "name": "Ashen Crown",
