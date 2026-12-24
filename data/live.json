@@ -176,8 +176,8 @@
   "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-24T10:33:49Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.73/AshenCrown-Setup-0.3.73.exe",
-  "downloads": 126,
-  "downloadsLatest": 0,
+  "downloads": 129,
+  "downloadsLatest": 3,
   "file": "AshenCrown-Setup-0.3.73.exe",
   "forks": 0,
   "issues": 0,
@@ -200,7 +200,7 @@
   "versions": [
    {
     "d": "2026-12-24T10:33:49Z",
-    "n": 0,
+    "n": 3,
     "v": "v0.3.73"
    },
    {
@@ -1063,6 +1063,54 @@
     "d": "2026-12-19T07:00:57Z",
     "n": 3,
     "v": "1.0.0"
+   }
+  ]
+ },
+ "deskreach": {
+  "created": "2026-12-24T02:28:08Z",
+  "date": "2026-12-24T11:12:19Z",
+  "download": "https://github.com/polemarxos/DeskReach/releases/download/1.2.0/DeskReach-Setup-1.2.0.exe",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "DeskReach-Setup-1.2.0.exe",
+  "forks": 0,
+  "issues": 0,
+  "notes": "- The Windows app shows where to get DeskReach for Android, with a QR code\n- Addresses are now 8 digits, like 1234 5678 (older test versions can't connect to this one)\n- The key of each device is remembered after the first connection, so nobody else can answer for its number\n- DeskReach for Android: help a PC or another phone from your phone, or let someone help you on your phone\n- On Android: touchpad or direct touch, zoom, keyboard with Ctrl, Alt, Win and F keys, files both ways, the PC's sound, chat, voice and shared clipboard\n- Control an Android phone from Windows: mouse as finger, typing in any language, Back, Home and Recent apps buttons, Ctrl+V types the PC's clipboard\n- Letters typed on a phone arrive right whatever keyboard language the PC has\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/DeskReach/releases/tag/1.2.0",
+  "screenshots": [],
+  "size": 52697888,
+  "stars": 0,
+  "version": "1.2.0",
+  "versions": [
+   {
+    "d": "2026-12-24T11:12:19Z",
+    "n": 0,
+    "v": "1.2.0"
+   }
+  ]
+ },
+ "deskreach-android": {
+  "created": "2026-12-24T02:28:08Z",
+  "date": "2026-12-24T11:12:19Z",
+  "download": "https://github.com/polemarxos/DeskReach/releases/download/1.2.0/DeskReach.apk",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "DeskReach.apk",
+  "forks": 0,
+  "issues": 0,
+  "notes": "- The Windows app shows where to get DeskReach for Android, with a QR code\n- Addresses are now 8 digits, like 1234 5678 (older test versions can't connect to this one)\n- The key of each device is remembered after the first connection, so nobody else can answer for its number\n- DeskReach for Android: help a PC or another phone from your phone, or let someone help you on your phone\n- On Android: touchpad or direct touch, zoom, keyboard with Ctrl, Alt, Win and F keys, files both ways, the PC's sound, chat, voice and shared clipboard\n- Control an Android phone from Windows: mouse as finger, typing in any language, Back, Home and Recent apps buttons, Ctrl+V types the PC's clipboard\n- Letters typed on a phone arrive right whatever keyboard language the PC has\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/DeskReach/releases/tag/1.2.0",
+  "screenshots": [],
+  "size": 1399709,
+  "stars": 0,
+  "version": "1.2.0",
+  "versions": [
+   {
+    "d": "2026-12-24T11:12:19Z",
+    "n": 0,
+    "v": "1.2.0"
    }
   ]
  },

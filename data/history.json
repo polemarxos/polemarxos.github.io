@@ -1650,6 +1650,28 @@
    "v": "1.0.0"
   }
  ],
+ "deskreach": [
+  {
+   "d": "2026-12-24T11:12:19Z",
+   "file": "DeskReach-Setup-1.2.0.exe",
+   "notes": "- The Windows app shows where to get DeskReach for Android, with a QR code\n- Addresses are now 8 digits, like 1234 5678 (older test versions can't connect to this one)\n- The key of each device is remembered after the first connection, so nobody else can answer for its number\n- DeskReach for Android: help a PC or another phone from your phone, or let someone help you on your phone\n- On Android: touchpad or direct touch, zoom, keyboard with Ctrl, Alt, Win and F keys, files both ways, the PC's sound, chat, voice and shared clipboard\n- Control an Android phone from Windows: mouse as finger, typing in any language, Back, Home and Recent apps buttons, Ctrl+V types the PC's clipboard\n- Letters typed on a phone arrive right whatever keyboard language the PC has\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
+   "pre": false,
+   "size": 52697888,
+   "url": "https://github.com/polemarxos/DeskReach/releases/download/1.2.0/DeskReach-Setup-1.2.0.exe",
+   "v": "1.2.0"
+  }
+ ],
+ "deskreach-android": [
+  {
+   "d": "2026-12-24T11:12:19Z",
+   "file": "DeskReach.apk",
+   "notes": "- The Windows app shows where to get DeskReach for Android, with a QR code\n- Addresses are now 8 digits, like 1234 5678 (older test versions can't connect to this one)\n- The key of each device is remembered after the first connection, so nobody else can answer for its number\n- DeskReach for Android: help a PC or another phone from your phone, or let someone help you on your phone\n- On Android: touchpad or direct touch, zoom, keyboard with Ctrl, Alt, Win and F keys, files both ways, the PC's sound, chat, voice and shared clipboard\n- Control an Android phone from Windows: mouse as finger, typing in any language, Back, Home and Recent apps buttons, Ctrl+V types the PC's clipboard\n- Letters typed on a phone arrive right whatever keyboard language the PC has\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
+   "pre": false,
+   "size": 1399709,
+   "url": "https://github.com/polemarxos/DeskReach/releases/download/1.2.0/DeskReach.apk",
+   "v": "1.2.0"
+  }
+ ],
  "disksentry": [
   {
    "d": "2026-12-22T10:21:33Z",
