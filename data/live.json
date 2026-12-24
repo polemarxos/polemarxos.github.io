@@ -1070,8 +1070,8 @@
   "created": "2026-12-24T02:28:08Z",
   "date": "2026-12-24T11:12:19Z",
   "download": "https://github.com/polemarxos/DeskReach/releases/download/1.2.0/DeskReach-Setup-1.2.0.exe",
-  "downloads": 10,
-  "downloadsLatest": 10,
+  "downloads": 13,
+  "downloadsLatest": 13,
   "file": "DeskReach-Setup-1.2.0.exe",
   "forks": 0,
   "issues": 0,
@@ -1085,7 +1085,7 @@
   "versions": [
    {
     "d": "2026-12-24T11:12:19Z",
-    "n": 10,
+    "n": 13,
     "v": "1.2.0"
    }
   ]
@@ -1094,8 +1094,8 @@
   "created": "2026-12-24T02:28:08Z",
   "date": "2026-12-24T11:12:19Z",
   "download": "https://github.com/polemarxos/DeskReach/releases/download/1.2.0/DeskReach.apk",
-  "downloads": 10,
-  "downloadsLatest": 10,
+  "downloads": 13,
+  "downloadsLatest": 13,
   "file": "DeskReach.apk",
   "forks": 0,
   "issues": 0,
@@ -1109,7 +1109,7 @@
   "versions": [
    {
     "d": "2026-12-24T11:12:19Z",
-    "n": 10,
+    "n": 13,
     "v": "1.2.0"
    }
   ]
@@ -2402,17 +2402,17 @@
  },
  "its-on-me": {
   "created": "2026-12-24T00:39:11Z",
-  "date": "2026-12-24T11:30:20Z",
-  "download": "https://github.com/polemarxos/android-Its-on-me/releases/download/v0.15.0/ItsOnMe.apk",
-  "downloads": 0,
+  "date": "2026-12-24T12:01:52Z",
+  "download": "https://github.com/polemarxos/android-Its-on-me/releases/download/v0.15.1/ItsOnMe.apk",
+  "downloads": 1,
   "downloadsLatest": 0,
   "file": "ItsOnMe.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Η πρώτη δημόσια έκδοση. Κατέβασε το `ItsOnMe.apk` και άνοιξέ το στο κινητό. Από εδώ και πέρα το παιχνίδι ενημερώνεται μόνο του.\n\n- 5 μαγαζιά με το δικό τους αφεντικό: ταβέρνα, παραλία, πλατεία χωριού, γάμος, μπουζούκια\n- 6 τραπέζια σε κάθε βραδιά, 90 αστέρια, 24 βραβεία και δύσκολη βραδιά\n- 7 ήρωες, ανάμεσά τους η γιαγιά με την παντόφλα που γυρίζει\n- Όλες οι ατάκες με φωνή\n\n**English:** The first public version. Download `ItsOnMe.apk` and open it on the phone. From now on the game updates itself.\n\n- 5 places, each with its own boss: taverna, beach, village square, wedding, bouzouki club\n- 6 tables a night, 90 stars, 24 awards and a hard mode\n- 7 heroes, among them the grandma whose slipper always comes back\n- Every line is spoken. The game is in Greek only\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Ελληνικά:** Εννιά ατάκες που είχαν χάσει τη φωνή τους ακούγονται ξανά, όπως «Τίνος είσαι εσύ;» και «Δεν ακούω τίποτα!». Σε αυτές το παιχνίδι κόμπιαζε και για μια στιγμή.\n\n**English:** Nine lines that had lost their voice speak again. The game also hitched for an instant when one of them came up.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/android-Its-on-me/releases/tag/v0.15.0",
+  "releaseUrl": "https://github.com/polemarxos/android-Its-on-me/releases/tag/v0.15.1",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2423,13 +2423,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 12859257,
+  "size": 13075833,
   "stars": 0,
-  "version": "v0.15.0",
+  "version": "v0.15.1",
   "versions": [
    {
-    "d": "2026-12-24T11:30:20Z",
+    "d": "2026-12-24T12:01:52Z",
     "n": 0,
+    "v": "v0.15.1"
+   },
+   {
+    "d": "2026-12-24T11:30:20Z",
+    "n": 1,
     "v": "v0.15.0"
    }
   ]
