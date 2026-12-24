@@ -1254,8 +1254,8 @@
   "created": "2026-12-15T00:35:28Z",
   "date": "2026-12-22T21:37:44Z",
   "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.9.1-build65/DungeonDraft.apk",
-  "downloads": 106,
-  "downloadsLatest": 9,
+  "downloads": 107,
+  "downloadsLatest": 10,
   "file": "DungeonDraft.apk",
   "forks": 0,
   "issues": 0,
@@ -1275,7 +1275,7 @@
   "versions": [
    {
     "d": "2026-12-22T21:37:44Z",
-    "n": 9,
+    "n": 10,
     "v": "v0.9.1-build65"
    },
    {
@@ -2025,6 +2025,36 @@
    }
   ]
  },
+ "filerevive": {
+  "created": "2026-12-24T18:16:31Z",
+  "date": "2026-12-24T18:34:06Z",
+  "download": "https://github.com/polemarxos/FileRevive/releases/download/1.0.0/FileRevive-Setup-1.0.0.exe",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "FileRevive-Setup-1.0.0.exe",
+  "forks": 0,
+  "issues": 0,
+  "notes": "First release.\n- Finds deleted files on NTFS, FAT12/16/32 and exFAT with their names, folders and dates, also from a Recycle Bin that was emptied\n- Deep search: recognises more than 30 kinds of files by their contents, and finds files with names from before a quick format\n- Files from the snapshots (restore points) of Windows\n- Preview of pictures, video, sound, PDF and Office documents before saving\n- Deletion history: what was deleted and when\n- Disk copy with SHA-256, for disks that are failing\n- Greek and English, light and dark\n\n---\n\n**Download:** `FileRevive-Setup-1.0.0.exe` (installer, recommended) or `FileRevive-win-x64.zip` (portable: unzip and run FileRevive.exe). No .NET needed.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/FileRevive/releases/tag/1.0.0",
+  "screenshots": [
+   "docs/screenshots/1-results.png",
+   "docs/screenshots/2-video.png",
+   "docs/screenshots/3-history.png",
+   "docs/screenshots/4-disk-copy.png",
+   "docs/screenshots/5-dark.png"
+  ],
+  "size": 60740744,
+  "stars": 0,
+  "version": "1.0.0",
+  "versions": [
+   {
+    "d": "2026-12-24T18:34:06Z",
+    "n": 0,
+    "v": "1.0.0"
+   }
+  ]
+ },
  "fotogramma": {
   "created": "2026-12-16T21:07:20Z",
   "date": "2026-12-24T09:25:35Z",
@@ -2177,8 +2207,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-24T17:22:13Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.5/GyrosOfTheWorld.apk",
-  "downloads": 63,
-  "downloadsLatest": 0,
+  "downloads": 66,
+  "downloadsLatest": 3,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
@@ -2202,7 +2232,7 @@
   "versions": [
    {
     "d": "2026-12-24T17:22:13Z",
-    "n": 0,
+    "n": 3,
     "v": "v1.1.5"
    },
    {
@@ -2516,24 +2546,34 @@
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-22T10:18:44Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.26.93/LocalMind-x64-Setup-2.26.93.exe",
-  "downloads": 13,
-  "downloadsLatest": 8,
-  "file": "LocalMind-x64-Setup-2.26.93.exe",
+  "date": "2026-12-24T18:27:46Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.27.1/LocalMind-x64-Setup-2.27.1.exe",
+  "downloads": 18,
+  "downloadsLatest": 0,
+  "file": "LocalMind-x64-Setup-2.27.1.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- New: Installer\n- Changed: Updates download LocalMind-win-x64.zip by its exact name, so the installer in the same release is never tak…\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.26.93/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- Fixed: \"Remove the background\" always uses the background model (BiRefNet)\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.27.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.26.93",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.27.1",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76407291,
+  "size": 76422090,
   "stars": 0,
-  "version": "v2.26.93",
+  "version": "v2.27.1",
   "versions": [
+   {
+    "d": "2026-12-24T18:27:46Z",
+    "n": 0,
+    "v": "v2.27.1"
+   },
+   {
+    "d": "2026-12-24T18:10:30Z",
+    "n": 3,
+    "v": "v2.27.0"
+   },
    {
     "d": "2026-12-22T10:18:44Z",
     "n": 8,
@@ -2546,7 +2586,7 @@
    },
    {
     "d": "2026-11-25T01:56:11Z",
-    "n": 1,
+    "n": 3,
     "v": "engines-cuda13"
    }
   ]
@@ -2555,8 +2595,8 @@
   "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-21T00:54:39Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.10.0-build50/MeadowSnake.apk",
-  "downloads": 151,
-  "downloadsLatest": 14,
+  "downloads": 152,
+  "downloadsLatest": 15,
   "file": "MeadowSnake.apk",
   "forks": 0,
   "issues": 0,
@@ -2579,7 +2619,7 @@
   "versions": [
    {
     "d": "2026-12-21T00:54:39Z",
-    "n": 14,
+    "n": 15,
     "v": "v2.10.0-build50"
    },
    {
