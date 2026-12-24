@@ -1421,6 +1421,15 @@
  ],
  "cinescout": [
   {
+   "d": "2026-12-23T23:45:06Z",
+   "file": "CineScout-Setup-1.14.1.exe",
+   "notes": "- Windows: a new version is noticed within half an hour while CineScout stays open. It looked only every six hours, and a try that failed was not repeated earlier.\n- Windows: updates are also found behind a VPN whose address asked GitHub too often.\n- Android: looks for a new version when you come back to the app, not only when it starts.",
+   "pre": false,
+   "size": 91524056,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.14.1/CineScout-Setup-1.14.1.exe",
+   "v": "v1.14.1"
+  },
+  {
    "d": "2026-12-23T21:55:26Z",
    "file": "CineScout-Setup-1.14.0.exe",
    "notes": "Android TV, for the remote control:\n\n- A bright frame shows where you are, and the pictures no longer disappear behind a grey veil.\n- The app starts on Continue watching, and Back returns to the same poster.\n- The menu is at the left side, so it is always one step away.\n- In a video the arrows move 10 seconds for each press. Held down, the steps grow to 30 seconds and one minute, and the video jumps once, when you let go.\n- Down opens a large list of subtitles and audio beside the picture. Back closes what lies over the picture first.\n- The keyboard only opens when you press OK on the search.\n\nFor phones too:\n\n- At the end of an episode there is a button for the next one. It comes from the same torrent when that is a whole season, otherwise the best release is looked for.\n- Search by voice, where the device can listen.\n- Back from a title, the wall of posters stands where it was. Back also clears a search.",
@@ -1494,6 +1503,15 @@
   }
  ],
  "cinescout-android": [
+  {
+   "d": "2026-12-23T23:45:06Z",
+   "file": "CineScout.apk",
+   "notes": "- Windows: a new version is noticed within half an hour while CineScout stays open. It looked only every six hours, and a try that failed was not repeated earlier.\n- Windows: updates are also found behind a VPN whose address asked GitHub too often.\n- Android: looks for a new version when you come back to the app, not only when it starts.",
+   "pre": false,
+   "size": 63810972,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.14.1/CineScout.apk",
+   "v": "v1.14.1"
+  },
   {
    "d": "2026-12-23T21:55:26Z",
    "file": "CineScout.apk",
@@ -2351,6 +2369,15 @@
  ],
  "evolution": [
   {
+   "d": "2026-12-23T23:31:26Z",
+   "file": "Evolution-Setup-0.1.70.exe",
+   "notes": "",
+   "pre": false,
+   "size": 138602040,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.70/Evolution-Setup-0.1.70.exe",
+   "v": "v0.1.70"
+  },
+  {
    "d": "2026-12-23T21:22:17Z",
    "file": "Evolution-Setup-0.1.69.exe",
    "notes": "",
@@ -2880,15 +2907,6 @@
    "size": 139365988,
    "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.11/Evolution-Windows.zip",
    "v": "v0.1.11"
-  },
-  {
-   "d": "2026-11-24T12:45:05Z",
-   "file": "Evolution-Windows.zip",
-   "notes": "",
-   "pre": false,
-   "size": 137576208,
-   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.10/Evolution-Windows.zip",
-   "v": "v0.1.10"
   }
  ],
  "faros": [
@@ -5547,6 +5565,24 @@
   }
  ],
  "simple-firewall": [
+  {
+   "d": "2026-12-23T23:31:16Z",
+   "file": "SimpleFirewall-Setup-2.14.5.exe",
+   "notes": "- Faster lists: program icons are read in the background instead of while the list draws, so scrolling no longer\n  stalls (or shows white rows) when a program sits on a sleeping or slow drive. Icons are kept ready at the size\n  they are shown at, and the icons of the whole list start loading as soon as it fills. Same for the Connections and\n  Data usage tabs\n- Log: notes it when reading the firewall rules takes more than a second, to find what makes the window slow to load\n\n---\n\n**Download:** `SimpleFirewall-Setup-2.14.5.exe` (installer, recommended) or `SimpleFirewall-win-x64.zip` (standalone, no .NET needed).",
+   "pre": false,
+   "size": 49826172,
+   "url": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.5/SimpleFirewall-Setup-2.14.5.exe",
+   "v": "2.14.5"
+  },
+  {
+   "d": "2026-12-23T23:22:11Z",
+   "file": "SimpleFirewall-Setup-2.14.4.exe",
+   "notes": "- Fixed: incoming connections of a program you rebuild or update (an unsigned file that changed) stayed blocked\n  with no popup. When the file changes, its Allow rules (incoming and outgoing) are blocked until you answer; the\n  popup asked only about outgoing, so allowing the new file left incoming blocked. The answer now applies to both,\n  and the popup says so\n- Log: when Windows blocks a connection that one of your Allow rules covers, the log names the other rule that\n  blocks it (for example one Windows made itself)\n\n---\n\n**Download:** `SimpleFirewall-Setup-2.14.4.exe` (installer, recommended) or `SimpleFirewall-win-x64.zip` (standalone, no .NET needed).",
+   "pre": false,
+   "size": 49822915,
+   "url": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.4/SimpleFirewall-Setup-2.14.4.exe",
+   "v": "2.14.4"
+  },
   {
    "d": "2026-12-23T17:57:00Z",
    "file": "SimpleFirewall-Setup-2.14.3.exe",

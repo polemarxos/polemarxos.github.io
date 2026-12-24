@@ -176,8 +176,8 @@
   "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-23T22:03:33Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.71/AshenCrown-Setup-0.3.71.exe",
-  "downloads": 118,
-  "downloadsLatest": 0,
+  "downloads": 122,
+  "downloadsLatest": 4,
   "file": "AshenCrown-Setup-0.3.71.exe",
   "forks": 0,
   "issues": 0,
@@ -200,7 +200,7 @@
   "versions": [
    {
     "d": "2026-12-23T22:03:33Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.3.71"
    },
    {
@@ -880,24 +880,29 @@
  },
  "cinescout": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-23T21:55:26Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.0/CineScout-Setup-1.14.0.exe",
-  "downloads": 158,
-  "downloadsLatest": 8,
-  "file": "CineScout-Setup-1.14.0.exe",
+  "date": "2026-12-23T23:45:06Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.1/CineScout-Setup-1.14.1.exe",
+  "downloads": 185,
+  "downloadsLatest": 17,
+  "file": "CineScout-Setup-1.14.1.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "Android TV, for the remote control:\n\n- A bright frame shows where you are, and the pictures no longer disappear behind a grey veil.\n- The app starts on Continue watching, and Back returns to the same poster.\n- The menu is at the left side, so it is always one step away.\n- In a video the arrows move 10 seconds for each press. Held down, the steps grow to 30 seconds and one minute, and the video jumps once, when you let go.\n- Down opens a large list of subtitles and audio beside the picture. Back closes what lies over the picture first.\n- The keyboard only opens when you press OK on the search.\n\nFor phones too:\n\n- At the end of an episode there is a button for the next one. It comes from the same torrent when that is a whole season, otherwise the best release is looked for.\n- Search by voice, where the device can listen.\n- Back from a title, the wall of posters stands where it was. Back also clears a search.",
+  "notes": "- Windows: a new version is noticed within half an hour while CineScout stays open. It looked only every six hours, and a try that failed was not repeated earlier.\n- Windows: updates are also found behind a VPN whose address asked GitHub too often.\n- Android: looks for a new version when you come back to the app, not only when it starts.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.0",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.1",
   "screenshots": [],
-  "size": 91520855,
+  "size": 91524056,
   "stars": 0,
-  "version": "v1.14.0",
+  "version": "v1.14.1",
   "versions": [
    {
+    "d": "2026-12-23T23:45:06Z",
+    "n": 17,
+    "v": "v1.14.1"
+   },
+   {
     "d": "2026-12-23T21:55:26Z",
-    "n": 8,
+    "n": 17,
     "v": "v1.14.0"
    },
    {
@@ -927,7 +932,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 18,
+    "n": 19,
     "v": "v1.10.0"
    },
    {
@@ -939,24 +944,29 @@
  },
  "cinescout-android": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-23T21:55:26Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.0/CineScout.apk",
-  "downloads": 158,
-  "downloadsLatest": 8,
+  "date": "2026-12-23T23:45:06Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.1/CineScout.apk",
+  "downloads": 185,
+  "downloadsLatest": 17,
   "file": "CineScout.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "Android TV, for the remote control:\n\n- A bright frame shows where you are, and the pictures no longer disappear behind a grey veil.\n- The app starts on Continue watching, and Back returns to the same poster.\n- The menu is at the left side, so it is always one step away.\n- In a video the arrows move 10 seconds for each press. Held down, the steps grow to 30 seconds and one minute, and the video jumps once, when you let go.\n- Down opens a large list of subtitles and audio beside the picture. Back closes what lies over the picture first.\n- The keyboard only opens when you press OK on the search.\n\nFor phones too:\n\n- At the end of an episode there is a button for the next one. It comes from the same torrent when that is a whole season, otherwise the best release is looked for.\n- Search by voice, where the device can listen.\n- Back from a title, the wall of posters stands where it was. Back also clears a search.",
+  "notes": "- Windows: a new version is noticed within half an hour while CineScout stays open. It looked only every six hours, and a try that failed was not repeated earlier.\n- Windows: updates are also found behind a VPN whose address asked GitHub too often.\n- Android: looks for a new version when you come back to the app, not only when it starts.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.0",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.1",
   "screenshots": [],
-  "size": 63809672,
+  "size": 63810972,
   "stars": 0,
-  "version": "v1.14.0",
+  "version": "v1.14.1",
   "versions": [
    {
+    "d": "2026-12-23T23:45:06Z",
+    "n": 17,
+    "v": "v1.14.1"
+   },
+   {
     "d": "2026-12-23T21:55:26Z",
-    "n": 8,
+    "n": 17,
     "v": "v1.14.0"
    },
    {
@@ -986,7 +996,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 18,
+    "n": 19,
     "v": "v1.10.0"
    },
    {
@@ -1438,15 +1448,15 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-23T21:22:17Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.69/Evolution-Setup-0.1.69.exe",
-  "downloads": 113,
+  "date": "2026-12-23T23:31:26Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.70/Evolution-Setup-0.1.70.exe",
+  "downloads": 116,
   "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.69.exe",
+  "file": "Evolution-Setup-0.1.70.exe",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.69",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.70",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1457,10 +1467,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138594755,
+  "size": 138602040,
   "stars": 0,
-  "version": "v0.1.69",
+  "version": "v0.1.70",
   "versions": [
+   {
+    "d": "2026-12-23T23:31:26Z",
+    "n": 3,
+    "v": "v0.1.70"
+   },
    {
     "d": "2026-12-23T21:22:17Z",
     "n": 3,
@@ -1655,11 +1670,6 @@
     "d": "2026-12-02T01:19:26Z",
     "n": 1,
     "v": "v0.1.31"
-   },
-   {
-    "d": "2026-12-01T17:40:51Z",
-    "n": 1,
-    "v": "v0.1.30"
    }
   ]
  },
@@ -3534,26 +3544,36 @@
  },
  "simple-firewall": {
   "created": "2026-12-09T12:03:02Z",
-  "date": "2026-12-23T17:57:00Z",
-  "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.3/SimpleFirewall-Setup-2.14.3.exe",
-  "downloads": 273,
-  "downloadsLatest": 11,
-  "file": "SimpleFirewall-Setup-2.14.3.exe",
+  "date": "2026-12-23T23:31:16Z",
+  "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.5/SimpleFirewall-Setup-2.14.5.exe",
+  "downloads": 287,
+  "downloadsLatest": 7,
+  "file": "SimpleFirewall-Setup-2.14.5.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Data usage: traffic of programs that closed before their name could be read is now one line, \"Other (programs\n  that closed quickly)\", instead of hundreds of \"PID 12345\" lines. Existing ones are merged once, so usage.json gets\n  smaller\n- Log: when an incoming connection isn't asked about because one of your rules covers it, the log says which rule\n  (Allow or Block, and when it expires)\n\n---\n\n**Download:** `SimpleFirewall-Setup-2.14.3.exe` (installer, recommended) or `SimpleFirewall-win-x64.zip` (standalone, no .NET needed).",
+  "notes": "- Faster lists: program icons are read in the background instead of while the list draws, so scrolling no longer\n  stalls (or shows white rows) when a program sits on a sleeping or slow drive. Icons are kept ready at the size\n  they are shown at, and the icons of the whole list start loading as soon as it fills. Same for the Connections and\n  Data usage tabs\n- Log: notes it when reading the firewall rules takes more than a second, to find what makes the window slow to load\n\n---\n\n**Download:** `SimpleFirewall-Setup-2.14.5.exe` (installer, recommended) or `SimpleFirewall-win-x64.zip` (standalone, no .NET needed).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Simple-Firewall/releases/tag/2.14.3",
+  "releaseUrl": "https://github.com/polemarxos/Simple-Firewall/releases/tag/2.14.5",
   "screenshots": [
    "docs/screenshots/data-usage.png",
    "docs/screenshots/lan.png",
    "docs/screenshots/rules.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 49821974,
+  "size": 49826172,
   "stars": 0,
-  "version": "2.14.3",
+  "version": "2.14.5",
   "versions": [
+   {
+    "d": "2026-12-23T23:31:16Z",
+    "n": 7,
+    "v": "2.14.5"
+   },
+   {
+    "d": "2026-12-23T23:22:11Z",
+    "n": 7,
+    "v": "2.14.4"
+   },
    {
     "d": "2026-12-23T17:57:00Z",
     "n": 11,
