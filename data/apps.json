@@ -766,14 +766,14 @@
           "Βρίσκει μόνο του κάθε μπλε οθόνη και κάθε κρασάρισμα",
           "Ψάχνει και στα αρχεία καταγραφής των Windows για προβλήματα σε δίσκους και τροφοδοσία",
           "Χρονολόγιο με όλα όσα έγιναν πριν από ένα κρασάρισμα",
-          "Δείχνει ζωντανά ποιο πρόγραμμα γράφει σε ποιο αρχείο",
+          "Αναζήτηση σε όλα τα κρασαρίσματα και τα αρχεία καταγραφής μαζί",
           "Ετοιμάζει ό,τι χρειάζεται για να ρωτήσεις ένα AI, αν θέλεις"
         ],
         "en": [
           "Finds every blue screen and crash by itself",
           "Also checks Windows' logs for disk and power problems",
           "Timeline of everything that happened before a crash",
-          "Shows live which program writes to which file",
+          "One search across all crashes and event logs",
           "Gets everything ready to ask an AI, if you want"
         ]
       },
@@ -781,7 +781,7 @@
         "docs/screenshots/1-crashes.png",
         "docs/screenshots/2-event-logs.png",
         "docs/screenshots/3-timeline.png",
-        "docs/screenshots/4-live-activity.png",
+        "docs/screenshots/4-search.png",
         "docs/screenshots/5-ask-ai.png"
       ],
       "seo": {
