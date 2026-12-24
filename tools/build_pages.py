@@ -37,6 +37,9 @@ T = {
         "features": "Χαρακτηριστικά",
         "no_shots": "Δεν υπάρχουν ακόμη screenshots για αυτή την εφαρμογή.",
         "moved_badge": "Τώρα στον {to}",
+        "paused_badge": "Σε αναστολή",
+        "paused_note": "Η ανάπτυξη {what} έχει ανασταλεί. Η τελευταία έκδοση παραμένει διαθέσιμη για λήψη, ωστόσο δεν προγραμματίζονται νέες ενημερώσεις προς το παρόν.",
+        "paused_what": ("αυτής της εφαρμογής", "αυτού του παιχνιδιού"),
         "moved_btn": "Πήγαινε στον {to}",
         "no_results": "Δεν βρέθηκε εφαρμογή.",
         "free": "Δωρεάν",
@@ -121,6 +124,9 @@ T = {
         "features": "Features",
         "no_shots": "No screenshots for this app yet.",
         "moved_badge": "Now in {to}",
+        "paused_badge": "On hold",
+        "paused_note": "Development of {what} is currently on hold. The latest version remains available to download, but no further updates are planned at this time.",
+        "paused_what": ("this app", "this game"),
         "moved_btn": "Go to {to}",
         "no_results": "No app found.",
         "free": "Free",
@@ -371,12 +377,23 @@ def moved_label(app, lang, key):
     return T[lang][key].format(to=L(m.get("name"), lang) or m["to"])
 
 
+def paused(app, live):
+    """Archived on GitHub (and not merged into another app): development on hold."""
+    return bool((live.get(app["id"]) or {}).get("archived")) and not app.get("moved")
+
+
+def paused_badge(lang):
+    return f' <span class="badge paused">{e(T[lang]["paused_badge"])}</span>'
+
+
 def tile(app, live, lang):
     v = (live.get(app["id"]) or {}).get("version")
     badge = f' <span class="badge">{e(app["badge"])}</span>' if app.get("badge") else ""
     if app.get("moved"):
         badge = f' <span class="badge">{e(moved_label(app, lang, "moved_badge"))}</span>'
         v = None
+    elif paused(app, live):
+        badge = paused_badge(lang)
     words = " ".join([app["name"], app["repo"], L(app["tagline"], "el"), L(app["tagline"], "en"),
                       L(app["description"], lang), " ".join((app.get("features") or {}).get(lang) or [])]).lower()
     return (f'<a class="tile" href="{page_url(app, lang)}" data-id="{e(app["id"])}" data-platform="{app["platform"]}" '
@@ -721,6 +738,8 @@ def build_app(cfg, live, app, lang):
         # Retired app: a button to the app it became part of instead of a download; no release lookups.
         badge = f' <span class="badge">{e(moved_label(app, lang, "moved_badge"))}</span>'
         shots = []
+    elif paused(app, live):
+        badge = paused_badge(lang)
     out.append(f'''<main id="view" class="app-page" data-id="{e(app["id"])}" data-repo="{"" if app.get("moved") else e(app["repo"])}" data-platform="{app["platform"]}" data-name="{e(app["name"])}">
 <a class="back" href="{home_url(lang)}#{app["platform"]}">← {e(t["back"])}</a>
 <section class="app-head">
@@ -736,6 +755,9 @@ def build_app(cfg, live, app, lang):
 </section>''')
     if app.get("moved"):
         out.append(f'<p class="note moved-note">{e(L(app["moved"], lang))}</p>')
+    elif paused(app, live):
+        what = t["paused_what"][1 if app.get("category") == "games" else 0]
+        out.append(f'<p class="note paused-note">{e(t["paused_note"].format(what=what))}</p>')
     vid = app.get("video")
     if vid and not app.get("moved"):
         v = vid.get(lang) or vid.get("el") if isinstance(vid.get("el"), dict) else vid
