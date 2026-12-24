@@ -529,6 +529,52 @@
       "self_update": true
     },
     {
+      "id": "pasttint",
+      "repo": "PastTint",
+      "name": "PastTint",
+      "platform": "windows",
+      "category": "media",
+      "icon": "icons/pasttint.png",
+      "tagline": {
+        "el": "Διορθώνει παλιές φωτογραφίες και τους δίνει χρώμα.",
+        "en": "Repairs old photos and gives them colour."
+      },
+      "description": {
+        "el": "Βάλε μια σκισμένη, γρατζουνισμένη ή ξεθωριασμένη φωτογραφία και το PastTint γεμίζει τις φθορές, καθαρίζει τα πρόσωπα και τη χρωματίζει. Αν ξέρεις ότι το παλτό ήταν μπλε, το βάφεις μπλε με το πινέλο. Όλα γίνονται στον υπολογιστή σου και το πρωτότυπο δεν αλλάζει. Την πρώτη φορά κατεβάζει περίπου 1,2 GB μοντέλα και μετά δουλεύει χωρίς internet. Τα χρώματα είναι εκτίμηση, όχι τα πραγματικά.",
+        "en": "Open a torn, scratched or faded photo and PastTint fills in the damage, clears up the faces and colours it. If you know the coat was blue, paint it blue with the brush. Everything happens on your computer and the original is not changed. The first time it downloads about 1.2 GB of models, then it works without internet. The colours are a guess, not the real ones."
+      },
+      "features": {
+        "el": [
+          "Βρίσκει και επιδιορθώνει γρατζουνιές, τσακίσεις και σκισίματα",
+          "Χρωματίζει ασπρόμαυρες και ξεθωριασμένες φωτογραφίες",
+          "Πινέλο για να αλλάζεις τα χρώματα που ξέρεις",
+          "Πιο καθαρά πρόσωπα, με ρύθμιση για να μην αλλάζουν",
+          "Μεγέθυνση 2× και 4×, λιγότερος κόκκος",
+          "Πριν και μετά με μια γραμμή που σύρεις",
+          "Ολόκληρη λίστα φωτογραφιών με ένα κλικ"
+        ],
+        "en": [
+          "Finds and repairs scratches, folds and tears",
+          "Colours black and white and faded photos",
+          "A brush to change the colours you know",
+          "Clearer faces, with a slider so they stay themselves",
+          "Enlarges 2× and 4×, less grain",
+          "Before and after with a line you drag",
+          "A whole list of photos in one click"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/1-before-after.png",
+        "docs/screenshots/2-street.png",
+        "docs/screenshots/3-repair.png",
+        "docs/screenshots/4-crop.png"
+      ],
+      "seo": {
+        "en": "Free old photo restoration and colorizer for Windows"
+      },
+      "self_update": true
+    },
+    {
       "id": "simple-firewall",
       "repo": "Simple-Firewall",
       "name": "Simple Firewall",
