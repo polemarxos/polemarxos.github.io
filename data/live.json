@@ -174,16 +174,16 @@
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
-  "date": "2026-12-23T22:03:33Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.71/AshenCrown-Setup-0.3.71.exe",
+  "date": "2026-12-24T02:13:06Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.72/AshenCrown-Setup-0.3.72.exe",
   "downloads": 122,
-  "downloadsLatest": 4,
-  "file": "AshenCrown-Setup-0.3.71.exe",
+  "downloadsLatest": 0,
+  "file": "AshenCrown-Setup-0.3.72.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "Windows build 0.3.71 from 6fe8f8069641076ec26da0012117e5e3ec6f11fb. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+  "notes": "Windows build 0.3.72 from 2b5c3da666c03618468c989cafad9a21ebf34223. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.71",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.72",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -194,10 +194,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 574743307,
+  "size": 574798997,
   "stars": 0,
-  "version": "v0.3.71",
+  "version": "v0.3.72",
   "versions": [
+   {
+    "d": "2026-12-24T02:13:06Z",
+    "n": 0,
+    "v": "v0.3.72"
+   },
    {
     "d": "2026-12-23T22:03:33Z",
     "n": 4,
@@ -392,11 +397,6 @@
     "d": "2026-12-16T08:45:11Z",
     "n": 1,
     "v": "v0.3.31"
-   },
-   {
-    "d": "2026-12-16T07:46:30Z",
-    "n": 1,
-    "v": "v0.3.30"
    }
   ]
  },
@@ -2034,8 +2034,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-24T00:59:28Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.0/GyrosOfTheWorld.apk",
-  "downloads": 49,
-  "downloadsLatest": 1,
+  "downloads": 50,
+  "downloadsLatest": 2,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
@@ -2059,7 +2059,7 @@
   "versions": [
    {
     "d": "2026-12-24T00:59:28Z",
-    "n": 1,
+    "n": 2,
     "v": "v1.1.0"
    },
    {
