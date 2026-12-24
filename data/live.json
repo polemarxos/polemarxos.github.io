@@ -174,16 +174,16 @@
  },
  "ashen-crown": {
   "created": "2026-12-15T12:41:19Z",
-  "date": "2026-12-24T02:13:06Z",
-  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.72/AshenCrown-Setup-0.3.72.exe",
+  "date": "2026-12-24T10:33:49Z",
+  "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.73/AshenCrown-Setup-0.3.73.exe",
   "downloads": 126,
-  "downloadsLatest": 4,
-  "file": "AshenCrown-Setup-0.3.72.exe",
+  "downloadsLatest": 0,
+  "file": "AshenCrown-Setup-0.3.73.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "Windows build 0.3.72 from 2b5c3da666c03618468c989cafad9a21ebf34223. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+  "notes": "Windows build 0.3.73 from 4f23e7608de15f49cffbfd4d0d7f14777f6f5759. Unzip and run AshenCrown.exe (Steam must be running for invites).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.72",
+  "releaseUrl": "https://github.com/polemarxos/Ashen-Crown/releases/tag/v0.3.73",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -194,10 +194,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 574798997,
+  "size": 574871299,
   "stars": 0,
-  "version": "v0.3.72",
+  "version": "v0.3.73",
   "versions": [
+   {
+    "d": "2026-12-24T10:33:49Z",
+    "n": 0,
+    "v": "v0.3.73"
+   },
    {
     "d": "2026-12-24T02:13:06Z",
     "n": 4,
@@ -392,11 +397,6 @@
     "d": "2026-12-16T09:29:03Z",
     "n": 1,
     "v": "v0.3.32"
-   },
-   {
-    "d": "2026-12-16T08:45:11Z",
-    "n": 1,
-    "v": "v0.3.31"
    }
   ]
  },

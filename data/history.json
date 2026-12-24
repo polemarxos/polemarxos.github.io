@@ -187,6 +187,15 @@
  ],
  "ashen-crown": [
   {
+   "d": "2026-12-24T10:33:49Z",
+   "file": "AshenCrown-Setup-0.3.73.exe",
+   "notes": "Windows build 0.3.73 from 4f23e7608de15f49cffbfd4d0d7f14777f6f5759. Unzip and run AshenCrown.exe (Steam must be running for invites).",
+   "pre": false,
+   "size": 574871299,
+   "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.73/AshenCrown-Setup-0.3.73.exe",
+   "v": "v0.3.73"
+  },
+  {
    "d": "2026-12-24T02:13:06Z",
    "file": "AshenCrown-Setup-0.3.72.exe",
    "notes": "Windows build 0.3.72 from 2b5c3da666c03618468c989cafad9a21ebf34223. Unzip and run AshenCrown.exe (Steam must be running for invites).",
@@ -716,15 +725,6 @@
    "size": 141398114,
    "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.1.10/AshenCrown-Windows.zip",
    "v": "v0.1.10"
-  },
-  {
-   "d": "2026-12-15T17:00:25Z",
-   "file": "AshenCrown-Windows.zip",
-   "notes": "Windows build 0.1.9 from ac343f2254ed508500d46ec92efe13c3b5d2ff32. Unzip and run AshenCrown.exe (Steam must be running for invites).",
-   "pre": false,
-   "size": 141397828,
-   "url": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.1.9/AshenCrown-Windows.zip",
-   "v": "v0.1.9"
   }
  ],
  "aspida": [
