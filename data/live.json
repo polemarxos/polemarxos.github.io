@@ -176,8 +176,8 @@
   "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-24T02:13:06Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.72/AshenCrown-Setup-0.3.72.exe",
-  "downloads": 125,
-  "downloadsLatest": 3,
+  "downloads": 126,
+  "downloadsLatest": 4,
   "file": "AshenCrown-Setup-0.3.72.exe",
   "forks": 0,
   "issues": 0,
@@ -200,7 +200,7 @@
   "versions": [
    {
     "d": "2026-12-24T02:13:06Z",
-    "n": 3,
+    "n": 4,
     "v": "v0.3.72"
    },
    {
@@ -1008,30 +1008,35 @@
  },
  "crashscope": {
   "created": "2026-12-19T05:29:57Z",
-  "date": "2026-12-22T10:21:35Z",
-  "download": "https://github.com/polemarxos/CrashScope/releases/download/1.3.2/CrashScope-Setup-1.3.2.exe",
-  "downloads": 33,
-  "downloadsLatest": 11,
-  "file": "CrashScope-Setup-1.3.2.exe",
+  "date": "2026-12-24T09:45:12Z",
+  "download": "https://github.com/polemarxos/CrashScope/releases/download/1.4.0/CrashScope-Setup-1.4.0.exe",
+  "downloads": 35,
+  "downloadsLatest": 0,
+  "file": "CrashScope-Setup-1.4.0.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- New installer, `CrashScope-Setup-1.3.2.exe`: puts CrashScope in its own folder (only for you, no administrator needed for the install), with a Start menu entry and an uninstaller. The zip is still there; both update themselves.\n\n---\n\n**Download:** `CrashScope-Setup-<version>.exe` (installer, recommended) or `CrashScope-win-x64.zip` - unzip and run `CrashScope.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- New: a search box at the top that searches the crashes and the event logs at once: program names, paths, drivers, stop and error codes, the explanations, the debugger output and the full text of every event. Every word must appear, in any order. The tabs show how many match; Esc clears it.\n- Removed the Live activity page (live disk reads and writes). CrashScope is now only about crashes, so it is smaller and starts no kernel trace.\n\n---\n\n**Download:** `CrashScope-Setup-<version>.exe` (installer, recommended) or `CrashScope-win-x64.zip` - unzip and run `CrashScope.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CrashScope/releases/tag/1.3.2",
+  "releaseUrl": "https://github.com/polemarxos/CrashScope/releases/tag/1.4.0",
   "screenshots": [
    "docs/screenshots/1-crashes.png",
    "docs/screenshots/2-event-logs.png",
    "docs/screenshots/3-timeline.png",
-   "docs/screenshots/4-live-activity.png",
+   "docs/screenshots/4-search.png",
    "docs/screenshots/5-ask-ai.png"
   ],
-  "size": 49351991,
+  "size": 46859069,
   "stars": 0,
-  "version": "1.3.2",
+  "version": "1.4.0",
   "versions": [
    {
+    "d": "2026-12-24T09:45:12Z",
+    "n": 0,
+    "v": "1.4.0"
+   },
+   {
     "d": "2026-12-22T10:21:35Z",
-    "n": 11,
+    "n": 13,
     "v": "1.3.2"
    },
    {
@@ -1904,28 +1909,43 @@
  },
  "fotogramma": {
   "created": "2026-12-16T21:07:20Z",
-  "date": "2026-12-24T08:11:55Z",
-  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.10.0/Fotogramma-Setup-2.10.0.exe",
-  "downloads": 111,
-  "downloadsLatest": 0,
-  "file": "Fotogramma-Setup-2.10.0.exe",
+  "date": "2026-12-24T09:25:35Z",
+  "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.10.3/Fotogramma-Setup-2.10.3.exe",
+  "downloads": 131,
+  "downloadsLatest": 5,
+  "file": "Fotogramma-Setup-2.10.3.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- **Περικοπή πάνω στην προεπισκόπηση:** στον Inspector, «✂ Περικοπή στην προεπισκόπηση» δείχνει ολόκληρο το καρέ του κλιπ με πλαίσιο: σέρνεις γωνίες ή πλευρές, μετακινείς όλο το πλαίσιο, ή σχεδιάζεις καινούργιο. Αναλογία (ελεύθερη, όπως το έργο, όπως το βίντεο, 16:9, 9:16, 1:1, 4:3, 21:9), «Μαύρες λωρίδες», «Ολόκληρη», μέγεθος σε pixel μέσα στο πλαίσιο, γραμμές τρίτων. Enter εφαρμογή, Esc άκυρο. Τα πεδία με τους αριθμούς αφαιρέθηκαν.\n- Σε στενά παράθυρα η προεπισκόπηση δεν πηγαίνει πια κάτω από τον Inspector.\n\n**Λήψη:** `Fotogramma-Setup-2.10.0.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.10.0.zip` (φορητό).",
+  "notes": "- **Εξαγωγή HDR από τον editor χωρίς ξεθώριασμα:** με «Διατήρηση HDR» το αρχείο έβγαινε HDR αλλά χωρίς τα στοιχεία φωτεινότητας της πηγής (mastering display, MaxCLL/MaxFALL), οπότε οι player και τα Windows το έδειχναν ξεθωριασμένο. Τα στοιχεία αυτά περνούν πλέον στο αρχείο όπως στο πρωτότυπο. Η μαζική μετατροπή δεν είχε το πρόβλημα.\n\n**Λήψη:** `Fotogramma-Setup-2.10.3.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.10.3.zip` (φορητό).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.10.0",
+  "releaseUrl": "https://github.com/polemarxos/Fotogramma/releases/tag/2.10.3",
   "screenshots": [
    "docs/screenshots/1-editor.png",
    "docs/screenshots/2-batch.png",
    "docs/screenshots/3-preset.png"
   ],
-  "size": 62875463,
+  "size": 62886082,
   "stars": 0,
-  "version": "2.10.0",
+  "version": "2.10.3",
   "versions": [
    {
+    "d": "2026-12-24T09:25:35Z",
+    "n": 5,
+    "v": "2.10.3"
+   },
+   {
+    "d": "2026-12-24T09:03:24Z",
+    "n": 5,
+    "v": "2.10.2"
+   },
+   {
+    "d": "2026-12-24T08:30:10Z",
+    "n": 5,
+    "v": "2.10.1"
+   },
+   {
     "d": "2026-12-24T08:11:55Z",
-    "n": 0,
+    "n": 5,
     "v": "2.10.0"
    },
    {
@@ -2039,8 +2059,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-24T08:14:06Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.3/GyrosOfTheWorld.apk",
-  "downloads": 58,
-  "downloadsLatest": 0,
+  "downloads": 62,
+  "downloadsLatest": 4,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
@@ -2064,7 +2084,7 @@
   "versions": [
    {
     "d": "2026-12-24T08:14:06Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.1.3"
    },
    {
@@ -2812,8 +2832,8 @@
   "created": "2026-12-19T06:21:26Z",
   "date": "2026-12-22T10:28:52Z",
   "download": "https://github.com/polemarxos/MovieRoom/releases/download/1.3.4/MovieRoom-Setup-1.3.4.exe",
-  "downloads": 50,
-  "downloadsLatest": 7,
+  "downloads": 52,
+  "downloadsLatest": 9,
   "file": "MovieRoom-Setup-1.3.4.exe",
   "forks": 0,
   "issues": 0,
@@ -2836,7 +2856,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:28:52Z",
-    "n": 7,
+    "n": 9,
     "v": "1.3.4"
    },
    {

@@ -1587,6 +1587,15 @@
  ],
  "crashscope": [
   {
+   "d": "2026-12-24T09:45:12Z",
+   "file": "CrashScope-Setup-1.4.0.exe",
+   "notes": "- New: a search box at the top that searches the crashes and the event logs at once: program names, paths, drivers, stop and error codes, the explanations, the debugger output and the full text of every event. Every word must appear, in any order. The tabs show how many match; Esc clears it.\n- Removed the Live activity page (live disk reads and writes). CrashScope is now only about crashes, so it is smaller and starts no kernel trace.\n\n---\n\n**Download:** `CrashScope-Setup-<version>.exe` (installer, recommended) or `CrashScope-win-x64.zip` - unzip and run `CrashScope.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 46859069,
+   "url": "https://github.com/polemarxos/CrashScope/releases/download/1.4.0/CrashScope-Setup-1.4.0.exe",
+   "v": "1.4.0"
+  },
+  {
    "d": "2026-12-22T10:21:35Z",
    "file": "CrashScope-Setup-1.3.2.exe",
    "notes": "- New installer, `CrashScope-Setup-1.3.2.exe`: puts CrashScope in its own folder (only for you, no administrator needed for the install), with a Start menu entry and an uninstaller. The zip is still there; both update themselves.\n\n---\n\n**Download:** `CrashScope-Setup-<version>.exe` (installer, recommended) or `CrashScope-win-x64.zip` - unzip and run `CrashScope.exe` (standalone, no .NET needed, Windows 10/11 x64).",
@@ -3281,6 +3290,33 @@
   }
  ],
  "fotogramma": [
+  {
+   "d": "2026-12-24T09:25:35Z",
+   "file": "Fotogramma-Setup-2.10.3.exe",
+   "notes": "- **Εξαγωγή HDR από τον editor χωρίς ξεθώριασμα:** με «Διατήρηση HDR» το αρχείο έβγαινε HDR αλλά χωρίς τα στοιχεία φωτεινότητας της πηγής (mastering display, MaxCLL/MaxFALL), οπότε οι player και τα Windows το έδειχναν ξεθωριασμένο. Τα στοιχεία αυτά περνούν πλέον στο αρχείο όπως στο πρωτότυπο. Η μαζική μετατροπή δεν είχε το πρόβλημα.\n\n**Λήψη:** `Fotogramma-Setup-2.10.3.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.10.3.zip` (φορητό).",
+   "pre": false,
+   "size": 62886082,
+   "url": "https://github.com/polemarxos/Fotogramma/releases/download/2.10.3/Fotogramma-Setup-2.10.3.exe",
+   "v": "2.10.3"
+  },
+  {
+   "d": "2026-12-24T09:03:24Z",
+   "file": "Fotogramma-Setup-2.10.2.exe",
+   "notes": "- **Σωστά χρώματα από βίντεο HDR:** η μετατροπή HDR → κανονικά χρώματα (προεπισκόπηση, εξαγωγή χωρίς «Διατήρηση HDR», μαζική μετατροπή, καρέ υποτίτλων) έβγαζε την εικόνα ξεθωριασμένη και πιο σκοτεινή. Νέος τρόπος (mobius): τα κανονικά φωτεινά μένουν όπως είναι και συμπιέζονται μόνο τα πολύ φωτεινά σημεία. Σε δοκιμή ο κορεσμός είναι πλέον κοντά στο αρχικό (πριν χανόταν περίπου το 40%).\n\n**Λήψη:** `Fotogramma-Setup-2.10.2.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.10.2.zip` (φορητό).",
+   "pre": false,
+   "size": 62881361,
+   "url": "https://github.com/polemarxos/Fotogramma/releases/download/2.10.2/Fotogramma-Setup-2.10.2.exe",
+   "v": "2.10.2"
+  },
+  {
+   "d": "2026-12-24T08:30:10Z",
+   "file": "Fotogramma-Setup-2.10.1.exe",
+   "notes": "- Διόρθωση: μετά από περικοπή με «ελεύθερη» αναλογία η προεπισκόπηση και η εξαγωγή μπορούσαν να αποτύχουν («Preview failed… Could not open encoder»), όταν το κομμάτι έβγαινε με μονό πλάτος ή ύψος στο μέγεθος του έργου (π.χ. 1336×822 → 1463×900) — ειδικά σε βίντεο HDR. Το μέγεθος στρογγυλεύεται πλέον πάντα σε ζυγό.\n\n**Λήψη:** `Fotogramma-Setup-2.10.1.exe` (εγκατάσταση) ή `Fotogramma-win-x64-2.10.1.zip` (φορητό).",
+   "pre": false,
+   "size": 62885538,
+   "url": "https://github.com/polemarxos/Fotogramma/releases/download/2.10.1/Fotogramma-Setup-2.10.1.exe",
+   "v": "2.10.1"
+  },
   {
    "d": "2026-12-24T08:11:55Z",
    "file": "Fotogramma-Setup-2.10.0.exe",
