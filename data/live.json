@@ -176,8 +176,8 @@
   "created": "2026-12-15T12:41:19Z",
   "date": "2026-12-24T10:33:49Z",
   "download": "https://github.com/polemarxos/Ashen-Crown/releases/download/v0.3.73/AshenCrown-Setup-0.3.73.exe",
-  "downloads": 129,
-  "downloadsLatest": 3,
+  "downloads": 131,
+  "downloadsLatest": 5,
   "file": "AshenCrown-Setup-0.3.73.exe",
   "forks": 0,
   "issues": 0,
@@ -200,7 +200,7 @@
   "versions": [
    {
     "d": "2026-12-24T10:33:49Z",
-    "n": 3,
+    "n": 5,
     "v": "v0.3.73"
    },
    {
@@ -664,16 +664,16 @@
  },
  "bitbunker": {
   "created": "2026-12-24T01:48:04Z",
-  "date": "2026-12-24T12:11:21Z",
-  "download": "https://github.com/polemarxos/BitBunker/releases/download/1.0.0/BitBunker-Setup-1.0.0.exe",
-  "downloads": 0,
-  "downloadsLatest": 0,
-  "file": "BitBunker-Setup-1.0.0.exe",
+  "date": "2026-12-24T13:21:27Z",
+  "download": "https://github.com/polemarxos/BitBunker/releases/download/1.0.2/BitBunker-Setup-1.0.2.exe",
+  "downloads": 23,
+  "downloadsLatest": 5,
+  "file": "BitBunker-Setup-1.0.2.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Hidden drives: encrypted vaults as a drive letter or inside the app\n- Hide encrypted files in a photo, a song, a video or behind the end of any file\n- Automatic locking, Greek and English, light and dark theme\n- Second password for a vault, which opens other files\n- Opens encrypted .sec folders read-only and copies them into a vault\n- Ctrl+Alt+L locks everything from any program\n- Can start with Windows, next to the clock\n- Check all files of a vault for damage\n- Pictures of photos and videos in the vault window\n- Portable mode for a USB disk\n- Installer, and updates itself\n\n---\n\n**Download:** `BitBunker-Setup-1.0.0.exe` (installer, recommended) or `BitBunker-win-x64.zip` (portable: unzip and run BitBunker.exe). No .NET needed.",
+  "notes": "- A new version is shown under the menu with a bell; one click leads to it at the top of Settings\n- Updating no longer freezes the window: download, check and unpacking run in the background, with progress\n- After an update, BitBunker says which version it is now\n\n---\n\n**Download:** `BitBunker-Setup-1.0.2.exe` (installer, recommended) or `BitBunker-win-x64.zip` (portable: unzip and run BitBunker.exe). No .NET needed.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/BitBunker/releases/tag/1.0.0",
+  "releaseUrl": "https://github.com/polemarxos/BitBunker/releases/tag/1.0.2",
   "screenshots": [
    "docs/screenshots/1-drives.png",
    "docs/screenshots/2-pictures.png",
@@ -681,13 +681,23 @@
    "docs/screenshots/4-hide.png",
    "docs/screenshots/5-settings.png"
   ],
-  "size": 46759071,
+  "size": 46759591,
   "stars": 0,
-  "version": "1.0.0",
+  "version": "1.0.2",
   "versions": [
    {
+    "d": "2026-12-24T13:21:27Z",
+    "n": 5,
+    "v": "1.0.2"
+   },
+   {
+    "d": "2026-12-24T12:51:35Z",
+    "n": 10,
+    "v": "1.0.1"
+   },
+   {
     "d": "2026-12-24T12:11:21Z",
-    "n": 0,
+    "n": 8,
     "v": "1.0.0"
    }
   ]
@@ -912,8 +922,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-23T23:45:06Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.1/CineScout-Setup-1.14.1.exe",
-  "downloads": 189,
-  "downloadsLatest": 21,
+  "downloads": 194,
+  "downloadsLatest": 26,
   "file": "CineScout-Setup-1.14.1.exe",
   "forks": 0,
   "issues": 0,
@@ -927,7 +937,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:45:06Z",
-    "n": 21,
+    "n": 26,
     "v": "v1.14.1"
    },
    {
@@ -976,8 +986,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-23T23:45:06Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.1/CineScout.apk",
-  "downloads": 189,
-  "downloadsLatest": 21,
+  "downloads": 194,
+  "downloadsLatest": 26,
   "file": "CineScout.apk",
   "forks": 0,
   "issues": 0,
@@ -991,7 +1001,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:45:06Z",
-    "n": 21,
+    "n": 26,
     "v": "v1.14.1"
    },
    {
@@ -1040,8 +1050,8 @@
   "created": "2026-12-19T05:29:57Z",
   "date": "2026-12-24T09:45:12Z",
   "download": "https://github.com/polemarxos/CrashScope/releases/download/1.4.0/CrashScope-Setup-1.4.0.exe",
-  "downloads": 40,
-  "downloadsLatest": 5,
+  "downloads": 43,
+  "downloadsLatest": 8,
   "file": "CrashScope-Setup-1.4.0.exe",
   "forks": 0,
   "issues": 0,
@@ -1061,7 +1071,7 @@
   "versions": [
    {
     "d": "2026-12-24T09:45:12Z",
-    "n": 5,
+    "n": 8,
     "v": "1.4.0"
    },
    {
@@ -1098,58 +1108,68 @@
  },
  "deskreach": {
   "created": "2026-12-24T02:28:08Z",
-  "date": "2026-12-24T12:15:30Z",
-  "download": "https://github.com/polemarxos/DeskReach/releases/download/1.2.1/DeskReach-Setup-1.2.1.exe",
-  "downloads": 16,
-  "downloadsLatest": 0,
-  "file": "DeskReach-Setup-1.2.1.exe",
+  "date": "2026-12-24T13:10:12Z",
+  "download": "https://github.com/polemarxos/DeskReach/releases/download/1.2.2/DeskReach-Setup-1.2.2.exe",
+  "downloads": 38,
+  "downloadsLatest": 12,
+  "file": "DeskReach-Setup-1.2.2.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Windows: looks for a new version every six hours too, not only at the start, and has \"Check now\" in Settings\n- Android: shows where to get DeskReach for Windows, and can send the link\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
+  "notes": "- When one side ends the connection, the other side is told at once who ended it, and the connection closes there too\n- The helped device shows that the other person disconnected and that nobody can see it now\n- The helper's screen closes by itself after a few seconds, or connects again if you want\n- Closing DeskReach, or swiping it away on the phone, ends the connection on both sides at once\n- Stop cuts the screen and the control immediately, also on slow lines\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/DeskReach/releases/tag/1.2.1",
+  "releaseUrl": "https://github.com/polemarxos/DeskReach/releases/tag/1.2.2",
   "screenshots": [],
-  "size": 52698873,
+  "size": 52700974,
   "stars": 0,
-  "version": "1.2.1",
+  "version": "1.2.2",
   "versions": [
    {
+    "d": "2026-12-24T13:10:12Z",
+    "n": 12,
+    "v": "1.2.2"
+   },
+   {
     "d": "2026-12-24T12:15:30Z",
-    "n": 0,
+    "n": 9,
     "v": "1.2.1"
    },
    {
     "d": "2026-12-24T11:12:19Z",
-    "n": 16,
+    "n": 17,
     "v": "1.2.0"
    }
   ]
  },
  "deskreach-android": {
   "created": "2026-12-24T02:28:08Z",
-  "date": "2026-12-24T12:15:30Z",
-  "download": "https://github.com/polemarxos/DeskReach/releases/download/1.2.1/DeskReach.apk",
-  "downloads": 16,
-  "downloadsLatest": 0,
+  "date": "2026-12-24T13:10:12Z",
+  "download": "https://github.com/polemarxos/DeskReach/releases/download/1.2.2/DeskReach.apk",
+  "downloads": 38,
+  "downloadsLatest": 12,
   "file": "DeskReach.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "- Windows: looks for a new version every six hours too, not only at the start, and has \"Check now\" in Settings\n- Android: shows where to get DeskReach for Windows, and can send the link\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
+  "notes": "- When one side ends the connection, the other side is told at once who ended it, and the connection closes there too\n- The helped device shows that the other person disconnected and that nobody can see it now\n- The helper's screen closes by itself after a few seconds, or connects again if you want\n- Closing DeskReach, or swiping it away on the phone, ends the connection on both sides at once\n- Stop cuts the screen and the control immediately, also on slow lines\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/DeskReach/releases/tag/1.2.1",
+  "releaseUrl": "https://github.com/polemarxos/DeskReach/releases/tag/1.2.2",
   "screenshots": [],
-  "size": 1416093,
+  "size": 1416141,
   "stars": 0,
-  "version": "1.2.1",
+  "version": "1.2.2",
   "versions": [
    {
+    "d": "2026-12-24T13:10:12Z",
+    "n": 12,
+    "v": "1.2.2"
+   },
+   {
     "d": "2026-12-24T12:15:30Z",
-    "n": 0,
+    "n": 9,
     "v": "1.2.1"
    },
    {
     "d": "2026-12-24T11:12:19Z",
-    "n": 16,
+    "n": 17,
     "v": "1.2.0"
    }
   ]
@@ -1543,8 +1563,8 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2026-12-23T23:31:26Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.70/Evolution-Setup-0.1.70.exe",
-  "downloads": 116,
-  "downloadsLatest": 3,
+  "downloads": 118,
+  "downloadsLatest": 5,
   "file": "Evolution-Setup-0.1.70.exe",
   "forks": 0,
   "issues": 0,
@@ -1566,7 +1586,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:31:26Z",
-    "n": 3,
+    "n": 5,
     "v": "v0.1.70"
    },
    {
@@ -1999,8 +2019,8 @@
   "created": "2026-12-16T21:07:20Z",
   "date": "2026-12-24T09:25:35Z",
   "download": "https://github.com/polemarxos/Fotogramma/releases/download/2.10.3/Fotogramma-Setup-2.10.3.exe",
-  "downloads": 131,
-  "downloadsLatest": 5,
+  "downloads": 134,
+  "downloadsLatest": 8,
   "file": "Fotogramma-Setup-2.10.3.exe",
   "forks": 0,
   "issues": 0,
@@ -2018,7 +2038,7 @@
   "versions": [
    {
     "d": "2026-12-24T09:25:35Z",
-    "n": 5,
+    "n": 8,
     "v": "2.10.3"
    },
    {
@@ -2147,8 +2167,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-24T08:14:06Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.3/GyrosOfTheWorld.apk",
-  "downloads": 62,
-  "downloadsLatest": 4,
+  "downloads": 63,
+  "downloadsLatest": 5,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
@@ -2172,7 +2192,7 @@
   "versions": [
    {
     "d": "2026-12-24T08:14:06Z",
-    "n": 4,
+    "n": 5,
     "v": "v1.1.3"
    },
    {
@@ -2444,8 +2464,8 @@
   "created": "2026-12-24T00:39:11Z",
   "date": "2026-12-24T12:01:52Z",
   "download": "https://github.com/polemarxos/android-Its-on-me/releases/download/v0.15.1/ItsOnMe.apk",
-  "downloads": 3,
-  "downloadsLatest": 2,
+  "downloads": 6,
+  "downloadsLatest": 5,
   "file": "ItsOnMe.apk",
   "forks": 0,
   "issues": 0,
@@ -2469,7 +2489,7 @@
   "versions": [
    {
     "d": "2026-12-24T12:01:52Z",
-    "n": 2,
+    "n": 5,
     "v": "v0.15.1"
    },
    {
@@ -2928,8 +2948,8 @@
   "created": "2026-12-24T01:39:24Z",
   "date": "2026-12-24T07:00:31Z",
   "download": "https://github.com/polemarxos/MetaPin/releases/download/1.0.0/MetaPin-Setup-1.0.0.exe",
-  "downloads": 7,
-  "downloadsLatest": 7,
+  "downloads": 10,
+  "downloadsLatest": 10,
   "file": "MetaPin-Setup-1.0.0.exe",
   "forks": 0,
   "issues": 0,
@@ -2950,7 +2970,7 @@
   "versions": [
    {
     "d": "2026-12-24T07:00:31Z",
-    "n": 7,
+    "n": 10,
     "v": "1.0.0"
    }
   ]
@@ -3494,8 +3514,8 @@
   "created": "2026-12-24T01:34:41Z",
   "date": "2026-12-24T07:19:16Z",
   "download": "https://github.com/polemarxos/PastTint/releases/download/1.1.0/PastTint-Setup-1.1.0.exe",
-  "downloads": 6,
-  "downloadsLatest": 6,
+  "downloads": 10,
+  "downloadsLatest": 10,
   "file": "PastTint-Setup-1.1.0.exe",
   "forks": 0,
   "issues": 0,
@@ -3514,7 +3534,7 @@
   "versions": [
    {
     "d": "2026-12-24T07:19:16Z",
-    "n": 6,
+    "n": 10,
     "v": "1.1.0"
    }
   ]
@@ -3779,8 +3799,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-23T23:31:16Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.5/SimpleFirewall-Setup-2.14.5.exe",
-  "downloads": 289,
-  "downloadsLatest": 9,
+  "downloads": 293,
+  "downloadsLatest": 13,
   "file": "SimpleFirewall-Setup-2.14.5.exe",
   "forks": 0,
   "issues": 0,
@@ -3799,7 +3819,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:31:16Z",
-    "n": 9,
+    "n": 13,
     "v": "2.14.5"
    },
    {

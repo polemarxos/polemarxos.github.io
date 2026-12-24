@@ -1120,6 +1120,24 @@
  ],
  "bitbunker": [
   {
+   "d": "2026-12-24T13:21:27Z",
+   "file": "BitBunker-Setup-1.0.2.exe",
+   "notes": "- A new version is shown under the menu with a bell; one click leads to it at the top of Settings\n- Updating no longer freezes the window: download, check and unpacking run in the background, with progress\n- After an update, BitBunker says which version it is now\n\n---\n\n**Download:** `BitBunker-Setup-1.0.2.exe` (installer, recommended) or `BitBunker-win-x64.zip` (portable: unzip and run BitBunker.exe). No .NET needed.",
+   "pre": false,
+   "size": 46759591,
+   "url": "https://github.com/polemarxos/BitBunker/releases/download/1.0.2/BitBunker-Setup-1.0.2.exe",
+   "v": "1.0.2"
+  },
+  {
+   "d": "2026-12-24T12:51:35Z",
+   "file": "BitBunker-Setup-1.0.1.exe",
+   "notes": "- When files do not fit inside a song or a video, BitBunker now says how long the sound has to be (every second of sound holds only about 11 KB), and the same for photos\n\n---\n\n**Download:** `BitBunker-Setup-1.0.1.exe` (installer, recommended) or `BitBunker-win-x64.zip` (portable: unzip and run BitBunker.exe). No .NET needed.",
+   "pre": false,
+   "size": 46759687,
+   "url": "https://github.com/polemarxos/BitBunker/releases/download/1.0.1/BitBunker-Setup-1.0.1.exe",
+   "v": "1.0.1"
+  },
+  {
    "d": "2026-12-24T12:11:21Z",
    "file": "BitBunker-Setup-1.0.0.exe",
    "notes": "- Hidden drives: encrypted vaults as a drive letter or inside the app\n- Hide encrypted files in a photo, a song, a video or behind the end of any file\n- Automatic locking, Greek and English, light and dark theme\n- Second password for a vault, which opens other files\n- Opens encrypted .sec folders read-only and copies them into a vault\n- Ctrl+Alt+L locks everything from any program\n- Can start with Windows, next to the clock\n- Check all files of a vault for damage\n- Pictures of photos and videos in the vault window\n- Portable mode for a USB disk\n- Installer, and updates itself\n\n---\n\n**Download:** `BitBunker-Setup-1.0.0.exe` (installer, recommended) or `BitBunker-win-x64.zip` (portable: unzip and run BitBunker.exe). No .NET needed.",
@@ -1663,6 +1681,15 @@
  ],
  "deskreach": [
   {
+   "d": "2026-12-24T13:10:12Z",
+   "file": "DeskReach-Setup-1.2.2.exe",
+   "notes": "- When one side ends the connection, the other side is told at once who ended it, and the connection closes there too\n- The helped device shows that the other person disconnected and that nobody can see it now\n- The helper's screen closes by itself after a few seconds, or connects again if you want\n- Closing DeskReach, or swiping it away on the phone, ends the connection on both sides at once\n- Stop cuts the screen and the control immediately, also on slow lines\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
+   "pre": false,
+   "size": 52700974,
+   "url": "https://github.com/polemarxos/DeskReach/releases/download/1.2.2/DeskReach-Setup-1.2.2.exe",
+   "v": "1.2.2"
+  },
+  {
    "d": "2026-12-24T12:15:30Z",
    "file": "DeskReach-Setup-1.2.1.exe",
    "notes": "- Windows: looks for a new version every six hours too, not only at the start, and has \"Check now\" in Settings\n- Android: shows where to get DeskReach for Windows, and can send the link\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
@@ -1682,6 +1709,15 @@
   }
  ],
  "deskreach-android": [
+  {
+   "d": "2026-12-24T13:10:12Z",
+   "file": "DeskReach.apk",
+   "notes": "- When one side ends the connection, the other side is told at once who ended it, and the connection closes there too\n- The helped device shows that the other person disconnected and that nobody can see it now\n- The helper's screen closes by itself after a few seconds, or connects again if you want\n- Closing DeskReach, or swiping it away on the phone, ends the connection on both sides at once\n- Stop cuts the screen and the control immediately, also on slow lines\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
+   "pre": false,
+   "size": 1416141,
+   "url": "https://github.com/polemarxos/DeskReach/releases/download/1.2.2/DeskReach.apk",
+   "v": "1.2.2"
+  },
   {
    "d": "2026-12-24T12:15:30Z",
    "file": "DeskReach.apk",
