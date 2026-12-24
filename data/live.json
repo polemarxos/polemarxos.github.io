@@ -882,8 +882,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-23T23:45:06Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.1/CineScout-Setup-1.14.1.exe",
-  "downloads": 187,
-  "downloadsLatest": 19,
+  "downloads": 189,
+  "downloadsLatest": 21,
   "file": "CineScout-Setup-1.14.1.exe",
   "forks": 0,
   "issues": 0,
@@ -897,7 +897,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:45:06Z",
-    "n": 19,
+    "n": 21,
     "v": "v1.14.1"
    },
    {
@@ -946,8 +946,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-23T23:45:06Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.1/CineScout.apk",
-  "downloads": 187,
-  "downloadsLatest": 19,
+  "downloads": 189,
+  "downloadsLatest": 21,
   "file": "CineScout.apk",
   "forks": 0,
   "issues": 0,
@@ -961,7 +961,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:45:06Z",
-    "n": 19,
+    "n": 21,
     "v": "v1.14.1"
    },
    {
@@ -2771,8 +2771,8 @@
   "created": "2026-12-24T01:39:24Z",
   "date": "2026-12-24T07:00:31Z",
   "download": "https://github.com/polemarxos/MetaPin/releases/download/1.0.0/MetaPin-Setup-1.0.0.exe",
-  "downloads": 0,
-  "downloadsLatest": 0,
+  "downloads": 7,
+  "downloadsLatest": 7,
   "file": "MetaPin-Setup-1.0.0.exe",
   "forks": 0,
   "issues": 0,
@@ -2793,7 +2793,7 @@
   "versions": [
    {
     "d": "2026-12-24T07:00:31Z",
-    "n": 0,
+    "n": 7,
     "v": "1.0.0"
    }
   ]
@@ -3330,6 +3330,35 @@
     "d": "2026-12-15T19:38:51Z",
     "n": 4,
     "v": "v1.0.0"
+   }
+  ]
+ },
+ "pasttint": {
+  "created": "2026-12-24T01:34:41Z",
+  "date": "2026-12-24T07:19:16Z",
+  "download": "https://github.com/polemarxos/PastTint/releases/download/1.1.0/PastTint-Setup-1.1.0.exe",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "PastTint-Setup-1.1.0.exe",
+  "forks": 0,
+  "issues": 0,
+  "notes": "- Much faster on a graphics card: the part that fills tears now runs there too, and the models stay loaded for the next photo.\n- Better repair of folded and torn photos: finds wide tears and holes, covers the shadow next to a fold, and repairs in two passes. Careful around eyes, nose and mouth.\n- Notices colour prints that turned magenta or yellow and colours them anew.\n- The line below the photo says how long it took and on which device.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/PastTint/releases/tag/1.1.0",
+  "screenshots": [
+   "docs/screenshots/1-before-after.png",
+   "docs/screenshots/2-street.png",
+   "docs/screenshots/3-repair.png",
+   "docs/screenshots/4-crop.png"
+  ],
+  "size": 44635529,
+  "stars": 0,
+  "version": "1.1.0",
+  "versions": [
+   {
+    "d": "2026-12-24T07:19:16Z",
+    "n": 0,
+    "v": "1.1.0"
    }
   ]
  },
