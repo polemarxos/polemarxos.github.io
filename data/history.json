@@ -1118,6 +1118,17 @@
    "v": "v0.4.0-build15"
   }
  ],
+ "bitbunker": [
+  {
+   "d": "2026-12-24T12:11:21Z",
+   "file": "BitBunker-Setup-1.0.0.exe",
+   "notes": "- Hidden drives: encrypted vaults as a drive letter or inside the app\n- Hide encrypted files in a photo, a song, a video or behind the end of any file\n- Automatic locking, Greek and English, light and dark theme\n- Second password for a vault, which opens other files\n- Opens encrypted .sec folders read-only and copies them into a vault\n- Ctrl+Alt+L locks everything from any program\n- Can start with Windows, next to the clock\n- Check all files of a vault for damage\n- Pictures of photos and videos in the vault window\n- Portable mode for a USB disk\n- Installer, and updates itself\n\n---\n\n**Download:** `BitBunker-Setup-1.0.0.exe` (installer, recommended) or `BitBunker-win-x64.zip` (portable: unzip and run BitBunker.exe). No .NET needed.",
+   "pre": false,
+   "size": 46759071,
+   "url": "https://github.com/polemarxos/BitBunker/releases/download/1.0.0/BitBunker-Setup-1.0.0.exe",
+   "v": "1.0.0"
+  }
+ ],
  "board-game-studio": [
   {
    "d": "2026-12-23T10:01:57Z",
@@ -1652,6 +1663,15 @@
  ],
  "deskreach": [
   {
+   "d": "2026-12-24T12:15:30Z",
+   "file": "DeskReach-Setup-1.2.1.exe",
+   "notes": "- Windows: looks for a new version every six hours too, not only at the start, and has \"Check now\" in Settings\n- Android: shows where to get DeskReach for Windows, and can send the link\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
+   "pre": false,
+   "size": 52698873,
+   "url": "https://github.com/polemarxos/DeskReach/releases/download/1.2.1/DeskReach-Setup-1.2.1.exe",
+   "v": "1.2.1"
+  },
+  {
    "d": "2026-12-24T11:12:19Z",
    "file": "DeskReach-Setup-1.2.0.exe",
    "notes": "- The Windows app shows where to get DeskReach for Android, with a QR code\n- Addresses are now 8 digits, like 1234 5678 (older test versions can't connect to this one)\n- The key of each device is remembered after the first connection, so nobody else can answer for its number\n- DeskReach for Android: help a PC or another phone from your phone, or let someone help you on your phone\n- On Android: touchpad or direct touch, zoom, keyboard with Ctrl, Alt, Win and F keys, files both ways, the PC's sound, chat, voice and shared clipboard\n- Control an Android phone from Windows: mouse as finger, typing in any language, Back, Home and Recent apps buttons, Ctrl+V types the PC's clipboard\n- Letters typed on a phone arrive right whatever keyboard language the PC has\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
@@ -1662,6 +1682,15 @@
   }
  ],
  "deskreach-android": [
+  {
+   "d": "2026-12-24T12:15:30Z",
+   "file": "DeskReach.apk",
+   "notes": "- Windows: looks for a new version every six hours too, not only at the start, and has \"Check now\" in Settings\n- Android: shows where to get DeskReach for Windows, and can send the link\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
+   "pre": false,
+   "size": 1416093,
+   "url": "https://github.com/polemarxos/DeskReach/releases/download/1.2.1/DeskReach.apk",
+   "v": "1.2.1"
+  },
   {
    "d": "2026-12-24T11:12:19Z",
    "file": "DeskReach.apk",

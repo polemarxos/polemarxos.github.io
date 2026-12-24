@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "id": "bitbunker",
+  "repo": "BitBunker",
+  "name": "BitBunker",
+  "platform": "windows",
+  "category": "tools",
+  "icon": "https://raw.githubusercontent.com/polemarxos/BitBunker/HEAD/docs/icon.png",
+  "tagline": {
+   "el": "Folder encryption for Windows, in Greek and English.",
+   "en": "Folder encryption for Windows, in Greek and English."
+  },
+  "description": {
+   "el": "Folder encryption for Windows, in Greek and English. VB.NET (.NET 10), light and dark theme.",
+   "en": "Folder encryption for Windows, in Greek and English. VB.NET (.NET 10), light and dark theme."
+  },
+  "features": {
+   "el": [],
+   "en": []
+  },
+  "screenshots": [],
+  "auto": true
+ }
+]

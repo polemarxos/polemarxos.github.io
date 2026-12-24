@@ -662,6 +662,36 @@
    }
   ]
  },
+ "bitbunker": {
+  "created": "2026-12-24T01:48:04Z",
+  "date": "2026-12-24T12:11:21Z",
+  "download": "https://github.com/polemarxos/BitBunker/releases/download/1.0.0/BitBunker-Setup-1.0.0.exe",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "BitBunker-Setup-1.0.0.exe",
+  "forks": 0,
+  "issues": 0,
+  "notes": "- Hidden drives: encrypted vaults as a drive letter or inside the app\n- Hide encrypted files in a photo, a song, a video or behind the end of any file\n- Automatic locking, Greek and English, light and dark theme\n- Second password for a vault, which opens other files\n- Opens encrypted .sec folders read-only and copies them into a vault\n- Ctrl+Alt+L locks everything from any program\n- Can start with Windows, next to the clock\n- Check all files of a vault for damage\n- Pictures of photos and videos in the vault window\n- Portable mode for a USB disk\n- Installer, and updates itself\n\n---\n\n**Download:** `BitBunker-Setup-1.0.0.exe` (installer, recommended) or `BitBunker-win-x64.zip` (portable: unzip and run BitBunker.exe). No .NET needed.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/BitBunker/releases/tag/1.0.0",
+  "screenshots": [
+   "docs/screenshots/1-drives.png",
+   "docs/screenshots/2-pictures.png",
+   "docs/screenshots/3-sec-viewer.png",
+   "docs/screenshots/4-hide.png",
+   "docs/screenshots/5-settings.png"
+  ],
+  "size": 46759071,
+  "stars": 0,
+  "version": "1.0.0",
+  "versions": [
+   {
+    "d": "2026-12-24T12:11:21Z",
+    "n": 0,
+    "v": "1.0.0"
+   }
+  ]
+ },
  "board-game-studio": {
   "created": "2026-12-15T09:23:40Z",
   "date": "2026-12-23T10:01:57Z",
@@ -1068,48 +1098,58 @@
  },
  "deskreach": {
   "created": "2026-12-24T02:28:08Z",
-  "date": "2026-12-24T11:12:19Z",
-  "download": "https://github.com/polemarxos/DeskReach/releases/download/1.2.0/DeskReach-Setup-1.2.0.exe",
-  "downloads": 13,
-  "downloadsLatest": 13,
-  "file": "DeskReach-Setup-1.2.0.exe",
+  "date": "2026-12-24T12:15:30Z",
+  "download": "https://github.com/polemarxos/DeskReach/releases/download/1.2.1/DeskReach-Setup-1.2.1.exe",
+  "downloads": 16,
+  "downloadsLatest": 0,
+  "file": "DeskReach-Setup-1.2.1.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- The Windows app shows where to get DeskReach for Android, with a QR code\n- Addresses are now 8 digits, like 1234 5678 (older test versions can't connect to this one)\n- The key of each device is remembered after the first connection, so nobody else can answer for its number\n- DeskReach for Android: help a PC or another phone from your phone, or let someone help you on your phone\n- On Android: touchpad or direct touch, zoom, keyboard with Ctrl, Alt, Win and F keys, files both ways, the PC's sound, chat, voice and shared clipboard\n- Control an Android phone from Windows: mouse as finger, typing in any language, Back, Home and Recent apps buttons, Ctrl+V types the PC's clipboard\n- Letters typed on a phone arrive right whatever keyboard language the PC has\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
+  "notes": "- Windows: looks for a new version every six hours too, not only at the start, and has \"Check now\" in Settings\n- Android: shows where to get DeskReach for Windows, and can send the link\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/DeskReach/releases/tag/1.2.0",
+  "releaseUrl": "https://github.com/polemarxos/DeskReach/releases/tag/1.2.1",
   "screenshots": [],
-  "size": 52697888,
+  "size": 52698873,
   "stars": 0,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "versions": [
    {
+    "d": "2026-12-24T12:15:30Z",
+    "n": 0,
+    "v": "1.2.1"
+   },
+   {
     "d": "2026-12-24T11:12:19Z",
-    "n": 13,
+    "n": 16,
     "v": "1.2.0"
    }
   ]
  },
  "deskreach-android": {
   "created": "2026-12-24T02:28:08Z",
-  "date": "2026-12-24T11:12:19Z",
-  "download": "https://github.com/polemarxos/DeskReach/releases/download/1.2.0/DeskReach.apk",
-  "downloads": 13,
-  "downloadsLatest": 13,
+  "date": "2026-12-24T12:15:30Z",
+  "download": "https://github.com/polemarxos/DeskReach/releases/download/1.2.1/DeskReach.apk",
+  "downloads": 16,
+  "downloadsLatest": 0,
   "file": "DeskReach.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "- The Windows app shows where to get DeskReach for Android, with a QR code\n- Addresses are now 8 digits, like 1234 5678 (older test versions can't connect to this one)\n- The key of each device is remembered after the first connection, so nobody else can answer for its number\n- DeskReach for Android: help a PC or another phone from your phone, or let someone help you on your phone\n- On Android: touchpad or direct touch, zoom, keyboard with Ctrl, Alt, Win and F keys, files both ways, the PC's sound, chat, voice and shared clipboard\n- Control an Android phone from Windows: mouse as finger, typing in any language, Back, Home and Recent apps buttons, Ctrl+V types the PC's clipboard\n- Letters typed on a phone arrive right whatever keyboard language the PC has\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
+  "notes": "- Windows: looks for a new version every six hours too, not only at the start, and has \"Check now\" in Settings\n- Android: shows where to get DeskReach for Windows, and can send the link\n\n---\n\n**Download:** `DeskReach-Setup-<version>.exe` (installer, recommended) or `DeskReach-win-x64.zip` (unzip and run DeskReach.exe, no .NET needed). Android: `DeskReach.apk`. Installed copies update themselves.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/DeskReach/releases/tag/1.2.0",
+  "releaseUrl": "https://github.com/polemarxos/DeskReach/releases/tag/1.2.1",
   "screenshots": [],
-  "size": 1399709,
+  "size": 1416093,
   "stars": 0,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "versions": [
    {
+    "d": "2026-12-24T12:15:30Z",
+    "n": 0,
+    "v": "1.2.1"
+   },
+   {
     "d": "2026-12-24T11:12:19Z",
-    "n": 13,
+    "n": 16,
     "v": "1.2.0"
    }
   ]
@@ -1184,8 +1224,8 @@
   "created": "2026-12-15T00:35:28Z",
   "date": "2026-12-22T21:37:44Z",
   "download": "https://github.com/polemarxos/Android-Dungeon-Draft/releases/download/v0.9.1-build65/DungeonDraft.apk",
-  "downloads": 105,
-  "downloadsLatest": 8,
+  "downloads": 106,
+  "downloadsLatest": 9,
   "file": "DungeonDraft.apk",
   "forks": 0,
   "issues": 0,
@@ -1205,7 +1245,7 @@
   "versions": [
    {
     "d": "2026-12-22T21:37:44Z",
-    "n": 8,
+    "n": 9,
     "v": "v0.9.1-build65"
    },
    {
@@ -2404,8 +2444,8 @@
   "created": "2026-12-24T00:39:11Z",
   "date": "2026-12-24T12:01:52Z",
   "download": "https://github.com/polemarxos/android-Its-on-me/releases/download/v0.15.1/ItsOnMe.apk",
-  "downloads": 1,
-  "downloadsLatest": 0,
+  "downloads": 3,
+  "downloadsLatest": 2,
   "file": "ItsOnMe.apk",
   "forks": 0,
   "issues": 0,
@@ -2429,7 +2469,7 @@
   "versions": [
    {
     "d": "2026-12-24T12:01:52Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.15.1"
    },
    {
@@ -2480,8 +2520,8 @@
   "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-21T00:54:39Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.10.0-build50/MeadowSnake.apk",
-  "downloads": 150,
-  "downloadsLatest": 13,
+  "downloads": 151,
+  "downloadsLatest": 14,
   "file": "MeadowSnake.apk",
   "forks": 0,
   "issues": 0,
@@ -2504,7 +2544,7 @@
   "versions": [
    {
     "d": "2026-12-21T00:54:39Z",
-    "n": 13,
+    "n": 14,
     "v": "v2.10.0-build50"
    },
    {
