@@ -2343,8 +2343,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-25T20:43:00Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.11/GyrosOfTheWorld.apk",
-  "downloads": 88,
-  "downloadsLatest": 0,
+  "downloads": 90,
+  "downloadsLatest": 2,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2369,7 +2369,7 @@
   "versions": [
    {
     "d": "2026-12-25T20:43:00Z",
-    "n": 0,
+    "n": 2,
     "v": "v1.1.11"
    },
    {
@@ -4602,18 +4602,18 @@
  },
  "what-goes-around": {
   "created": "2026-12-25T15:00:38Z",
-  "date": "2026-12-25T17:25:14Z",
-  "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.4.0/WhatGoesAround.apk",
+  "date": "2026-12-25T21:00:57Z",
+  "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.5.0/WhatGoesAround.apk",
   "downloads": 12,
-  "downloadsLatest": 5,
+  "downloadsLatest": 0,
   "file": "WhatGoesAround.apk",
   "first": "2026-12-25T15:42:10Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Παίξε με άλλους, ο καθένας από το κινητό του: online, με λίστα δωματίων και κωδικό αν θέλεις, ή στο ίδιο Wi‑Fi χωρίς ίντερνετ. Ως 3 παίκτες, οι άδειες θέσεις πάνε σε bots.\n\n**English:** Play with others, each on their own phone: online, with a list of rooms and an optional password, or on the same Wi‑Fi without internet. Up to 3 players, and bots can fill the empty seats.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Ελληνικά:** Νέος τροχός με 24 λωρίδες και νέα χρώματα, ίδιος σε όλους τους γύρους. Όποιος λύσει τον γρίφο του γύρου παίρνει 150 € μπόνους. Για παιχνίδι με άλλα κινητά χρειάζονται όλοι αυτή την έκδοση.\n\n**English:** New wheel with 24 wedges and new colors, the same in every round. Solving a round’s puzzle gives a 150 € bonus. To play with other phones, everyone needs this version.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-What-Goes-Around/releases/tag/v0.4.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-What-Goes-Around/releases/tag/v0.5.0",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -4624,10 +4624,15 @@
    "hub/screens/7.jpg",
    "hub/screens/en1.jpg"
   ],
-  "size": 814724,
+  "size": 815472,
   "stars": 0,
-  "version": "v0.4.0",
+  "version": "v0.5.0",
   "versions": [
+   {
+    "d": "2026-12-25T21:00:57Z",
+    "n": 0,
+    "v": "v0.5.0"
+   },
    {
     "d": "2026-12-25T17:25:14Z",
     "n": 5,

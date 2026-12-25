@@ -6714,6 +6714,15 @@
  ],
  "what-goes-around": [
   {
+   "d": "2026-12-25T21:00:57Z",
+   "file": "WhatGoesAround.apk",
+   "notes": "**Ελληνικά:** Νέος τροχός με 24 λωρίδες και νέα χρώματα, ίδιος σε όλους τους γύρους. Όποιος λύσει τον γρίφο του γύρου παίρνει 150 € μπόνους. Για παιχνίδι με άλλα κινητά χρειάζονται όλοι αυτή την έκδοση.\n\n**English:** New wheel with 24 wedges and new colors, the same in every round. Solving a round’s puzzle gives a 150 € bonus. To play with other phones, everyone needs this version.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+   "pre": false,
+   "size": 815472,
+   "url": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.5.0/WhatGoesAround.apk",
+   "v": "v0.5.0"
+  },
+  {
    "d": "2026-12-25T17:25:14Z",
    "file": "WhatGoesAround.apk",
    "notes": "**Ελληνικά:** Παίξε με άλλους, ο καθένας από το κινητό του: online, με λίστα δωματίων και κωδικό αν θέλεις, ή στο ίδιο Wi‑Fi χωρίς ίντερνετ. Ως 3 παίκτες, οι άδειες θέσεις πάνε σε bots.\n\n**English:** Play with others, each on their own phone: online, with a list of rooms and an optional password, or on the same Wi‑Fi without internet. Up to 3 players, and bots can fill the empty seats.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
