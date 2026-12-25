@@ -111,33 +111,6 @@
    }
   ]
  },
- "android-what-goes-around": {
-  "created": "2026-12-25T15:00:38Z",
-  "date": "2026-12-25T15:42:10Z",
-  "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.2.0/WhatGoesAround.apk",
-  "downloads": 0,
-  "downloadsLatest": 0,
-  "file": "WhatGoesAround.apk",
-  "first": "2026-12-25T15:42:10Z",
-  "forks": 0,
-  "icon": "",
-  "issues": 0,
-  "minSdk": 26,
-  "notes": "**Ελληνικά:** Πρώτη δημόσια έκδοση.\n- 3D τροχός που τον γυρνάς με το δάχτυλο, με 19 ειδικές λωρίδες\n- Ως 3 παίκτες στο ίδιο κινητό, ή bots σε 3 επίπεδα δυσκολίας\n- Ελληνικά και αγγλικά, 166 φράσεις στην κάθε γλώσσα\n- Παίζεται χωρίς ίντερνετ, χωρίς διαφημίσεις\n\nΑν έχεις βάλει το δοκιμαστικό 0.1.0, απεγκατάστησέ το πρώτα.\n\n**English:** First public version.\n- A 3D wheel you spin with your finger, with 19 special wedges\n- Up to 3 players on one phone, or bots at 3 difficulty levels\n- Greek and English, 166 phrases in each\n- Works offline, no ads\n\nIf you installed the 0.1.0 test, uninstall it first.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
-  "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-What-Goes-Around/releases/tag/v0.2.0",
-  "screenshots": [],
-  "size": 788392,
-  "stars": 0,
-  "version": "v0.2.0",
-  "versions": [
-   {
-    "d": "2026-12-25T15:42:10Z",
-    "n": 0,
-    "v": "v0.2.0"
-   }
-  ]
- },
  "android-wifiwatch": {
   "created": "2026-12-20T15:50:07Z",
   "date": "2026-12-20T23:32:31Z",
@@ -1567,8 +1540,8 @@
   "created": "2026-12-25T07:39:06Z",
   "date": "2026-12-25T14:28:52Z",
   "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.1.1/EbookScout-Setup-1.1.1.exe",
-  "downloads": 71,
-  "downloadsLatest": 8,
+  "downloads": 73,
+  "downloadsLatest": 10,
   "file": "EbookScout-Setup-1.1.1.exe",
   "first": "2026-12-25T12:51:16Z",
   "forks": 0,
@@ -1583,7 +1556,7 @@
   "versions": [
    {
     "d": "2026-12-25T14:28:52Z",
-    "n": 8,
+    "n": 10,
     "v": "v1.1.1"
    },
    {
@@ -1602,8 +1575,8 @@
   "created": "2026-12-25T07:39:06Z",
   "date": "2026-12-25T14:28:52Z",
   "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.1.1/EbookScout.apk",
-  "downloads": 71,
-  "downloadsLatest": 8,
+  "downloads": 73,
+  "downloadsLatest": 10,
   "file": "EbookScout.apk",
   "first": "2026-12-25T12:51:16Z",
   "forks": 0,
@@ -1618,7 +1591,7 @@
   "versions": [
    {
     "d": "2026-12-25T14:28:52Z",
-    "n": 8,
+    "n": 10,
     "v": "v1.1.1"
    },
    {
@@ -2729,7 +2702,7 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-25T10:27:27Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.28.1/LocalMind-x64-Setup-2.28.1.exe",
-  "downloads": 30,
+  "downloads": 31,
   "downloadsLatest": 5,
   "file": "LocalMind-x64-Setup-2.28.1.exe",
   "first": "2026-11-25T01:56:11Z",
@@ -2778,7 +2751,7 @@
    },
    {
     "d": "2026-11-25T01:56:11Z",
-    "n": 1,
+    "n": 2,
     "v": "engines-cuda13"
    }
   ]
@@ -4538,12 +4511,52 @@
    }
   ]
  },
+ "what-goes-around": {
+  "created": "2026-12-25T15:00:38Z",
+  "date": "2026-12-25T15:50:48Z",
+  "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.3.0/WhatGoesAround.apk",
+  "downloads": 4,
+  "downloadsLatest": 2,
+  "file": "WhatGoesAround.apk",
+  "first": "2026-12-25T15:42:10Z",
+  "forks": 0,
+  "issues": 0,
+  "minSdk": 26,
+  "notes": "**Ελληνικά:** Το παιχνίδι βρίσκει και βάζει μόνο του τις νέες εκδόσεις. Μπορείς να ψάξεις και από τους «Κανόνες και λωρίδες». Αν έχεις τη 0.2.0, βάλε αυτή από πάνω.\n\n**English:** The game now finds and installs its own updates. You can also check from “Rules and wedges”. If you have 0.2.0, install this one over it.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-What-Goes-Around/releases/tag/v0.3.0",
+  "screenshots": [
+   "hub/screens/1.jpg",
+   "hub/screens/2.jpg",
+   "hub/screens/3.jpg",
+   "hub/screens/4.jpg",
+   "hub/screens/5.jpg",
+   "hub/screens/en1.jpg",
+   "hub/screens/en2.jpg",
+   "hub/screens/en3.jpg"
+  ],
+  "size": 794720,
+  "stars": 0,
+  "version": "v0.3.0",
+  "versions": [
+   {
+    "d": "2026-12-25T15:50:48Z",
+    "n": 2,
+    "v": "v0.3.0"
+   },
+   {
+    "d": "2026-12-25T15:42:10Z",
+    "n": 2,
+    "v": "v0.2.0"
+   }
+  ]
+ },
  "zoomclear": {
   "created": "2026-12-25T08:14:59Z",
   "date": "2026-12-25T15:43:05Z",
   "download": "https://github.com/polemarxos/ZoomClear/releases/download/1.0.0/ZoomClear-Setup-1.0.0.exe",
-  "downloads": 0,
-  "downloadsLatest": 0,
+  "downloads": 4,
+  "downloadsLatest": 4,
   "file": "ZoomClear-Setup-1.0.0.exe",
   "first": "2026-12-25T15:43:05Z",
   "forks": 0,
@@ -4563,7 +4576,7 @@
   "versions": [
    {
     "d": "2026-12-25T15:43:05Z",
-    "n": 0,
+    "n": 4,
     "v": "1.0.0"
    }
   ]

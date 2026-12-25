@@ -111,17 +111,6 @@
    "v": "v1.0.0"
   }
  ],
- "android-what-goes-around": [
-  {
-   "d": "2026-12-25T15:42:10Z",
-   "file": "WhatGoesAround.apk",
-   "notes": "**Ελληνικά:** Πρώτη δημόσια έκδοση.\n- 3D τροχός που τον γυρνάς με το δάχτυλο, με 19 ειδικές λωρίδες\n- Ως 3 παίκτες στο ίδιο κινητό, ή bots σε 3 επίπεδα δυσκολίας\n- Ελληνικά και αγγλικά, 166 φράσεις στην κάθε γλώσσα\n- Παίζεται χωρίς ίντερνετ, χωρίς διαφημίσεις\n\nΑν έχεις βάλει το δοκιμαστικό 0.1.0, απεγκατάστησέ το πρώτα.\n\n**English:** First public version.\n- A 3D wheel you spin with your finger, with 19 special wedges\n- Up to 3 players on one phone, or bots at 3 difficulty levels\n- Greek and English, 166 phrases in each\n- Works offline, no ads\n\nIf you installed the 0.1.0 test, uninstall it first.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
-   "pre": false,
-   "size": 788392,
-   "url": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.2.0/WhatGoesAround.apk",
-   "v": "v0.2.0"
-  }
- ],
  "android-wifiwatch": [
   {
    "d": "2026-12-20T23:32:31Z",
@@ -6629,6 +6618,26 @@
    "size": 58140026,
    "url": "https://github.com/polemarxos/Subtitle-Machine/releases/download/v1.3.0/SubtitleMachine-standalone.exe",
    "v": "v1.3.0"
+  }
+ ],
+ "what-goes-around": [
+  {
+   "d": "2026-12-25T15:50:48Z",
+   "file": "WhatGoesAround.apk",
+   "notes": "**Ελληνικά:** Το παιχνίδι βρίσκει και βάζει μόνο του τις νέες εκδόσεις. Μπορείς να ψάξεις και από τους «Κανόνες και λωρίδες». Αν έχεις τη 0.2.0, βάλε αυτή από πάνω.\n\n**English:** The game now finds and installs its own updates. You can also check from “Rules and wedges”. If you have 0.2.0, install this one over it.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+   "pre": false,
+   "size": 794720,
+   "url": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.3.0/WhatGoesAround.apk",
+   "v": "v0.3.0"
+  },
+  {
+   "d": "2026-12-25T15:42:10Z",
+   "file": "WhatGoesAround.apk",
+   "notes": "**Ελληνικά:** Πρώτη δημόσια έκδοση.\n- 3D τροχός που τον γυρνάς με το δάχτυλο, με 19 ειδικές λωρίδες\n- Ως 3 παίκτες στο ίδιο κινητό, ή bots σε 3 επίπεδα δυσκολίας\n- Ελληνικά και αγγλικά, 166 φράσεις στην κάθε γλώσσα\n- Παίζεται χωρίς ίντερνετ, χωρίς διαφημίσεις\n\nΑν έχεις βάλει το δοκιμαστικό 0.1.0, απεγκατάστησέ το πρώτα.\n\n**English:** First public version.\n- A 3D wheel you spin with your finger, with 19 special wedges\n- Up to 3 players on one phone, or bots at 3 difficulty levels\n- Greek and English, 166 phrases in each\n- Works offline, no ads\n\nIf you installed the 0.1.0 test, uninstall it first.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+   "pre": false,
+   "size": 788392,
+   "url": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.2.0/WhatGoesAround.apk",
+   "v": "v0.2.0"
   }
  ],
  "zoomclear": [
