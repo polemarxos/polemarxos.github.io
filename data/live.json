@@ -1933,8 +1933,8 @@
   "created": "2026-12-15T22:08:48Z",
   "date": "2026-12-22T09:36:53Z",
   "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.22.2/Faros.apk",
-  "downloads": 132,
-  "downloadsLatest": 7,
+  "downloads": 133,
+  "downloadsLatest": 8,
   "file": "Faros.apk",
   "first": "2026-12-15T23:17:27Z",
   "forks": 0,
@@ -1959,7 +1959,7 @@
   "versions": [
    {
     "d": "2026-12-22T09:36:53Z",
-    "n": 7,
+    "n": 8,
     "v": "v1.22.2"
    },
    {
@@ -2341,18 +2341,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-25T19:33:26Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.10/GyrosOfTheWorld.apk",
-  "downloads": 86,
-  "downloadsLatest": 2,
+  "date": "2026-12-25T20:43:00Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.11/GyrosOfTheWorld.apk",
+  "downloads": 88,
+  "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Διορθώσεις: τα Καπέλα δεν κολλάνε πια όταν τα ανοίγεις από τη σελίδα των συγγενών, η κάρτα της κριτικής δεν κρύβει τα μηνύματα, και διορθώθηκαν λάθη σε κείμενα κριτικών.\n\n**English:** Fixes: the Hats window no longer gets stuck when opened from the relatives’ page, the review card no longer hides messages, and mistakes in some review texts are corrected.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Τα στολίδια των μαγαζιών μπαίνουν στη σωστή θέση: λαμπάκια και σημαιάκια δένουν πάνω στο μαγαζί, και οι γλάστρες στέκονται στο έδαφος χωρίς να κρύβουν τον κόσμο.\n\n**English:** Shop decorations sit where they belong: lights and flags are tied to the shop, and flower pots stand on the ground without hiding people.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.10",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.11",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2363,13 +2363,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 55119877,
+  "size": 55120413,
   "stars": 0,
-  "version": "v1.1.10",
+  "version": "v1.1.11",
   "versions": [
    {
+    "d": "2026-12-25T20:43:00Z",
+    "n": 0,
+    "v": "v1.1.11"
+   },
+   {
     "d": "2026-12-25T19:33:26Z",
-    "n": 2,
+    "n": 4,
     "v": "v1.1.10"
    },
    {
@@ -2712,7 +2717,7 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-25T17:35:02Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.29.0/LocalMind-x64-Setup-2.29.0.exe",
-  "downloads": 39,
+  "downloads": 40,
   "downloadsLatest": 3,
   "file": "LocalMind-x64-Setup-2.29.0.exe",
   "first": "2026-11-25T01:56:11Z",
@@ -2766,7 +2771,7 @@
    },
    {
     "d": "2026-11-25T01:56:11Z",
-    "n": 7,
+    "n": 8,
     "v": "engines-cuda13"
    }
   ]
@@ -4361,17 +4366,17 @@
  },
  "spellgrave": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-25T18:15:35Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.4.15/Spellgrave-Windows.zip",
-  "downloads": 11,
-  "downloadsLatest": 5,
+  "date": "2026-12-25T19:58:33Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.5.17/Spellgrave-Windows.zip",
+  "downloads": 15,
+  "downloadsLatest": 4,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.4: now on Android\n\n**Android**\n- The whole game on your phone, with touch controls: your left thumb moves, a tap on the right side dashes\n- Every menu has its own phone layout\n- Sign in with the same account on your computer and your phone, and your progress follows you\n- Frame rate, vibration and the side of the dash button are in Settings\n\n**New**\n- A rare magnet: touch it and every orb on the map flies to you\n- The Reach upgrade also pulls orbs from further away, up to 50% at the top level. The hidden pull range in Wisdom is gone.\n- Outfits are now called Saved gear, and an empty one starts as a copy of what you wear\n\n**Heroes**\n- Stronger: Mage, Rogue, Barbarian, Ranger and Knight\n- Weaker: the Warlock's Creeping Curse, Hellfire Plague and Dread Mark deal 35% less damage. Life Drain and Soul Harvest heal half as much.\n- From Torment on, the Warlock and the Necromancer now grow stronger with the difficulty. Deep in the Abyss they were far behind the others.\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. Later versions show an Update button in the menu.",
+  "notes": "# Spellgrave 0.5: the first dawn\n\n**The story**\n- Why do the dead rise every night? The story is told in short pages with pictures, and you can read it again in the Collection\n- Win Abyss 10 on a map to break its seal. Break all three, and the grave opens\n- A last boss, the First Mage, with four phases, and a real ending with last words for each of the eight heroes\n- 10,000 souls for each hero who sees the dawn. The Abyss stays open after that\n\n**New in every run**\n- Champions: big, glowing enemies with one power each. Swift, Armoured, Splitting or Burning. They drop more souls, and sometimes healing\n\n**Gear and upgrades**\n- Epic sets: wearing all 7 pieces now gives +35% damage and 20% less damage taken\n- Upgrades cost much more at their higher levels. The first level costs the same as before, except Second Life\n- What you bought stays yours, and Take back returns exactly what you paid\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.4.15",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.5.17",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4382,10 +4387,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 74516306,
+  "size": 77512866,
   "stars": 0,
-  "version": "v0.4.15",
+  "version": "v0.5.17",
   "versions": [
+   {
+    "d": "2026-12-25T19:58:33Z",
+    "n": 4,
+    "v": "v0.5.17"
+   },
    {
     "d": "2026-12-25T18:15:35Z",
     "n": 5,
@@ -4405,17 +4415,17 @@
  },
  "spellgrave-android": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-25T18:15:35Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.4.15/Spellgrave.apk",
-  "downloads": 11,
-  "downloadsLatest": 5,
+  "date": "2026-12-25T19:58:33Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.5.17/Spellgrave.apk",
+  "downloads": 15,
+  "downloadsLatest": 4,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.4: now on Android\n\n**Android**\n- The whole game on your phone, with touch controls: your left thumb moves, a tap on the right side dashes\n- Every menu has its own phone layout\n- Sign in with the same account on your computer and your phone, and your progress follows you\n- Frame rate, vibration and the side of the dash button are in Settings\n\n**New**\n- A rare magnet: touch it and every orb on the map flies to you\n- The Reach upgrade also pulls orbs from further away, up to 50% at the top level. The hidden pull range in Wisdom is gone.\n- Outfits are now called Saved gear, and an empty one starts as a copy of what you wear\n\n**Heroes**\n- Stronger: Mage, Rogue, Barbarian, Ranger and Knight\n- Weaker: the Warlock's Creeping Curse, Hellfire Plague and Dread Mark deal 35% less damage. Life Drain and Soul Harvest heal half as much.\n- From Torment on, the Warlock and the Necromancer now grow stronger with the difficulty. Deep in the Abyss they were far behind the others.\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. Later versions show an Update button in the menu.",
+  "notes": "# Spellgrave 0.5: the first dawn\n\n**The story**\n- Why do the dead rise every night? The story is told in short pages with pictures, and you can read it again in the Collection\n- Win Abyss 10 on a map to break its seal. Break all three, and the grave opens\n- A last boss, the First Mage, with four phases, and a real ending with last words for each of the eight heroes\n- 10,000 souls for each hero who sees the dawn. The Abyss stays open after that\n\n**New in every run**\n- Champions: big, glowing enemies with one power each. Swift, Armoured, Splitting or Burning. They drop more souls, and sometimes healing\n\n**Gear and upgrades**\n- Epic sets: wearing all 7 pieces now gives +35% damage and 20% less damage taken\n- Upgrades cost much more at their higher levels. The first level costs the same as before, except Second Life\n- What you bought stays yours, and Take back returns exactly what you paid\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.4.15",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.5.17",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4426,10 +4436,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 59088407,
+  "size": 62016061,
   "stars": 0,
-  "version": "v0.4.15",
+  "version": "v0.5.17",
   "versions": [
+   {
+    "d": "2026-12-25T19:58:33Z",
+    "n": 4,
+    "v": "v0.5.17"
+   },
    {
     "d": "2026-12-25T18:15:35Z",
     "n": 5,
@@ -4589,8 +4604,8 @@
   "created": "2026-12-25T15:00:38Z",
   "date": "2026-12-25T17:25:14Z",
   "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.4.0/WhatGoesAround.apk",
-  "downloads": 10,
-  "downloadsLatest": 3,
+  "downloads": 12,
+  "downloadsLatest": 5,
   "file": "WhatGoesAround.apk",
   "first": "2026-12-25T15:42:10Z",
   "forks": 0,
@@ -4615,7 +4630,7 @@
   "versions": [
    {
     "d": "2026-12-25T17:25:14Z",
-    "n": 3,
+    "n": 5,
     "v": "v0.4.0"
    },
    {

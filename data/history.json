@@ -3730,6 +3730,15 @@
  ],
  "gyros": [
   {
+   "d": "2026-12-25T20:43:00Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Τα στολίδια των μαγαζιών μπαίνουν στη σωστή θέση: λαμπάκια και σημαιάκια δένουν πάνω στο μαγαζί, και οι γλάστρες στέκονται στο έδαφος χωρίς να κρύβουν τον κόσμο.\n\n**English:** Shop decorations sit where they belong: lights and flags are tied to the shop, and flower pots stand on the ground without hiding people.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 55120413,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.11/GyrosOfTheWorld.apk",
+   "v": "v1.1.11"
+  },
+  {
    "d": "2026-12-25T19:33:26Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "**Ελληνικά:** Διορθώσεις: τα Καπέλα δεν κολλάνε πια όταν τα ανοίγεις από τη σελίδα των συγγενών, η κάρτα της κριτικής δεν κρύβει τα μηνύματα, και διορθώθηκαν λάθη σε κείμενα κριτικών.\n\n**English:** Fixes: the Hats window no longer gets stuck when opened from the relatives’ page, the review card no longer hides messages, and mistakes in some review texts are corrected.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
@@ -6438,6 +6447,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-25T19:58:33Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 0.5: the first dawn\n\n**The story**\n- Why do the dead rise every night? The story is told in short pages with pictures, and you can read it again in the Collection\n- Win Abyss 10 on a map to break its seal. Break all three, and the grave opens\n- A last boss, the First Mage, with four phases, and a real ending with last words for each of the eight heroes\n- 10,000 souls for each hero who sees the dawn. The Abyss stays open after that\n\n**New in every run**\n- Champions: big, glowing enemies with one power each. Swift, Armoured, Splitting or Burning. They drop more souls, and sometimes healing\n\n**Gear and upgrades**\n- Epic sets: wearing all 7 pieces now gives +35% damage and 20% less damage taken\n- Upgrades cost much more at their higher levels. The first level costs the same as before, except Second Life\n- What you bought stays yours, and Take back returns exactly what you paid\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 77512866,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.5.17/Spellgrave-Windows.zip",
+   "v": "v0.5.17"
+  },
+  {
    "d": "2026-12-25T18:15:35Z",
    "file": "Spellgrave-Windows.zip",
    "notes": "# Spellgrave 0.4: now on Android\n\n**Android**\n- The whole game on your phone, with touch controls: your left thumb moves, a tap on the right side dashes\n- Every menu has its own phone layout\n- Sign in with the same account on your computer and your phone, and your progress follows you\n- Frame rate, vibration and the side of the dash button are in Settings\n\n**New**\n- A rare magnet: touch it and every orb on the map flies to you\n- The Reach upgrade also pulls orbs from further away, up to 50% at the top level. The hidden pull range in Wisdom is gone.\n- Outfits are now called Saved gear, and an empty one starts as a copy of what you wear\n\n**Heroes**\n- Stronger: Mage, Rogue, Barbarian, Ranger and Knight\n- Weaker: the Warlock's Creeping Curse, Hellfire Plague and Dread Mark deal 35% less damage. Life Drain and Soul Harvest heal half as much.\n- From Torment on, the Warlock and the Necromancer now grow stronger with the difficulty. Deep in the Abyss they were far behind the others.\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. Later versions show an Update button in the menu.",
@@ -6466,6 +6484,15 @@
   }
  ],
  "spellgrave-android": [
+  {
+   "d": "2026-12-25T19:58:33Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 0.5: the first dawn\n\n**The story**\n- Why do the dead rise every night? The story is told in short pages with pictures, and you can read it again in the Collection\n- Win Abyss 10 on a map to break its seal. Break all three, and the grave opens\n- A last boss, the First Mage, with four phases, and a real ending with last words for each of the eight heroes\n- 10,000 souls for each hero who sees the dawn. The Abyss stays open after that\n\n**New in every run**\n- Champions: big, glowing enemies with one power each. Swift, Armoured, Splitting or Burning. They drop more souls, and sometimes healing\n\n**Gear and upgrades**\n- Epic sets: wearing all 7 pieces now gives +35% damage and 20% less damage taken\n- Upgrades cost much more at their higher levels. The first level costs the same as before, except Second Life\n- What you bought stays yours, and Take back returns exactly what you paid\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 62016061,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.5.17/Spellgrave.apk",
+   "v": "v0.5.17"
+  },
   {
    "d": "2026-12-25T18:15:35Z",
    "file": "Spellgrave.apk",
