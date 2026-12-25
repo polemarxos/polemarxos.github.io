@@ -223,7 +223,7 @@
   "gyros": 82,
   "highway-dodge": 69,
   "its-on-me": 7,
-  "localmind": 31,
+  "localmind": 33,
   "meadow-snake": 156,
   "media-downloader": 254,
   "metapin": 6,
@@ -244,7 +244,7 @@
   "spectrogram-android": 13,
   "spellgrave": 6,
   "subtitle-machine": 79,
-  "what-goes-around": 4,
+  "what-goes-around": 7,
   "zoomclear": 4
  }
 }

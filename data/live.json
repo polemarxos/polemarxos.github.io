@@ -2702,7 +2702,7 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-25T10:27:27Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.28.1/LocalMind-x64-Setup-2.28.1.exe",
-  "downloads": 31,
+  "downloads": 33,
   "downloadsLatest": 5,
   "file": "LocalMind-x64-Setup-2.28.1.exe",
   "first": "2026-11-25T01:56:11Z",
@@ -2751,7 +2751,7 @@
    },
    {
     "d": "2026-11-25T01:56:11Z",
-    "n": 2,
+    "n": 4,
     "v": "engines-cuda13"
    }
   ]
@@ -3748,27 +3748,32 @@
  },
  "pasttint": {
   "created": "2026-12-24T01:34:41Z",
-  "date": "2026-12-24T07:19:16Z",
-  "download": "https://github.com/polemarxos/PastTint/releases/download/1.1.0/PastTint-Setup-1.1.0.exe",
+  "date": "2026-12-25T16:33:56Z",
+  "download": "https://github.com/polemarxos/PastTint/releases/download/1.2.0/PastTint-Setup-1.2.0.exe",
   "downloads": 10,
-  "downloadsLatest": 10,
-  "file": "PastTint-Setup-1.1.0.exe",
+  "downloadsLatest": 0,
+  "file": "PastTint-Setup-1.2.0.exe",
   "first": "2026-12-24T07:19:16Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Much faster on a graphics card: the part that fills tears now runs there too, and the models stay loaded for the next photo.\n- Better repair of folded and torn photos: finds wide tears and holes, covers the shadow next to a fold, and repairs in two passes. Careful around eyes, nose and mouth.\n- Notices colour prints that turned magenta or yellow and colours them anew.\n- The line below the photo says how long it took and on which device.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- Cleaning and enlarging with SeedVR2 instead of Real-ESRGAN: scratches, grain and blur go away much better in clothes, walls and sky. Faces, and every place where it would change what the photo shows, keep the careful cleaning.\n- PastTint picks the model for your graphics card: SeedVR2 7B from 11 GB of memory, 3B from 4 GB. Smaller cards and PCs without one keep the light cleaning. You can also go on without the large download.\n- If you have LocalMind, its models and its AI engine are used from its folder and not downloaded again. RTX 50 cards run its CUDA 13 engine. The folder can be chosen in the settings.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/PastTint/releases/tag/1.1.0",
+  "releaseUrl": "https://github.com/polemarxos/PastTint/releases/tag/1.2.0",
   "screenshots": [
    "docs/screenshots/1-before-after.png",
    "docs/screenshots/2-street.png",
    "docs/screenshots/3-repair.png",
    "docs/screenshots/4-crop.png"
   ],
-  "size": 44635529,
+  "size": 44653220,
   "stars": 0,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "versions": [
+   {
+    "d": "2026-12-25T16:33:56Z",
+    "n": 0,
+    "v": "1.2.0"
+   },
    {
     "d": "2026-12-24T07:19:16Z",
     "n": 10,
@@ -4515,8 +4520,8 @@
   "created": "2026-12-25T15:00:38Z",
   "date": "2026-12-25T15:50:48Z",
   "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.3.0/WhatGoesAround.apk",
-  "downloads": 4,
-  "downloadsLatest": 2,
+  "downloads": 7,
+  "downloadsLatest": 5,
   "file": "WhatGoesAround.apk",
   "first": "2026-12-25T15:42:10Z",
   "forks": 0,
@@ -4541,7 +4546,7 @@
   "versions": [
    {
     "d": "2026-12-25T15:50:48Z",
-    "n": 2,
+    "n": 5,
     "v": "v0.3.0"
    },
    {

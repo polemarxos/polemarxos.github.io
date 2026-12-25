@@ -5632,6 +5632,15 @@
  ],
  "pasttint": [
   {
+   "d": "2026-12-25T16:33:56Z",
+   "file": "PastTint-Setup-1.2.0.exe",
+   "notes": "- Cleaning and enlarging with SeedVR2 instead of Real-ESRGAN: scratches, grain and blur go away much better in clothes, walls and sky. Faces, and every place where it would change what the photo shows, keep the careful cleaning.\n- PastTint picks the model for your graphics card: SeedVR2 7B from 11 GB of memory, 3B from 4 GB. Smaller cards and PCs without one keep the light cleaning. You can also go on without the large download.\n- If you have LocalMind, its models and its AI engine are used from its folder and not downloaded again. RTX 50 cards run its CUDA 13 engine. The folder can be chosen in the settings.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 44653220,
+   "url": "https://github.com/polemarxos/PastTint/releases/download/1.2.0/PastTint-Setup-1.2.0.exe",
+   "v": "1.2.0"
+  },
+  {
    "d": "2026-12-24T07:19:16Z",
    "file": "PastTint-Setup-1.1.0.exe",
    "notes": "- Much faster on a graphics card: the part that fills tears now runs there too, and the models stay loaded for the next photo.\n- Better repair of folded and torn photos: finds wide tears and holes, covers the shadow next to a fold, and repairs in two passes. Careful around eyes, nose and mouth.\n- Notices colour prints that turned magenta or yellow and colours them anew.\n- The line below the photo says how long it took and on which device.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
