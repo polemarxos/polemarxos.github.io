@@ -1121,6 +1121,62 @@
       "self_update": true
     },
     {
+      "id": "spellgrave",
+      "repo": "Spellgrave",
+      "name": "Spellgrave",
+      "category": "games",
+      "icon": "icons/spellgrave.png",
+      "tagline": {
+        "el": "Άντεξε δεκαπέντε λεπτά τη νύχτα και μετά νίκησε το boss.",
+        "en": "Survive fifteen minutes of the night, then beat the boss."
+      },
+      "description": {
+        "el": "Διαλέγεις έναν από οκτώ ήρωες και αντιμετωπίζεις εκατοντάδες εχθρούς. Εσύ κινείσαι και αποφεύγεις, οι επιθέσεις γίνονται μόνες τους. Κάθε φορά που ανεβαίνεις level διαλέγεις ένα νέο skill. Μετά από κάθε παιχνίδι κρατάς τις ψυχές και τον εξοπλισμό που βρήκες, για να πας πιο μακριά την επόμενη φορά.",
+        "en": "Pick one of eight heroes and face hundreds of enemies. You move and dodge, and your attacks happen by themselves. Every level lets you choose a new skill. After each run you keep the souls and gear you found, so you get further next time."
+      },
+      "features": {
+        "el": [
+          "Οκτώ ήρωες, ο καθένας με δικά του skills",
+          "504 αντικείμενα εξοπλισμού με σετ Epic και Legendary",
+          "Τρεις χάρτες με boss, mini-boss και αποστολές",
+          "Ένα κοινό παιχνίδι για όλους κάθε μέρα",
+          "Χειρίζεται με πληκτρολόγιο ή gamepad",
+          "Προαιρετικός λογαριασμός που κρατάει την πρόοδό σου online"
+        ],
+        "en": [
+          "Eight heroes, each with skills of their own",
+          "504 pieces of gear with Epic and Legendary sets",
+          "Three maps with bosses, mini-bosses and events",
+          "A daily run that is the same for everyone",
+          "Play with a keyboard or a gamepad",
+          "An optional account keeps your progress online"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/01-mage.jpg",
+        "docs/screenshots/02-menu.jpg",
+        "docs/screenshots/03-paladin.jpg",
+        "docs/screenshots/04-warlock.jpg",
+        "docs/screenshots/05-gear.jpg",
+        "docs/screenshots/06-rogue.jpg",
+        "docs/screenshots/07-barbarian.jpg",
+        "docs/screenshots/08-collection.jpg"
+      ],
+      "platform": "windows",
+      "seo": {
+        "en": "Free horde-survival game for Windows with 8 heroes and gear sets"
+      },
+      "self_update": true,
+      "requires": {
+        "el": [
+          "Τα κείμενα του παιχνιδιού είναι στα αγγλικά"
+        ],
+        "en": [
+          "The game's text is in English"
+        ]
+      }
+    },
+    {
       "id": "aspida",
       "repo": "Android-Aspida",
       "name": "Aspida",
