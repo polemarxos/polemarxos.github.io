@@ -729,6 +729,15 @@
  ],
  "aspida": [
   {
+   "d": "2026-12-25T11:47:50Z",
+   "file": "Aspida.apk",
+   "notes": "## What's new\n- **WireGuard comes back much faster** when the server stops answering: if apps send something for about 20 seconds and nothing comes back, Aspida moves WireGuard to a new port and greets the server from it at once, without restarting anything else. If that doesn't help, it reconnects everything 30 seconds later.\n- **Debug log: \"WireGuard drops\"**: each time the server stops answering, Aspida checks at once whether the server still answers a ping and a connection, whether the internet outside the VPN works, and how fast WireGuard comes back after reconnecting. This shows where the problem is.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 39064070,
+   "url": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.8/Aspida.apk",
+   "v": "v1.6.8"
+  },
+  {
    "d": "2026-12-22T11:14:48Z",
    "file": "Aspida.apk",
    "notes": "## What's new\n- **Apps and phone** (AdGuard DNS filter) now works in browsers too, not only in apps. Its exceptions still never undo the other lists' blocks, and servers browsers need for harmless stand-ins keep working.\n- **Hidden trackers (CNAME)**: in browsers Aspida filters, a site's own name that really points to a tracker company (e.g. \"data.shop.com\" → a tracking company's server) is now caught, as uBlock Origin does in Firefox. Only the files a page loads from it are blocked, never the page you open, so links in emails and offer pages still work.\n\n### Which file?\n- **Aspida-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **Aspida-armeabi-v7a.apk** – older 32-bit phones\n- **Aspida.apk** – works on every phone (bigger download)\n- Aspida-x86_64.apk – emulators / Chromebooks\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
@@ -5122,6 +5131,15 @@
   }
  ],
  "nightframe": [
+  {
+   "d": "2026-12-25T11:33:58Z",
+   "file": "NightFrame.apk",
+   "notes": "## What's new\n- Widgets refresh reliably: just after midnight, after a restart, an app update or a time change, and every half hour, besides the background scheduler (which Xiaomi/HyperOS can hold back)\n- Widgets never show past events or \"in -1 days\"; a meteor shower stays through its peak night, then the next one shows\n- Widget settings and Settings → Widgets: a note with buttons for Battery \"No restrictions\" and (Xiaomi) Autostart when the phone may hold back refreshes\n\n### Install\nDownload **NightFrame.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 5419704,
+   "url": "https://github.com/polemarxos/Android-NightFrame/releases/download/v1.9.1/NightFrame.apk",
+   "v": "v1.9.1"
+  },
   {
    "d": "2026-12-19T10:32:21Z",
    "file": "NightFrame.apk",
