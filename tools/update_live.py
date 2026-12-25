@@ -145,7 +145,7 @@ def min_sdk(owner, repo):
 def total_downloads(owner, repo, platform, app_name):
     """Every download of every file in every release (GitHub keeps one counter per file),
     the downloads of each release, and the history of the app's releases (newest first)."""
-    total, page, per, history = 0, 1, [], []
+    total, page, per, history, first = 0, 1, [], [], None
     while True:
         rels = api(f"/repos/{owner}/{repo}/releases?per_page=100&page={page}") or []
         for r in rels:
@@ -156,12 +156,14 @@ def total_downloads(owner, repo, platform, app_name):
             tag = r.get("tag_name") or r.get("name")
             per.append({"v": tag, "d": r.get("published_at"), "n": n})
             a = pick_asset(r.get("assets", []), platform, app_name)
+            if a and r.get("published_at") and (first is None or r["published_at"] < first):
+                first = r["published_at"]  # the app's first release (for "New apps")
             if a and len(history) < 60:  # only releases of the app itself (not tool bundles)
                 history.append({"v": tag, "d": r.get("published_at"), "pre": bool(r.get("prerelease")),
                                 "url": a["browser_download_url"], "file": a["name"], "size": a["size"],
                                 "notes": clean_notes(r.get("body"))[:2500]})
         if len(rels) < 100:
-            return total, per, history
+            return total, per, history, first
         page += 1
 
 
@@ -256,8 +258,10 @@ def main():
             if notes:
                 info["notes"] = notes
             info["downloadsLatest"] = sum(x.get("download_count", 0) for x in rel.get("assets", []))
-            info["downloads"], per, hist_list = total_downloads(owner, repo, app.get("platform", "windows"), app["name"])
+            info["downloads"], per, hist_list, first = total_downloads(owner, repo, app.get("platform", "windows"), app["name"])
             info["versions"] = per[:40]
+            if first:
+                info["first"] = first
             history[app["id"]] = hist_list
             a = pick_asset(rel.get("assets", []), app.get("platform", "windows"), app["name"])
             if a:

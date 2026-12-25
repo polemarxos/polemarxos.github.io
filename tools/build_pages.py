@@ -406,8 +406,9 @@ NEW_COUNT = 10
 
 
 def added_date(app, live):
-    """When an app first appeared: "added" in apps.json if set, else when its repo was created."""
-    return app.get("added") or (live.get(app["id"]) or {}).get("created") or ""
+    """When an app first appeared: "added" in apps.json if set, else its first release, else when its repo was created."""
+    info = live.get(app["id"]) or {}
+    return app.get("added") or info.get("first") or info.get("created") or ""
 
 
 def new_apps_block(cfg, live, lang):
