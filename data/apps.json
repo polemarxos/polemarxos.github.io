@@ -585,6 +585,53 @@
       }
     },
     {
+      "id": "bandapart",
+      "repo": "BandApart",
+      "name": "BandApart",
+      "platform": "windows",
+      "category": "media",
+      "icon": "icons/bandapart.png",
+      "tagline": {
+        "el": "Χωρίζει ένα τραγούδι σε φωνή, ντραμς, μπάσο, κιθάρα και πιάνο.",
+        "en": "Splits a song into vocals, drums, bass, guitar and piano."
+      },
+      "description": {
+        "el": "Ρίχνεις ένα MP3 στο παράθυρο και το BandApart βάζει κάθε όργανο σε δικό του κανάλι. Χαμηλώνεις την κιθάρα και παίζεις εσύ από πάνω, σβήνεις τη φωνή και τραγουδάς. Στο καραόκε βλέπεις τους στίχους, ηχογραφείς τη φωνή σου και στο τέλος παίρνεις βαθμό για κάθε στίχο. Όλα γίνονται στον υπολογιστή σου. Την πρώτη φορά κατεβάζει ένα μοντέλο 272 ως 676 MB, ανάλογα με την κάρτα γραφικών, και μετά δουλεύει χωρίς internet. Δύο όργανα που μοιάζουν πολύ μπορεί να μείνουν μαζί.",
+        "en": "Drop an MP3 on the window and BandApart gives every instrument its own track. Turn the guitar down and play it yourself, or silence the singer and sing. Karaoke shows the lyrics, records your voice and marks every line at the end. Everything happens on your computer. The first time it downloads a model of 272 to 676 MB, depending on your graphics card, then it works without internet. Two instruments that sound very alike may stay together."
+      },
+      "features": {
+        "el": [
+          "Ένταση, σίγαση και solo για κάθε όργανο",
+          "Καραόκε με στίχους, ηχογράφηση και βαθμό για κάθε στίχο",
+          "Βίντεο καραόκε MP4, χωρίς τον τραγουδιστή ή με τη δική σου φωνή",
+          "Συγχορδίες με εικόνες για κιθάρα και πιάνο, και φύλλο για εκτύπωση",
+          "Πιο αργά ή σε άλλο τόνο, κι ένα κομμάτι ξανά και ξανά",
+          "Αποκοπή, επικόλληση και εφέ σε ένα όργανο ή σε όλα, με αναίρεση",
+          "Εξαγωγή σε MP3, FLAC και WAV"
+        ],
+        "en": [
+          "Volume, mute and solo for every instrument",
+          "Karaoke with lyrics, recording and a mark for every line",
+          "Karaoke video (MP4) without the singer or with your own voice",
+          "Chords with pictures for guitar and piano, and a sheet to print",
+          "Slower or in another key, and one part again and again",
+          "Cut, paste and effects on one instrument or all, with undo",
+          "Export to MP3, FLAC and WAV"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/1-mixer.png",
+        "docs/screenshots/2-karaoke.png",
+        "docs/screenshots/3-score.png",
+        "docs/screenshots/4-play.png",
+        "docs/screenshots/5-edit.png"
+      ],
+      "seo": {
+        "en": "Free stem splitter and vocal remover for Windows: separate vocals, drums, bass, guitar and piano"
+      },
+      "self_update": true
+    },
+    {
       "id": "simple-firewall",
       "repo": "Simple-Firewall",
       "name": "Simple Firewall",
