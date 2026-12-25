@@ -5641,6 +5641,15 @@
  ],
  "pasttint": [
   {
+   "d": "2026-12-25T18:32:29Z",
+   "file": "PastTint-Setup-1.2.1.exe",
+   "notes": "- Photos covered with cracks no longer lose the people in them. The repair marked so much around every crack that it filled in most of the picture; now each crack is repaired by itself, at double size for small photos.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 44654498,
+   "url": "https://github.com/polemarxos/PastTint/releases/download/1.2.1/PastTint-Setup-1.2.1.exe",
+   "v": "1.2.1"
+  },
+  {
    "d": "2026-12-25T16:33:56Z",
    "file": "PastTint-Setup-1.2.0.exe",
    "notes": "- Cleaning and enlarging with SeedVR2 instead of Real-ESRGAN: scratches, grain and blur go away much better in clothes, walls and sky. Faces, and every place where it would change what the photo shows, keep the careful cleaning.\n- PastTint picks the model for your graphics card: SeedVR2 7B from 11 GB of memory, 3B from 4 GB. Smaller cards and PCs without one keep the light cleaning. You can also go on without the large download.\n- If you have LocalMind, its models and its AI engine are used from its folder and not downloaded again. RTX 50 cards run its CUDA 13 engine. The folder can be chosen in the settings.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
