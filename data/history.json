@@ -1127,6 +1127,17 @@
    "v": "v0.4.0-build15"
   }
  ],
+ "bandapart": [
+  {
+   "d": "2026-12-25T12:27:47Z",
+   "file": "BandApart-Setup-1.0.0.exe",
+   "notes": "First version.\n\n- Splits a song into vocals, drums, bass, guitar, piano and other instruments, on your own computer. On request also into lead and backing vocals, and into kick, snare, toms and cymbals.\n- Mixer with volume, mute, solo and left/right for each instrument, loop, speed, pitch and metronome.\n- Karaoke: the lyrics, your recording, and \"How well did I sing?\" with a score for every line. Karaoke video (MP4) without the singer or with your own voice.\n- Play along: chord pictures for guitar and piano, capo suggestion, count-in, verse and chorus to click and repeat, and a chord sheet to print or save.\n- Chords, tempo and key are found for you. Any chord can be corrected with a click.\n- Find my key: sing for ten seconds and get the pitch that suits your voice.\n- Mashup: the voice of one song over the music of another, with speed and key matched.\n- Editing for one instrument or all together: cut, copy, paste, delete, silence, fades, volume, normalize, noise removal, equalizer, compressor, reverb, echo and microphone recording.\n- Undo and redo buttons for everything, also for the sliders.\n- Remove instruments from the vocals, for songs where piano or guitar leaks into them, with a before and after comparison.\n- Lyrics written from the vocals with their times; they can be corrected and saved as LRC.\n- Export to MP3, FLAC and WAV. Greek titles in old MP3 files are shown correctly.\n\n---\n\n**Download:** `BandApart-Setup-<version>.exe` (installer, recommended) or `BandApart-win-x64.zip` - unzip and run `BandApart.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 45417357,
+   "url": "https://github.com/polemarxos/BandApart/releases/download/1.0.0/BandApart-Setup-1.0.0.exe",
+   "v": "1.0.0"
+  }
+ ],
  "bitbunker": [
   {
    "d": "2026-12-24T13:21:27Z",
