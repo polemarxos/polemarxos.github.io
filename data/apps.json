@@ -1175,6 +1175,7 @@
       "id": "spellgrave",
       "repo": "Spellgrave",
       "name": "Spellgrave",
+      "badge": "beta",
       "category": "games",
       "icon": "icons/spellgrave.png",
       "tagline": {
