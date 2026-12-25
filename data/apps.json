@@ -1963,6 +1963,114 @@
       "self_update": true
     },
     {
+      "id": "ebookscout",
+      "repo": "EbookScout",
+      "name": "EbookScout",
+      "platform": "windows",
+      "category": "media",
+      "icon": "icons/ebookscout.png",
+      "tagline": {
+        "el": "Βρες ένα βιβλίο ή audiobook και κατέβασέ το από τους δικούς σου indexers.",
+        "en": "Find a book or an audiobook and download it from your own indexers."
+      },
+      "description": {
+        "el": "Διαλέγεις βιβλίο από τα ράφια ή γράφεις τίτλο και συγγραφέα, και η αναζήτηση στους indexers ξεκινά μόνη της. Πριν το κατεβάσεις βλέπεις αν είναι στα ελληνικά ή στα αγγλικά. Το Prowlarr στήνεται μόνο του στο πρώτο άνοιγμα και τους indexers τους βάζεις εσύ, η εφαρμογή δεν έχει κανέναν. Το κινητό συνδέεται με QR ή με 4 ψηφία.",
+        "en": "Pick a book from the shelves or type a title and writer, and the search on your indexers starts by itself. You see whether it's in Greek or English before you download it. Prowlarr sets itself up the first time you open the app. You add your own indexers, the app comes with none. Your phone connects with a QR code or 4 digits."
+      },
+      "features": {
+        "el": [
+          "Ebook ή audiobook για κάθε βιβλίο, και τα audiobooks κατεβαίνουν ολόκληρα",
+          "Πρώτα τα βιβλία που υπάρχουν στα ελληνικά, αν το θέλεις",
+          "Η γλώσσα φαίνεται πριν τη λήψη και ελέγχεται μέσα στο ίδιο το βιβλίο",
+          "Από ένα torrent με εκατοντάδες βιβλία κρατάς μόνο αυτό που ζήτησες",
+          "Όλα μόνο από την κάρτα δικτύου ή το WireGuard που διαλέγεις",
+          "Εισαγωγή και εξαγωγή των indexers σου σε ένα αρχείο"
+        ],
+        "en": [
+          "Ebook or audiobook for every book, and audiobooks come whole",
+          "Books that exist in Greek come first, if you like",
+          "The language is shown before the download and checked inside the book itself",
+          "From a torrent with hundreds of books you keep only the one you asked for",
+          "Everything goes only through the network card or WireGuard you choose",
+          "Import and export your indexers in one file"
+        ]
+      },
+      "screenshots": [
+        "docs/windows-books-el.png",
+        "docs/windows-book-el.png",
+        "docs/windows-my-books-el.png",
+        "docs/windows-connect-el.png"
+      ],
+      "requires": {
+        "el": [
+          "Internet",
+          "Δικοί σου indexers για το Prowlarr"
+        ],
+        "en": [
+          "Internet",
+          "Your own indexers for Prowlarr"
+        ]
+      },
+      "seo": {
+        "en": "Find and download ebooks and audiobooks from your own Prowlarr indexers, free app for Windows"
+      },
+      "self_update": true
+    },
+    {
+      "id": "ebookscout-android",
+      "repo": "EbookScout",
+      "name": "EbookScout",
+      "platform": "android",
+      "category": "media",
+      "icon": "icons/ebookscout.png",
+      "tagline": {
+        "el": "Βιβλία και audiobooks στο κινητό, από τους δικούς σου indexers.",
+        "en": "Books and audiobooks on your phone, from your own indexers."
+      },
+      "description": {
+        "el": "Ψάχνεις και κατεβάζεις βιβλία από το κινητό, με το EbookScout του υπολογιστή να κάνει την αναζήτηση στο σπίτι. Συνδέεται μία φορά, με QR ή με 4 ψηφία. Τα ebooks ανοίγουν στον αναγνώστη που έχεις ήδη, και τα audiobooks παίζουν μέσα στην εφαρμογή και με κλειστή οθόνη.",
+        "en": "Search and download books from your phone, while EbookScout on your computer does the searching at home. You connect them once, with a QR code or 4 digits. Ebooks open in the reader you already have, and audiobooks play in the app, also with the screen off."
+      },
+      "features": {
+        "el": [
+          "Τα audiobooks συνεχίζουν από το σημείο που σταμάτησες",
+          "Ταχύτητα ακρόασης, 30 δευτερόλεπτα μπρος ή πίσω και λίστα κεφαλαίων",
+          "Βλέπεις τη γλώσσα πριν κατεβάσεις",
+          "Τα εξώφυλλα μένουν στο κινητό και εμφανίζονται αμέσως",
+          "Τα βιβλία αποθηκεύονται στον φάκελο Download",
+          "WireGuard μέσα στην εφαρμογή, μόνο για αυτήν"
+        ],
+        "en": [
+          "Audiobooks go on from where you stopped",
+          "Listening speed, 30 seconds back or ahead, and a list of chapters",
+          "You see the language before you download",
+          "Covers stay on the phone and appear at once",
+          "Books are saved in the Download folder",
+          "WireGuard inside the app, only for the app"
+        ]
+      },
+      "screenshots": [
+        "docs/android-books-el.png",
+        "docs/android-book-el.png",
+        "docs/android-listen-el.png",
+        "docs/android-mine-el.png"
+      ],
+      "requires": {
+        "el": [
+          "Android 8 ή νεότερο",
+          "Το EbookScout για Windows στο ίδιο Wi-Fi, για τις αναζητήσεις"
+        ],
+        "en": [
+          "Android 8 or newer",
+          "EbookScout for Windows on the same Wi-Fi, for the searches"
+        ]
+      },
+      "seo": {
+        "en": "Download ebooks and listen to audiobooks from your own Prowlarr indexers, free app for Android"
+      },
+      "self_update": true
+    },
+    {
       "id": "dungeon-draft",
       "repo": "Android-Dungeon-Draft",
       "name": "Dungeon Draft",
