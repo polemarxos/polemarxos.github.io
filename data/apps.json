@@ -620,10 +620,12 @@
         ]
       },
       "screenshots": [
-        "docs/screenshots/1-before-after.png",
-        "docs/screenshots/2-choose-the-spot.png",
-        "docs/screenshots/3-before-after-line.png",
-        "docs/screenshots/4-phone.png"
+        "docs/screenshots/1-kingfisher.jpg",
+        "docs/screenshots/2-before-after-line.png",
+        "docs/screenshots/3-cat.jpg",
+        "docs/screenshots/4-feathers.png",
+        "docs/screenshots/5-wings.jpg",
+        "docs/screenshots/6-choose-the-spot.png"
       ],
       "seo": {
         "en": "Free AI photo zoom and enhancer for Windows"
