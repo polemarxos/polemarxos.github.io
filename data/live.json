@@ -1540,8 +1540,8 @@
   "created": "2026-12-25T07:39:06Z",
   "date": "2026-12-25T12:51:16Z",
   "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.0.0/EbookScout-Setup-1.0.0.exe",
-  "downloads": 11,
-  "downloadsLatest": 11,
+  "downloads": 13,
+  "downloadsLatest": 13,
   "file": "EbookScout-Setup-1.0.0.exe",
   "first": "2026-12-25T12:51:16Z",
   "forks": 0,
@@ -1556,7 +1556,7 @@
   "versions": [
    {
     "d": "2026-12-25T12:51:16Z",
-    "n": 11,
+    "n": 13,
     "v": "v1.0.0"
    }
   ]
@@ -1565,8 +1565,8 @@
   "created": "2026-12-25T07:39:06Z",
   "date": "2026-12-25T12:51:16Z",
   "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.0.0/EbookScout.apk",
-  "downloads": 11,
-  "downloadsLatest": 11,
+  "downloads": 13,
+  "downloadsLatest": 13,
   "file": "EbookScout.apk",
   "first": "2026-12-25T12:51:16Z",
   "forks": 0,
@@ -1581,7 +1581,7 @@
   "versions": [
    {
     "d": "2026-12-25T12:51:16Z",
-    "n": 11,
+    "n": 13,
     "v": "v1.0.0"
    }
   ]
