@@ -3750,8 +3750,8 @@
   "created": "2026-12-24T01:34:41Z",
   "date": "2026-12-25T16:33:56Z",
   "download": "https://github.com/polemarxos/PastTint/releases/download/1.2.0/PastTint-Setup-1.2.0.exe",
-  "downloads": 10,
-  "downloadsLatest": 0,
+  "downloads": 14,
+  "downloadsLatest": 4,
   "file": "PastTint-Setup-1.2.0.exe",
   "first": "2026-12-24T07:19:16Z",
   "forks": 0,
@@ -3771,7 +3771,7 @@
   "versions": [
    {
     "d": "2026-12-25T16:33:56Z",
-    "n": 0,
+    "n": 4,
     "v": "1.2.0"
    },
    {
@@ -4518,32 +4518,37 @@
  },
  "what-goes-around": {
   "created": "2026-12-25T15:00:38Z",
-  "date": "2026-12-25T15:50:48Z",
-  "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.3.0/WhatGoesAround.apk",
+  "date": "2026-12-25T17:25:14Z",
+  "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.4.0/WhatGoesAround.apk",
   "downloads": 7,
-  "downloadsLatest": 5,
+  "downloadsLatest": 0,
   "file": "WhatGoesAround.apk",
   "first": "2026-12-25T15:42:10Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Το παιχνίδι βρίσκει και βάζει μόνο του τις νέες εκδόσεις. Μπορείς να ψάξεις και από τους «Κανόνες και λωρίδες». Αν έχεις τη 0.2.0, βάλε αυτή από πάνω.\n\n**English:** The game now finds and installs its own updates. You can also check from “Rules and wedges”. If you have 0.2.0, install this one over it.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Ελληνικά:** Παίξε με άλλους, ο καθένας από το κινητό του: online, με λίστα δωματίων και κωδικό αν θέλεις, ή στο ίδιο Wi‑Fi χωρίς ίντερνετ. Ως 3 παίκτες, οι άδειες θέσεις πάνε σε bots.\n\n**English:** Play with others, each on their own phone: online, with a list of rooms and an optional password, or on the same Wi‑Fi without internet. Up to 3 players, and bots can fill the empty seats.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-What-Goes-Around/releases/tag/v0.3.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-What-Goes-Around/releases/tag/v0.4.0",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
    "hub/screens/3.jpg",
    "hub/screens/4.jpg",
    "hub/screens/5.jpg",
-   "hub/screens/en1.jpg",
-   "hub/screens/en2.jpg",
-   "hub/screens/en3.jpg"
+   "hub/screens/6.jpg",
+   "hub/screens/7.jpg",
+   "hub/screens/en1.jpg"
   ],
-  "size": 794720,
+  "size": 814724,
   "stars": 0,
-  "version": "v0.3.0",
+  "version": "v0.4.0",
   "versions": [
+   {
+    "d": "2026-12-25T17:25:14Z",
+    "n": 0,
+    "v": "v0.4.0"
+   },
    {
     "d": "2026-12-25T15:50:48Z",
     "n": 5,
