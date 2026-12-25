@@ -1979,8 +1979,8 @@
         "en": "Find a book or an audiobook and download it from your own indexers."
       },
       "description": {
-        "el": "Διαλέγεις βιβλίο από τα ράφια ή γράφεις τίτλο και συγγραφέα, και η αναζήτηση στους indexers ξεκινά μόνη της. Πριν το κατεβάσεις βλέπεις αν είναι στα ελληνικά ή στα αγγλικά. Το Prowlarr στήνεται μόνο του στο πρώτο άνοιγμα και τους indexers τους βάζεις εσύ, η εφαρμογή δεν έχει κανέναν. Το κινητό συνδέεται με QR ή με 4 ψηφία.",
-        "en": "Pick a book from the shelves or type a title and writer, and the search on your indexers starts by itself. You see whether it's in Greek or English before you download it. Prowlarr sets itself up the first time you open the app. You add your own indexers, the app comes with none. Your phone connects with a QR code or 4 digits."
+        "el": "Διαλέγεις βιβλίο από τα ράφια ή γράφεις τίτλο και συγγραφέα, και η αναζήτηση στους indexers ξεκινά μόνη της. Πριν το κατεβάσεις βλέπεις αν είναι στα ελληνικά ή στα αγγλικά. Το Prowlarr στήνεται μόνο του στο πρώτο άνοιγμα και τους indexers τους βάζεις εσύ, η εφαρμογή δεν έχει κανέναν. Το κινητό βρίσκει μόνο του τον υπολογιστή και συνδέεται όταν το επιτρέψεις.",
+        "en": "Pick a book from the shelves or type a title and writer, and the search on your indexers starts by itself. You see whether it's in Greek or English before you download it. Prowlarr sets itself up the first time you open the app. You add your own indexers, the app comes with none. Your phone finds the computer by itself and connects when you allow it."
       },
       "features": {
         "el": [
@@ -2033,8 +2033,8 @@
         "en": "Books and audiobooks on your phone, from your own indexers."
       },
       "description": {
-        "el": "Ψάχνεις και κατεβάζεις βιβλία από το κινητό, με το EbookScout του υπολογιστή να κάνει την αναζήτηση στο σπίτι. Συνδέεται μία φορά, με QR ή με 4 ψηφία. Τα ebooks ανοίγουν στον αναγνώστη που έχεις ήδη, και τα audiobooks παίζουν μέσα στην εφαρμογή και με κλειστή οθόνη.",
-        "en": "Search and download books from your phone, while EbookScout on your computer does the searching at home. You connect them once, with a QR code or 4 digits. Ebooks open in the reader you already have, and audiobooks play in the app, also with the screen off."
+        "el": "Ψάχνεις και κατεβάζεις βιβλία από το κινητό, με το EbookScout του υπολογιστή να κάνει την αναζήτηση στο σπίτι. Βρίσκει μόνο του τον υπολογιστή και συνδέεται μία φορά, όταν το επιτρέψεις εκεί. Τα ebooks ανοίγουν στον αναγνώστη που έχεις ήδη, και τα audiobooks παίζουν μέσα στην εφαρμογή και με κλειστή οθόνη.",
+        "en": "Search and download books from your phone, while EbookScout on your computer does the searching at home. The phone finds the computer by itself, and you allow it there once. Ebooks open in the reader you already have, and audiobooks play in the app, also with the screen off."
       },
       "features": {
         "el": [
