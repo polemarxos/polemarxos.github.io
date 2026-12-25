@@ -585,6 +585,52 @@
       }
     },
     {
+      "id": "zoomclear",
+      "repo": "ZoomClear",
+      "name": "ZoomClear",
+      "platform": "windows",
+      "category": "media",
+      "icon": "icons/zoomclear.png",
+      "tagline": {
+        "el": "Ζουμ σε ένα σημείο της φωτογραφίας, και βγαίνει καθαρό.",
+        "en": "Zoom into a spot of a photo and get it clean."
+      },
+      "description": {
+        "el": "Σέρνεις ένα πλαίσιο γύρω από το σημείο που σε ενδιαφέρει και το ZoomClear το μεγεθύνει 2, 4 ή 8 φορές και το καθαρίζει από θόρυβο και θόλωμα. Διαλέγεις από τη Γρήγορη ως την Άψογη ποιότητα. Όλα γίνονται στον υπολογιστή σου. Για τις καλύτερες ποιότητες θέλει κάρτα γραφικών και κατεβάζει μία φορά έως 22 GB μοντέλα, ανάλογα με τη μνήμη της κάρτας. Όπου η φωτογραφία δεν έχει λεπτομέρεια, το AI μαντεύει, γι' αυτό μην εμπιστεύεσαι γράμματα, αριθμούς και πρόσωπα που δεν φαίνονταν πριν.",
+        "en": "Drag a frame around the spot you care about and ZoomClear makes it 2, 4 or 8 times larger and removes noise and blur. Choose from Fast to Flawless. Everything happens on your computer. The better qualities need a graphics card and download up to 22 GB of models once, depending on the card's memory. Where the photo has no detail the AI guesses, so don't trust letters, numbers or faces that could not be seen before."
+      },
+      "features": {
+        "el": [
+          "Μεγέθυνση 2×, 4× και 8×",
+          "Τέσσερις ποιότητες, από δευτερόλεπτα μέχρι περίπου ένα λεπτό σε κάρτα 16 GB",
+          "Βρίσκει και καθαρίζει τα πρόσωπα",
+          "Πριν και μετά με μια γραμμή που σύρεις",
+          "Βάζει το καθαρό σημείο πίσω στη φωτογραφία",
+          "Χρήση από το κινητό με έναν κωδικό QR",
+          "Ανοίγει σχεδόν κάθε εικόνα, και RAW ή HEIC"
+        ],
+        "en": [
+          "Enlarges 2×, 4× and 8×",
+          "Four qualities, from seconds to about a minute on a 16 GB card",
+          "Finds and clears up faces",
+          "Before and after with a line you drag",
+          "Puts the clean spot back into the photo",
+          "Use it from your phone with a QR code",
+          "Opens nearly every picture, RAW and HEIC too"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/1-before-after.png",
+        "docs/screenshots/2-choose-the-spot.png",
+        "docs/screenshots/3-before-after-line.png",
+        "docs/screenshots/4-phone.png"
+      ],
+      "seo": {
+        "en": "Free AI photo zoom and enhancer for Windows"
+      },
+      "self_update": true
+    },
+    {
       "id": "bandapart",
       "repo": "BandApart",
       "name": "BandApart",
