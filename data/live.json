@@ -966,8 +966,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-25T08:24:37Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.2/CineScout-Setup-1.14.2.exe",
-  "downloads": 224,
-  "downloadsLatest": 28,
+  "downloads": 226,
+  "downloadsLatest": 30,
   "file": "CineScout-Setup-1.14.2.exe",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -982,7 +982,7 @@
   "versions": [
    {
     "d": "2026-12-25T08:24:37Z",
-    "n": 28,
+    "n": 30,
     "v": "v1.14.2"
    },
    {
@@ -1036,8 +1036,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-25T08:24:37Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.2/CineScout.apk",
-  "downloads": 224,
-  "downloadsLatest": 28,
+  "downloads": 226,
+  "downloadsLatest": 30,
   "file": "CineScout.apk",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -1052,7 +1052,7 @@
   "versions": [
    {
     "d": "2026-12-25T08:24:37Z",
-    "n": 28,
+    "n": 30,
     "v": "v1.14.2"
    },
    {
@@ -2341,18 +2341,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-25T18:55:04Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.9/GyrosOfTheWorld.apk",
-  "downloads": 82,
+  "date": "2026-12-25T19:33:26Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.10/GyrosOfTheWorld.apk",
+  "downloads": 84,
   "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Οι πελάτες γράφουν πια κριτικές, 2.500 διαφορετικές, και τους απαντάς εσύ. Στόλισε το μαγαζί σου με δικό σου όνομα, χρώμα στην τέντα και στολίδια, και οι φίλοι σου το βλέπουν. Κέρδισε 28 καπέλα για τη φιγούρα σου.\n\n**English:** Customers now leave reviews, 2,500 different ones, and you answer them. Decorate your shop with your own name, an awning colour and ornaments, and your friends can see it. Win 28 hats for your figure.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Διορθώσεις: τα Καπέλα δεν κολλάνε πια όταν τα ανοίγεις από τη σελίδα των συγγενών, η κάρτα της κριτικής δεν κρύβει τα μηνύματα, και διορθώθηκαν λάθη σε κείμενα κριτικών.\n\n**English:** Fixes: the Hats window no longer gets stuck when opened from the relatives’ page, the review card no longer hides messages, and mistakes in some review texts are corrected.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.9",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.10",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2363,13 +2363,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 55119749,
+  "size": 55119877,
   "stars": 0,
-  "version": "v1.1.9",
+  "version": "v1.1.10",
   "versions": [
    {
-    "d": "2026-12-25T18:55:04Z",
+    "d": "2026-12-25T19:33:26Z",
     "n": 0,
+    "v": "v1.1.10"
+   },
+   {
+    "d": "2026-12-25T18:55:04Z",
+    "n": 2,
     "v": "v1.1.9"
    },
    {
@@ -2707,7 +2712,7 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-25T17:35:02Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.29.0/LocalMind-x64-Setup-2.29.0.exe",
-  "downloads": 38,
+  "downloads": 39,
   "downloadsLatest": 3,
   "file": "LocalMind-x64-Setup-2.29.0.exe",
   "first": "2026-11-25T01:56:11Z",
@@ -2761,7 +2766,7 @@
    },
    {
     "d": "2026-11-25T01:56:11Z",
-    "n": 6,
+    "n": 7,
     "v": "engines-cuda13"
    }
   ]
