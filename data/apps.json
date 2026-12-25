@@ -540,8 +540,8 @@
         "en": "Repairs old photos and gives them colour."
       },
       "description": {
-        "el": "Βάλε μια σκισμένη, γρατζουνισμένη ή ξεθωριασμένη φωτογραφία και το PastTint γεμίζει τις φθορές, καθαρίζει τα πρόσωπα και τη χρωματίζει. Αν ξέρεις ότι το παλτό ήταν μπλε, το βάφεις μπλε με το πινέλο. Όλα γίνονται στον υπολογιστή σου και το πρωτότυπο δεν αλλάζει. Την πρώτη φορά κατεβάζει περίπου 1,2 GB μοντέλα και μετά δουλεύει χωρίς internet. Τα χρώματα είναι εκτίμηση, όχι τα πραγματικά.",
-        "en": "Open a torn, scratched or faded photo and PastTint fills in the damage, clears up the faces and colours it. If you know the coat was blue, paint it blue with the brush. Everything happens on your computer and the original is not changed. The first time it downloads about 1.2 GB of models, then it works without internet. The colours are a guess, not the real ones."
+        "el": "Βάλε μια σκισμένη, γρατζουνισμένη ή ξεθωριασμένη φωτογραφία και το PastTint γεμίζει τις φθορές, καθαρίζει τα πρόσωπα και τη χρωματίζει. Αν ξέρεις ότι το παλτό ήταν μπλε, το βάφεις μπλε με το πινέλο. Όλα γίνονται στον υπολογιστή σου και το πρωτότυπο δεν αλλάζει. Την πρώτη φορά κατεβάζει περίπου 1,2 GB μοντέλα και μετά δουλεύει χωρίς internet. Με καλή κάρτα γραφικών καθαρίζει και με το SeedVR2 (έως 9,5 GB ακόμα, αν το θέλεις). Αν έχεις το LocalMind, παίρνει από εκεί όσα υπάρχουν ήδη. Τα χρώματα είναι εκτίμηση, όχι τα πραγματικά.",
+        "en": "Open a torn, scratched or faded photo and PastTint fills in the damage, clears up the faces and colours it. If you know the coat was blue, paint it blue with the brush. Everything happens on your computer and the original is not changed. The first time it downloads about 1.2 GB of models, then it works without internet. With a good graphics card it also cleans with SeedVR2 (up to 9.5 GB more, if you want it). If you have LocalMind, what it already has is used from there. The colours are a guess, not the real ones."
       },
       "features": {
         "el": [
