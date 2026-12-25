@@ -4348,8 +4348,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-25T18:15:35Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.4.15/Spellgrave-Windows.zip",
-  "downloads": 6,
-  "downloadsLatest": 0,
+  "downloads": 8,
+  "downloadsLatest": 2,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4373,7 +4373,7 @@
   "versions": [
    {
     "d": "2026-12-25T18:15:35Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.4.15"
    },
    {
@@ -4392,8 +4392,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-25T18:15:35Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.4.15/Spellgrave.apk",
-  "downloads": 6,
-  "downloadsLatest": 0,
+  "downloads": 8,
+  "downloadsLatest": 2,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4417,7 +4417,7 @@
   "versions": [
    {
     "d": "2026-12-25T18:15:35Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.4.15"
    },
    {
@@ -4634,8 +4634,7 @@
    "docs/screenshots/3-cat.jpg",
    "docs/screenshots/4-feathers.png",
    "docs/screenshots/5-wings.jpg",
-   "docs/screenshots/6-choose-the-spot.png",
-   "docs/screenshots/7-phone.png"
+   "docs/screenshots/6-choose-the-spot.png"
   ],
   "size": 68399727,
   "stars": 0,
