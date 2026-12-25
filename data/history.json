@@ -1450,6 +1450,15 @@
  ],
  "cinescout": [
   {
+   "d": "2026-12-25T08:24:37Z",
+   "file": "CineScout-Setup-1.14.2.exe",
+   "notes": "- Windows: CineScout now updates its portable Prowlarr. Prowlarr used to update itself, and its updater ends every Prowlarr of the computer, also one that belongs to another program. Now only CineScout's own is stopped, for a few seconds, once a new version is downloaded and checked and nothing is going on.\n- Windows: if a new Prowlarr does not start, the old one comes back with its settings.\n- The first start after this update restarts Prowlarr once. With \"Install new versions by themselves\" switched off, Prowlarr is updated only with the button in the Server window.",
+   "pre": false,
+   "size": 91525927,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.14.2/CineScout-Setup-1.14.2.exe",
+   "v": "v1.14.2"
+  },
+  {
    "d": "2026-12-23T23:45:06Z",
    "file": "CineScout-Setup-1.14.1.exe",
    "notes": "- Windows: a new version is noticed within half an hour while CineScout stays open. It looked only every six hours, and a try that failed was not repeated earlier.\n- Windows: updates are also found behind a VPN whose address asked GitHub too often.\n- Android: looks for a new version when you come back to the app, not only when it starts.",
@@ -1532,6 +1541,15 @@
   }
  ],
  "cinescout-android": [
+  {
+   "d": "2026-12-25T08:24:37Z",
+   "file": "CineScout.apk",
+   "notes": "- Windows: CineScout now updates its portable Prowlarr. Prowlarr used to update itself, and its updater ends every Prowlarr of the computer, also one that belongs to another program. Now only CineScout's own is stopped, for a few seconds, once a new version is downloaded and checked and nothing is going on.\n- Windows: if a new Prowlarr does not start, the old one comes back with its settings.\n- The first start after this update restarts Prowlarr once. With \"Install new versions by themselves\" switched off, Prowlarr is updated only with the button in the Server window.",
+   "pre": false,
+   "size": 63810964,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.14.2/CineScout.apk",
+   "v": "v1.14.2"
+  },
   {
    "d": "2026-12-23T23:45:06Z",
    "file": "CineScout.apk",
@@ -4108,6 +4126,15 @@
  ],
  "localmind": [
   {
+   "d": "2026-12-25T08:56:21Z",
+   "file": "LocalMind-x64-Setup-2.28.0.exe",
+   "notes": "- New: 🔍 Zoom by words\n- New: Area window\n- Changed: Faster start\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.28.0/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+   "pre": false,
+   "size": 76443255,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/v2.28.0/LocalMind-x64-Setup-2.28.0.exe",
+   "v": "v2.28.0"
+  },
+  {
    "d": "2026-12-24T18:27:46Z",
    "file": "LocalMind-x64-Setup-2.27.1.exe",
    "notes": "- Fixed: \"Remove the background\" always uses the background model (BiRefNet)\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.27.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
@@ -6251,6 +6278,15 @@
   }
  ],
  "spellgrave": [
+  {
+   "d": "2026-12-25T08:29:50Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 0.3\n\n**Gear**\n- 63 items for every hero, 504 in total, with weapons you can see in his hands\n- 5 Epic and 2 Legendary sets for every hero, and a strong mix of six Epic pieces with one Legendary\n- Raise items to level 50 with souls, and reroll their bonuses with Gravedust\n- See what gets better or worse before you change an item, and keep three outfits per hero\n\n**In the run**\n- Six mini-bosses at 5 and 10 minutes, with a choice of relics\n- New enemies in the snow and in the forge\n- The Abyss: endless levels below Oblivion\n\n**Every day**\n- A daily run that is the same for everyone, with one try and a reward that grows\n\n**Account**\n- An optional account (user name and password, no email) keeps your progress on our server, so you can continue on another computer. Write down the recovery key it shows you.\n\n**And more**\n- Every icon is new\n- A collection with all enemies, relics, sets and your records\n- All menus work with a gamepad, and the stick no longer moves you the wrong way up and down\n- Tips for new players and a calmer screen late in the night\n\nYour progress from 0.2 stays. Unzip and run Spellgrave.exe. Older versions update by themselves.",
+   "pre": false,
+   "size": 74489807,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.3.13/Spellgrave-Windows.zip",
+   "v": "v0.3.13"
+  },
   {
    "d": "2026-12-24T19:32:50Z",
    "file": "Spellgrave-Windows.zip",

@@ -3,8 +3,8 @@
   "created": "2026-12-21T17:12:38Z",
   "date": "2026-12-22T16:50:07Z",
   "download": "https://github.com/polemarxos/Android-AdBait/releases/download/v1.3.3/AdBait.apk",
-  "downloads": 39,
-  "downloadsLatest": 8,
+  "downloads": 40,
+  "downloadsLatest": 9,
   "file": "AdBait.apk",
   "forks": 0,
   "issues": 0,
@@ -23,7 +23,7 @@
   "versions": [
    {
     "d": "2026-12-22T16:50:07Z",
-    "n": 8,
+    "n": 9,
     "v": "v1.3.3"
    },
    {
@@ -923,24 +923,29 @@
  },
  "cinescout": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-23T23:45:06Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.1/CineScout-Setup-1.14.1.exe",
-  "downloads": 194,
-  "downloadsLatest": 26,
-  "file": "CineScout-Setup-1.14.1.exe",
+  "date": "2026-12-25T08:24:37Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.2/CineScout-Setup-1.14.2.exe",
+  "downloads": 213,
+  "downloadsLatest": 17,
+  "file": "CineScout-Setup-1.14.2.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Windows: a new version is noticed within half an hour while CineScout stays open. It looked only every six hours, and a try that failed was not repeated earlier.\n- Windows: updates are also found behind a VPN whose address asked GitHub too often.\n- Android: looks for a new version when you come back to the app, not only when it starts.",
+  "notes": "- Windows: CineScout now updates its portable Prowlarr. Prowlarr used to update itself, and its updater ends every Prowlarr of the computer, also one that belongs to another program. Now only CineScout's own is stopped, for a few seconds, once a new version is downloaded and checked and nothing is going on.\n- Windows: if a new Prowlarr does not start, the old one comes back with its settings.\n- The first start after this update restarts Prowlarr once. With \"Install new versions by themselves\" switched off, Prowlarr is updated only with the button in the Server window.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.1",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.2",
   "screenshots": [],
-  "size": 91524056,
+  "size": 91525927,
   "stars": 0,
-  "version": "v1.14.1",
+  "version": "v1.14.2",
   "versions": [
    {
+    "d": "2026-12-25T08:24:37Z",
+    "n": 17,
+    "v": "v1.14.2"
+   },
+   {
     "d": "2026-12-23T23:45:06Z",
-    "n": 26,
+    "n": 27,
     "v": "v1.14.1"
    },
    {
@@ -975,7 +980,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 19,
+    "n": 20,
     "v": "v1.10.0"
    },
    {
@@ -987,24 +992,29 @@
  },
  "cinescout-android": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-23T23:45:06Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.1/CineScout.apk",
-  "downloads": 194,
-  "downloadsLatest": 26,
+  "date": "2026-12-25T08:24:37Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.2/CineScout.apk",
+  "downloads": 213,
+  "downloadsLatest": 17,
   "file": "CineScout.apk",
   "forks": 0,
   "issues": 0,
-  "notes": "- Windows: a new version is noticed within half an hour while CineScout stays open. It looked only every six hours, and a try that failed was not repeated earlier.\n- Windows: updates are also found behind a VPN whose address asked GitHub too often.\n- Android: looks for a new version when you come back to the app, not only when it starts.",
+  "notes": "- Windows: CineScout now updates its portable Prowlarr. Prowlarr used to update itself, and its updater ends every Prowlarr of the computer, also one that belongs to another program. Now only CineScout's own is stopped, for a few seconds, once a new version is downloaded and checked and nothing is going on.\n- Windows: if a new Prowlarr does not start, the old one comes back with its settings.\n- The first start after this update restarts Prowlarr once. With \"Install new versions by themselves\" switched off, Prowlarr is updated only with the button in the Server window.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.1",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.2",
   "screenshots": [],
-  "size": 63810972,
+  "size": 63810964,
   "stars": 0,
-  "version": "v1.14.1",
+  "version": "v1.14.2",
   "versions": [
    {
+    "d": "2026-12-25T08:24:37Z",
+    "n": 17,
+    "v": "v1.14.2"
+   },
+   {
     "d": "2026-12-23T23:45:06Z",
-    "n": 26,
+    "n": 27,
     "v": "v1.14.1"
    },
    {
@@ -1039,7 +1049,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 19,
+    "n": 20,
     "v": "v1.10.0"
    },
    {
@@ -2210,8 +2220,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-25T07:54:58Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.6/GyrosOfTheWorld.apk",
-  "downloads": 67,
-  "downloadsLatest": 0,
+  "downloads": 72,
+  "downloadsLatest": 4,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
@@ -2235,12 +2245,12 @@
   "versions": [
    {
     "d": "2026-12-25T07:54:58Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.1.6"
    },
    {
     "d": "2026-12-24T17:22:13Z",
-    "n": 4,
+    "n": 5,
     "v": "v1.1.5"
    },
    {
@@ -2554,24 +2564,29 @@
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-24T18:27:46Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.27.1/LocalMind-x64-Setup-2.27.1.exe",
-  "downloads": 24,
-  "downloadsLatest": 6,
-  "file": "LocalMind-x64-Setup-2.27.1.exe",
+  "date": "2026-12-25T08:56:21Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.28.0/LocalMind-x64-Setup-2.28.0.exe",
+  "downloads": 26,
+  "downloadsLatest": 2,
+  "file": "LocalMind-x64-Setup-2.28.0.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- Fixed: \"Remove the background\" always uses the background model (BiRefNet)\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.27.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- New: 🔍 Zoom by words\n- New: Area window\n- Changed: Faster start\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.28.0/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.27.1",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.28.0",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76422090,
+  "size": 76443255,
   "stars": 0,
-  "version": "v2.27.1",
+  "version": "v2.28.0",
   "versions": [
+   {
+    "d": "2026-12-25T08:56:21Z",
+    "n": 2,
+    "v": "v2.28.0"
+   },
    {
     "d": "2026-12-24T18:27:46Z",
     "n": 6,
@@ -4156,22 +4171,35 @@
  },
  "spellgrave": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-24T19:32:50Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.2.8/Spellgrave-Windows.zip",
-  "downloads": 2,
+  "date": "2026-12-25T08:29:50Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.3.13/Spellgrave-Windows.zip",
+  "downloads": 4,
   "downloadsLatest": 2,
   "file": "Spellgrave-Windows.zip",
   "forks": 0,
-  "icon": "",
   "issues": 0,
-  "notes": "Windows build 0.2.8 from 07df932b38178691fd8fd572f3f90bd59a123d8c. Unzip and run Spellgrave.exe.",
+  "notes": "# Spellgrave 0.3\n\n**Gear**\n- 63 items for every hero, 504 in total, with weapons you can see in his hands\n- 5 Epic and 2 Legendary sets for every hero, and a strong mix of six Epic pieces with one Legendary\n- Raise items to level 50 with souls, and reroll their bonuses with Gravedust\n- See what gets better or worse before you change an item, and keep three outfits per hero\n\n**In the run**\n- Six mini-bosses at 5 and 10 minutes, with a choice of relics\n- New enemies in the snow and in the forge\n- The Abyss: endless levels below Oblivion\n\n**Every day**\n- A daily run that is the same for everyone, with one try and a reward that grows\n\n**Account**\n- An optional account (user name and password, no email) keeps your progress on our server, so you can continue on another computer. Write down the recovery key it shows you.\n\n**And more**\n- Every icon is new\n- A collection with all enemies, relics, sets and your records\n- All menus work with a gamepad, and the stick no longer moves you the wrong way up and down\n- Tips for new players and a calmer screen late in the night\n\nYour progress from 0.2 stays. Unzip and run Spellgrave.exe. Older versions update by themselves.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.2.8",
-  "screenshots": [],
-  "size": 42799908,
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.3.13",
+  "screenshots": [
+   "docs/screenshots/01-mage.jpg",
+   "docs/screenshots/02-menu.jpg",
+   "docs/screenshots/03-paladin.jpg",
+   "docs/screenshots/04-warlock.jpg",
+   "docs/screenshots/05-gear.jpg",
+   "docs/screenshots/06-rogue.jpg",
+   "docs/screenshots/07-barbarian.jpg",
+   "docs/screenshots/08-collection.jpg"
+  ],
+  "size": 74489807,
   "stars": 0,
-  "version": "v0.2.8",
+  "version": "v0.3.13",
   "versions": [
+   {
+    "d": "2026-12-25T08:29:50Z",
+    "n": 2,
+    "v": "v0.3.13"
+   },
    {
     "d": "2026-12-24T19:32:50Z",
     "n": 2,
