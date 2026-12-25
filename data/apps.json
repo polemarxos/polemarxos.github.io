@@ -2601,7 +2601,19 @@
       "seo": {
         "en": "Free 3D wheel word game for Android"
       },
-      "self_update": true
+      "self_update": true,
+      "video": {
+        "el": {
+          "src": "videos/what-goes-around-el.mp4",
+          "poster": "videos/what-goes-around-el.jpg",
+          "tall": true
+        },
+        "en": {
+          "src": "videos/what-goes-around-en.mp4",
+          "poster": "videos/what-goes-around-en.jpg",
+          "tall": true
+        }
+      }
     },
     {
       "id": "adbait-web",
