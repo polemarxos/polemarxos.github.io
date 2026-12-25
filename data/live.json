@@ -668,8 +668,8 @@
   "created": "2026-12-24T00:24:27Z",
   "date": "2026-12-25T12:27:47Z",
   "download": "https://github.com/polemarxos/BandApart/releases/download/1.0.0/BandApart-Setup-1.0.0.exe",
-  "downloads": 7,
-  "downloadsLatest": 7,
+  "downloads": 8,
+  "downloadsLatest": 8,
   "file": "BandApart-Setup-1.0.0.exe",
   "forks": 0,
   "issues": 0,
@@ -690,7 +690,7 @@
   "versions": [
    {
     "d": "2026-12-25T12:27:47Z",
-    "n": 7,
+    "n": 8,
     "v": "1.0.0"
    }
   ]
