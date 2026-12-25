@@ -705,6 +705,7 @@
   ]
  },
  "board-game-studio": {
+  "archived": true,
   "created": "2026-12-15T09:23:40Z",
   "date": "2026-12-23T10:01:57Z",
   "download": "https://github.com/polemarxos/AI-board-game-creator/releases/download/1.20.2/BoardGameStudio-Setup-1.20.2.exe",
@@ -2597,8 +2598,8 @@
   "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-21T00:54:39Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.10.0-build50/MeadowSnake.apk",
-  "downloads": 152,
-  "downloadsLatest": 15,
+  "downloads": 153,
+  "downloadsLatest": 16,
   "file": "MeadowSnake.apk",
   "forks": 0,
   "issues": 0,
@@ -2621,7 +2622,7 @@
   "versions": [
    {
     "d": "2026-12-21T00:54:39Z",
-    "n": 15,
+    "n": 16,
     "v": "v2.10.0-build50"
    },
    {
