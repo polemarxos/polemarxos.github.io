@@ -1540,8 +1540,8 @@
   "created": "2026-12-25T07:39:06Z",
   "date": "2026-12-25T14:28:52Z",
   "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.1.1/EbookScout-Setup-1.1.1.exe",
-  "downloads": 73,
-  "downloadsLatest": 10,
+  "downloads": 75,
+  "downloadsLatest": 12,
   "file": "EbookScout-Setup-1.1.1.exe",
   "first": "2026-12-25T12:51:16Z",
   "forks": 0,
@@ -1556,7 +1556,7 @@
   "versions": [
    {
     "d": "2026-12-25T14:28:52Z",
-    "n": 10,
+    "n": 12,
     "v": "v1.1.1"
    },
    {
@@ -1575,8 +1575,8 @@
   "created": "2026-12-25T07:39:06Z",
   "date": "2026-12-25T14:28:52Z",
   "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.1.1/EbookScout.apk",
-  "downloads": 73,
-  "downloadsLatest": 10,
+  "downloads": 75,
+  "downloadsLatest": 12,
   "file": "EbookScout.apk",
   "first": "2026-12-25T12:51:16Z",
   "forks": 0,
@@ -1591,7 +1591,7 @@
   "versions": [
    {
     "d": "2026-12-25T14:28:52Z",
-    "n": 10,
+    "n": 12,
     "v": "v1.1.1"
    },
    {
@@ -2341,18 +2341,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-25T11:19:04Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.8/GyrosOfTheWorld.apk",
+  "date": "2026-12-25T18:55:04Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.9/GyrosOfTheWorld.apk",
   "downloads": 82,
-  "downloadsLatest": 5,
+  "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Η δική σου κάρτα είναι πια πάνω πάνω στην παρέα, με τη θέση σου και ένα μολύβι για να αλλάζεις φιγούρα και φωνή. Ό,τι καινούργιο χρειάζεται τη ματιά σου αναβοσβήνει.\n\n**English:** Your own card now stays on top of the crew window, with your place and a pencil to change your figure and voice. Anything new that needs a look blinks.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Οι πελάτες γράφουν πια κριτικές, 2.500 διαφορετικές, και τους απαντάς εσύ. Στόλισε το μαγαζί σου με δικό σου όνομα, χρώμα στην τέντα και στολίδια, και οι φίλοι σου το βλέπουν. Κέρδισε 28 καπέλα για τη φιγούρα σου.\n\n**English:** Customers now leave reviews, 2,500 different ones, and you answer them. Decorate your shop with your own name, an awning colour and ornaments, and your friends can see it. Win 28 hats for your figure.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.8",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.9",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2363,10 +2363,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 54804851,
+  "size": 55119749,
   "stars": 0,
-  "version": "v1.1.8",
+  "version": "v1.1.9",
   "versions": [
+   {
+    "d": "2026-12-25T18:55:04Z",
+    "n": 0,
+    "v": "v1.1.9"
+   },
    {
     "d": "2026-12-25T11:19:04Z",
     "n": 5,
@@ -3755,8 +3760,8 @@
   "created": "2026-12-24T01:34:41Z",
   "date": "2026-12-25T18:32:29Z",
   "download": "https://github.com/polemarxos/PastTint/releases/download/1.2.1/PastTint-Setup-1.2.1.exe",
-  "downloads": 19,
-  "downloadsLatest": 0,
+  "downloads": 25,
+  "downloadsLatest": 6,
   "file": "PastTint-Setup-1.2.1.exe",
   "first": "2026-12-24T07:19:16Z",
   "forks": 0,
@@ -3776,7 +3781,7 @@
   "versions": [
    {
     "d": "2026-12-25T18:32:29Z",
-    "n": 0,
+    "n": 6,
     "v": "1.2.1"
    },
    {
@@ -4353,8 +4358,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-25T18:15:35Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.4.15/Spellgrave-Windows.zip",
-  "downloads": 10,
-  "downloadsLatest": 4,
+  "downloads": 11,
+  "downloadsLatest": 5,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4378,7 +4383,7 @@
   "versions": [
    {
     "d": "2026-12-25T18:15:35Z",
-    "n": 4,
+    "n": 5,
     "v": "v0.4.15"
    },
    {
@@ -4397,8 +4402,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-25T18:15:35Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.4.15/Spellgrave.apk",
-  "downloads": 10,
-  "downloadsLatest": 4,
+  "downloads": 11,
+  "downloadsLatest": 5,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4422,7 +4427,7 @@
   "versions": [
    {
     "d": "2026-12-25T18:15:35Z",
-    "n": 4,
+    "n": 5,
     "v": "v0.4.15"
    },
    {
