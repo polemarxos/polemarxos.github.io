@@ -6447,6 +6447,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-25T21:10:00Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 0.6: two paths\n\n**Two paths for every skill**\n- At level 5 every skill now lets you choose one of two paths: one big and heavy, one quick, many or clever. That makes 96 paths, each with its own icon\n- One giant fireball or seven sparks that hunt? A tornado or a storm of little whirlwinds? One bone colossus or five guards?\n- In the menu, point at a skill (or tap it on the phone) to see both of its paths\n\n**Hero mastery**\n- Every hero now grows with his own runs, from level 1 to 20: 0.5% more damage and health per level\n- Four new colours and five weapon looks to earn. Your old runs already count\n\n**Balance**\n- The paths make you much stronger, so the night gets tougher from minute four on, and the bosses have more health\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 83073871,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.6.19/Spellgrave-Windows.zip",
+   "v": "v0.6.19"
+  },
+  {
    "d": "2026-12-25T19:58:33Z",
    "file": "Spellgrave-Windows.zip",
    "notes": "# Spellgrave 0.5: the first dawn\n\n**The story**\n- Why do the dead rise every night? The story is told in short pages with pictures, and you can read it again in the Collection\n- Win Abyss 10 on a map to break its seal. Break all three, and the grave opens\n- A last boss, the First Mage, with four phases, and a real ending with last words for each of the eight heroes\n- 10,000 souls for each hero who sees the dawn. The Abyss stays open after that\n\n**New in every run**\n- Champions: big, glowing enemies with one power each. Swift, Armoured, Splitting or Burning. They drop more souls, and sometimes healing\n\n**Gear and upgrades**\n- Epic sets: wearing all 7 pieces now gives +35% damage and 20% less damage taken\n- Upgrades cost much more at their higher levels. The first level costs the same as before, except Second Life\n- What you bought stays yours, and Take back returns exactly what you paid\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
@@ -6484,6 +6493,15 @@
   }
  ],
  "spellgrave-android": [
+  {
+   "d": "2026-12-25T21:10:00Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 0.6: two paths\n\n**Two paths for every skill**\n- At level 5 every skill now lets you choose one of two paths: one big and heavy, one quick, many or clever. That makes 96 paths, each with its own icon\n- One giant fireball or seven sparks that hunt? A tornado or a storm of little whirlwinds? One bone colossus or five guards?\n- In the menu, point at a skill (or tap it on the phone) to see both of its paths\n\n**Hero mastery**\n- Every hero now grows with his own runs, from level 1 to 20: 0.5% more damage and health per level\n- Four new colours and five weapon looks to earn. Your old runs already count\n\n**Balance**\n- The paths make you much stronger, so the night gets tougher from minute four on, and the bosses have more health\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 65848369,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.6.19/Spellgrave.apk",
+   "v": "v0.6.19"
+  },
   {
    "d": "2026-12-25T19:58:33Z",
    "file": "Spellgrave.apk",
