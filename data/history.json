@@ -4222,6 +4222,15 @@
  ],
  "localmind": [
   {
+   "d": "2026-12-25T17:35:02Z",
+   "file": "LocalMind-x64-Setup-2.29.0.exe",
+   "notes": "- New: 🩹 Restoring old photos\n- New: 🔍 SeedVR2 for enlarging pictures\n- Changed: ONNX Runtime with DirectML\n- Fixed: Library buttons show \"&\" correctly\n- Fixed: Restored and enlarged pictures show what made them\n- Removed: Unused code\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.29.0/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+   "pre": false,
+   "size": 69440325,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/v2.29.0/LocalMind-x64-Setup-2.29.0.exe",
+   "v": "v2.29.0"
+  },
+  {
    "d": "2026-12-25T10:27:27Z",
    "file": "LocalMind-x64-Setup-2.28.1.exe",
    "notes": "- Changed: Every zoom uses maximum detail\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.28.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
@@ -6402,6 +6411,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-25T18:15:35Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 0.4: now on Android\n\n**Android**\n- The whole game on your phone, with touch controls: your left thumb moves, a tap on the right side dashes\n- Every menu has its own phone layout\n- Sign in with the same account on your computer and your phone, and your progress follows you\n- Frame rate, vibration and the side of the dash button are in Settings\n\n**New**\n- A rare magnet: touch it and every orb on the map flies to you\n- The Reach upgrade also pulls orbs from further away, up to 50% at the top level. The hidden pull range in Wisdom is gone.\n- Outfits are now called Saved gear, and an empty one starts as a copy of what you wear\n\n**Heroes**\n- Stronger: Mage, Rogue, Barbarian, Ranger and Knight\n- Weaker: the Warlock's Creeping Curse, Hellfire Plague and Dread Mark deal 35% less damage. Life Drain and Soul Harvest heal half as much.\n- From Torment on, the Warlock and the Necromancer now grow stronger with the difficulty. Deep in the Abyss they were far behind the others.\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. Later versions show an Update button in the menu.",
+   "pre": false,
+   "size": 74516306,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.4.15/Spellgrave-Windows.zip",
+   "v": "v0.4.15"
+  },
+  {
    "d": "2026-12-25T08:29:50Z",
    "file": "Spellgrave-Windows.zip",
    "notes": "# Spellgrave 0.3\n\n**Gear**\n- 63 items for every hero, 504 in total, with weapons you can see in his hands\n- 5 Epic and 2 Legendary sets for every hero, and a strong mix of six Epic pieces with one Legendary\n- Raise items to level 50 with souls, and reroll their bonuses with Gravedust\n- See what gets better or worse before you change an item, and keep three outfits per hero\n\n**In the run**\n- Six mini-bosses at 5 and 10 minutes, with a choice of relics\n- New enemies in the snow and in the forge\n- The Abyss: endless levels below Oblivion\n\n**Every day**\n- A daily run that is the same for everyone, with one try and a reward that grows\n\n**Account**\n- An optional account (user name and password, no email) keeps your progress on our server, so you can continue on another computer. Write down the recovery key it shows you.\n\n**And more**\n- Every icon is new\n- A collection with all enemies, relics, sets and your records\n- All menus work with a gamepad, and the stick no longer moves you the wrong way up and down\n- Tips for new players and a calmer screen late in the night\n\nYour progress from 0.2 stays. Unzip and run Spellgrave.exe. Older versions update by themselves.",
@@ -6418,6 +6436,17 @@
    "size": 42799908,
    "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.2.8/Spellgrave-Windows.zip",
    "v": "v0.2.8"
+  }
+ ],
+ "spellgrave-android": [
+  {
+   "d": "2026-12-25T18:15:35Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 0.4: now on Android\n\n**Android**\n- The whole game on your phone, with touch controls: your left thumb moves, a tap on the right side dashes\n- Every menu has its own phone layout\n- Sign in with the same account on your computer and your phone, and your progress follows you\n- Frame rate, vibration and the side of the dash button are in Settings\n\n**New**\n- A rare magnet: touch it and every orb on the map flies to you\n- The Reach upgrade also pulls orbs from further away, up to 50% at the top level. The hidden pull range in Wisdom is gone.\n- Outfits are now called Saved gear, and an empty one starts as a copy of what you wear\n\n**Heroes**\n- Stronger: Mage, Rogue, Barbarian, Ranger and Knight\n- Weaker: the Warlock's Creeping Curse, Hellfire Plague and Dread Mark deal 35% less damage. Life Drain and Soul Harvest heal half as much.\n- From Torment on, the Warlock and the Necromancer now grow stronger with the difficulty. Deep in the Abyss they were far behind the others.\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. Later versions show an Update button in the menu.",
+   "pre": false,
+   "size": 59088407,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.4.15/Spellgrave.apk",
+   "v": "v0.4.15"
   }
  ],
  "subtitle-machine": [
