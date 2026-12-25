@@ -1232,8 +1232,8 @@
         "en": "Survive fifteen minutes of the night, then beat the boss."
       },
       "description": {
-        "el": "Διαλέγεις έναν από οκτώ ήρωες και αντιμετωπίζεις εκατοντάδες εχθρούς. Εσύ κινείσαι και αποφεύγεις, οι επιθέσεις γίνονται μόνες τους. Κάθε φορά που ανεβαίνεις level διαλέγεις ένα νέο skill. Μετά από κάθε παιχνίδι κρατάς τις ψυχές και τον εξοπλισμό που βρήκες, για να πας πιο μακριά την επόμενη φορά.",
-        "en": "Pick one of eight heroes and face hundreds of enemies. You move and dodge, and your attacks happen by themselves. Every level lets you choose a new skill. After each run you keep the souls and gear you found, so you get further next time."
+        "el": "Διαλέγεις έναν από οκτώ ήρωες και αντιμετωπίζεις εκατοντάδες εχθρούς. Εσύ κινείσαι και αποφεύγεις, οι επιθέσεις γίνονται μόνες τους. Κάθε φορά που ανεβαίνεις level διαλέγεις ένα νέο skill. Μετά από κάθε παιχνίδι κρατάς τις ψυχές και τον εξοπλισμό που βρήκες, για να πας πιο μακριά την επόμενη φορά. Με έναν λογαριασμό συνεχίζεις από τον υπολογιστή στο κινητό και πίσω.",
+        "en": "Pick one of eight heroes and face hundreds of enemies. You move and dodge, and your attacks happen by themselves. Every level lets you choose a new skill. After each run you keep the souls and gear you found, so you get further next time. With an account you can go on from your computer to your phone and back."
       },
       "features": {
         "el": [
@@ -1266,6 +1266,62 @@
       "platform": "windows",
       "seo": {
         "en": "Free horde-survival game for Windows with 8 heroes and gear sets"
+      },
+      "self_update": true,
+      "requires": {
+        "el": [
+          "Τα κείμενα του παιχνιδιού είναι στα αγγλικά"
+        ],
+        "en": [
+          "The game's text is in English"
+        ]
+      }
+    },
+    {
+      "id": "spellgrave-android",
+      "repo": "Spellgrave",
+      "name": "Spellgrave",
+      "badge": "beta",
+      "category": "games",
+      "icon": "icons/spellgrave.png",
+      "tagline": {
+        "el": "Άντεξε δεκαπέντε λεπτά τη νύχτα και μετά νίκησε το boss.",
+        "en": "Survive fifteen minutes of the night, then beat the boss."
+      },
+      "description": {
+        "el": "Διαλέγεις έναν από οκτώ ήρωες και αντιμετωπίζεις εκατοντάδες εχθρούς. Εσύ κινείσαι και αποφεύγεις, οι επιθέσεις γίνονται μόνες τους. Κάθε φορά που ανεβαίνεις level διαλέγεις ένα νέο skill. Μετά από κάθε παιχνίδι κρατάς τις ψυχές και τον εξοπλισμό που βρήκες, για να πας πιο μακριά την επόμενη φορά. Με έναν λογαριασμό συνεχίζεις από τον υπολογιστή στο κινητό και πίσω.",
+        "en": "Pick one of eight heroes and face hundreds of enemies. You move and dodge, and your attacks happen by themselves. Every level lets you choose a new skill. After each run you keep the souls and gear you found, so you get further next time. With an account you can go on from your computer to your phone and back."
+      },
+      "features": {
+        "el": [
+          "Οκτώ ήρωες, ο καθένας με δικά του skills",
+          "504 αντικείμενα εξοπλισμού με σετ Epic και Legendary",
+          "Τρεις χάρτες με boss, mini-boss και αποστολές",
+          "Ένα κοινό παιχνίδι για όλους κάθε μέρα",
+          "Χειρισμός με τους αντίχειρες και μενού φτιαγμένα για κινητό",
+          "Προαιρετικός λογαριασμός που κρατάει την πρόοδό σου online"
+        ],
+        "en": [
+          "Eight heroes, each with skills of their own",
+          "504 pieces of gear with Epic and Legendary sets",
+          "Three maps with bosses, mini-bosses and events",
+          "A daily run that is the same for everyone",
+          "Thumb controls and menus made for phones",
+          "An optional account keeps your progress online"
+        ]
+      },
+      "screenshots": [
+        "docs/android/1.jpg",
+        "docs/android/2.jpg",
+        "docs/android/3.jpg",
+        "docs/android/4.jpg",
+        "docs/android/5.jpg",
+        "docs/android/6.jpg",
+        "docs/android/7.jpg"
+      ],
+      "platform": "android",
+      "seo": {
+        "en": "Free horde-survival game for Android with 8 heroes and gear sets"
       },
       "self_update": true,
       "requires": {
