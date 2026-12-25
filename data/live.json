@@ -925,8 +925,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-25T08:24:37Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.2/CineScout-Setup-1.14.2.exe",
-  "downloads": 213,
-  "downloadsLatest": 17,
+  "downloads": 215,
+  "downloadsLatest": 19,
   "file": "CineScout-Setup-1.14.2.exe",
   "forks": 0,
   "issues": 0,
@@ -940,7 +940,7 @@
   "versions": [
    {
     "d": "2026-12-25T08:24:37Z",
-    "n": 17,
+    "n": 19,
     "v": "v1.14.2"
    },
    {
@@ -994,8 +994,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-25T08:24:37Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.2/CineScout.apk",
-  "downloads": 213,
-  "downloadsLatest": 17,
+  "downloads": 215,
+  "downloadsLatest": 19,
   "file": "CineScout.apk",
   "forks": 0,
   "issues": 0,
@@ -1009,7 +1009,7 @@
   "versions": [
    {
     "d": "2026-12-25T08:24:37Z",
-    "n": 17,
+    "n": 19,
     "v": "v1.14.2"
    },
    {
@@ -2218,17 +2218,17 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-25T07:54:58Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.6/GyrosOfTheWorld.apk",
-  "downloads": 72,
-  "downloadsLatest": 4,
+  "date": "2026-12-25T10:49:19Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.7/GyrosOfTheWorld.apk",
+  "downloads": 73,
+  "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Κέρνα τους φίλους σου με ένα πάτημα, από το πιτόγυρο-δώρο δίπλα στο όνομά τους. Και σε κάθε ενημέρωση βλέπεις τι νέο έχει.\n\n**English:** Treat your friends with one tap on the gift-wrapped gyros next to their name. And every update now shows you what is new.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Οι φίλοι σου σταματάνε στο μαγαζί σου, κουνάνε το χέρι και σε χαιρετάνε με φωνή. Δες και τα νέα της παρέας, και κέρδισε έξι καινούργια έπαθλα.\n\n**English:** Your friends now stop at your shop, wave and say hello out loud. There is also a page with the news of the crew, and six new awards to win.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.6",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.7",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2239,13 +2239,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 54624943,
+  "size": 54803815,
   "stars": 0,
-  "version": "v1.1.6",
+  "version": "v1.1.7",
   "versions": [
    {
+    "d": "2026-12-25T10:49:19Z",
+    "n": 0,
+    "v": "v1.1.7"
+   },
+   {
     "d": "2026-12-25T07:54:58Z",
-    "n": 4,
+    "n": 5,
     "v": "v1.1.6"
    },
    {
@@ -2564,27 +2569,32 @@
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-25T08:56:21Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.28.0/LocalMind-x64-Setup-2.28.0.exe",
-  "downloads": 26,
+  "date": "2026-12-25T10:27:27Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.28.1/LocalMind-x64-Setup-2.28.1.exe",
+  "downloads": 32,
   "downloadsLatest": 2,
-  "file": "LocalMind-x64-Setup-2.28.0.exe",
+  "file": "LocalMind-x64-Setup-2.28.1.exe",
   "forks": 0,
   "issues": 0,
-  "notes": "- New: 🔍 Zoom by words\n- New: Area window\n- Changed: Faster start\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.28.0/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- Changed: Every zoom uses maximum detail\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.28.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.28.0",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.28.1",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76443255,
+  "size": 76443756,
   "stars": 0,
-  "version": "v2.28.0",
+  "version": "v2.28.1",
   "versions": [
    {
-    "d": "2026-12-25T08:56:21Z",
+    "d": "2026-12-25T10:27:27Z",
     "n": 2,
+    "v": "v2.28.1"
+   },
+   {
+    "d": "2026-12-25T08:56:21Z",
+    "n": 3,
     "v": "v2.28.0"
    },
    {
@@ -2609,7 +2619,7 @@
    },
    {
     "d": "2026-11-25T01:56:11Z",
-    "n": 3,
+    "n": 6,
     "v": "engines-cuda13"
    }
   ]
@@ -3877,8 +3887,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-23T23:31:16Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.5/SimpleFirewall-Setup-2.14.5.exe",
-  "downloads": 293,
-  "downloadsLatest": 13,
+  "downloads": 295,
+  "downloadsLatest": 15,
   "file": "SimpleFirewall-Setup-2.14.5.exe",
   "forks": 0,
   "issues": 0,
@@ -3897,7 +3907,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:31:16Z",
-    "n": 13,
+    "n": 15,
     "v": "2.14.5"
    },
    {
