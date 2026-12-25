@@ -198,6 +198,7 @@
  "2026-12-25": {
   "adbait": 40,
   "aigialos": 16,
+  "android-what-goes-around": 0,
   "android-wifiwatch": 27,
   "ashen-crown": 132,
   "aspida": 262,
@@ -206,17 +207,17 @@
   "bitbunker": 26,
   "board-game-studio": 135,
   "brickmates": 18,
-  "cinescout": 222,
-  "cinescout-android": 222,
+  "cinescout": 224,
+  "cinescout-android": 224,
   "crashscope": 43,
   "deskreach": 52,
   "deskreach-android": 52,
   "disksentry": 38,
   "dungeon-draft": 107,
-  "ebookscout": 34,
-  "ebookscout-android": 34,
+  "ebookscout": 71,
+  "ebookscout-android": 71,
   "eortologio": 47,
-  "evolution": 123,
+  "evolution": 126,
   "faros": 132,
   "filerevive": 10,
   "fotogramma": 134,
@@ -243,6 +244,7 @@
   "spectrogram": 18,
   "spectrogram-android": 13,
   "spellgrave": 6,
-  "subtitle-machine": 79
+  "subtitle-machine": 79,
+  "zoomclear": 0
  }
 }

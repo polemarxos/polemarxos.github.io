@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "id": "android-what-goes-around",
+  "repo": "Android-What-Goes-Around",
+  "name": "What Goes Around",
+  "platform": "android",
+  "category": "tools",
+  "icon": "",
+  "tagline": {
+   "el": "Παιχνίδι λέξεων με τροχό.",
+   "en": "Παιχνίδι λέξεων με τροχό."
+  },
+  "description": {
+   "el": "Παιχνίδι λέξεων με τροχό. Γύρνα, πες ένα γράμμα, βρες την κρυμμένη φράση πριν σε προλάβουν οι άλλοι.",
+   "en": "Παιχνίδι λέξεων με τροχό. Γύρνα, πες ένα γράμμα, βρες την κρυμμένη φράση πριν σε προλάβουν οι άλλοι."
+  },
+  "features": {
+   "el": [],
+   "en": []
+  },
+  "screenshots": [],
+  "auto": true
+ }
+]

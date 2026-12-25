@@ -111,6 +111,17 @@
    "v": "v1.0.0"
   }
  ],
+ "android-what-goes-around": [
+  {
+   "d": "2026-12-25T15:42:10Z",
+   "file": "WhatGoesAround.apk",
+   "notes": "**Ελληνικά:** Πρώτη δημόσια έκδοση.\n- 3D τροχός που τον γυρνάς με το δάχτυλο, με 19 ειδικές λωρίδες\n- Ως 3 παίκτες στο ίδιο κινητό, ή bots σε 3 επίπεδα δυσκολίας\n- Ελληνικά και αγγλικά, 166 φράσεις στην κάθε γλώσσα\n- Παίζεται χωρίς ίντερνετ, χωρίς διαφημίσεις\n\nΑν έχεις βάλει το δοκιμαστικό 0.1.0, απεγκατάστησέ το πρώτα.\n\n**English:** First public version.\n- A 3D wheel you spin with your finger, with 19 special wedges\n- Up to 3 players on one phone, or bots at 3 difficulty levels\n- Greek and English, 166 phrases in each\n- Works offline, no ads\n\nIf you installed the 0.1.0 test, uninstall it first.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+   "pre": false,
+   "size": 788392,
+   "url": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.2.0/WhatGoesAround.apk",
+   "v": "v0.2.0"
+  }
+ ],
  "android-wifiwatch": [
   {
    "d": "2026-12-20T23:32:31Z",
@@ -2393,6 +2404,15 @@
  ],
  "ebookscout": [
   {
+   "d": "2026-12-25T14:28:52Z",
+   "file": "EbookScout-Setup-1.1.1.exe",
+   "notes": "- Windows: after another choice in Network, the catalogue and the covers stopped loading until EbookScout was started again (error 407). They follow the new choice at once now.\n- Windows: when the catalogue can't be reached, it is tried again by itself also while the shelf of last time is shown.\n- Windows: the update button no longer shows an error when the new version is already coming down.\n- Windows: EbookScout says when a rule of the firewall keeps phones out, and the debug log shows whether a phone looked for this computer.",
+   "pre": false,
+   "size": 43451905,
+   "url": "https://github.com/polemarxos/EbookScout/releases/download/v1.1.1/EbookScout-Setup-1.1.1.exe",
+   "v": "v1.1.1"
+  },
+  {
    "d": "2026-12-25T13:47:05Z",
    "file": "EbookScout-Setup-1.1.0.exe",
    "notes": "- **The phone finds the computer by itself.** Open EbookScout on both: the phone asks \"Is this your computer?\", both show the same number, and you press Allow on the computer. The QR code and the four digits are still there.\n- When the router gives the computer another address, or the computer does not know the phone any more, the phone finds it again and asks.\n- On the phone, shelves and languages are two lists in one row, so nothing hides beyond the edge of the screen and more covers fit.\n- Windows: EbookScout asks once whether phones may find this computer. Prowlarr opens to the home network only after you allowed a phone. \"Stop phone access\" ends everything.",
@@ -2412,6 +2432,15 @@
   }
  ],
  "ebookscout-android": [
+  {
+   "d": "2026-12-25T14:28:52Z",
+   "file": "EbookScout.apk",
+   "notes": "- Windows: after another choice in Network, the catalogue and the covers stopped loading until EbookScout was started again (error 407). They follow the new choice at once now.\n- Windows: when the catalogue can't be reached, it is tried again by itself also while the shelf of last time is shown.\n- Windows: the update button no longer shows an error when the new version is already coming down.\n- Windows: EbookScout says when a rule of the firewall keeps phones out, and the debug log shows whether a phone looked for this computer.",
+   "pre": false,
+   "size": 19467872,
+   "url": "https://github.com/polemarxos/EbookScout/releases/download/v1.1.1/EbookScout.apk",
+   "v": "v1.1.1"
+  },
   {
    "d": "2026-12-25T13:47:05Z",
    "file": "EbookScout.apk",
@@ -2560,6 +2589,15 @@
   }
  ],
  "evolution": [
+  {
+   "d": "2026-12-25T14:05:44Z",
+   "file": "Evolution-Setup-0.1.72.exe",
+   "notes": "",
+   "pre": false,
+   "size": 138675647,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.72/Evolution-Setup-0.1.72.exe",
+   "v": "v0.1.72"
+  },
   {
    "d": "2026-12-25T01:41:12Z",
    "file": "Evolution-Setup-0.1.71.exe",
@@ -3090,15 +3128,6 @@
    "size": 139645540,
    "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.13/Evolution-Windows.zip",
    "v": "v0.1.13"
-  },
-  {
-   "d": "2026-11-25T00:01:38Z",
-   "file": "Evolution-Windows.zip",
-   "notes": "",
-   "pre": false,
-   "size": 139777028,
-   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.12/Evolution-Windows.zip",
-   "v": "v0.1.12"
   }
  ],
  "faros": [
@@ -6600,6 +6629,17 @@
    "size": 58140026,
    "url": "https://github.com/polemarxos/Subtitle-Machine/releases/download/v1.3.0/SubtitleMachine-standalone.exe",
    "v": "v1.3.0"
+  }
+ ],
+ "zoomclear": [
+  {
+   "d": "2026-12-25T15:43:05Z",
+   "file": "ZoomClear-Setup-1.0.0.exe",
+   "notes": "- Open a photo, drag a frame around a spot and get it 2, 4 or 8 times larger and clean.\n- Four qualities: Fast (4xNomos8kSC), Clean (SeedVR2), Maximum detail (Noct Q V4 with 4-step Lightning) and Flawless (all of them, cleaned again at the final size).\n- The bar at the bottom shows the free graphics memory and RAM.\n- ZoomClear chooses and downloads the models that suit the memory of the graphics card. Models that LocalMind already has are used from there, and so is its CUDA 13 engine.\n- Faces are found and repaired by themselves (CodeFormer), with a strength you choose.\n- Before/after line, save as PNG, JPG, WebP or TIFF, copy, or put the clean spot back into the whole photo.\n- Use it from the phone: scan a QR code, choose or take a photo, drag the frame with a finger.\n- Opens nearly every picture file: JPG, PNG, WebP, HEIC, AVIF, JXL, TIFF, PSD, GIF, SVG, camera RAW and more.\n- When the AI draws something that was not in the photo, ZoomClear notices it and keeps the cleaned photo there.\n- Greek and English, dark and light. Everything runs on your PC.\n\n---\n\n**Download:** `ZoomClear-Setup-<version>.exe` (installer, recommended) or `ZoomClear-win-x64.zip` - unzip and run `ZoomClear.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 68399727,
+   "url": "https://github.com/polemarxos/ZoomClear/releases/download/1.0.0/ZoomClear-Setup-1.0.0.exe",
+   "v": "1.0.0"
   }
  ]
 }
