@@ -2579,6 +2579,15 @@
  ],
  "evolution": [
   {
+   "d": "2026-12-25T23:35:29Z",
+   "file": "Evolution-Setup-0.1.73.exe",
+   "notes": "",
+   "pre": false,
+   "size": 138699364,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.73/Evolution-Setup-0.1.73.exe",
+   "v": "v0.1.73"
+  },
+  {
    "d": "2026-12-25T14:05:44Z",
    "file": "Evolution-Setup-0.1.72.exe",
    "notes": "",
@@ -3108,15 +3117,6 @@
    "size": 140291254,
    "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.14/Evolution-Windows.zip",
    "v": "v0.1.14"
-  },
-  {
-   "d": "2026-11-25T06:03:30Z",
-   "file": "Evolution-Windows.zip",
-   "notes": "",
-   "pre": false,
-   "size": 139645540,
-   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.13/Evolution-Windows.zip",
-   "v": "v0.1.13"
   }
  ],
  "faros": [
@@ -3730,6 +3730,15 @@
  ],
  "gyros": [
   {
+   "d": "2026-12-25T23:48:29Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Αντίστροφη μέτρηση και πυροτεχνήματα για την αλλαγή του χρόνου, εφημερίδα κάθε Κυριακή, 28 καινούργια στολίδια για τα μαγαζιά και ένας τοίχος με οικογενειακές φωτογραφίες από κάθε τόπο.\n\n**English:** A countdown and fireworks for the New Year, a newspaper every Sunday, 28 new ornaments for the shops, and a wall of family photos from every place.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 55156313,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.2.0/GyrosOfTheWorld.apk",
+   "v": "v1.2.0"
+  },
+  {
    "d": "2026-12-25T20:43:00Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "**Ελληνικά:** Τα στολίδια των μαγαζιών μπαίνουν στη σωστή θέση: λαμπάκια και σημαιάκια δένουν πάνω στο μαγαζί, και οι γλάστρες στέκονται στο έδαφος χωρίς να κρύβουν τον κόσμο.\n\n**English:** Shop decorations sit where they belong: lights and flags are tied to the shop, and flower pots stand on the ground without hiding people.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
@@ -4248,6 +4257,24 @@
   }
  ],
  "localmind": [
+  {
+   "d": "2026-12-25T22:41:23Z",
+   "file": "LocalMind-x64-Setup-2.30.1.exe",
+   "notes": "- Fixed: \"Upscale / enlarge this photo\" enlarges the whole picture\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.30.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+   "pre": false,
+   "size": 76463977,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/v2.30.1/LocalMind-x64-Setup-2.30.1.exe",
+   "v": "v2.30.1"
+  },
+  {
+   "d": "2026-12-25T22:14:05Z",
+   "file": "LocalMind-x64-Setup-2.30.0.exe",
+   "notes": "- Removed: The separate photo restoration\n- Changed: ONNX Runtime is part of LocalMind again\n- Changed: SeedVR2 stays\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.30.0/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+   "pre": false,
+   "size": 76460741,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/v2.30.0/LocalMind-x64-Setup-2.30.0.exe",
+   "v": "v2.30.0"
+  },
   {
    "d": "2026-12-25T17:35:02Z",
    "file": "LocalMind-x64-Setup-2.29.0.exe",
@@ -6447,6 +6474,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-25T23:05:07Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 0.7: together\n\n**Play online with up to three friends, on computers and phones together**\n- Press **With friends** in the menu. One player opens a game and gets a code of four letters, the others type it in\n- Everyone picks a hero. The same one twice is fine\n- Orbs count for everyone. At a level-up the night waits until all have chosen a card, 20 seconds at most\n- A fallen friend stands up again when you stay close for four seconds. The night is lost when all have fallen\n- You keep the souls, items and mastery you earn\n- Enemies get tougher with every extra player\n- If you lose the connection, nothing can hurt your hero, and you have a minute to come back\n\nAll players need the same version of the game. The host's device sends up to 50 KB a second late in the night, so Wi-Fi is better than mobile data.\n\nYour progress stays, and playing alone works as before.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 83106523,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.7.21/Spellgrave-Windows.zip",
+   "v": "v0.7.21"
+  },
+  {
    "d": "2026-12-25T21:10:00Z",
    "file": "Spellgrave-Windows.zip",
    "notes": "# Spellgrave 0.6: two paths\n\n**Two paths for every skill**\n- At level 5 every skill now lets you choose one of two paths: one big and heavy, one quick, many or clever. That makes 96 paths, each with its own icon\n- One giant fireball or seven sparks that hunt? A tornado or a storm of little whirlwinds? One bone colossus or five guards?\n- In the menu, point at a skill (or tap it on the phone) to see both of its paths\n\n**Hero mastery**\n- Every hero now grows with his own runs, from level 1 to 20: 0.5% more damage and health per level\n- Four new colours and five weapon looks to earn. Your old runs already count\n\n**Balance**\n- The paths make you much stronger, so the night gets tougher from minute four on, and the bosses have more health\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
@@ -6493,6 +6529,15 @@
   }
  ],
  "spellgrave-android": [
+  {
+   "d": "2026-12-25T23:05:07Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 0.7: together\n\n**Play online with up to three friends, on computers and phones together**\n- Press **With friends** in the menu. One player opens a game and gets a code of four letters, the others type it in\n- Everyone picks a hero. The same one twice is fine\n- Orbs count for everyone. At a level-up the night waits until all have chosen a card, 20 seconds at most\n- A fallen friend stands up again when you stay close for four seconds. The night is lost when all have fallen\n- You keep the souls, items and mastery you earn\n- Enemies get tougher with every extra player\n- If you lose the connection, nothing can hurt your hero, and you have a minute to come back\n\nAll players need the same version of the game. The host's device sends up to 50 KB a second late in the night, so Wi-Fi is better than mobile data.\n\nYour progress stays, and playing alone works as before.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 66001813,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.7.21/Spellgrave.apk",
+   "v": "v0.7.21"
+  },
   {
    "d": "2026-12-25T21:10:00Z",
    "file": "Spellgrave.apk",

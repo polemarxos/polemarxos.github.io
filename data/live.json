@@ -1703,16 +1703,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-25T14:05:44Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.72/Evolution-Setup-0.1.72.exe",
-  "downloads": 126,
-  "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.72.exe",
+  "date": "2026-12-25T23:35:29Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.73/Evolution-Setup-0.1.73.exe",
+  "downloads": 127,
+  "downloadsLatest": 1,
+  "file": "Evolution-Setup-0.1.73.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.72",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.73",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1723,10 +1723,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138675647,
+  "size": 138699364,
   "stars": 0,
-  "version": "v0.1.72",
+  "version": "v0.1.73",
   "versions": [
+   {
+    "d": "2026-12-25T23:35:29Z",
+    "n": 1,
+    "v": "v0.1.73"
+   },
    {
     "d": "2026-12-25T14:05:44Z",
     "n": 3,
@@ -1921,11 +1926,6 @@
     "d": "2026-12-02T19:37:49Z",
     "n": 1,
     "v": "v0.1.34"
-   },
-   {
-    "d": "2026-12-02T19:32:05Z",
-    "n": 1,
-    "v": "v0.1.33"
    }
   ]
  },
@@ -2341,18 +2341,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-25T20:43:00Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.11/GyrosOfTheWorld.apk",
+  "date": "2026-12-25T23:48:29Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.2.0/GyrosOfTheWorld.apk",
   "downloads": 92,
-  "downloadsLatest": 4,
+  "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Τα στολίδια των μαγαζιών μπαίνουν στη σωστή θέση: λαμπάκια και σημαιάκια δένουν πάνω στο μαγαζί, και οι γλάστρες στέκονται στο έδαφος χωρίς να κρύβουν τον κόσμο.\n\n**English:** Shop decorations sit where they belong: lights and flags are tied to the shop, and flower pots stand on the ground without hiding people.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Αντίστροφη μέτρηση και πυροτεχνήματα για την αλλαγή του χρόνου, εφημερίδα κάθε Κυριακή, 28 καινούργια στολίδια για τα μαγαζιά και ένας τοίχος με οικογενειακές φωτογραφίες από κάθε τόπο.\n\n**English:** A countdown and fireworks for the New Year, a newspaper every Sunday, 28 new ornaments for the shops, and a wall of family photos from every place.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.11",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.2.0",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2363,10 +2363,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 55120413,
+  "size": 55156313,
   "stars": 0,
-  "version": "v1.1.11",
+  "version": "v1.2.0",
   "versions": [
+   {
+    "d": "2026-12-25T23:48:29Z",
+    "n": 0,
+    "v": "v1.2.0"
+   },
    {
     "d": "2026-12-25T20:43:00Z",
     "n": 4,
@@ -2715,25 +2720,35 @@
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-25T17:35:02Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.29.0/LocalMind-x64-Setup-2.29.0.exe",
-  "downloads": 40,
+  "date": "2026-12-25T22:41:23Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.30.1/LocalMind-x64-Setup-2.30.1.exe",
+  "downloads": 53,
   "downloadsLatest": 3,
-  "file": "LocalMind-x64-Setup-2.29.0.exe",
+  "file": "LocalMind-x64-Setup-2.30.1.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- New: 🩹 Restoring old photos\n- New: 🔍 SeedVR2 for enlarging pictures\n- Changed: ONNX Runtime with DirectML\n- Fixed: Library buttons show \"&\" correctly\n- Fixed: Restored and enlarged pictures show what made them\n- Removed: Unused code\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.29.0/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- Fixed: \"Upscale / enlarge this photo\" enlarges the whole picture\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.30.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.29.0",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.30.1",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 69440325,
+  "size": 76463977,
   "stars": 0,
-  "version": "v2.29.0",
+  "version": "v2.30.1",
   "versions": [
+   {
+    "d": "2026-12-25T22:41:23Z",
+    "n": 3,
+    "v": "v2.30.1"
+   },
+   {
+    "d": "2026-12-25T22:14:05Z",
+    "n": 3,
+    "v": "v2.30.0"
+   },
    {
     "d": "2026-12-25T17:35:02Z",
     "n": 3,
@@ -2771,7 +2786,7 @@
    },
    {
     "d": "2026-11-25T01:56:11Z",
-    "n": 8,
+    "n": 15,
     "v": "engines-cuda13"
    }
   ]
@@ -4366,17 +4381,17 @@
  },
  "spellgrave": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-25T21:10:00Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.6.19/Spellgrave-Windows.zip",
-  "downloads": 15,
-  "downloadsLatest": 0,
+  "date": "2026-12-25T23:05:07Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.7.21/Spellgrave-Windows.zip",
+  "downloads": 23,
+  "downloadsLatest": 4,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.6: two paths\n\n**Two paths for every skill**\n- At level 5 every skill now lets you choose one of two paths: one big and heavy, one quick, many or clever. That makes 96 paths, each with its own icon\n- One giant fireball or seven sparks that hunt? A tornado or a storm of little whirlwinds? One bone colossus or five guards?\n- In the menu, point at a skill (or tap it on the phone) to see both of its paths\n\n**Hero mastery**\n- Every hero now grows with his own runs, from level 1 to 20: 0.5% more damage and health per level\n- Four new colours and five weapon looks to earn. Your old runs already count\n\n**Balance**\n- The paths make you much stronger, so the night gets tougher from minute four on, and the bosses have more health\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 0.7: together\n\n**Play online with up to three friends, on computers and phones together**\n- Press **With friends** in the menu. One player opens a game and gets a code of four letters, the others type it in\n- Everyone picks a hero. The same one twice is fine\n- Orbs count for everyone. At a level-up the night waits until all have chosen a card, 20 seconds at most\n- A fallen friend stands up again when you stay close for four seconds. The night is lost when all have fallen\n- You keep the souls, items and mastery you earn\n- Enemies get tougher with every extra player\n- If you lose the connection, nothing can hurt your hero, and you have a minute to come back\n\nAll players need the same version of the game. The host's device sends up to 50 KB a second late in the night, so Wi-Fi is better than mobile data.\n\nYour progress stays, and playing alone works as before.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.6.19",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.7.21",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4387,13 +4402,18 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 83073871,
+  "size": 83106523,
   "stars": 0,
-  "version": "v0.6.19",
+  "version": "v0.7.21",
   "versions": [
    {
+    "d": "2026-12-25T23:05:07Z",
+    "n": 4,
+    "v": "v0.7.21"
+   },
+   {
     "d": "2026-12-25T21:10:00Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.6.19"
    },
    {
@@ -4420,17 +4440,17 @@
  },
  "spellgrave-android": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-25T21:10:00Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.6.19/Spellgrave.apk",
-  "downloads": 15,
-  "downloadsLatest": 0,
+  "date": "2026-12-25T23:05:07Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.7.21/Spellgrave.apk",
+  "downloads": 23,
+  "downloadsLatest": 4,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.6: two paths\n\n**Two paths for every skill**\n- At level 5 every skill now lets you choose one of two paths: one big and heavy, one quick, many or clever. That makes 96 paths, each with its own icon\n- One giant fireball or seven sparks that hunt? A tornado or a storm of little whirlwinds? One bone colossus or five guards?\n- In the menu, point at a skill (or tap it on the phone) to see both of its paths\n\n**Hero mastery**\n- Every hero now grows with his own runs, from level 1 to 20: 0.5% more damage and health per level\n- Four new colours and five weapon looks to earn. Your old runs already count\n\n**Balance**\n- The paths make you much stronger, so the night gets tougher from minute four on, and the bosses have more health\n\nYour progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 0.7: together\n\n**Play online with up to three friends, on computers and phones together**\n- Press **With friends** in the menu. One player opens a game and gets a code of four letters, the others type it in\n- Everyone picks a hero. The same one twice is fine\n- Orbs count for everyone. At a level-up the night waits until all have chosen a card, 20 seconds at most\n- A fallen friend stands up again when you stay close for four seconds. The night is lost when all have fallen\n- You keep the souls, items and mastery you earn\n- Enemies get tougher with every extra player\n- If you lose the connection, nothing can hurt your hero, and you have a minute to come back\n\nAll players need the same version of the game. The host's device sends up to 50 KB a second late in the night, so Wi-Fi is better than mobile data.\n\nYour progress stays, and playing alone works as before.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.6.19",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.7.21",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4441,13 +4461,18 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 65848369,
+  "size": 66001813,
   "stars": 0,
-  "version": "v0.6.19",
+  "version": "v0.7.21",
   "versions": [
    {
+    "d": "2026-12-25T23:05:07Z",
+    "n": 4,
+    "v": "v0.7.21"
+   },
+   {
     "d": "2026-12-25T21:10:00Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.6.19"
    },
    {
@@ -4614,8 +4639,8 @@
   "created": "2026-12-25T15:00:38Z",
   "date": "2026-12-25T21:00:57Z",
   "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.5.0/WhatGoesAround.apk",
-  "downloads": 14,
-  "downloadsLatest": 2,
+  "downloads": 16,
+  "downloadsLatest": 4,
   "file": "WhatGoesAround.apk",
   "first": "2026-12-25T15:42:10Z",
   "forks": 0,
@@ -4640,7 +4665,7 @@
   "versions": [
    {
     "d": "2026-12-25T21:00:57Z",
-    "n": 2,
+    "n": 4,
     "v": "v0.5.0"
    },
    {
