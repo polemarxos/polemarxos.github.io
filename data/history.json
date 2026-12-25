@@ -3634,6 +3634,15 @@
  ],
  "gyros": [
   {
+   "d": "2026-12-25T07:54:58Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Κέρνα τους φίλους σου με ένα πάτημα, από το πιτόγυρο-δώρο δίπλα στο όνομά τους. Και σε κάθε ενημέρωση βλέπεις τι νέο έχει.\n\n**English:** Treat your friends with one tap on the gift-wrapped gyros next to their name. And every update now shows you what is new.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 54624943,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.6/GyrosOfTheWorld.apk",
+   "v": "v1.1.6"
+  },
+  {
    "d": "2026-12-24T17:22:13Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "**Ελληνικά:** Η παρέα ζωντάνεψε! Κέρνα έναν φίλο τη μέρα, δες τους να περνάνε από τον δρόμο σου, φτιάξε τη φιγούρα σου, κάνε επίσκεψη στα μαγαζιά τους και σύγκρινε ποιος προηγείται.\n\n**English:** Your crew comes to life! Treat a friend every day, watch them walk down your street, make your own figure, visit their shops and compare who is ahead.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
