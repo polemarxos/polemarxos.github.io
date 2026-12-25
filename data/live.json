@@ -2218,17 +2218,17 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-25T10:49:19Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.7/GyrosOfTheWorld.apk",
-  "downloads": 73,
+  "date": "2026-12-25T11:19:04Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.1.8/GyrosOfTheWorld.apk",
+  "downloads": 77,
   "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Οι φίλοι σου σταματάνε στο μαγαζί σου, κουνάνε το χέρι και σε χαιρετάνε με φωνή. Δες και τα νέα της παρέας, και κέρδισε έξι καινούργια έπαθλα.\n\n**English:** Your friends now stop at your shop, wave and say hello out loud. There is also a page with the news of the crew, and six new awards to win.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Η δική σου κάρτα είναι πια πάνω πάνω στην παρέα, με τη θέση σου και ένα μολύβι για να αλλάζεις φιγούρα και φωνή. Ό,τι καινούργιο χρειάζεται τη ματιά σου αναβοσβήνει.\n\n**English:** Your own card now stays on top of the crew window, with your place and a pencil to change your figure and voice. Anything new that needs a look blinks.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.7",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.1.8",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2239,13 +2239,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 54803815,
+  "size": 54804851,
   "stars": 0,
-  "version": "v1.1.7",
+  "version": "v1.1.8",
   "versions": [
    {
-    "d": "2026-12-25T10:49:19Z",
+    "d": "2026-12-25T11:19:04Z",
     "n": 0,
+    "v": "v1.1.8"
+   },
+   {
+    "d": "2026-12-25T10:49:19Z",
+    "n": 4,
     "v": "v1.1.7"
    },
    {
@@ -2571,8 +2576,8 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-25T10:27:27Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.28.1/LocalMind-x64-Setup-2.28.1.exe",
-  "downloads": 32,
-  "downloadsLatest": 2,
+  "downloads": 33,
+  "downloadsLatest": 3,
   "file": "LocalMind-x64-Setup-2.28.1.exe",
   "forks": 0,
   "issues": 0,
@@ -2589,7 +2594,7 @@
   "versions": [
    {
     "d": "2026-12-25T10:27:27Z",
-    "n": 2,
+    "n": 3,
     "v": "v2.28.1"
    },
    {
@@ -4144,7 +4149,7 @@
   "created": "2026-12-14T23:19:02Z",
   "date": "2026-12-15T00:23:41Z",
   "download": "https://github.com/polemarxos/Android-Spectrogram/releases/download/v1.1.0/Spectrogram.apk",
-  "downloads": 12,
+  "downloads": 13,
   "downloadsLatest": 5,
   "file": "Spectrogram.apk",
   "forks": 0,
@@ -4174,7 +4179,7 @@
    },
    {
     "d": "2026-12-14T23:49:11Z",
-    "n": 4,
+    "n": 5,
     "v": "v1.0.0"
    }
   ]
