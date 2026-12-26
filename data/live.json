@@ -2351,18 +2351,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-26T03:18:55Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.3.0/GyrosOfTheWorld.apk",
-  "downloads": 98,
+  "date": "2026-12-26T03:32:30Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.3.1/GyrosOfTheWorld.apk",
+  "downloads": 102,
   "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Το τετράδιο του παππού με μια αληθινή τοπική συνταγή από κάθε τόπο, η δική σου σπεσιαλιτέ στον μαυροπίνακα του πεζοδρομίου, και 2.400 ευτράπελα που σου λένε τι έγινε όσο έλειπες, ποτέ το ίδιο δύο φορές.\n\n**English:** Grandpa's notebook with a real local recipe from every place, your own speciality on the blackboard outside the shop, and 2,400 mishaps that tell you what happened while you were away, never the same one twice.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Η σπεσιαλιτέ σου είναι πλέον μόνο για να τη βλέπουν οι φίλοι σου: φτιάξε όποιο τυλιχτό θέλεις, χωρίς γρίφους και χωρίς μπόνους στα κέρδη.\n\n**English:** Your speciality is now just for your friends to see: make any wrap you like, with no riddles and no earnings bonus.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.3.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.3.1",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2373,13 +2373,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 55387534,
+  "size": 55384970,
   "stars": 0,
-  "version": "v1.3.0",
+  "version": "v1.3.1",
   "versions": [
    {
-    "d": "2026-12-26T03:18:55Z",
+    "d": "2026-12-26T03:32:30Z",
     "n": 0,
+    "v": "v1.3.1"
+   },
+   {
+    "d": "2026-12-26T03:18:55Z",
+    "n": 4,
     "v": "v1.3.0"
    },
    {
@@ -4408,8 +4413,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T03:15:47Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.9.25/Spellgrave-Windows.zip",
-  "downloads": 29,
-  "downloadsLatest": 0,
+  "downloads": 33,
+  "downloadsLatest": 4,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4433,7 +4438,7 @@
   "versions": [
    {
     "d": "2026-12-26T03:15:47Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.9.25"
    },
    {
@@ -4477,8 +4482,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T03:15:47Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.9.25/Spellgrave.apk",
-  "downloads": 29,
-  "downloadsLatest": 0,
+  "downloads": 33,
+  "downloadsLatest": 4,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4502,7 +4507,7 @@
   "versions": [
    {
     "d": "2026-12-26T03:15:47Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.9.25"
    },
    {
@@ -4739,8 +4744,8 @@
   "created": "2026-12-25T08:14:59Z",
   "date": "2026-12-26T03:17:36Z",
   "download": "https://github.com/polemarxos/ZoomClear/releases/download/1.1.0/ZoomClear-Setup-1.1.0.exe",
-  "downloads": 5,
-  "downloadsLatest": 0,
+  "downloads": 9,
+  "downloadsLatest": 4,
   "file": "ZoomClear-Setup-1.1.0.exe",
   "first": "2026-12-25T15:43:05Z",
   "forks": 0,
@@ -4762,7 +4767,7 @@
   "versions": [
    {
     "d": "2026-12-26T03:17:36Z",
-    "n": 0,
+    "n": 4,
     "v": "1.1.0"
    },
    {

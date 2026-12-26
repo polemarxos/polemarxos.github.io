@@ -273,7 +273,7 @@
   "faros": 133,
   "filerevive": 10,
   "fotogramma": 134,
-  "gyros": 98,
+  "gyros": 102,
   "highway-dodge": 69,
   "its-on-me": 7,
   "localmind": 73,
@@ -295,10 +295,10 @@
   "simple-firewall": 295,
   "spectrogram": 18,
   "spectrogram-android": 13,
-  "spellgrave": 29,
-  "spellgrave-android": 29,
+  "spellgrave": 33,
+  "spellgrave-android": 33,
   "subtitle-machine": 79,
   "what-goes-around": 19,
-  "zoomclear": 5
+  "zoomclear": 9
  }
 }
