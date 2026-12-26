@@ -2469,6 +2469,15 @@
  ],
  "eortologio": [
   {
+   "d": "2026-12-26T11:50:27Z",
+   "file": "Eortologio.apk",
+   "notes": "## Τι νέο υπάρχει\n- Στις Ρυθμίσεις, τα κουμπιά των ειδοποιήσεων δεν στριμώχνονται πια με μεγάλα γράμματα.\n- Νέα ενότητα στις Ρυθμίσεις, «Λειτουργία στο παρασκήνιο». Δείχνει αν το κινητό περιορίζει την εφαρμογή (μπαταρία) και έχει κουμπιά που ανοίγουν κατευθείαν τη σωστή ρύθμιση. Στο Xiaomi υπάρχει και κουμπί για την «Αυτόματη εκκίνηση».\n- Η ίδια συμβουλή φαίνεται και στις ρυθμίσεις του widget, όταν το κινητό περιορίζει την εφαρμογή. Έτσι το widget αλλάζει μέρα στις 12 τα μεσάνυχτα και οι ειδοποιήσεις έρχονται στην ώρα τους.\n\n### Εγκατάσταση\nΚατέβασε το **Eortologio.apk** (Android 8 ή νεότερο) ή εγκατέστησέ το από το Agora, όπου έρχονται και οι νέες εκδόσεις.",
+   "pre": false,
+   "size": 40457000,
+   "url": "https://github.com/polemarxos/Android-Eortologio/releases/download/v1.10.2/Eortologio.apk",
+   "v": "v1.10.2"
+  },
+  {
    "d": "2026-12-26T11:26:28Z",
    "file": "Eortologio.apk",
    "notes": "## Τι νέο υπάρχει\n- Διόρθωση: σε μερικά κινητά (π.χ. Xiaomi) το πάνω μέρος των widgets έμενε σε παλιά ημερομηνία και παλιό άγιο, ενώ η λίστα των επαφών ήταν σωστή. Τα widgets ξαναζωγραφίζονται πλέον μόλις αλλάξει η μέρα: όταν ο launcher ζητά τη λίστα, όταν ανοίγεις την εφαρμογή και μετά από επανεκκίνηση του κινητού.\n\n### Εγκατάσταση\nΚατέβασε το **Eortologio.apk** (Android 8 ή νεότερο) ή εγκατέστησέ το από το Agora, όπου έρχονται και οι νέες εκδόσεις.",
@@ -3765,6 +3774,15 @@
   }
  ],
  "gyros": [
+  {
+   "d": "2026-12-26T12:44:16Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Στις Ρυθμίσεις διαλέγεις πια τι γράφουν οι μπάρες των μαγαζιών: τα κέρδη ανά γύρο, όπως ως τώρα, ή ανά δευτερόλεπτο, όπως στο παράθυρο του Ηλία.\n\n**English:** In Settings you now choose what the bars of the shops show: earnings per round, as before, or per second, as in the window of Ilias.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 55745932,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.2/GyrosOfTheWorld.apk",
+   "v": "v1.6.2"
+  },
   {
    "d": "2026-12-26T11:42:57Z",
    "file": "GyrosOfTheWorld.apk",
