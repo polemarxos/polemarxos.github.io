@@ -1304,7 +1304,7 @@
         "el": [
           "Δώδεκα ήρωες, ο καθένας με δικά του skills",
           "1.344 αντικείμενα εξοπλισμού με σετ Epic και Legendary",
-          "Τέσσερις χάρτες με boss, mini-boss και αποστολές, και ιστορία με κίνηση",
+          "Πέντε χάρτες με boss, mini-boss και αποστολές, και ιστορία με κίνηση",
           "Ένα κοινό παιχνίδι για όλους κάθε μέρα",
           "Χειρίζεται με πληκτρολόγιο ή gamepad",
           "Προαιρετικός λογαριασμός που κρατάει την πρόοδό σου online"
@@ -1312,7 +1312,7 @@
         "en": [
           "Twelve heroes, each with skills of their own",
           "1,344 pieces of gear with Epic and Legendary sets",
-          "Four maps with bosses, mini-bosses and events, and an animated story",
+          "Five maps with bosses, mini-bosses and events, and an animated story",
           "A daily run that is the same for everyone",
           "Play with a keyboard or a gamepad",
           "An optional account keeps your progress online"
@@ -1320,6 +1320,8 @@
       },
       "screenshots": [
         "docs/screenshots/01-mage.jpg",
+        "docs/screenshots/12-harbour.jpg",
+        "docs/screenshots/13-ferrywoman.jpg",
         "docs/screenshots/09-tower.jpg",
         "docs/screenshots/10-tower-crowd.jpg",
         "docs/screenshots/11-story.jpg",
@@ -1364,7 +1366,7 @@
         "el": [
           "Δώδεκα ήρωες, ο καθένας με δικά του skills",
           "1.344 αντικείμενα εξοπλισμού με σετ Epic και Legendary",
-          "Τέσσερις χάρτες με boss, mini-boss και αποστολές, και ιστορία με κίνηση",
+          "Πέντε χάρτες με boss, mini-boss και αποστολές, και ιστορία με κίνηση",
           "Ένα κοινό παιχνίδι για όλους κάθε μέρα",
           "Χειρισμός με τους αντίχειρες και μενού φτιαγμένα για κινητό",
           "Προαιρετικός λογαριασμός που κρατάει την πρόοδό σου online"
@@ -1372,7 +1374,7 @@
         "en": [
           "Twelve heroes, each with skills of their own",
           "1,344 pieces of gear with Epic and Legendary sets",
-          "Four maps with bosses, mini-bosses and events, and an animated story",
+          "Five maps with bosses, mini-bosses and events, and an animated story",
           "A daily run that is the same for everyone",
           "Thumb controls and menus made for phones",
           "An optional account keeps your progress online"
