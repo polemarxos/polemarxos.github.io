@@ -641,21 +641,23 @@
       "category": "media",
       "icon": "icons/bandapart.png",
       "tagline": {
-        "el": "Χωρίζει ένα τραγούδι σε όργανα, γράφει τους στίχους και το κάνει καραόκε.",
-        "en": "Splits a song into instruments, writes down the lyrics and makes it karaoke."
+        "el": "Χωρίζει ένα τραγούδι σε όργανα, γράφει στίχους και νότες και το κάνει καραόκε.",
+        "en": "Splits a song into instruments, writes down lyrics and notes and makes it karaoke."
       },
       "description": {
-        "el": "Ρίχνεις ένα MP3 στο παράθυρο και το BandApart βάζει φωνή, ντραμς, μπάσο, κιθάρα και πιάνο σε δικό τους κανάλι. Χαμηλώνεις την κιθάρα και παίζεις εσύ από πάνω, ή πατάς Καραόκε και τραγουδάς. Τους στίχους τους γράφει μόνο του ακούγοντας τη φωνή, και τους διορθώνεις όπου άκουσε λάθος. Όσο παίζει το τραγούδι χρωματίζονται λέξη λέξη, το μικρόφωνο γράφει κι εσένα, και στο τέλος βλέπεις βαθμό για κάθε στίχο. Όλα γίνονται στον υπολογιστή σου. Την πρώτη φορά κατεβάζει ένα μοντέλο 272 ως 676 MB για τα όργανα και άλλα 600 MB αν θέλεις στίχους. Μετά δουλεύει χωρίς internet. Δύο όργανα που μοιάζουν πολύ μπορεί να μείνουν μαζί.",
-        "en": "Drop an MP3 on the window and BandApart gives vocals, drums, bass, guitar and piano a track each. Turn the guitar down and play it yourself, or press Karaoke and sing. It writes the lyrics down by listening to the vocals, and you correct what it misheard. While the song plays they are coloured word by word, the microphone records you, and at the end you see a mark for every line. Everything happens on your computer. The first time it downloads a model of 272 to 676 MB for the instruments, and another 600 MB if you want lyrics. After that it works without internet. Two instruments that sound very alike may stay together."
+        "el": "Ρίχνεις ένα MP3 στο παράθυρο και το BandApart βάζει φωνή, ντραμς, μπάσο, κιθάρα και πιάνο σε δικό τους κανάλι. Χαμηλώνεις την κιθάρα και παίζεις εσύ από πάνω, ή πατάς Καραόκε και τραγουδάς. Τους στίχους τους γράφει μόνο του ακούγοντας τη φωνή, και τους διορθώνεις όπου άκουσε λάθος. Όσο παίζει το τραγούδι χρωματίζονται λέξη λέξη, το μικρόφωνο γράφει κι εσένα, και στο τέλος βλέπεις βαθμό για κάθε στίχο. Αν έφυγε καμιά νότα, το auto-tune τη φέρνει στη θέση της. Γράφει και τις νότες κάθε οργάνου σε παρτιτούρα ή MIDI· το μπάσο και τα ντραμς βγαίνουν καλύτερα, η κιθάρα θέλει διορθώσεις. Όλα γίνονται στον υπολογιστή σου. Την πρώτη φορά κατεβάζει ένα μοντέλο 272 ως 676 MB για τα όργανα και άλλα 600 MB αν θέλεις στίχους. Μετά δουλεύει χωρίς internet. Δύο όργανα που μοιάζουν πολύ μπορεί να μείνουν μαζί.",
+        "en": "Drop an MP3 on the window and BandApart gives vocals, drums, bass, guitar and piano a track each. Turn the guitar down and play it yourself, or press Karaoke and sing. It writes the lyrics down by listening to the vocals, and you correct what it misheard. While the song plays they are coloured word by word, the microphone records you, and at the end you see a mark for every line. If a note went astray, auto-tune puts it back. It also writes what each instrument plays as sheet music or MIDI; bass and drums come out best, guitar needs corrections. Everything happens on your computer. The first time it downloads a model of 272 to 676 MB for the instruments, and another 600 MB if you want lyrics. After that it works without internet. Two instruments that sound very alike may stay together."
       },
       "features": {
         "el": [
           "Στίχοι που γράφονται από τη φωνή του τραγουδιού, με διόρθωση και αποθήκευση σε LRC",
           "Καραόκε: οι λέξεις χρωματίζονται την ώρα που τραγουδιούνται",
           "Ηχογράφηση της φωνής σου και βαθμός για κάθε στίχο",
+          "Auto-tune για την ηχογράφησή σου, από φυσικό ως ρομπότ",
           "Βίντεο καραόκε MP4, χωρίς τον τραγουδιστή ή με τη δική σου φωνή",
           "Βρίσκει τον τόνο που ταιριάζει στη φωνή σου",
           "Ένταση, σίγαση και solo για κάθε όργανο",
+          "Παρτιτούρα (PDF, MusicXML) και MIDI με αυτό που παίζει κάθε όργανο",
           "Συγχορδίες με εικόνες για κιθάρα και πιάνο, και φύλλο για εκτύπωση",
           "Αποκοπή, επικόλληση και εφέ, με αναίρεση",
           "Εξαγωγή σε MP3, FLAC και WAV"
@@ -664,9 +666,11 @@
           "Lyrics written down from the vocals, which you can correct and save as LRC",
           "Karaoke: the words are coloured as they are sung",
           "Records your voice and marks every line",
+          "Auto-tune for your recording, from natural to robot",
           "Karaoke video (MP4) without the singer or with your own voice",
           "Finds the pitch that suits your voice",
           "Volume, mute and solo for every instrument",
+          "Sheet music (PDF, MusicXML) and MIDI of what each instrument plays",
           "Chords with pictures for guitar and piano, and a sheet to print",
           "Cut, paste and effects, with undo",
           "Export to MP3, FLAC and WAV"
@@ -675,12 +679,13 @@
       "screenshots": [
         "docs/screenshots/2-karaoke.png",
         "docs/screenshots/3-score.png",
+        "docs/screenshots/7-notes.png",
         "docs/screenshots/1-mixer.png",
         "docs/screenshots/4-play.png",
         "docs/screenshots/5-edit.png"
       ],
       "seo": {
-        "en": "Free karaoke maker, vocal remover and lyrics generator for Windows, with stem separation"
+        "en": "Free karaoke maker, vocal remover, auto-tune, audio to MIDI and lyrics generator for Windows, with stem separation"
       },
       "self_update": true
     },
