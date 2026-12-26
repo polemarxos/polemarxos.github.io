@@ -536,38 +536,39 @@
       "category": "media",
       "icon": "icons/pasttint.png",
       "tagline": {
-        "el": "Διορθώνει παλιές φωτογραφίες και τους δίνει χρώμα.",
-        "en": "Repairs old photos and gives them colour."
+        "el": "Ξαναζωγραφίζει παλιές φωτογραφίες χωρίς φθορές και τους δίνει χρώμα.",
+        "en": "Redraws old photos without the damage and gives them colour."
       },
       "description": {
-        "el": "Βάλε μια σκισμένη, γρατζουνισμένη ή ξεθωριασμένη φωτογραφία και το PastTint γεμίζει τις φθορές, καθαρίζει τα πρόσωπα και τη χρωματίζει. Αν ξέρεις ότι το παλτό ήταν μπλε, το βάφεις μπλε με το πινέλο. Όλα γίνονται στον υπολογιστή σου και το πρωτότυπο δεν αλλάζει. Την πρώτη φορά κατεβάζει περίπου 1,2 GB μοντέλα και μετά δουλεύει χωρίς internet. Με καλή κάρτα γραφικών καθαρίζει και με το SeedVR2 (έως 9,5 GB ακόμα, αν το θέλεις). Αν έχεις το LocalMind, παίρνει από εκεί όσα υπάρχουν ήδη. Τα χρώματα είναι εκτίμηση, όχι τα πραγματικά.",
-        "en": "Open a torn, scratched or faded photo and PastTint fills in the damage, clears up the faces and colours it. If you know the coat was blue, paint it blue with the brush. Everything happens on your computer and the original is not changed. The first time it downloads about 1.2 GB of models, then it works without internet. With a good graphics card it also cleans with SeedVR2 (up to 9.5 GB more, if you want it). If you have LocalMind, what it already has is used from there. The colours are a guess, not the real ones."
+        "el": "Βάλε μια σκισμένη, γρατζουνισμένη ή ξεθωριασμένη φωτογραφία. Το PastTint την κοιτάζει ολόκληρη και την ξανασχεδιάζει καθαρή και έγχρωμη. Αν το AI άλλαξε κάτι που δεν έπρεπε, το φέρνεις πίσω με ένα πινέλο. Όλα γίνονται στον υπολογιστή σου και το πρωτότυπο δεν αλλάζει. Χρειάζεται κάρτα γραφικών με τουλάχιστον 6 GB μνήμη. Με NVIDIA 12 GB ή περισσότερο χρησιμοποιεί το Qwen-Image Edit 2511 (περίπου 28 GB λήψη), με μικρότερες το Qwen-Image 2.1 (11 έως 14 GB). Οι μεγάλες εικόνες θέλουν άλλα 4 έως 9 GB. Κατεβαίνουν μία φορά, και ό,τι έχουν ήδη το LocalMind ή το ZoomClear το παίρνει από εκεί. Τα χρώματα είναι εκτίμηση, και τα πρόσωπα μπορεί να αλλάξουν λίγο.",
+        "en": "Open a torn, scratched or faded photo. PastTint looks at all of it and draws it again, clean and in colour. If the AI changed something it should not have, a brush brings the original back. Everything happens on your computer and the original is not changed. It needs a graphics card with at least 6 GB of memory. NVIDIA cards with 12 GB or more use Qwen-Image Edit 2511 (about 28 GB to download), smaller ones Qwen-Image 2.1 (11 to 14 GB). Large results need another 4 to 9 GB. It downloads them once, and what LocalMind or ZoomClear already have is used from there. The colours are a guess, and faces can change a little."
       },
       "features": {
         "el": [
-          "Βρίσκει και επιδιορθώνει γρατζουνιές, τσακίσεις και σκισίματα",
+          "Σβήνει γρατζουνιές, τσακίσεις, σκισίματα και λεκέδες",
           "Χρωματίζει ασπρόμαυρες και ξεθωριασμένες φωτογραφίες",
+          "Πινέλο που φέρνει πίσω το πρωτότυπο όπου θέλεις",
           "Πινέλο για να αλλάζεις τα χρώματα που ξέρεις",
-          "Πιο καθαρά πρόσωπα, με ρύθμιση για να μην αλλάζουν",
-          "Μεγέθυνση 2× και 4×, λιγότερος κόκκος",
+          "Άλλη εκδοχή της ίδιας φωτογραφίας με ένα κλικ",
+          "Μεγέθυνση 2× και 4× με λεπτομέρεια",
           "Πριν και μετά με μια γραμμή που σύρεις",
           "Ολόκληρη λίστα φωτογραφιών με ένα κλικ"
         ],
         "en": [
-          "Finds and repairs scratches, folds and tears",
+          "Removes scratches, folds, tears and stains",
           "Colours black and white and faded photos",
+          "A brush that brings back the original where you want it",
           "A brush to change the colours you know",
-          "Clearer faces, with a slider so they stay themselves",
-          "Enlarges 2× and 4×, less grain",
+          "Another version of the same photo in one click",
+          "Enlarges 2× and 4× with detail",
           "Before and after with a line you drag",
           "A whole list of photos in one click"
         ]
       },
       "screenshots": [
-        "docs/screenshots/1-before-after.png",
-        "docs/screenshots/2-street.png",
-        "docs/screenshots/3-repair.png",
-        "docs/screenshots/4-crop.png"
+        "docs/screenshots/before-after.png",
+        "docs/screenshots/original-brush.png",
+        "docs/screenshots/settings.png"
       ],
       "seo": {
         "en": "Free old photo restoration and colorizer for Windows"
