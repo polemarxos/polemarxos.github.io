@@ -2469,6 +2469,15 @@
  ],
  "eortologio": [
   {
+   "d": "2026-12-26T11:26:28Z",
+   "file": "Eortologio.apk",
+   "notes": "## Τι νέο υπάρχει\n- Διόρθωση: σε μερικά κινητά (π.χ. Xiaomi) το πάνω μέρος των widgets έμενε σε παλιά ημερομηνία και παλιό άγιο, ενώ η λίστα των επαφών ήταν σωστή. Τα widgets ξαναζωγραφίζονται πλέον μόλις αλλάξει η μέρα: όταν ο launcher ζητά τη λίστα, όταν ανοίγεις την εφαρμογή και μετά από επανεκκίνηση του κινητού.\n\n### Εγκατάσταση\nΚατέβασε το **Eortologio.apk** (Android 8 ή νεότερο) ή εγκατέστησέ το από το Agora, όπου έρχονται και οι νέες εκδόσεις.",
+   "pre": false,
+   "size": 40456956,
+   "url": "https://github.com/polemarxos/Android-Eortologio/releases/download/v1.10.1/Eortologio.apk",
+   "v": "v1.10.1"
+  },
+  {
    "d": "2026-12-19T12:55:58Z",
    "file": "Eortologio.apk",
    "notes": "## Τι νέο υπάρχει\n- Αυτόματη ενημέρωση χωρίς κατάστημα: η εφαρμογή ελέγχει μόνη της για νέα έκδοση στο GitHub (κάθε μέρα και όταν ανοίγει), δείχνει τι νέο υπάρχει και την εγκαθιστά με ένα πάτημα. Πριν την εγκατάσταση ελέγχονται το SHA-256 και η υπογραφή του αρχείου, και το Android ζητά επιβεβαίωση.\n- Ρυθμίσεις → Ενημερώσεις: «Αυτόματος έλεγχος» (ανοιχτός ή κλειστός) και «Έλεγχος τώρα». Όταν βγαίνει νέα έκδοση και η εφαρμογή είναι κλειστή, έρχεται ειδοποίηση.\n\n### Εγκατάσταση\nΚατέβασε το **Eortologio.apk** (Android 8 ή νεότερο) ή εγκατέστησέ το από το Agora, όπου έρχονται και οι νέες εκδόσεις.",
@@ -3139,6 +3148,15 @@
  ],
  "faros": [
   {
+   "d": "2026-12-26T11:20:21Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Pharmacies and hospitals: on phones or networks where vrisko.gr refuses the app's in-page requests (HTTP 403) but opens its pages normally, the app now opens each page itself in its hidden browser and reads it from there\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 5035602,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.22.3/Faros.apk",
+   "v": "v1.22.3"
+  },
+  {
    "d": "2026-12-22T09:36:53Z",
    "file": "Faros.apk",
    "notes": "## What's new\n- Earthquakes are described from the nearest well-known city (54 cities), not the nearest village: \"87 km ΝΔ από Κω\" instead of \"57 km ΝΔ από Κέφαλος\"; city names in the right Greek form after \"από\"\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
@@ -3747,6 +3765,15 @@
   }
  ],
  "gyros": [
+  {
+   "d": "2026-12-26T11:42:57Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Όταν η οικογένεια γράφει κάτι καινούριο στην ομαδική, σου έρχεται ειδοποίηση στο κινητό το απόγευμα. Με ένα πάτημα ανοίγει η κουβέντα. Αν δεν τη θέλεις, κλείνει μόνη της από τις Ρυθμίσεις, χωρίς να σταματήσουν οι άλλες.\n\n**English:** When the family writes something new in the group chat, your phone tells you in the evening. A tap opens the conversation. If you don't want it, it has its own switch in Settings, and the other notifications stay on.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 55745820,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.1/GyrosOfTheWorld.apk",
+   "v": "v1.6.1"
+  },
   {
    "d": "2026-12-26T09:44:56Z",
    "file": "GyrosOfTheWorld.apk",
@@ -6582,6 +6609,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-26T10:08:33Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 0.12: music and boss entrances\n\n**Own music**\n- Ten new pieces, written for this game and played with a recorded orchestra\n- Each of the four maps has its own music, and so has every boss, the First Mage and the menu\n\n**Bosses make an entrance**\n- The night stands still for a moment while the boss arrives, each in his own way\n- Press Space (or A on a gamepad), or tap the screen, to skip it\n- Online games go on without it, so nobody has to wait\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 96597611,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.12.31/Spellgrave-Windows.zip",
+   "v": "v0.12.31"
+  },
+  {
    "d": "2026-12-26T06:22:54Z",
    "file": "Spellgrave-Windows.zip",
    "notes": "# Spellgrave 0.11: the story moves\n\n**Every chapter is animated now**\n- The Grave Caller, the Winter King and the Forge Lord tell their part in moving scenes, played by the characters of the game\n- See the three seals break and the grave open\n- The ending moves too: the last word, the first dawn, and a last scene of its own for each of the eight heroes\n- Watch every chapter that you have reached again in the Collection, under Story\n\n**Also new**\n- New pictures for the chapters in the Collection\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
@@ -6673,6 +6709,15 @@
   }
  ],
  "spellgrave-android": [
+  {
+   "d": "2026-12-26T10:08:33Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 0.12: music and boss entrances\n\n**Own music**\n- Ten new pieces, written for this game and played with a recorded orchestra\n- Each of the four maps has its own music, and so has every boss, the First Mage and the menu\n\n**Bosses make an entrance**\n- The night stands still for a moment while the boss arrives, each in his own way\n- Press Space (or A on a gamepad), or tap the screen, to skip it\n- Online games go on without it, so nobody has to wait\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 79760514,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.12.31/Spellgrave.apk",
+   "v": "v0.12.31"
+  },
   {
    "d": "2026-12-26T06:22:54Z",
    "file": "Spellgrave.apk",

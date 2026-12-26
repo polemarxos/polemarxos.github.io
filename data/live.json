@@ -1618,18 +1618,18 @@
  },
  "eortologio": {
   "created": "2026-12-15T10:00:23Z",
-  "date": "2026-12-19T12:55:58Z",
-  "download": "https://github.com/polemarxos/Android-Eortologio/releases/download/v1.10.0/Eortologio.apk",
-  "downloads": 47,
-  "downloadsLatest": 7,
+  "date": "2026-12-26T11:26:28Z",
+  "download": "https://github.com/polemarxos/Android-Eortologio/releases/download/v1.10.1/Eortologio.apk",
+  "downloads": 52,
+  "downloadsLatest": 5,
   "file": "Eortologio.apk",
   "first": "2026-12-15T10:50:06Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "## Τι νέο υπάρχει\n- Αυτόματη ενημέρωση χωρίς κατάστημα: η εφαρμογή ελέγχει μόνη της για νέα έκδοση στο GitHub (κάθε μέρα και όταν ανοίγει), δείχνει τι νέο υπάρχει και την εγκαθιστά με ένα πάτημα. Πριν την εγκατάσταση ελέγχονται το SHA-256 και η υπογραφή του αρχείου, και το Android ζητά επιβεβαίωση.\n- Ρυθμίσεις → Ενημερώσεις: «Αυτόματος έλεγχος» (ανοιχτός ή κλειστός) και «Έλεγχος τώρα». Όταν βγαίνει νέα έκδοση και η εφαρμογή είναι κλειστή, έρχεται ειδοποίηση.\n\n### Εγκατάσταση\nΚατέβασε το **Eortologio.apk** (Android 8 ή νεότερο) ή εγκατέστησέ το από το Agora, όπου έρχονται και οι νέες εκδόσεις.",
+  "notes": "## Τι νέο υπάρχει\n- Διόρθωση: σε μερικά κινητά (π.χ. Xiaomi) το πάνω μέρος των widgets έμενε σε παλιά ημερομηνία και παλιό άγιο, ενώ η λίστα των επαφών ήταν σωστή. Τα widgets ξαναζωγραφίζονται πλέον μόλις αλλάξει η μέρα: όταν ο launcher ζητά τη λίστα, όταν ανοίγεις την εφαρμογή και μετά από επανεκκίνηση του κινητού.\n\n### Εγκατάσταση\nΚατέβασε το **Eortologio.apk** (Android 8 ή νεότερο) ή εγκατέστησέ το από το Agora, όπου έρχονται και οι νέες εκδόσεις.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Eortologio/releases/tag/v1.10.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Eortologio/releases/tag/v1.10.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -1637,8 +1637,13 @@
   ],
   "size": 40456956,
   "stars": 0,
-  "version": "v1.10.0",
+  "version": "v1.10.1",
   "versions": [
+   {
+    "d": "2026-12-26T11:26:28Z",
+    "n": 5,
+    "v": "v1.10.1"
+   },
    {
     "d": "2026-12-19T12:55:58Z",
     "n": 7,
@@ -1941,18 +1946,18 @@
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-22T09:36:53Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.22.2/Faros.apk",
-  "downloads": 133,
-  "downloadsLatest": 8,
+  "date": "2026-12-26T11:20:21Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.22.3/Faros.apk",
+  "downloads": 138,
+  "downloadsLatest": 5,
   "file": "Faros.apk",
   "first": "2026-12-15T23:17:27Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Earthquakes are described from the nearest well-known city (54 cities), not the nearest village: \"87 km ΝΔ από Κω\" instead of \"57 km ΝΔ από Κέφαλος\"; city names in the right Greek form after \"από\"\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Pharmacies and hospitals: on phones or networks where vrisko.gr refuses the app's in-page requests (HTTP 403) but opens its pages normally, the app now opens each page itself in its hidden browser and reads it from there\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.22.2",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.22.3",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -1965,8 +1970,13 @@
   ],
   "size": 5035602,
   "stars": 0,
-  "version": "v1.22.2",
+  "version": "v1.22.3",
   "versions": [
+   {
+    "d": "2026-12-26T11:20:21Z",
+    "n": 5,
+    "v": "v1.22.3"
+   },
    {
     "d": "2026-12-22T09:36:53Z",
     "n": 8,
@@ -2161,11 +2171,6 @@
     "d": "2026-12-16T06:52:32Z",
     "n": 3,
     "v": "v1.1.1"
-   },
-   {
-    "d": "2026-12-16T06:29:43Z",
-    "n": 4,
-    "v": "v1.1.0"
    }
   ]
  },
@@ -2351,18 +2356,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-26T09:44:56Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.0/GyrosOfTheWorld.apk",
-  "downloads": 115,
+  "date": "2026-12-26T11:42:57Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.1/GyrosOfTheWorld.apk",
+  "downloads": 119,
   "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Η οικογένεια έφτιαξε ομαδική! Πάτα το κινητό κάτω αριστερά στον δρόμο: κάθε μέρα μια καινούρια κουβέντα, πάνω από 6.000 μηνύματα συνολικά, και η οικογένεια αντιδρά διαφορετικά σε ό,τι απαντήσεις.\n\n**English:** The family has a group chat! Tap the phone at the bottom left of the street: a new conversation every day, more than 6,000 messages in all, and the family reacts differently to whatever you answer.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Όταν η οικογένεια γράφει κάτι καινούριο στην ομαδική, σου έρχεται ειδοποίηση στο κινητό το απόγευμα. Με ένα πάτημα ανοίγει η κουβέντα. Αν δεν τη θέλεις, κλείνει μόνη της από τις Ρυθμίσεις, χωρίς να σταματήσουν οι άλλες.\n\n**English:** When the family writes something new in the group chat, your phone tells you in the evening. A tap opens the conversation. If you don't want it, it has its own switch in Settings, and the other notifications stay on.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.6.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.6.1",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2373,13 +2378,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 55744936,
+  "size": 55745820,
   "stars": 0,
-  "version": "v1.6.0",
+  "version": "v1.6.1",
   "versions": [
    {
-    "d": "2026-12-26T09:44:56Z",
+    "d": "2026-12-26T11:42:57Z",
     "n": 0,
+    "v": "v1.6.1"
+   },
+   {
+    "d": "2026-12-26T09:44:56Z",
+    "n": 4,
     "v": "v1.6.0"
    },
    {
@@ -3496,7 +3506,7 @@
   "created": "2026-12-15T16:17:39Z",
   "date": "2026-12-25T11:33:58Z",
   "download": "https://github.com/polemarxos/Android-NightFrame/releases/download/v1.9.1/NightFrame.apk",
-  "downloads": 99,
+  "downloads": 100,
   "downloadsLatest": 11,
   "file": "NightFrame.apk",
   "first": "2026-12-15T17:08:21Z",
@@ -3532,7 +3542,7 @@
    },
    {
     "d": "2026-12-16T19:11:34Z",
-    "n": 6,
+    "n": 7,
     "v": "v1.7.1"
    },
    {
@@ -4440,17 +4450,17 @@
  },
  "spellgrave": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-26T06:22:54Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.11.29/Spellgrave-Windows.zip",
-  "downloads": 42,
-  "downloadsLatest": 4,
+  "date": "2026-12-26T10:08:33Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.12.31/Spellgrave-Windows.zip",
+  "downloads": 47,
+  "downloadsLatest": 5,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.11: the story moves\n\n**Every chapter is animated now**\n- The Grave Caller, the Winter King and the Forge Lord tell their part in moving scenes, played by the characters of the game\n- See the three seals break and the grave open\n- The ending moves too: the last word, the first dawn, and a last scene of its own for each of the eight heroes\n- Watch every chapter that you have reached again in the Collection, under Story\n\n**Also new**\n- New pictures for the chapters in the Collection\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 0.12: music and boss entrances\n\n**Own music**\n- Ten new pieces, written for this game and played with a recorded orchestra\n- Each of the four maps has its own music, and so has every boss, the First Mage and the menu\n\n**Bosses make an entrance**\n- The night stands still for a moment while the boss arrives, each in his own way\n- Press Space (or A on a gamepad), or tap the screen, to skip it\n- Online games go on without it, so nobody has to wait\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.11.29",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.12.31",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4461,10 +4471,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 93317395,
+  "size": 96597611,
   "stars": 0,
-  "version": "v0.11.29",
+  "version": "v0.12.31",
   "versions": [
+   {
+    "d": "2026-12-26T10:08:33Z",
+    "n": 5,
+    "v": "v0.12.31"
+   },
    {
     "d": "2026-12-26T06:22:54Z",
     "n": 4,
@@ -4519,17 +4534,17 @@
  },
  "spellgrave-android": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-26T06:22:54Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.11.29/Spellgrave.apk",
-  "downloads": 42,
-  "downloadsLatest": 4,
+  "date": "2026-12-26T10:08:33Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.12.31/Spellgrave.apk",
+  "downloads": 47,
+  "downloadsLatest": 5,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.11: the story moves\n\n**Every chapter is animated now**\n- The Grave Caller, the Winter King and the Forge Lord tell their part in moving scenes, played by the characters of the game\n- See the three seals break and the grave open\n- The ending moves too: the last word, the first dawn, and a last scene of its own for each of the eight heroes\n- Watch every chapter that you have reached again in the Collection, under Story\n\n**Also new**\n- New pictures for the chapters in the Collection\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 0.12: music and boss entrances\n\n**Own music**\n- Ten new pieces, written for this game and played with a recorded orchestra\n- Each of the four maps has its own music, and so has every boss, the First Mage and the menu\n\n**Bosses make an entrance**\n- The night stands still for a moment while the boss arrives, each in his own way\n- Press Space (or A on a gamepad), or tap the screen, to skip it\n- Online games go on without it, so nobody has to wait\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.11.29",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.12.31",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4540,10 +4555,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 76466635,
+  "size": 79760514,
   "stars": 0,
-  "version": "v0.11.29",
+  "version": "v0.12.31",
   "versions": [
+   {
+    "d": "2026-12-26T10:08:33Z",
+    "n": 5,
+    "v": "v0.12.31"
+   },
    {
     "d": "2026-12-26T06:22:54Z",
     "n": 4,
@@ -4738,8 +4758,8 @@
   "created": "2026-12-25T15:00:38Z",
   "date": "2026-12-26T06:21:42Z",
   "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.6.0/WhatGoesAround.apk",
-  "downloads": 22,
-  "downloadsLatest": 3,
+  "downloads": 23,
+  "downloadsLatest": 4,
   "file": "WhatGoesAround.apk",
   "first": "2026-12-25T15:42:10Z",
   "forks": 0,
@@ -4764,7 +4784,7 @@
   "versions": [
    {
     "d": "2026-12-26T06:21:42Z",
-    "n": 3,
+    "n": 4,
     "v": "v0.6.0"
    },
    {
