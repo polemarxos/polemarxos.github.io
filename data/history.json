@@ -3537,6 +3537,15 @@
  ],
  "fileleap": [
   {
+   "d": "2026-12-26T15:46:31Z",
+   "file": "FileLeap-Setup-1.0.2.exe",
+   "notes": "- Android: finds new versions also when the network was not ready at the start, and while the app stays open.\n\n---\n\n**Download:** `FileLeap-Setup-<version>.exe` (installer, recommended) or `FileLeap-win-x64.zip` (unzip and run FileLeap.exe, no .NET needed). Android: `FileLeap.apk`. Installed copies update themselves.\n\n![Windows](https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/windows-main-en.png)\n\n<img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-home-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-add-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-share-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-settings-en.png\" width=\"200\" alt=\"Android\">",
+   "pre": false,
+   "size": 46773638,
+   "url": "https://github.com/polemarxos/FileLeap/releases/download/1.0.2/FileLeap-Setup-1.0.2.exe",
+   "v": "1.0.2"
+  },
+  {
    "d": "2026-12-26T15:13:54Z",
    "file": "FileLeap-Setup-1.0.1.exe",
    "notes": "First public version.\n- Files and folders between Windows and Android over Wi-Fi, both ways, without Bluetooth, internet or account.\n- Send from the right-click menu on Windows, and with Share on Android.\n- You choose the folder for received files; FileLeap can start with Windows.\n- Transfers show how many files they have.\n- A shortcut to Autostart on Xiaomi, Redmi and POCO phones.\n- Updates itself on both.\n\n---\n\n**Download:** `FileLeap-Setup-<version>.exe` (installer, recommended) or `FileLeap-win-x64.zip` (unzip and run FileLeap.exe, no .NET needed). Android: `FileLeap.apk`. Installed copies update themselves.",
@@ -4394,6 +4403,24 @@
   }
  ],
  "localmind": [
+  {
+   "d": "2026-12-26T15:48:17Z",
+   "file": "LocalMind-x64-Setup-2.30.3.exe",
+   "notes": "- Fixed: \"Enhance image and enlarge to 12 MP\" goes over the picture with AI first\n- Fixed: SeedVR2 runs show in the diagnostics\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.30.3/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+   "pre": false,
+   "size": 76465884,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/v2.30.3/LocalMind-x64-Setup-2.30.3.exe",
+   "v": "v2.30.3"
+  },
+  {
+   "d": "2026-12-26T15:28:34Z",
+   "file": "LocalMind-x64-Setup-2.30.2.exe",
+   "notes": "- Changed: Recommended models: SeedVR2 instead of Real-ESRGAN 4×\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.30.2/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+   "pre": false,
+   "size": 76464663,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/v2.30.2/LocalMind-x64-Setup-2.30.2.exe",
+   "v": "v2.30.2"
+  },
   {
    "d": "2026-12-25T22:41:23Z",
    "file": "LocalMind-x64-Setup-2.30.1.exe",
@@ -6638,6 +6665,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-26T16:11:18Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 0.14: everything is open in the beta\n\n**While the beta lasts, you can try the whole game at once**\n- All twelve heroes are unlocked\n- All 1,344 items are in your inventory\n- Your souls and your Gravedust never run out: raise items to level 50 and buy every upgrade\n- All four maps, every difficulty down to Abyss 10 and all charms are open\n- The story still waits for real wins: break the three seals to reach the First Mage\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay.\n\n**Smaller things**\n- The Windows download is about half as big as in 0.13\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 93041616,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.14.35/Spellgrave-Windows.zip",
+   "v": "v0.14.35"
+  },
+  {
    "d": "2026-12-26T15:14:35Z",
    "file": "Spellgrave-Windows.zip",
    "notes": "# Spellgrave 0.13: four new heroes\n\n**This update starts everyone from zero.** Spellgrave is in beta. While prices, heroes and gear still change, every update empties the saves on all devices. Your account and your settings stay. When the beta ends, your progress stays for good.\n\n**Twelve heroes**\n- **Druid:** thorns, roots, biting flowers and bees. His dash turns him into a wolf, and the next one into a bear\n- **Monk:** very fast fists. Every hit in a row makes him stronger\n- **Engineer:** builds towers, mines and lightning coils, and a small robot fights at his side\n- **Bard:** her music is her weapon. She makes enemies dance or fall asleep, and helps her friends\n- Each of them has six own skills with two paths, three fusions, 14 gear sets (448 new items) and an own last scene in the story\n\n**Heroes are bought with souls**\n- The Mage is everyone's first hero. Every other hero costs 15,000 souls, once\n\n**Smaller things**\n- Smaller download on Android, and the game needs much less memory on phones\n- Everything new is in English and Greek\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
@@ -6747,6 +6783,15 @@
   }
  ],
  "spellgrave-android": [
+  {
+   "d": "2026-12-26T16:11:18Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 0.14: everything is open in the beta\n\n**While the beta lasts, you can try the whole game at once**\n- All twelve heroes are unlocked\n- All 1,344 items are in your inventory\n- Your souls and your Gravedust never run out: raise items to level 50 and buy every upgrade\n- All four maps, every difficulty down to Abyss 10 and all charms are open\n- The story still waits for real wins: break the three seals to reach the First Mage\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay.\n\n**Smaller things**\n- The Windows download is about half as big as in 0.13\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 73981778,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.14.35/Spellgrave.apk",
+   "v": "v0.14.35"
+  },
   {
    "d": "2026-12-26T15:14:35Z",
    "file": "Spellgrave.apk",
@@ -7104,6 +7149,15 @@
   }
  ],
  "zoomclear": [
+  {
+   "d": "2026-12-26T15:26:02Z",
+   "file": "ZoomClear-Setup-1.1.2.exe",
+   "notes": "- Nothing about AI models happens when ZoomClear starts: no question and no search on the disks. It looks for them when a photo is opened, or when you open the models or the settings.\n- The real file name of the model that will be used is shown under the choice of model, with the app it comes from. The models window shows it for every file.\n- You can download a copy for ZoomClear even when LocalMind or PastTint already has the file, one by one or all together.\n\n---\n\n**Download:** `ZoomClear-Setup-<version>.exe` (installer, recommended) or `ZoomClear-win-x64.zip` - unzip and run `ZoomClear.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 68191071,
+   "url": "https://github.com/polemarxos/ZoomClear/releases/download/1.1.2/ZoomClear-Setup-1.1.2.exe",
+   "v": "1.1.2"
+  },
   {
    "d": "2026-12-26T05:36:37Z",
    "file": "ZoomClear-Setup-1.1.1.exe",
