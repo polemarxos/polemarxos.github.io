@@ -1715,8 +1715,8 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2026-12-26T06:11:36Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.74/Evolution-Setup-0.1.74.exe",
-  "downloads": 131,
-  "downloadsLatest": 2,
+  "downloads": 132,
+  "downloadsLatest": 3,
   "file": "Evolution-Setup-0.1.74.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
@@ -1739,7 +1739,7 @@
   "versions": [
    {
     "d": "2026-12-26T06:11:36Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.1.74"
    },
    {
@@ -2351,18 +2351,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-26T06:23:27Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.5.1/GyrosOfTheWorld.apk",
-  "downloads": 111,
+  "date": "2026-12-26T09:44:56Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.0/GyrosOfTheWorld.apk",
+  "downloads": 115,
   "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Οι φίλοι σου φαίνονται πια στον σωστό τόπο στον χάρτη, πάνω στην ταμπέλα του, και διορθώθηκαν δύο σπάνια λάθη στις φάρσες και στις απαντήσεις.\n\n**English:** Your friends now show at the right place on the map, on its name board, and two rare mistakes with pranks and answers are fixed.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Η οικογένεια έφτιαξε ομαδική! Πάτα το κινητό κάτω αριστερά στον δρόμο: κάθε μέρα μια καινούρια κουβέντα, πάνω από 6.000 μηνύματα συνολικά, και η οικογένεια αντιδρά διαφορετικά σε ό,τι απαντήσεις.\n\n**English:** The family has a group chat! Tap the phone at the bottom left of the street: a new conversation every day, more than 6,000 messages in all, and the family reacts differently to whatever you answer.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.5.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.6.0",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2373,13 +2373,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 55542927,
+  "size": 55744936,
   "stars": 0,
-  "version": "v1.5.1",
+  "version": "v1.6.0",
   "versions": [
    {
-    "d": "2026-12-26T06:23:27Z",
+    "d": "2026-12-26T09:44:56Z",
     "n": 0,
+    "v": "v1.6.0"
+   },
+   {
+    "d": "2026-12-26T06:23:27Z",
+    "n": 4,
     "v": "v1.5.1"
    },
    {
@@ -2835,8 +2840,8 @@
   "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-21T00:54:39Z",
   "download": "https://github.com/polemarxos/Snake3D/releases/download/v2.10.0-build50/MeadowSnake.apk",
-  "downloads": 158,
-  "downloadsLatest": 21,
+  "downloads": 160,
+  "downloadsLatest": 23,
   "file": "MeadowSnake.apk",
   "first": "2026-11-29T11:07:13Z",
   "forks": 0,
@@ -2860,7 +2865,7 @@
   "versions": [
    {
     "d": "2026-12-21T00:54:39Z",
-    "n": 21,
+    "n": 23,
     "v": "v2.10.0-build50"
    },
    {
@@ -4437,8 +4442,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T06:22:54Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.11.29/Spellgrave-Windows.zip",
-  "downloads": 38,
-  "downloadsLatest": 0,
+  "downloads": 42,
+  "downloadsLatest": 4,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4462,7 +4467,7 @@
   "versions": [
    {
     "d": "2026-12-26T06:22:54Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.11.29"
    },
    {
@@ -4516,8 +4521,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T06:22:54Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.11.29/Spellgrave.apk",
-  "downloads": 38,
-  "downloadsLatest": 0,
+  "downloads": 42,
+  "downloadsLatest": 4,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4541,7 +4546,7 @@
   "versions": [
    {
     "d": "2026-12-26T06:22:54Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.11.29"
    },
    {
@@ -4733,8 +4738,8 @@
   "created": "2026-12-25T15:00:38Z",
   "date": "2026-12-26T06:21:42Z",
   "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.6.0/WhatGoesAround.apk",
-  "downloads": 19,
-  "downloadsLatest": 0,
+  "downloads": 22,
+  "downloadsLatest": 3,
   "file": "WhatGoesAround.apk",
   "first": "2026-12-25T15:42:10Z",
   "forks": 0,
@@ -4759,7 +4764,7 @@
   "versions": [
    {
     "d": "2026-12-26T06:21:42Z",
-    "n": 0,
+    "n": 3,
     "v": "v0.6.0"
    },
    {

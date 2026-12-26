@@ -3748,6 +3748,15 @@
  ],
  "gyros": [
   {
+   "d": "2026-12-26T09:44:56Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Η οικογένεια έφτιαξε ομαδική! Πάτα το κινητό κάτω αριστερά στον δρόμο: κάθε μέρα μια καινούρια κουβέντα, πάνω από 6.000 μηνύματα συνολικά, και η οικογένεια αντιδρά διαφορετικά σε ό,τι απαντήσεις.\n\n**English:** The family has a group chat! Tap the phone at the bottom left of the street: a new conversation every day, more than 6,000 messages in all, and the family reacts differently to whatever you answer.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 55744936,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.0/GyrosOfTheWorld.apk",
+   "v": "v1.6.0"
+  },
+  {
    "d": "2026-12-26T06:23:27Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "**Ελληνικά:** Οι φίλοι σου φαίνονται πια στον σωστό τόπο στον χάρτη, πάνω στην ταμπέλα του, και διορθώθηκαν δύο σπάνια λάθη στις φάρσες και στις απαντήσεις.\n\n**English:** Your friends now show at the right place on the map, on its name board, and two rare mistakes with pranks and answers are fixed.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
