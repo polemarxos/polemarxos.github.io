@@ -3730,6 +3730,15 @@
  ],
  "gyros": [
   {
+   "d": "2026-12-26T01:15:27Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Πιο ομαλό σκρολάρισμα στον δρόμο και σε όλες τις σελίδες, και ο τοίχος με τις φωτογραφίες ανοίγει χωρίς να κολλάει.\n\n**English:** Smoother scrolling on the street and on every page, and the wall of photos opens without getting stuck.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 55157205,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.2.1/GyrosOfTheWorld.apk",
+   "v": "v1.2.1"
+  },
+  {
    "d": "2026-12-25T23:48:29Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "**Ελληνικά:** Αντίστροφη μέτρηση και πυροτεχνήματα για την αλλαγή του χρόνου, εφημερίδα κάθε Κυριακή, 28 καινούργια στολίδια για τα μαγαζιά και ένας τοίχος με οικογενειακές φωτογραφίες από κάθε τόπο.\n\n**English:** A countdown and fireworks for the New Year, a newspaper every Sunday, 28 new ornaments for the shops, and a wall of family photos from every place.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
@@ -6474,6 +6483,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-26T00:55:49Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 0.8: a hundred sets\n\n**56 new gear sets**\n- Every hero now has 10 Epic and 4 Legendary sets, with 392 new items to find. That makes 112 sets and 896 items\n- **Every Epic set boosts one path of a skill.** Wear 4 pieces, and that path gets a new effect and 25% more damage\n- **Every Legendary set boosts two skills.** Wear all 7 pieces, and both get stronger, whichever path you took\n- The sets you already own have their boost too\n- When you choose a path at level 5, the card shows if your gear boosts it\n\n**Clearer pages**\n- The Gear page shows what each set boosts, with a picture of the skill\n- The Collection has room for all 14 sets of every hero\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 94127081,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.8.23/Spellgrave-Windows.zip",
+   "v": "v0.8.23"
+  },
+  {
    "d": "2026-12-25T23:05:07Z",
    "file": "Spellgrave-Windows.zip",
    "notes": "# Spellgrave 0.7: together\n\n**Play online with up to three friends, on computers and phones together**\n- Press **With friends** in the menu. One player opens a game and gets a code of four letters, the others type it in\n- Everyone picks a hero. The same one twice is fine\n- Orbs count for everyone. At a level-up the night waits until all have chosen a card, 20 seconds at most\n- A fallen friend stands up again when you stay close for four seconds. The night is lost when all have fallen\n- You keep the souls, items and mastery you earn\n- Enemies get tougher with every extra player\n- If you lose the connection, nothing can hurt your hero, and you have a minute to come back\n\nAll players need the same version of the game. The host's device sends up to 50 KB a second late in the night, so Wi-Fi is better than mobile data.\n\nYour progress stays, and playing alone works as before.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
@@ -6529,6 +6547,15 @@
   }
  ],
  "spellgrave-android": [
+  {
+   "d": "2026-12-26T00:55:49Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 0.8: a hundred sets\n\n**56 new gear sets**\n- Every hero now has 10 Epic and 4 Legendary sets, with 392 new items to find. That makes 112 sets and 896 items\n- **Every Epic set boosts one path of a skill.** Wear 4 pieces, and that path gets a new effect and 25% more damage\n- **Every Legendary set boosts two skills.** Wear all 7 pieces, and both get stronger, whichever path you took\n- The sets you already own have their boost too\n- When you choose a path at level 5, the card shows if your gear boosts it\n\n**Clearer pages**\n- The Gear page shows what each set boosts, with a picture of the skill\n- The Collection has room for all 14 sets of every hero\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 77118313,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.8.23/Spellgrave.apk",
+   "v": "v0.8.23"
+  },
   {
    "d": "2026-12-25T23:05:07Z",
    "file": "Spellgrave.apk",
@@ -6776,6 +6803,15 @@
   }
  ],
  "what-goes-around": [
+  {
+   "d": "2026-12-26T00:44:35Z",
+   "file": "WhatGoesAround.apk",
+   "notes": "**Ελληνικά:** Η 2η ευκαιρία σε σώζει τώρα από ένα λάθος (γράμμα ή φράση) και από ένα «Χάνεις σειρά».\n\n**English:** The second chance now saves you from one mistake (letter or phrase) and from one “Lose a turn”.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+   "pre": false,
+   "size": 815660,
+   "url": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.5.1/WhatGoesAround.apk",
+   "v": "v0.5.1"
+  },
   {
    "d": "2026-12-25T21:00:57Z",
    "file": "WhatGoesAround.apk",
