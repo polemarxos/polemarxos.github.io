@@ -1276,10 +1276,10 @@
       "self_update": true,
       "requires": {
         "el": [
-          "Τα κείμενα του παιχνιδιού είναι στα αγγλικά"
+          "Ελληνικά και αγγλικά, όπως είναι η συσκευή σου"
         ],
         "en": [
-          "The game's text is in English"
+          "Greek and English, following your device"
         ]
       }
     },
@@ -1335,10 +1335,10 @@
       "self_update": true,
       "requires": {
         "el": [
-          "Τα κείμενα του παιχνιδιού είναι στα αγγλικά"
+          "Ελληνικά και αγγλικά, όπως είναι η συσκευή σου"
         ],
         "en": [
-          "The game's text is in English"
+          "Greek and English, following your device"
         ]
       }
     },
