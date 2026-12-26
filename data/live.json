@@ -2857,8 +2857,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-26T21:09:05Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.1.1/LightsOut-Windows-Setup.exe",
-  "downloads": 9,
-  "downloadsLatest": 0,
+  "downloads": 13,
+  "downloadsLatest": 4,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2882,7 +2882,7 @@
   "versions": [
    {
     "d": "2026-12-26T21:09:05Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.1.1"
    },
    {
@@ -2901,8 +2901,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-26T21:09:05Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.1.1/LightsOut-Android.apk",
-  "downloads": 9,
-  "downloadsLatest": 0,
+  "downloads": 13,
+  "downloadsLatest": 4,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2926,7 +2926,7 @@
   "versions": [
    {
     "d": "2026-12-26T21:09:05Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.1.1"
    },
    {
