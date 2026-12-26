@@ -866,7 +866,19 @@
       "seo": {
         "en": "Free app to send files from a Windows PC to an Android phone and back over Wi-Fi, no Bluetooth, no account"
       },
-      "self_update": true
+      "self_update": true,
+      "video": {
+        "el": {
+          "src": "videos/fileleap-el.mp4",
+          "poster": "videos/fileleap-el.jpg",
+          "tall": true
+        },
+        "en": {
+          "src": "videos/fileleap-en.mp4",
+          "poster": "videos/fileleap-en.jpg",
+          "tall": true
+        }
+      }
     },
     {
       "id": "oracle-server-dashboard",
@@ -1796,7 +1808,19 @@
       "seo": {
         "en": "Free Android app to send files and photos to a Windows PC and back over Wi-Fi, no Bluetooth, no account"
       },
-      "self_update": true
+      "self_update": true,
+      "video": {
+        "el": {
+          "src": "videos/fileleap-el.mp4",
+          "poster": "videos/fileleap-el.jpg",
+          "tall": true
+        },
+        "en": {
+          "src": "videos/fileleap-en.mp4",
+          "poster": "videos/fileleap-en.jpg",
+          "tall": true
+        }
+      }
     },
     {
       "id": "metapin",
