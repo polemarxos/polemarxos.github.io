@@ -1584,7 +1584,19 @@
             "en": "No, it works on a normal phone."
           }
         }
-      ]
+      ],
+      "video": {
+        "el": {
+          "src": "videos/aspida-el.mp4",
+          "poster": "videos/aspida-el.jpg",
+          "tall": true
+        },
+        "en": {
+          "src": "videos/aspida-en.mp4",
+          "poster": "videos/aspida-en.jpg",
+          "tall": true
+        }
+      }
     },
     {
       "id": "phonevitals",
