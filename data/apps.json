@@ -1240,16 +1240,16 @@
       "features": {
         "el": [
           "Οκτώ ήρωες, ο καθένας με δικά του skills",
-          "504 αντικείμενα εξοπλισμού με σετ Epic και Legendary",
-          "Τρεις χάρτες με boss, mini-boss και αποστολές",
+          "896 αντικείμενα εξοπλισμού με σετ Epic και Legendary",
+          "Τέσσερις χάρτες με boss, mini-boss και αποστολές, και ιστορία με κίνηση",
           "Ένα κοινό παιχνίδι για όλους κάθε μέρα",
           "Χειρίζεται με πληκτρολόγιο ή gamepad",
           "Προαιρετικός λογαριασμός που κρατάει την πρόοδό σου online"
         ],
         "en": [
           "Eight heroes, each with skills of their own",
-          "504 pieces of gear with Epic and Legendary sets",
-          "Three maps with bosses, mini-bosses and events",
+          "896 pieces of gear with Epic and Legendary sets",
+          "Four maps with bosses, mini-bosses and events, and an animated story",
           "A daily run that is the same for everyone",
           "Play with a keyboard or a gamepad",
           "An optional account keeps your progress online"
@@ -1257,6 +1257,9 @@
       },
       "screenshots": [
         "docs/screenshots/01-mage.jpg",
+        "docs/screenshots/09-tower.jpg",
+        "docs/screenshots/10-tower-crowd.jpg",
+        "docs/screenshots/11-story.jpg",
         "docs/screenshots/02-menu.jpg",
         "docs/screenshots/03-paladin.jpg",
         "docs/screenshots/04-warlock.jpg",
@@ -1297,16 +1300,16 @@
       "features": {
         "el": [
           "Οκτώ ήρωες, ο καθένας με δικά του skills",
-          "504 αντικείμενα εξοπλισμού με σετ Epic και Legendary",
-          "Τρεις χάρτες με boss, mini-boss και αποστολές",
+          "896 αντικείμενα εξοπλισμού με σετ Epic και Legendary",
+          "Τέσσερις χάρτες με boss, mini-boss και αποστολές, και ιστορία με κίνηση",
           "Ένα κοινό παιχνίδι για όλους κάθε μέρα",
           "Χειρισμός με τους αντίχειρες και μενού φτιαγμένα για κινητό",
           "Προαιρετικός λογαριασμός που κρατάει την πρόοδό σου online"
         ],
         "en": [
           "Eight heroes, each with skills of their own",
-          "504 pieces of gear with Epic and Legendary sets",
-          "Three maps with bosses, mini-bosses and events",
+          "896 pieces of gear with Epic and Legendary sets",
+          "Four maps with bosses, mini-bosses and events, and an animated story",
           "A daily run that is the same for everyone",
           "Thumb controls and menus made for phones",
           "An optional account keeps your progress online"
@@ -1314,6 +1317,9 @@
       },
       "screenshots": [
         "docs/android/1.jpg",
+        "docs/android/8.jpg",
+        "docs/android/9.jpg",
+        "docs/android/10.jpg",
         "docs/android/2.jpg",
         "docs/android/3.jpg",
         "docs/android/4.jpg",
