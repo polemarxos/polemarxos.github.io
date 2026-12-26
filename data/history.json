@@ -3537,6 +3537,15 @@
  ],
  "fileleap": [
   {
+   "d": "2026-12-26T16:58:30Z",
+   "file": "FileLeap-Setup-1.0.3.exe",
+   "notes": "- Windows: \"Install on Android\" on the first screen and in Add device shows a QR code that downloads the Android app.\n- Android: the first screen and Add device say where to find FileLeap for Windows, with a button that shares the link.\n\n---\n\n**Download:** `FileLeap-Setup-<version>.exe` (installer, recommended) or `FileLeap-win-x64.zip` (unzip and run FileLeap.exe, no .NET needed). Android: `FileLeap.apk`. Installed copies update themselves.\n\n![Windows](https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/windows-main-en.png)\n\n<img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-home-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-add-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-share-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-settings-en.png\" width=\"200\" alt=\"Android\">",
+   "pre": false,
+   "size": 46772893,
+   "url": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
+   "v": "1.0.3"
+  },
+  {
    "d": "2026-12-26T15:46:31Z",
    "file": "FileLeap-Setup-1.0.2.exe",
    "notes": "- Android: finds new versions also when the network was not ready at the start, and while the app stays open.\n\n---\n\n**Download:** `FileLeap-Setup-<version>.exe` (installer, recommended) or `FileLeap-win-x64.zip` (unzip and run FileLeap.exe, no .NET needed). Android: `FileLeap.apk`. Installed copies update themselves.\n\n![Windows](https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/windows-main-en.png)\n\n<img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-home-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-add-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-share-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-settings-en.png\" width=\"200\" alt=\"Android\">",
@@ -3552,6 +3561,35 @@
    "pre": false,
    "size": 46773543,
    "url": "https://github.com/polemarxos/FileLeap/releases/download/1.0.1/FileLeap-Setup-1.0.1.exe",
+   "v": "1.0.1"
+  }
+ ],
+ "fileleap-android": [
+  {
+   "d": "2026-12-26T16:58:30Z",
+   "file": "FileLeap.apk",
+   "notes": "- Windows: \"Install on Android\" on the first screen and in Add device shows a QR code that downloads the Android app.\n- Android: the first screen and Add device say where to find FileLeap for Windows, with a button that shares the link.\n\n---\n\n**Download:** `FileLeap-Setup-<version>.exe` (installer, recommended) or `FileLeap-win-x64.zip` (unzip and run FileLeap.exe, no .NET needed). Android: `FileLeap.apk`. Installed copies update themselves.\n\n![Windows](https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/windows-main-en.png)\n\n<img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-home-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-add-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-share-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-settings-en.png\" width=\"200\" alt=\"Android\">",
+   "pre": false,
+   "size": 2489121,
+   "url": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
+   "v": "1.0.3"
+  },
+  {
+   "d": "2026-12-26T15:46:31Z",
+   "file": "FileLeap.apk",
+   "notes": "- Android: finds new versions also when the network was not ready at the start, and while the app stays open.\n\n---\n\n**Download:** `FileLeap-Setup-<version>.exe` (installer, recommended) or `FileLeap-win-x64.zip` (unzip and run FileLeap.exe, no .NET needed). Android: `FileLeap.apk`. Installed copies update themselves.\n\n![Windows](https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/windows-main-en.png)\n\n<img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-home-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-add-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-share-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-settings-en.png\" width=\"200\" alt=\"Android\">",
+   "pre": false,
+   "size": 2439969,
+   "url": "https://github.com/polemarxos/FileLeap/releases/download/1.0.2/FileLeap.apk",
+   "v": "1.0.2"
+  },
+  {
+   "d": "2026-12-26T15:13:54Z",
+   "file": "FileLeap.apk",
+   "notes": "First public version.\n- Files and folders between Windows and Android over Wi-Fi, both ways, without Bluetooth, internet or account.\n- Send from the right-click menu on Windows, and with Share on Android.\n- You choose the folder for received files; FileLeap can start with Windows.\n- Transfers show how many files they have.\n- A shortcut to Autostart on Xiaomi, Redmi and POCO phones.\n- Updates itself on both.\n\n---\n\n**Download:** `FileLeap-Setup-<version>.exe` (installer, recommended) or `FileLeap-win-x64.zip` (unzip and run FileLeap.exe, no .NET needed). Android: `FileLeap.apk`. Installed copies update themselves.",
+   "pre": false,
+   "size": 2439969,
+   "url": "https://github.com/polemarxos/FileLeap/releases/download/1.0.1/FileLeap.apk",
    "v": "1.0.1"
   }
  ],

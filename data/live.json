@@ -2181,22 +2181,62 @@
  },
  "fileleap": {
   "created": "2026-12-26T02:47:55Z",
-  "date": "2026-12-26T15:46:31Z",
-  "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.2/FileLeap-Setup-1.0.2.exe",
+  "date": "2026-12-26T16:58:30Z",
+  "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
   "downloads": 39,
-  "downloadsLatest": 20,
-  "file": "FileLeap-Setup-1.0.2.exe",
+  "downloadsLatest": 0,
+  "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Android: finds new versions also when the network was not ready at the start, and while the app stays open.\n\n---\n\n**Download:** `FileLeap-Setup-<version>.exe` (installer, recommended) or `FileLeap-win-x64.zip` (unzip and run FileLeap.exe, no .NET needed). Android: `FileLeap.apk`. Installed copies update themselves.\n\n![Windows](https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/windows-main-en.png)\n\n<img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-home-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-add-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-share-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/d246afb8ff3789fd0096c3245fd33eece2131bab/docs/android-settings-en.png\" width=\"200\" alt=\"Android\">",
+  "notes": "- Windows: \"Install on Android\" on the first screen and in Add device shows a QR code that downloads the Android app.\n- Android: the first screen and Add device say where to find FileLeap for Windows, with a button that shares the link.\n\n---\n\n**Download:** `FileLeap-Setup-<version>.exe` (installer, recommended) or `FileLeap-win-x64.zip` (unzip and run FileLeap.exe, no .NET needed). Android: `FileLeap.apk`. Installed copies update themselves.\n\n![Windows](https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/windows-main-en.png)\n\n<img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-home-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-add-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-share-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-settings-en.png\" width=\"200\" alt=\"Android\">",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/FileLeap/releases/tag/1.0.2",
+  "releaseUrl": "https://github.com/polemarxos/FileLeap/releases/tag/1.0.3",
   "screenshots": [],
-  "size": 46773638,
+  "size": 46772893,
   "stars": 0,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "versions": [
+   {
+    "d": "2026-12-26T16:58:30Z",
+    "n": 0,
+    "v": "1.0.3"
+   },
+   {
+    "d": "2026-12-26T15:46:31Z",
+    "n": 20,
+    "v": "1.0.2"
+   },
+   {
+    "d": "2026-12-26T15:13:54Z",
+    "n": 19,
+    "v": "1.0.1"
+   }
+  ]
+ },
+ "fileleap-android": {
+  "created": "2026-12-26T02:47:55Z",
+  "date": "2026-12-26T16:58:30Z",
+  "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
+  "downloads": 39,
+  "downloadsLatest": 0,
+  "file": "FileLeap.apk",
+  "first": "2026-12-26T15:13:54Z",
+  "forks": 0,
+  "issues": 0,
+  "notes": "- Windows: \"Install on Android\" on the first screen and in Add device shows a QR code that downloads the Android app.\n- Android: the first screen and Add device say where to find FileLeap for Windows, with a button that shares the link.\n\n---\n\n**Download:** `FileLeap-Setup-<version>.exe` (installer, recommended) or `FileLeap-win-x64.zip` (unzip and run FileLeap.exe, no .NET needed). Android: `FileLeap.apk`. Installed copies update themselves.\n\n![Windows](https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/windows-main-en.png)\n\n<img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-home-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-add-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-share-en.png\" width=\"200\" alt=\"Android\"> <img src=\"https://raw.githubusercontent.com/polemarxos/FileLeap/60ee84a19c2bf01519754c440344df586a243bbc/docs/android-settings-en.png\" width=\"200\" alt=\"Android\">",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/FileLeap/releases/tag/1.0.3",
+  "screenshots": [],
+  "size": 2489121,
+  "stars": 0,
+  "version": "1.0.3",
+  "versions": [
+   {
+    "d": "2026-12-26T16:58:30Z",
+    "n": 0,
+    "v": "1.0.3"
+   },
    {
     "d": "2026-12-26T15:46:31Z",
     "n": 20,
@@ -2817,8 +2857,8 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-26T16:45:21Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.30.4/LocalMind-x64-Setup-2.30.4.exe",
-  "downloads": 87,
-  "downloadsLatest": 0,
+  "downloads": 88,
+  "downloadsLatest": 1,
   "file": "LocalMind-x64-Setup-2.30.4.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
@@ -2836,7 +2876,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:45:21Z",
-    "n": 0,
+    "n": 1,
     "v": "v2.30.4"
    },
    {
@@ -3900,8 +3940,8 @@
   "created": "2026-12-24T01:34:41Z",
   "date": "2026-12-26T16:46:16Z",
   "download": "https://github.com/polemarxos/PastTint/releases/download/2.0.2/PastTint-Setup-2.0.2.exe",
-  "downloads": 33,
-  "downloadsLatest": 0,
+  "downloads": 36,
+  "downloadsLatest": 1,
   "file": "PastTint-Setup-2.0.2.exe",
   "first": "2026-12-24T07:19:16Z",
   "forks": 0,
@@ -3920,12 +3960,12 @@
   "versions": [
    {
     "d": "2026-12-26T16:46:16Z",
-    "n": 0,
+    "n": 1,
     "v": "2.0.2"
    },
    {
     "d": "2026-12-26T05:36:37Z",
-    "n": 4,
+    "n": 6,
     "v": "2.0.1"
    },
    {
