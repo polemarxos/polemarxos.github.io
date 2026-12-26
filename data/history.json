@@ -5915,6 +5915,15 @@
  ],
  "pasttint": [
   {
+   "d": "2026-12-26T17:12:13Z",
+   "file": "PastTint-Setup-2.0.3.exe",
+   "notes": "- The settings show every file of the chosen model: where it is used from (PastTint, LocalMind or ZoomClear), or how much has to be downloaded.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 44282868,
+   "url": "https://github.com/polemarxos/PastTint/releases/download/2.0.3/PastTint-Setup-2.0.3.exe",
+   "v": "2.0.3"
+  },
+  {
    "d": "2026-12-26T16:46:16Z",
    "file": "PastTint-Setup-2.0.2.exe",
    "notes": "- The settings have a choice of AI model: the default for the graphics card (Qwen-Image Edit 2511 from 12 GB), or the lighter Qwen-Image 2.1.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",

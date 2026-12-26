@@ -2183,8 +2183,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 39,
-  "downloadsLatest": 0,
+  "downloads": 53,
+  "downloadsLatest": 14,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2199,7 +2199,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 0,
+    "n": 14,
     "v": "1.0.3"
    },
    {
@@ -2218,8 +2218,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 39,
-  "downloadsLatest": 0,
+  "downloads": 53,
+  "downloadsLatest": 14,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2234,7 +2234,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 0,
+    "n": 14,
     "v": "1.0.3"
    },
    {
@@ -3938,29 +3938,34 @@
  },
  "pasttint": {
   "created": "2026-12-24T01:34:41Z",
-  "date": "2026-12-26T16:46:16Z",
-  "download": "https://github.com/polemarxos/PastTint/releases/download/2.0.2/PastTint-Setup-2.0.2.exe",
-  "downloads": 36,
-  "downloadsLatest": 1,
-  "file": "PastTint-Setup-2.0.2.exe",
+  "date": "2026-12-26T17:12:13Z",
+  "download": "https://github.com/polemarxos/PastTint/releases/download/2.0.3/PastTint-Setup-2.0.3.exe",
+  "downloads": 38,
+  "downloadsLatest": 0,
+  "file": "PastTint-Setup-2.0.3.exe",
   "first": "2026-12-24T07:19:16Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- The settings have a choice of AI model: the default for the graphics card (Qwen-Image Edit 2511 from 12 GB), or the lighter Qwen-Image 2.1.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- The settings show every file of the chosen model: where it is used from (PastTint, LocalMind or ZoomClear), or how much has to be downloaded.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/PastTint/releases/tag/2.0.2",
+  "releaseUrl": "https://github.com/polemarxos/PastTint/releases/tag/2.0.3",
   "screenshots": [
    "docs/screenshots/before-after.png",
    "docs/screenshots/original-brush.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 44279902,
+  "size": 44282868,
   "stars": 0,
-  "version": "2.0.2",
+  "version": "2.0.3",
   "versions": [
    {
+    "d": "2026-12-26T17:12:13Z",
+    "n": 0,
+    "v": "2.0.3"
+   },
+   {
     "d": "2026-12-26T16:46:16Z",
-    "n": 1,
+    "n": 3,
     "v": "2.0.2"
    },
    {
@@ -4552,8 +4557,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T16:11:18Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.14.35/Spellgrave-Windows.zip",
-  "downloads": 58,
-  "downloadsLatest": 4,
+  "downloads": 59,
+  "downloadsLatest": 5,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4577,7 +4582,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:11:18Z",
-    "n": 4,
+    "n": 5,
     "v": "v0.14.35"
    },
    {
@@ -4646,8 +4651,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T16:11:18Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.14.35/Spellgrave.apk",
-  "downloads": 58,
-  "downloadsLatest": 4,
+  "downloads": 59,
+  "downloadsLatest": 5,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4671,7 +4676,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:11:18Z",
-    "n": 4,
+    "n": 5,
     "v": "v0.14.35"
    },
    {
