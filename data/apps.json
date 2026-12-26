@@ -819,6 +819,56 @@
       "self_update": true
     },
     {
+      "id": "fileleap",
+      "repo": "FileLeap",
+      "name": "FileLeap",
+      "platform": "windows",
+      "category": "tools",
+      "icon": "icons/fileleap.png",
+      "tagline": {
+        "el": "Στέλνει αρχεία και φακέλους από τον υπολογιστή στο κινητό και πίσω, μέσω Wi-Fi.",
+        "en": "Sends files and folders from the PC to the phone and back, over Wi-Fi."
+      },
+      "description": {
+        "el": "Σέρνεις τα αρχεία στο παράθυρο ή κάνεις δεξί κλικ πάνω τους και διαλέγεις Αποστολή με FileLeap. Φτάνουν στο κινητό σου σε λίγο, στην αρχική τους ποιότητα. Συνδέεις τις δύο συσκευές μία φορά, με ένα QR, και μετά βρίσκονται μόνες τους. Αν δεν έχεις το FileLeap στο κινητό, πατάς Εγκατάσταση σε Android και το κατεβάζεις από το QR που δείχνει η οθόνη. Δεν χρειάζεται Bluetooth, καλώδιο, λογαριασμός ή internet.",
+        "en": "Drop files on the window, or right-click them and choose Send with FileLeap. They reach your phone in their original quality. You connect the two devices once with a QR code, and after that they find each other. If the phone doesn't have FileLeap yet, press Install on Android and download it from the QR code on the screen. No Bluetooth, cable, account or internet."
+      },
+      "features": {
+        "el": [
+          "Αρχεία κάθε μεγέθους και ολόκληροι φάκελοι, και προς τις δύο μεριές",
+          "Δεξί κλικ σε αρχεία και φακέλους",
+          "Αν χαθεί το Wi-Fi στη μέση, συνεχίζει από εκεί που έμεινε",
+          "Διαλέγεις τον φάκελο για όσα λαμβάνεις",
+          "Ξεκινά με τα Windows, κρυμμένο δίπλα στο ρολόι, αν το θέλεις",
+          "Κρυπτογραφημένα, μόνο με συσκευές που σύνδεσες εσύ"
+        ],
+        "en": [
+          "Files of any size and whole folders, both ways",
+          "Right-click on files and folders",
+          "If the Wi-Fi drops, it continues from where it stopped",
+          "You choose the folder for what you receive",
+          "Starts with Windows, hidden next to the clock, if you want",
+          "Encrypted, and only with devices you connected"
+        ]
+      },
+      "screenshots": [
+        "docs/windows-main-el.png",
+        "docs/windows-settings-el.png"
+      ],
+      "requires": {
+        "el": [
+          "Το FileLeap και στο κινητό, στο ίδιο Wi-Fi ή στο hotspot του"
+        ],
+        "en": [
+          "FileLeap on the phone too, on the same Wi-Fi or on its hotspot"
+        ]
+      },
+      "seo": {
+        "en": "Free app to send files from a Windows PC to an Android phone and back over Wi-Fi, no Bluetooth, no account"
+      },
+      "self_update": true
+    },
+    {
       "id": "oracle-server-dashboard",
       "repo": "Oracle-Server-Dashboard",
       "name": "Oracle Server Dashboard",
@@ -1693,6 +1743,58 @@
       },
       "seo": {
         "en": "Free remote desktop app for Android: control a Windows PC from your phone, or get help on your phone"
+      },
+      "self_update": true
+    },
+    {
+      "id": "fileleap-android",
+      "repo": "FileLeap",
+      "name": "FileLeap",
+      "platform": "android",
+      "category": "tools",
+      "icon": "icons/fileleap.png",
+      "tagline": {
+        "el": "Στέλνει αρχεία και φωτογραφίες από το κινητό στον υπολογιστή και πίσω, μέσω Wi-Fi.",
+        "en": "Sends files and photos from the phone to the PC and back, over Wi-Fi."
+      },
+      "description": {
+        "el": "Από όποια εφαρμογή κι αν είσαι, πατάς Κοινοποίηση, διαλέγεις FileLeap και τα αρχεία πάνε στον υπολογιστή στην αρχική τους ποιότητα. Μπορείς να στείλεις και ολόκληρο φάκελο. Για τη σύνδεση σκανάρεις μία φορά το QR που δείχνει ο υπολογιστής. Όσα σου στέλνουν μπαίνουν στις Λήψεις ή σε φάκελο που διαλέγεις εσύ, και με κλειστή την εφαρμογή. Δεν χρειάζεται Bluetooth ή internet.",
+        "en": "From any app, press Share, choose FileLeap and the files go to your PC in their original quality. You can send a whole folder too. To connect, scan the QR code on the PC once. What you receive goes to Downloads or to a folder you choose, also while the app is closed. No Bluetooth or internet."
+      },
+      "features": {
+        "el": [
+          "Κοινοποίηση από κάθε εφαρμογή",
+          "Αρχεία κάθε μεγέθους και ολόκληροι φάκελοι",
+          "Λαμβάνει και με κλειστή την εφαρμογή",
+          "Αν χαθεί το Wi-Fi στη μέση, συνεχίζει από εκεί που έμεινε",
+          "Στέλνει και σε άλλο κινητό Android",
+          "Συντόμευση για την Αυτόματη εκκίνηση στα Xiaomi, Redmi και POCO"
+        ],
+        "en": [
+          "Share from any app",
+          "Files of any size and whole folders",
+          "Receives while the app is closed too",
+          "If the Wi-Fi drops, it continues from where it stopped",
+          "Sends to another Android phone too",
+          "A shortcut to Autostart on Xiaomi, Redmi and POCO"
+        ]
+      },
+      "screenshots": [
+        "docs/android-home-el.png",
+        "docs/android-add-el.png",
+        "docs/android-share-el.png",
+        "docs/android-settings-el.png"
+      ],
+      "requires": {
+        "el": [
+          "Το FileLeap και στον υπολογιστή ή στο άλλο κινητό, στο ίδιο Wi-Fi"
+        ],
+        "en": [
+          "FileLeap on the PC or the other phone too, on the same Wi-Fi"
+        ]
+      },
+      "seo": {
+        "en": "Free Android app to send files and photos to a Windows PC and back over Wi-Fi, no Bluetooth, no account"
       },
       "self_update": true
     },
