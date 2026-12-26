@@ -269,11 +269,12 @@
   "ebookscout": 75,
   "ebookscout-android": 75,
   "eortologio": 59,
-  "evolution": 132,
+  "evolution": 135,
   "faros": 138,
+  "fileleap": 0,
   "filerevive": 10,
   "fotogramma": 134,
-  "gyros": 126,
+  "gyros": 128,
   "highway-dodge": 69,
   "its-on-me": 7,
   "localmind": 79,
@@ -292,13 +293,13 @@
   "phonevitals": 256,
   "secure-browsing": 41,
   "security-test": 6,
-  "simple-firewall": 295,
+  "simple-firewall": 297,
   "spectrogram": 18,
   "spectrogram-android": 13,
-  "spellgrave": 47,
-  "spellgrave-android": 47,
+  "spellgrave": 48,
+  "spellgrave-android": 48,
   "subtitle-machine": 79,
   "what-goes-around": 23,
-  "zoomclear": 13
+  "zoomclear": 15
  }
 }

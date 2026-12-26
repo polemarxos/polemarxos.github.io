@@ -1723,16 +1723,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-26T06:11:36Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.74/Evolution-Setup-0.1.74.exe",
-  "downloads": 132,
+  "date": "2026-12-26T13:16:10Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.75/Evolution-Setup-0.1.75.exe",
+  "downloads": 135,
   "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.74.exe",
+  "file": "Evolution-Setup-0.1.75.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.74",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.75",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1743,10 +1743,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138707285,
+  "size": 138708813,
   "stars": 0,
-  "version": "v0.1.74",
+  "version": "v0.1.75",
   "versions": [
+   {
+    "d": "2026-12-26T13:16:10Z",
+    "n": 3,
+    "v": "v0.1.75"
+   },
    {
     "d": "2026-12-26T06:11:36Z",
     "n": 3,
@@ -1941,11 +1946,6 @@
     "d": "2026-12-03T07:41:00Z",
     "n": 1,
     "v": "v0.1.36"
-   },
-   {
-    "d": "2026-12-03T03:15:37Z",
-    "n": 1,
-    "v": "v0.1.35"
    }
   ]
  },
@@ -2179,6 +2179,31 @@
    }
   ]
  },
+ "fileleap": {
+  "created": "2026-12-26T02:47:55Z",
+  "date": "2026-12-26T15:13:54Z",
+  "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.1/FileLeap-Setup-1.0.1.exe",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "FileLeap-Setup-1.0.1.exe",
+  "first": "2026-12-26T15:13:54Z",
+  "forks": 0,
+  "issues": 0,
+  "notes": "First public version.\n- Files and folders between Windows and Android over Wi-Fi, both ways, without Bluetooth, internet or account.\n- Send from the right-click menu on Windows, and with Share on Android.\n- You choose the folder for received files; FileLeap can start with Windows.\n- Transfers show how many files they have.\n- A shortcut to Autostart on Xiaomi, Redmi and POCO phones.\n- Updates itself on both.\n\n---\n\n**Download:** `FileLeap-Setup-<version>.exe` (installer, recommended) or `FileLeap-win-x64.zip` (unzip and run FileLeap.exe, no .NET needed). Android: `FileLeap.apk`. Installed copies update themselves.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/FileLeap/releases/tag/1.0.1",
+  "screenshots": [],
+  "size": 46773543,
+  "stars": 0,
+  "version": "1.0.1",
+  "versions": [
+   {
+    "d": "2026-12-26T15:13:54Z",
+    "n": 0,
+    "v": "1.0.1"
+   }
+  ]
+ },
  "filerevive": {
   "created": "2026-12-24T18:16:31Z",
   "date": "2026-12-24T18:34:06Z",
@@ -2363,8 +2388,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-26T12:44:16Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.2/GyrosOfTheWorld.apk",
-  "downloads": 126,
-  "downloadsLatest": 2,
+  "downloads": 128,
+  "downloadsLatest": 4,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2389,7 +2414,7 @@
   "versions": [
    {
     "d": "2026-12-26T12:44:16Z",
-    "n": 2,
+    "n": 4,
     "v": "v1.6.2"
    },
    {
@@ -4163,8 +4188,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-23T23:31:16Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.5/SimpleFirewall-Setup-2.14.5.exe",
-  "downloads": 295,
-  "downloadsLatest": 15,
+  "downloads": 297,
+  "downloadsLatest": 17,
   "file": "SimpleFirewall-Setup-2.14.5.exe",
   "first": "2026-12-09T12:30:42Z",
   "forks": 0,
@@ -4184,7 +4209,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:31:16Z",
-    "n": 15,
+    "n": 17,
     "v": "2.14.5"
    },
    {
@@ -4460,17 +4485,17 @@
  },
  "spellgrave": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-26T10:08:33Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.12.31/Spellgrave-Windows.zip",
-  "downloads": 47,
-  "downloadsLatest": 5,
+  "date": "2026-12-26T15:14:35Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.13.33/Spellgrave-Windows.zip",
+  "downloads": 48,
+  "downloadsLatest": 0,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.12: music and boss entrances\n\n**Own music**\n- Ten new pieces, written for this game and played with a recorded orchestra\n- Each of the four maps has its own music, and so has every boss, the First Mage and the menu\n\n**Bosses make an entrance**\n- The night stands still for a moment while the boss arrives, each in his own way\n- Press Space (or A on a gamepad), or tap the screen, to skip it\n- Online games go on without it, so nobody has to wait\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 0.13: four new heroes\n\n**This update starts everyone from zero.** Spellgrave is in beta. While prices, heroes and gear still change, every update empties the saves on all devices. Your account and your settings stay. When the beta ends, your progress stays for good.\n\n**Twelve heroes**\n- **Druid:** thorns, roots, biting flowers and bees. His dash turns him into a wolf, and the next one into a bear\n- **Monk:** very fast fists. Every hit in a row makes him stronger\n- **Engineer:** builds towers, mines and lightning coils, and a small robot fights at his side\n- **Bard:** her music is her weapon. She makes enemies dance or fall asleep, and helps her friends\n- Each of them has six own skills with two paths, three fusions, 14 gear sets (448 new items) and an own last scene in the story\n\n**Heroes are bought with souls**\n- The Mage is everyone's first hero. Every other hero costs 15,000 souls, once\n\n**Smaller things**\n- Smaller download on Android, and the game needs much less memory on phones\n- Everything new is in English and Greek\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.12.31",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.13.33",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4481,13 +4506,18 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 96597611,
+  "size": 192891700,
   "stars": 0,
-  "version": "v0.12.31",
+  "version": "v0.13.33",
   "versions": [
    {
+    "d": "2026-12-26T15:14:35Z",
+    "n": 0,
+    "v": "v0.13.33"
+   },
+   {
     "d": "2026-12-26T10:08:33Z",
-    "n": 5,
+    "n": 6,
     "v": "v0.12.31"
    },
    {
@@ -4544,17 +4574,17 @@
  },
  "spellgrave-android": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-26T10:08:33Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.12.31/Spellgrave.apk",
-  "downloads": 47,
-  "downloadsLatest": 5,
+  "date": "2026-12-26T15:14:35Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.13.33/Spellgrave.apk",
+  "downloads": 48,
+  "downloadsLatest": 0,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.12: music and boss entrances\n\n**Own music**\n- Ten new pieces, written for this game and played with a recorded orchestra\n- Each of the four maps has its own music, and so has every boss, the First Mage and the menu\n\n**Bosses make an entrance**\n- The night stands still for a moment while the boss arrives, each in his own way\n- Press Space (or A on a gamepad), or tap the screen, to skip it\n- Online games go on without it, so nobody has to wait\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 0.13: four new heroes\n\n**This update starts everyone from zero.** Spellgrave is in beta. While prices, heroes and gear still change, every update empties the saves on all devices. Your account and your settings stay. When the beta ends, your progress stays for good.\n\n**Twelve heroes**\n- **Druid:** thorns, roots, biting flowers and bees. His dash turns him into a wolf, and the next one into a bear\n- **Monk:** very fast fists. Every hit in a row makes him stronger\n- **Engineer:** builds towers, mines and lightning coils, and a small robot fights at his side\n- **Bard:** her music is her weapon. She makes enemies dance or fall asleep, and helps her friends\n- Each of them has six own skills with two paths, three fusions, 14 gear sets (448 new items) and an own last scene in the story\n\n**Heroes are bought with souls**\n- The Mage is everyone's first hero. Every other hero costs 15,000 souls, once\n\n**Smaller things**\n- Smaller download on Android, and the game needs much less memory on phones\n- Everything new is in English and Greek\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.12.31",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.13.33",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4565,13 +4595,18 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 79760514,
+  "size": 73978882,
   "stars": 0,
-  "version": "v0.12.31",
+  "version": "v0.13.33",
   "versions": [
    {
+    "d": "2026-12-26T15:14:35Z",
+    "n": 0,
+    "v": "v0.13.33"
+   },
+   {
     "d": "2026-12-26T10:08:33Z",
-    "n": 5,
+    "n": 6,
     "v": "v0.12.31"
    },
    {
@@ -4828,8 +4863,8 @@
   "created": "2026-12-25T08:14:59Z",
   "date": "2026-12-26T05:36:37Z",
   "download": "https://github.com/polemarxos/ZoomClear/releases/download/1.1.1/ZoomClear-Setup-1.1.1.exe",
-  "downloads": 13,
-  "downloadsLatest": 4,
+  "downloads": 15,
+  "downloadsLatest": 6,
   "file": "ZoomClear-Setup-1.1.1.exe",
   "first": "2026-12-25T15:43:05Z",
   "forks": 0,
@@ -4850,7 +4885,7 @@
   "versions": [
    {
     "d": "2026-12-26T05:36:37Z",
-    "n": 4,
+    "n": 6,
     "v": "1.1.1"
    },
    {

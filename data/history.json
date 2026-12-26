@@ -2615,6 +2615,15 @@
  ],
  "evolution": [
   {
+   "d": "2026-12-26T13:16:10Z",
+   "file": "Evolution-Setup-0.1.75.exe",
+   "notes": "",
+   "pre": false,
+   "size": 138708813,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.75/Evolution-Setup-0.1.75.exe",
+   "v": "v0.1.75"
+  },
+  {
    "d": "2026-12-26T06:11:36Z",
    "file": "Evolution-Setup-0.1.74.exe",
    "notes": "",
@@ -3144,15 +3153,6 @@
    "size": 168721678,
    "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.16/Evolution-Windows.zip",
    "v": "v0.1.16"
-  },
-  {
-   "d": "2026-11-28T20:24:36Z",
-   "file": "Evolution-Windows.zip",
-   "notes": "",
-   "pre": false,
-   "size": 168721671,
-   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.15/Evolution-Windows.zip",
-   "v": "v0.1.15"
   }
  ],
  "faros": [
@@ -3533,6 +3533,17 @@
    "size": 3689204,
    "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.0.0/Faros.apk",
    "v": "v1.0.0"
+  }
+ ],
+ "fileleap": [
+  {
+   "d": "2026-12-26T15:13:54Z",
+   "file": "FileLeap-Setup-1.0.1.exe",
+   "notes": "First public version.\n- Files and folders between Windows and Android over Wi-Fi, both ways, without Bluetooth, internet or account.\n- Send from the right-click menu on Windows, and with Share on Android.\n- You choose the folder for received files; FileLeap can start with Windows.\n- Transfers show how many files they have.\n- A shortcut to Autostart on Xiaomi, Redmi and POCO phones.\n- Updates itself on both.\n\n---\n\n**Download:** `FileLeap-Setup-<version>.exe` (installer, recommended) or `FileLeap-win-x64.zip` (unzip and run FileLeap.exe, no .NET needed). Android: `FileLeap.apk`. Installed copies update themselves.",
+   "pre": false,
+   "size": 46773543,
+   "url": "https://github.com/polemarxos/FileLeap/releases/download/1.0.1/FileLeap-Setup-1.0.1.exe",
+   "v": "1.0.1"
   }
  ],
  "filerevive": [
@@ -6627,6 +6638,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-26T15:14:35Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 0.13: four new heroes\n\n**This update starts everyone from zero.** Spellgrave is in beta. While prices, heroes and gear still change, every update empties the saves on all devices. Your account and your settings stay. When the beta ends, your progress stays for good.\n\n**Twelve heroes**\n- **Druid:** thorns, roots, biting flowers and bees. His dash turns him into a wolf, and the next one into a bear\n- **Monk:** very fast fists. Every hit in a row makes him stronger\n- **Engineer:** builds towers, mines and lightning coils, and a small robot fights at his side\n- **Bard:** her music is her weapon. She makes enemies dance or fall asleep, and helps her friends\n- Each of them has six own skills with two paths, three fusions, 14 gear sets (448 new items) and an own last scene in the story\n\n**Heroes are bought with souls**\n- The Mage is everyone's first hero. Every other hero costs 15,000 souls, once\n\n**Smaller things**\n- Smaller download on Android, and the game needs much less memory on phones\n- Everything new is in English and Greek\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 192891700,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.13.33/Spellgrave-Windows.zip",
+   "v": "v0.13.33"
+  },
+  {
    "d": "2026-12-26T10:08:33Z",
    "file": "Spellgrave-Windows.zip",
    "notes": "# Spellgrave 0.12: music and boss entrances\n\n**Own music**\n- Ten new pieces, written for this game and played with a recorded orchestra\n- Each of the four maps has its own music, and so has every boss, the First Mage and the menu\n\n**Bosses make an entrance**\n- The night stands still for a moment while the boss arrives, each in his own way\n- Press Space (or A on a gamepad), or tap the screen, to skip it\n- Online games go on without it, so nobody has to wait\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
@@ -6727,6 +6747,15 @@
   }
  ],
  "spellgrave-android": [
+  {
+   "d": "2026-12-26T15:14:35Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 0.13: four new heroes\n\n**This update starts everyone from zero.** Spellgrave is in beta. While prices, heroes and gear still change, every update empties the saves on all devices. Your account and your settings stay. When the beta ends, your progress stays for good.\n\n**Twelve heroes**\n- **Druid:** thorns, roots, biting flowers and bees. His dash turns him into a wolf, and the next one into a bear\n- **Monk:** very fast fists. Every hit in a row makes him stronger\n- **Engineer:** builds towers, mines and lightning coils, and a small robot fights at his side\n- **Bard:** her music is her weapon. She makes enemies dance or fall asleep, and helps her friends\n- Each of them has six own skills with two paths, three fusions, 14 gear sets (448 new items) and an own last scene in the story\n\n**Heroes are bought with souls**\n- The Mage is everyone's first hero. Every other hero costs 15,000 souls, once\n\n**Smaller things**\n- Smaller download on Android, and the game needs much less memory on phones\n- Everything new is in English and Greek\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 73978882,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.13.33/Spellgrave.apk",
+   "v": "v0.13.33"
+  },
   {
    "d": "2026-12-26T10:08:33Z",
    "file": "Spellgrave.apk",
