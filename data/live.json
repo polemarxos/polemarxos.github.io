@@ -2853,7 +2853,7 @@
    }
   ]
  },
- "light-out-patient-zero": {
+ "lights-out": {
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-26T20:43:31Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.1.0/LightsOut-Windows-Setup.exe",
@@ -2862,7 +2862,6 @@
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
-  "icon": "",
   "issues": 0,
   "notes": "> **Beta, with a save wipe.** The game is still being tested. **This update erases your progress, and so will every update until the beta ends:** open strains, legacy, achievements, best scores and the unfinished game. Language and sound settings stay.\n>\n> **Beta, με διαγραφή προόδου.** Το παιχνίδι είναι ακόμα σε δοκιμή. **Αυτή η ενημέρωση σβήνει την πρόοδό σου, και το ίδιο θα κάνει κάθε ενημέρωση μέχρι να τελειώσει η beta:** στελέχη που άνοιξες, κληρονομιά, επιτεύγματα, ρεκόρ και την παρτίδα στη μέση. Η γλώσσα και οι ρυθμίσεις ήχου μένουν.\n\n### New in 1.1\n- **Legacy:** every win opens one of 50 perks at random. Put 4 of them on your DNA; they work for every strain. All 50 are real things from biology and medicine, each with its source.\n- **Detection:** a yellow bar shows how close the doctors are to finding you, and why. After that it shows the world's alarm.\n- **Beta:** a badge on the title and a note after each update.\n\n### Νέα στην 1.1\n- **Κληρονομιά:** κάθε νίκη ανοίγει ένα τυχαίο από 50 perks. Βάζεις 4 στο DNA και ισχύουν για όλα τα στελέχη. Και τα 50 είναι υπαρκτά, με την πηγή τους.\n- **Ανίχνευση:** μια κίτρινη μπάρα δείχνει πόσο κοντά είναι οι γιατροί να σε βρουν, και γιατί. Μετά δείχνει τον συναγερμό του κόσμου.\n- **Beta:** σήμα στην αρχική και μήνυμα μετά από κάθε ενημέρωση.\n\n### The game\n**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ads, no account, plays offline\n\n### Download\n- **Android 8 or newer:** `LightsOut-Android.apk`\n- **Windows 10 or 11 (64-bit):** `LightsOut-Windows-Setup.exe`, or `LightsOut-Windows-Portable.zip` without installation\n- `LightsOut-GooglePlay.aab` is only for uploading to Google Play\n\nWindows may say \"Windows protected your PC\", because the program has no paid certificate. Choose **More info**, then **Run anyway**.\n\n---\n\n**Ελληνικά:** Παιχνίδι στρατηγικής και τρόμου. Εσύ είσαι η αρρώστια. Για Android κατέβασε το `LightsOut-Android.apk`. Για Windows το `LightsOut-Windows-Setup.exe`. Αν τα Windows δείξουν προειδοποίηση, πάτα «Περισσότερες πληροφορίες» και μετά «Εκτέλεση».",
   "prerelease": false,
@@ -2878,6 +2877,45 @@
    "hub/screens/8.jpg"
   ],
   "size": 122943683,
+  "stars": 0,
+  "version": "v1.1.0",
+  "versions": [
+   {
+    "d": "2026-12-26T20:43:31Z",
+    "n": 0,
+    "v": "v1.1.0"
+   },
+   {
+    "d": "2026-12-26T19:36:28Z",
+    "n": 4,
+    "v": "v1.0.0"
+   }
+  ]
+ },
+ "lights-out-android": {
+  "created": "2026-12-26T18:35:59Z",
+  "date": "2026-12-26T20:43:31Z",
+  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.1.0/LightsOut-Android.apk",
+  "downloads": 4,
+  "downloadsLatest": 0,
+  "file": "LightsOut-Android.apk",
+  "first": "2026-12-26T19:36:28Z",
+  "forks": 0,
+  "issues": 0,
+  "notes": "> **Beta, with a save wipe.** The game is still being tested. **This update erases your progress, and so will every update until the beta ends:** open strains, legacy, achievements, best scores and the unfinished game. Language and sound settings stay.\n>\n> **Beta, με διαγραφή προόδου.** Το παιχνίδι είναι ακόμα σε δοκιμή. **Αυτή η ενημέρωση σβήνει την πρόοδό σου, και το ίδιο θα κάνει κάθε ενημέρωση μέχρι να τελειώσει η beta:** στελέχη που άνοιξες, κληρονομιά, επιτεύγματα, ρεκόρ και την παρτίδα στη μέση. Η γλώσσα και οι ρυθμίσεις ήχου μένουν.\n\n### New in 1.1\n- **Legacy:** every win opens one of 50 perks at random. Put 4 of them on your DNA; they work for every strain. All 50 are real things from biology and medicine, each with its source.\n- **Detection:** a yellow bar shows how close the doctors are to finding you, and why. After that it shows the world's alarm.\n- **Beta:** a badge on the title and a note after each update.\n\n### Νέα στην 1.1\n- **Κληρονομιά:** κάθε νίκη ανοίγει ένα τυχαίο από 50 perks. Βάζεις 4 στο DNA και ισχύουν για όλα τα στελέχη. Και τα 50 είναι υπαρκτά, με την πηγή τους.\n- **Ανίχνευση:** μια κίτρινη μπάρα δείχνει πόσο κοντά είναι οι γιατροί να σε βρουν, και γιατί. Μετά δείχνει τον συναγερμό του κόσμου.\n- **Beta:** σήμα στην αρχική και μήνυμα μετά από κάθε ενημέρωση.\n\n### The game\n**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ads, no account, plays offline\n\n### Download\n- **Android 8 or newer:** `LightsOut-Android.apk`\n- **Windows 10 or 11 (64-bit):** `LightsOut-Windows-Setup.exe`, or `LightsOut-Windows-Portable.zip` without installation\n- `LightsOut-GooglePlay.aab` is only for uploading to Google Play\n\nWindows may say \"Windows protected your PC\", because the program has no paid certificate. Choose **More info**, then **Run anyway**.\n\n---\n\n**Ελληνικά:** Παιχνίδι στρατηγικής και τρόμου. Εσύ είσαι η αρρώστια. Για Android κατέβασε το `LightsOut-Android.apk`. Για Windows το `LightsOut-Windows-Setup.exe`. Αν τα Windows δείξουν προειδοποίηση, πάτα «Περισσότερες πληροφορίες» και μετά «Εκτέλεση».",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.1.0",
+  "screenshots": [
+   "hub/screens/1.jpg",
+   "hub/screens/2.jpg",
+   "hub/screens/3.jpg",
+   "hub/screens/4.jpg",
+   "hub/screens/5.jpg",
+   "hub/screens/6.jpg",
+   "hub/screens/7.jpg",
+   "hub/screens/8.jpg"
+  ],
+  "size": 9657534,
   "stars": 0,
   "version": "v1.1.0",
   "versions": [
