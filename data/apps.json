@@ -1878,6 +1878,77 @@
       "self_update": true
     },
     {
+      "id": "scanleaf",
+      "repo": "Android-ScanLeaf",
+      "name": "ScanLeaf",
+      "platform": "android",
+      "category": "tools",
+      "icon": "icons/scanleaf.png",
+      "tagline": {
+        "el": "Σαρώνει έγγραφα και βιβλία με την κάμερα και τα κάνει PDF.",
+        "en": "Scans papers and books with the camera and turns them into PDFs."
+      },
+      "description": {
+        "el": "Βγάζεις μια φωτογραφία και το ScanLeaf βρίσκει τη σελίδα, ακόμα και πάνω σε τσαλακωμένη κουβέρτα ή σχέδια. Την ισιώνει, σβήνει σκιές και αντανακλάσεις και τη σώζει σε PDF. Ένα ανοιχτό βιβλίο γίνεται δύο σελίδες με μία λήψη. Διαβάζει και το κείμενο, οπότε βρίσκεις ένα χαρτί γράφοντας μια λέξη που έχει μέσα. Οι σαρώσεις μένουν στο κινητό: δεν υπάρχει λογαριασμός και δεν ανεβαίνει τίποτα.",
+        "en": "Take a photo and ScanLeaf finds the page, even on a crumpled blanket or a busy pattern. It straightens the page, clears shadows and reflections and saves it as a PDF. An open book becomes two pages from one shot. It also reads the text, so you can find a paper by typing a word that is on it. Your scans stay on the phone: there is no account and nothing is uploaded."
+      },
+      "features": {
+        "el": [
+          "Βρίσκει τη σελίδα ζωντανά· αν θέλεις άλλη, την πατάς στην οθόνη",
+          "Ισιώνει και τις καμπύλες γραμμές κοντά στη ράχη του βιβλίου",
+          "Πολλά χαρτιά σε μία φωτογραφία, το καθένα δική του σελίδα",
+          "Ταυτότητα: οι δύο όψεις σε ένα Α4, στο πραγματικό μέγεθος",
+          "Κόμικς και περιοδικά με τα χρώματά τους",
+          "Αναγνώριση κειμένου σε 30 γλώσσες, και στα ελληνικά, μέσα στο κινητό",
+          "Υπογραφή, φάκελοι, αναζήτηση, κλείδωμα με δακτυλικό αποτύπωμα",
+          "Ένωση, χωρισμός και κωδικός σε PDF"
+        ],
+        "en": [
+          "Finds the page live; tap another one if you want that instead",
+          "Straightens curved lines near the spine of a book too",
+          "Several papers in one photo, each its own page",
+          "ID card: both sides on one A4, in real size",
+          "Comics and magazines keep their colours",
+          "Text recognition in 30 languages, on the phone itself",
+          "Signature, folders, search, fingerprint lock",
+          "Merge, split and lock PDFs with a password"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/el/1.png",
+        "store/screenshots/el/2.png",
+        "store/screenshots/el/3.png",
+        "store/screenshots/el/4.png",
+        "store/screenshots/el/5.png",
+        "store/screenshots/el/6.png",
+        "store/screenshots/el/7.png"
+      ],
+      "requires": {
+        "el": [
+          "Σύνδεση για να κατέβουν μία φορά οι γλώσσες κειμένου (ελληνικά και αγγλικά: 5,5 MB)"
+        ],
+        "en": [
+          "A connection to download the text languages once (Greek and English: 5.5 MB)"
+        ]
+      },
+      "seo": {
+        "en": "Free document scanner for Android: scan papers and books to PDF, no account, no ads"
+      },
+      "self_update": true,
+      "video": {
+        "el": {
+          "src": "videos/scanleaf-el.mp4",
+          "poster": "videos/scanleaf-el.jpg",
+          "tall": true
+        },
+        "en": {
+          "src": "videos/scanleaf-en.mp4",
+          "poster": "videos/scanleaf-en.jpg",
+          "tall": true
+        }
+      }
+    },
+    {
       "id": "fileleap-android",
       "repo": "FileLeap",
       "name": "FileLeap",
