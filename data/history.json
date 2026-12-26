@@ -4440,7 +4440,36 @@
    "v": "v0.15.0"
   }
  ],
+ "light-out-patient-zero": [
+  {
+   "d": "2026-12-26T19:36:28Z",
+   "file": "LightsOut-Windows-Setup.exe",
+   "notes": "**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ads, no account, plays offline\n\n### Download\n- **Android 8 or newer:** `LightsOut-Android.apk`\n- **Windows 10 or 11 (64-bit):** `LightsOut-Windows-Setup.exe`, or `LightsOut-Windows-Portable.zip` without installation\n- `LightsOut-GooglePlay.aab` is only for uploading to Google Play\n\nWindows may say \"Windows protected your PC\", because the program has no paid certificate. Choose **More info**, then **Run anyway**.\n\n---\n\n**Ελληνικά:** Παιχνίδι στρατηγικής και τρόμου. Εσύ είσαι η αρρώστια. Για Android κατέβασε το `LightsOut-Android.apk`. Για Windows το `LightsOut-Windows-Setup.exe`. Αν τα Windows δείξουν προειδοποίηση, πάτα «Περισσότερες πληροφορίες» και μετά «Εκτέλεση».",
+   "pre": false,
+   "size": 122855617,
+   "url": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.0.0/LightsOut-Windows-Setup.exe",
+   "v": "v1.0.0"
+  }
+ ],
  "localmind": [
+  {
+   "d": "2026-12-26T19:05:54Z",
+   "file": "LocalMind-x64-Setup-2.31.1.exe",
+   "notes": "- Changed: Music videos with MiniMax H3 (Ref2VA and its merges): your pictures go straight into the clips\n- Changed: \"She sings and dances\" is shown\n- Changed: Music videos are made faster: first every scene's picture, then every clip\n- Changed: The time estimate learns your PC's real speed\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.31.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+   "pre": false,
+   "size": 76484915,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/v2.31.1/LocalMind-x64-Setup-2.31.1.exe",
+   "v": "v2.31.1"
+  },
+  {
+   "d": "2026-12-26T18:21:21Z",
+   "file": "LocalMind-x64-Setup-2.31.0.exe",
+   "notes": "- New: 🎬🎵 Music videos from a song\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.31.0/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+   "pre": false,
+   "size": 76484188,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/v2.31.0/LocalMind-x64-Setup-2.31.0.exe",
+   "v": "v2.31.0"
+  },
   {
    "d": "2026-12-26T16:45:21Z",
    "file": "LocalMind-x64-Setup-2.30.4.exe",
@@ -7158,6 +7187,15 @@
   }
  ],
  "what-goes-around": [
+  {
+   "d": "2026-12-26T19:23:37Z",
+   "file": "WhatGoesAround.apk",
+   "notes": "**Ελληνικά:** Διόρθωση: τη 2η ευκαιρία την παίρνεις μόλις πέσεις πάνω της, άρα σε σώζει και αν κάνεις λάθος στο ίδιο γύρισμα.\n\n**English:** Fixed: you now get the second chance as soon as you land on it, so it also saves you if you miss on that same spin.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+   "pre": false,
+   "size": 836808,
+   "url": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.6.1/WhatGoesAround.apk",
+   "v": "v0.6.1"
+  },
   {
    "d": "2026-12-26T06:21:42Z",
    "file": "WhatGoesAround.apk",

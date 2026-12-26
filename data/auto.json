@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "id": "light-out-patient-zero",
+  "repo": "Light-Out-Patient-Zero",
+  "name": "Light Out Patient Zero",
+  "platform": "windows",
+  "category": "games",
+  "icon": "",
+  "tagline": {
+   "el": "A pandemic strategy game with a horror mood, for Android and Windows.",
+   "en": "A pandemic strategy game with a horror mood, for Android and Windows."
+  },
+  "description": {
+   "el": "A pandemic strategy game with a horror mood, for Android and Windows. English and Greek.",
+   "en": "A pandemic strategy game with a horror mood, for Android and Windows. English and Greek."
+  },
+  "features": {
+   "el": [],
+   "en": []
+  },
+  "screenshots": [],
+  "auto": true
+ }
+]

@@ -966,8 +966,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-26T01:51:28Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.3/CineScout-Setup-1.14.3.exe",
-  "downloads": 253,
-  "downloadsLatest": 26,
+  "downloads": 255,
+  "downloadsLatest": 28,
   "file": "CineScout-Setup-1.14.3.exe",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -982,7 +982,7 @@
   "versions": [
    {
     "d": "2026-12-26T01:51:28Z",
-    "n": 26,
+    "n": 28,
     "v": "v1.14.3"
    },
    {
@@ -1041,8 +1041,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-26T01:51:28Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.3/CineScout.apk",
-  "downloads": 253,
-  "downloadsLatest": 26,
+  "downloads": 255,
+  "downloadsLatest": 28,
   "file": "CineScout.apk",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -1057,7 +1057,7 @@
   "versions": [
    {
     "d": "2026-12-26T01:51:28Z",
-    "n": 26,
+    "n": 28,
     "v": "v1.14.3"
    },
    {
@@ -2433,8 +2433,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-26T12:44:16Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.2/GyrosOfTheWorld.apk",
-  "downloads": 129,
-  "downloadsLatest": 5,
+  "downloads": 130,
+  "downloadsLatest": 6,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2459,7 +2459,7 @@
   "versions": [
    {
     "d": "2026-12-26T12:44:16Z",
-    "n": 5,
+    "n": 6,
     "v": "v1.6.2"
    },
    {
@@ -2853,30 +2853,66 @@
    }
   ]
  },
+ "light-out-patient-zero": {
+  "created": "2026-12-26T18:35:59Z",
+  "date": "2026-12-26T19:36:28Z",
+  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.0.0/LightsOut-Windows-Setup.exe",
+  "downloads": 4,
+  "downloadsLatest": 4,
+  "file": "LightsOut-Windows-Setup.exe",
+  "first": "2026-12-26T19:36:28Z",
+  "forks": 0,
+  "icon": "",
+  "issues": 0,
+  "notes": "**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ads, no account, plays offline\n\n### Download\n- **Android 8 or newer:** `LightsOut-Android.apk`\n- **Windows 10 or 11 (64-bit):** `LightsOut-Windows-Setup.exe`, or `LightsOut-Windows-Portable.zip` without installation\n- `LightsOut-GooglePlay.aab` is only for uploading to Google Play\n\nWindows may say \"Windows protected your PC\", because the program has no paid certificate. Choose **More info**, then **Run anyway**.\n\n---\n\n**Ελληνικά:** Παιχνίδι στρατηγικής και τρόμου. Εσύ είσαι η αρρώστια. Για Android κατέβασε το `LightsOut-Android.apk`. Για Windows το `LightsOut-Windows-Setup.exe`. Αν τα Windows δείξουν προειδοποίηση, πάτα «Περισσότερες πληροφορίες» και μετά «Εκτέλεση».",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.0.0",
+  "screenshots": [],
+  "size": 122855617,
+  "stars": 0,
+  "version": "v1.0.0",
+  "versions": [
+   {
+    "d": "2026-12-26T19:36:28Z",
+    "n": 4,
+    "v": "v1.0.0"
+   }
+  ]
+ },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-26T16:45:21Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.30.4/LocalMind-x64-Setup-2.30.4.exe",
-  "downloads": 90,
-  "downloadsLatest": 3,
-  "file": "LocalMind-x64-Setup-2.30.4.exe",
+  "date": "2026-12-26T19:05:54Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.31.1/LocalMind-x64-Setup-2.31.1.exe",
+  "downloads": 101,
+  "downloadsLatest": 5,
+  "file": "LocalMind-x64-Setup-2.31.1.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Fixed: Pasted pictures (Ctrl+V) work with zoom, enlarging and background removal\n- Fixed: \"Zoom the selected area\" opens the area window\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.30.4/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- Changed: Music videos with MiniMax H3 (Ref2VA and its merges): your pictures go straight into the clips\n- Changed: \"She sings and dances\" is shown\n- Changed: Music videos are made faster: first every scene's picture, then every clip\n- Changed: The time estimate learns your PC's real speed\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.31.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.30.4",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.31.1",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76457258,
+  "size": 76484915,
   "stars": 0,
-  "version": "v2.30.4",
+  "version": "v2.31.1",
   "versions": [
    {
-    "d": "2026-12-26T16:45:21Z",
+    "d": "2026-12-26T19:05:54Z",
+    "n": 5,
+    "v": "v2.31.1"
+   },
+   {
+    "d": "2026-12-26T18:21:21Z",
     "n": 3,
+    "v": "v2.31.0"
+   },
+   {
+    "d": "2026-12-26T16:45:21Z",
+    "n": 6,
     "v": "v2.30.4"
    },
    {
@@ -3503,8 +3539,8 @@
   "created": "2026-12-01T21:50:38Z",
   "date": "2026-12-22T10:15:51Z",
   "download": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.7.3/MusicDownloader-Setup-2.7.3.exe",
-  "downloads": 58,
-  "downloadsLatest": 7,
+  "downloads": 59,
+  "downloadsLatest": 8,
   "file": "MusicDownloader-Setup-2.7.3.exe",
   "first": "2026-12-01T22:19:45Z",
   "forks": 0,
@@ -3522,7 +3558,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:15:51Z",
-    "n": 7,
+    "n": 8,
     "v": "v2.7.3"
    },
    {
@@ -3940,8 +3976,8 @@
   "created": "2026-12-24T01:34:41Z",
   "date": "2026-12-26T17:12:13Z",
   "download": "https://github.com/polemarxos/PastTint/releases/download/2.0.3/PastTint-Setup-2.0.3.exe",
-  "downloads": 48,
-  "downloadsLatest": 7,
+  "downloads": 50,
+  "downloadsLatest": 9,
   "file": "PastTint-Setup-2.0.3.exe",
   "first": "2026-12-24T07:19:16Z",
   "forks": 0,
@@ -3960,7 +3996,7 @@
   "versions": [
    {
     "d": "2026-12-26T17:12:13Z",
-    "n": 7,
+    "n": 9,
     "v": "2.0.3"
    },
    {
@@ -4557,8 +4593,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T16:11:18Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.14.35/Spellgrave-Windows.zip",
-  "downloads": 62,
-  "downloadsLatest": 8,
+  "downloads": 63,
+  "downloadsLatest": 9,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4582,7 +4618,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:11:18Z",
-    "n": 8,
+    "n": 9,
     "v": "v0.14.35"
    },
    {
@@ -4651,8 +4687,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T16:11:18Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.14.35/Spellgrave.apk",
-  "downloads": 62,
-  "downloadsLatest": 8,
+  "downloads": 63,
+  "downloadsLatest": 9,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4676,7 +4712,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:11:18Z",
-    "n": 8,
+    "n": 9,
     "v": "v0.14.35"
    },
    {
@@ -4881,18 +4917,18 @@
  },
  "what-goes-around": {
   "created": "2026-12-25T15:00:38Z",
-  "date": "2026-12-26T06:21:42Z",
-  "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.6.0/WhatGoesAround.apk",
-  "downloads": 24,
-  "downloadsLatest": 5,
+  "date": "2026-12-26T19:23:37Z",
+  "download": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.6.1/WhatGoesAround.apk",
+  "downloads": 28,
+  "downloadsLatest": 4,
   "file": "WhatGoesAround.apk",
   "first": "2026-12-25T15:42:10Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Πάνω από 1.000 νέες φράσεις σε κάθε γλώσσα, περισσότερες από 1.200 συνολικά, και νέες κατηγορίες: ζώα, μία λέξη, παραμύθια, τόποι στον κόσμο, παιχνίδια και σπορ, φύση και καιρός, γιορτές, αυτά που λέμε συχνά.\n\n**English:** Over 1,000 new phrases in each language, more than 1,200 in all, and new categories: one word, fairy tale, sports and games, weather and nature, things we say all the time.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Ελληνικά:** Διόρθωση: τη 2η ευκαιρία την παίρνεις μόλις πέσεις πάνω της, άρα σε σώζει και αν κάνεις λάθος στο ίδιο γύρισμα.\n\n**English:** Fixed: you now get the second chance as soon as you land on it, so it also saves you if you miss on that same spin.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-What-Goes-Around/releases/tag/v0.6.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-What-Goes-Around/releases/tag/v0.6.1",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -4903,10 +4939,15 @@
    "hub/screens/7.jpg",
    "hub/screens/en1.jpg"
   ],
-  "size": 836704,
+  "size": 836808,
   "stars": 0,
-  "version": "v0.6.0",
+  "version": "v0.6.1",
   "versions": [
+   {
+    "d": "2026-12-26T19:23:37Z",
+    "n": 4,
+    "v": "v0.6.1"
+   },
    {
     "d": "2026-12-26T06:21:42Z",
     "n": 5,
@@ -4943,8 +4984,8 @@
   "created": "2026-12-25T08:14:59Z",
   "date": "2026-12-26T15:26:02Z",
   "download": "https://github.com/polemarxos/ZoomClear/releases/download/1.1.2/ZoomClear-Setup-1.1.2.exe",
-  "downloads": 24,
-  "downloadsLatest": 9,
+  "downloads": 25,
+  "downloadsLatest": 10,
   "file": "ZoomClear-Setup-1.1.2.exe",
   "first": "2026-12-25T15:43:05Z",
   "forks": 0,
@@ -4965,7 +5006,7 @@
   "versions": [
    {
     "d": "2026-12-26T15:26:02Z",
-    "n": 9,
+    "n": 10,
     "v": "1.1.2"
    },
    {
