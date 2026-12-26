@@ -1348,6 +1348,62 @@
       }
     },
     {
+      "id": "lights-out",
+      "repo": "Light-Out-Patient-Zero",
+      "name": "Lights Out: Patient Zero",
+      "badge": "beta",
+      "category": "games",
+      "icon": "icons/lights-out.png",
+      "tagline": {
+        "el": "Είσαι η αρρώστια. Σβήσε τα φώτα του κόσμου πριν βρουν τη θεραπεία.",
+        "en": "You are the disease. Put out the lights of the world before they find the cure."
+      },
+      "description": {
+        "el": "Παιχνίδι στρατηγικής με ατμόσφαιρα τρόμου. Διαλέγεις στέλεχος και ποιος είναι ο Patient Zero, και απλώνεσαι σε έναν δορυφορικό χάρτη όλης της Γης, με πραγματική μέρα, νύχτα και εποχές. Οι γιατροί προσπαθούν να σε βρουν και μετά αρχίζει ο αγώνας με τη θεραπεία. Οι χώρες καταρρέουν από γεμάτα νοσοκομεία σε ταραχές, στρατό και σιωπή. Το παιχνίδι είναι σε beta: κάθε ενημέρωση σβήνει την πρόοδό σου μέχρι να τελειώσει η beta.",
+        "en": "A strategy game with a horror mood. Choose a strain and who Patient Zero is, then spread across a satellite map of the whole Earth, with real day, night and seasons. The doctors try to find you, and then the race against the cure begins. Countries break down from full hospitals to riots, army and silence. The game is in beta: every update erases your progress until the beta ends."
+      },
+      "features": {
+        "el": [
+          "Έξι στελέχη που ανοίγουν ένα ένα: ιός, βακτήριο, μύκητας, παράσιτο, πρίον και αρχαίος ιός",
+          "40 ιδιότητες στο καθένα, βασισμένες σε πραγματική βιολογία, με συνδυασμούς που φαίνονται πριν αγοράσεις",
+          "50 perks με τις πηγές τους: κάθε νίκη ανοίγει ένα και διαλέγεις 4 για το DNA",
+          "13 σενάρια, τα έξι από την ιστορία, όπως ο Μαύρος Θάνατος και η γρίπη του 1918",
+          "Εγκυκλοπαίδεια με πηγές και 18 επιτεύγματα",
+          "Παίζεται χωρίς ίντερνετ, χωρίς διαφημίσεις και χωρίς λογαριασμό"
+        ],
+        "en": [
+          "Six strains that open one by one: virus, bacterium, fungus, parasite, prion and an ancient virus",
+          "40 traits each, based on real biology, with combinations you can see before you buy",
+          "50 perks with their sources: every win opens one, and you pick 4 for your DNA",
+          "13 scenarios, six of them from history, such as the Black Death and the 1918 flu",
+          "An encyclopaedia with sources, and 18 achievements",
+          "Plays offline, with no ads and no account"
+        ]
+      },
+      "screenshots": [
+        "hub/screens/1.jpg",
+        "hub/screens/2.jpg",
+        "hub/screens/3.jpg",
+        "hub/screens/4.jpg",
+        "hub/screens/5.jpg",
+        "hub/screens/6.jpg",
+        "hub/screens/7.jpg",
+        "hub/screens/8.jpg"
+      ],
+      "platform": "windows",
+      "seo": {
+        "en": "Free pandemic strategy game for Windows with six pathogens and real biology"
+      },
+      "requires": {
+        "el": [
+          "Ελληνικά και αγγλικά"
+        ],
+        "en": [
+          "Greek and English"
+        ]
+      }
+    },
+    {
       "id": "spellgrave-android",
       "repo": "Spellgrave",
       "name": "Spellgrave",
@@ -1403,6 +1459,62 @@
         ],
         "en": [
           "Greek and English, following your device"
+        ]
+      }
+    },
+    {
+      "id": "lights-out-android",
+      "repo": "Light-Out-Patient-Zero",
+      "name": "Lights Out: Patient Zero",
+      "badge": "beta",
+      "category": "games",
+      "icon": "icons/lights-out.png",
+      "tagline": {
+        "el": "Είσαι η αρρώστια. Σβήσε τα φώτα του κόσμου πριν βρουν τη θεραπεία.",
+        "en": "You are the disease. Put out the lights of the world before they find the cure."
+      },
+      "description": {
+        "el": "Παιχνίδι στρατηγικής με ατμόσφαιρα τρόμου. Διαλέγεις στέλεχος και ποιος είναι ο Patient Zero, και απλώνεσαι σε έναν δορυφορικό χάρτη όλης της Γης, με πραγματική μέρα, νύχτα και εποχές. Οι γιατροί προσπαθούν να σε βρουν και μετά αρχίζει ο αγώνας με τη θεραπεία. Οι χώρες καταρρέουν από γεμάτα νοσοκομεία σε ταραχές, στρατό και σιωπή. Το παιχνίδι είναι σε beta: κάθε ενημέρωση σβήνει την πρόοδό σου μέχρι να τελειώσει η beta.",
+        "en": "A strategy game with a horror mood. Choose a strain and who Patient Zero is, then spread across a satellite map of the whole Earth, with real day, night and seasons. The doctors try to find you, and then the race against the cure begins. Countries break down from full hospitals to riots, army and silence. The game is in beta: every update erases your progress until the beta ends."
+      },
+      "features": {
+        "el": [
+          "Έξι στελέχη που ανοίγουν ένα ένα: ιός, βακτήριο, μύκητας, παράσιτο, πρίον και αρχαίος ιός",
+          "40 ιδιότητες στο καθένα, βασισμένες σε πραγματική βιολογία, με συνδυασμούς που φαίνονται πριν αγοράσεις",
+          "50 perks με τις πηγές τους: κάθε νίκη ανοίγει ένα και διαλέγεις 4 για το DNA",
+          "13 σενάρια, τα έξι από την ιστορία, όπως ο Μαύρος Θάνατος και η γρίπη του 1918",
+          "Εγκυκλοπαίδεια με πηγές και 18 επιτεύγματα",
+          "Παίζεται χωρίς ίντερνετ, χωρίς διαφημίσεις και χωρίς λογαριασμό"
+        ],
+        "en": [
+          "Six strains that open one by one: virus, bacterium, fungus, parasite, prion and an ancient virus",
+          "40 traits each, based on real biology, with combinations you can see before you buy",
+          "50 perks with their sources: every win opens one, and you pick 4 for your DNA",
+          "13 scenarios, six of them from history, such as the Black Death and the 1918 flu",
+          "An encyclopaedia with sources, and 18 achievements",
+          "Plays offline, with no ads and no account"
+        ]
+      },
+      "screenshots": [
+        "hub/screens/1.jpg",
+        "hub/screens/2.jpg",
+        "hub/screens/3.jpg",
+        "hub/screens/4.jpg",
+        "hub/screens/5.jpg",
+        "hub/screens/6.jpg",
+        "hub/screens/7.jpg",
+        "hub/screens/8.jpg"
+      ],
+      "platform": "android",
+      "seo": {
+        "en": "Free offline pandemic strategy game for Android with six pathogens and real biology"
+      },
+      "requires": {
+        "el": [
+          "Ελληνικά και αγγλικά"
+        ],
+        "en": [
+          "Greek and English"
         ]
       }
     },
