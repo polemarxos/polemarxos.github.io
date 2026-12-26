@@ -2183,8 +2183,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T15:46:31Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.2/FileLeap-Setup-1.0.2.exe",
-  "downloads": 35,
-  "downloadsLatest": 16,
+  "downloads": 39,
+  "downloadsLatest": 20,
   "file": "FileLeap-Setup-1.0.2.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2199,7 +2199,7 @@
   "versions": [
    {
     "d": "2026-12-26T15:46:31Z",
-    "n": 16,
+    "n": 20,
     "v": "1.0.2"
    },
    {
@@ -2815,28 +2815,33 @@
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-26T15:48:17Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.30.3/LocalMind-x64-Setup-2.30.3.exe",
-  "downloads": 86,
-  "downloadsLatest": 2,
-  "file": "LocalMind-x64-Setup-2.30.3.exe",
+  "date": "2026-12-26T16:45:21Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.30.4/LocalMind-x64-Setup-2.30.4.exe",
+  "downloads": 87,
+  "downloadsLatest": 0,
+  "file": "LocalMind-x64-Setup-2.30.4.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Fixed: \"Enhance image and enlarge to 12 MP\" goes over the picture with AI first\n- Fixed: SeedVR2 runs show in the diagnostics\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.30.3/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- Fixed: Pasted pictures (Ctrl+V) work with zoom, enlarging and background removal\n- Fixed: \"Zoom the selected area\" opens the area window\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.30.4/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.30.3",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.30.4",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76465884,
+  "size": 76457258,
   "stars": 0,
-  "version": "v2.30.3",
+  "version": "v2.30.4",
   "versions": [
    {
+    "d": "2026-12-26T16:45:21Z",
+    "n": 0,
+    "v": "v2.30.4"
+   },
+   {
     "d": "2026-12-26T15:48:17Z",
-    "n": 2,
+    "n": 3,
     "v": "v2.30.3"
    },
    {
@@ -3893,26 +3898,31 @@
  },
  "pasttint": {
   "created": "2026-12-24T01:34:41Z",
-  "date": "2026-12-26T05:36:37Z",
-  "download": "https://github.com/polemarxos/PastTint/releases/download/2.0.1/PastTint-Setup-2.0.1.exe",
+  "date": "2026-12-26T16:46:16Z",
+  "download": "https://github.com/polemarxos/PastTint/releases/download/2.0.2/PastTint-Setup-2.0.2.exe",
   "downloads": 33,
-  "downloadsLatest": 4,
-  "file": "PastTint-Setup-2.0.1.exe",
+  "downloadsLatest": 0,
+  "file": "PastTint-Setup-2.0.2.exe",
   "first": "2026-12-24T07:19:16Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- At the start PastTint shows the files that earlier versions downloaded and that are no longer needed (about 1.2 GB), and deletes them when you agree.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- The settings have a choice of AI model: the default for the graphics card (Qwen-Image Edit 2511 from 12 GB), or the lighter Qwen-Image 2.1.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/PastTint/releases/tag/2.0.1",
+  "releaseUrl": "https://github.com/polemarxos/PastTint/releases/tag/2.0.2",
   "screenshots": [
    "docs/screenshots/before-after.png",
    "docs/screenshots/original-brush.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 44280177,
+  "size": 44279902,
   "stars": 0,
-  "version": "2.0.1",
+  "version": "2.0.2",
   "versions": [
+   {
+    "d": "2026-12-26T16:46:16Z",
+    "n": 0,
+    "v": "2.0.2"
+   },
    {
     "d": "2026-12-26T05:36:37Z",
     "n": 4,
@@ -4502,8 +4512,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T16:11:18Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.14.35/Spellgrave-Windows.zip",
-  "downloads": 54,
-  "downloadsLatest": 0,
+  "downloads": 58,
+  "downloadsLatest": 4,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4527,7 +4537,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:11:18Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.14.35"
    },
    {
@@ -4596,8 +4606,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T16:11:18Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.14.35/Spellgrave.apk",
-  "downloads": 54,
-  "downloadsLatest": 0,
+  "downloads": 58,
+  "downloadsLatest": 4,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4621,7 +4631,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:11:18Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.14.35"
    },
    {
