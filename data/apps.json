@@ -596,14 +596,14 @@
         "en": "Zoom into a spot of a photo and get it clean."
       },
       "description": {
-        "el": "Σέρνεις ένα πλαίσιο γύρω από το σημείο που σε ενδιαφέρει και το ZoomClear το μεγεθύνει 2, 4 ή 8 φορές και το καθαρίζει από θόρυβο και θόλωμα. Διαλέγεις από τη Γρήγορη ως την Άψογη ποιότητα. Όλα γίνονται στον υπολογιστή σου. Για τις καλύτερες ποιότητες θέλει κάρτα γραφικών και κατεβάζει μία φορά έως 22 GB μοντέλα, ανάλογα με τη μνήμη της κάρτας. Όπου η φωτογραφία δεν έχει λεπτομέρεια, το AI μαντεύει, γι' αυτό μην εμπιστεύεσαι γράμματα, αριθμούς και πρόσωπα που δεν φαίνονταν πριν.",
-        "en": "Drag a frame around the spot you care about and ZoomClear makes it 2, 4 or 8 times larger and removes noise and blur. Choose from Fast to Flawless. Everything happens on your computer. The better qualities need a graphics card and download up to 22 GB of models once, depending on the card's memory. Where the photo has no detail the AI guesses, so don't trust letters, numbers or faces that could not be seen before."
+        "el": "Σέρνεις ένα πλαίσιο γύρω από το σημείο που σε ενδιαφέρει και το ZoomClear το μεγεθύνει 2, 4 ή 8 φορές και το καθαρίζει από θόρυβο και θόλωμα. Ένα μοντέλο Qwen-Image σχεδιάζει τη λεπτομέρεια που λείπει και το SeedVR2 τη μεγεθύνει. Το μοντέλο διαλέγεται αυτόματα από τη μνήμη της κάρτας γραφικών, ή το διαλέγεις εσύ. Όλα γίνονται στον υπολογιστή σου. Θέλει κάρτα γραφικών με 8 GB ή περισσότερα, αλλιώς είναι πολύ αργό, και κατεβάζει μία φορά 17 έως 35 GB μοντέλα. Όσα έχεις ήδη στο LocalMind ή στο PastTint δεν τα ξανακατεβάζει. Όπου η φωτογραφία δεν έχει λεπτομέρεια, το AI μαντεύει, γι' αυτό μην εμπιστεύεσαι γράμματα, αριθμούς και πρόσωπα που δεν φαίνονταν πριν.",
+        "en": "Drag a frame around the spot you care about and ZoomClear makes it 2, 4 or 8 times larger and removes noise and blur. A Qwen-Image model draws the missing detail and SeedVR2 enlarges it. The model is chosen by the memory of your graphics card, or by you. Everything happens on your computer. It needs a graphics card with 8 GB or more, otherwise it is very slow, and downloads 17 to 35 GB of models once. What you already have in LocalMind or PastTint is not downloaded again. Where the photo has no detail the AI guesses, so don't trust letters, numbers or faces that could not be seen before."
       },
       "features": {
         "el": [
           "Μεγέθυνση 2×, 4× και 8×",
-          "Τέσσερις ποιότητες, από δευτερόλεπτα μέχρι περίπου ένα λεπτό σε κάρτα 16 GB",
-          "Βρίσκει και καθαρίζει τα πρόσωπα",
+          "Διαλέγει μόνο του το μοντέλο AI που ταιριάζει στην κάρτα σου",
+          "Χρησιμοποιεί και τα LoRA που έχεις στο LocalMind ή στο PastTint",
           "Πριν και μετά με μια γραμμή που σύρεις",
           "Βάζει το καθαρό σημείο πίσω στη φωτογραφία",
           "Χρήση από το κινητό με έναν κωδικό QR",
@@ -611,8 +611,8 @@
         ],
         "en": [
           "Enlarges 2×, 4× and 8×",
-          "Four qualities, from seconds to about a minute on a 16 GB card",
-          "Finds and clears up faces",
+          "Picks the AI model that suits your graphics card",
+          "Can use LoRAs you have in LocalMind or PastTint",
           "Before and after with a line you drag",
           "Puts the clean spot back into the photo",
           "Use it from your phone with a QR code",
