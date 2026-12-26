@@ -4442,6 +4442,15 @@
  ],
  "light-out-patient-zero": [
   {
+   "d": "2026-12-26T20:43:31Z",
+   "file": "LightsOut-Windows-Setup.exe",
+   "notes": "> **Beta, with a save wipe.** The game is still being tested. **This update erases your progress, and so will every update until the beta ends:** open strains, legacy, achievements, best scores and the unfinished game. Language and sound settings stay.\n>\n> **Beta, με διαγραφή προόδου.** Το παιχνίδι είναι ακόμα σε δοκιμή. **Αυτή η ενημέρωση σβήνει την πρόοδό σου, και το ίδιο θα κάνει κάθε ενημέρωση μέχρι να τελειώσει η beta:** στελέχη που άνοιξες, κληρονομιά, επιτεύγματα, ρεκόρ και την παρτίδα στη μέση. Η γλώσσα και οι ρυθμίσεις ήχου μένουν.\n\n### New in 1.1\n- **Legacy:** every win opens one of 50 perks at random. Put 4 of them on your DNA; they work for every strain. All 50 are real things from biology and medicine, each with its source.\n- **Detection:** a yellow bar shows how close the doctors are to finding you, and why. After that it shows the world's alarm.\n- **Beta:** a badge on the title and a note after each update.\n\n### Νέα στην 1.1\n- **Κληρονομιά:** κάθε νίκη ανοίγει ένα τυχαίο από 50 perks. Βάζεις 4 στο DNA και ισχύουν για όλα τα στελέχη. Και τα 50 είναι υπαρκτά, με την πηγή τους.\n- **Ανίχνευση:** μια κίτρινη μπάρα δείχνει πόσο κοντά είναι οι γιατροί να σε βρουν, και γιατί. Μετά δείχνει τον συναγερμό του κόσμου.\n- **Beta:** σήμα στην αρχική και μήνυμα μετά από κάθε ενημέρωση.\n\n### The game\n**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ads, no account, plays offline\n\n### Download\n- **Android 8 or newer:** `LightsOut-Android.apk`\n- **Windows 10 or 11 (64-bit):** `LightsOut-Windows-Setup.exe`, or `LightsOut-Windows-Portable.zip` without installation\n- `LightsOut-GooglePlay.aab` is only for uploading to Google Play\n\nWindows may say \"Windows protected your PC\", because the program has no paid certificate. Choose **More info**, then **Run anyway**.\n\n---\n\n**Ελληνικά:** Παιχνίδι στρατηγικής και τρόμου. Εσύ είσαι η αρρώστια. Για Android κατέβασε το `LightsOut-Android.apk`. Για Windows το `LightsOut-Windows-Setup.exe`. Αν τα Windows δείξουν προειδοποίηση, πάτα «Περισσότερες πληροφορίες» και μετά ",
+   "pre": false,
+   "size": 122943683,
+   "url": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.1.0/LightsOut-Windows-Setup.exe",
+   "v": "v1.1.0"
+  },
+  {
    "d": "2026-12-26T19:36:28Z",
    "file": "LightsOut-Windows-Setup.exe",
    "notes": "**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ads, no account, plays offline\n\n### Download\n- **Android 8 or newer:** `LightsOut-Android.apk`\n- **Windows 10 or 11 (64-bit):** `LightsOut-Windows-Setup.exe`, or `LightsOut-Windows-Portable.zip` without installation\n- `LightsOut-GooglePlay.aab` is only for uploading to Google Play\n\nWindows may say \"Windows protected your PC\", because the program has no paid certificate. Choose **More info**, then **Run anyway**.\n\n---\n\n**Ελληνικά:** Παιχνίδι στρατηγικής και τρόμου. Εσύ είσαι η αρρώστια. Για Android κατέβασε το `LightsOut-Android.apk`. Για Windows το `LightsOut-Windows-Setup.exe`. Αν τα Windows δείξουν προειδοποίηση, πάτα «Περισσότερες πληροφορίες» και μετά «Εκτέλεση».",
@@ -6759,6 +6768,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-26T20:51:39Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 0.15: The Last Ferry\n\n**A fifth map**\n- The Last Ferry: an old harbour at night, where the dead wait for a boat that does not come. It is the hardest map in the game\n- Lantern Crabs that come in groups, Drowned Sailors and Fog Ghosts\n- Two mini-bosses: The Harbour Master and Old Lanternback\n- A new boss, The Ferrywoman, with six attacks and her own entrance\n- Two new animated story chapters, and new music for the map and its boss\n- Three new achievements\n\n**Fairer heroes**\n- The Mage, the Rogue, the Monk and the Engineer are stronger\n- 17 weak skill paths do more\n\n**Story**\n- While the beta lasts, you can read every chapter in the Collection\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 96208550,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.15.37/Spellgrave-Windows.zip",
+   "v": "v0.15.37"
+  },
+  {
    "d": "2026-12-26T16:11:18Z",
    "file": "Spellgrave-Windows.zip",
    "notes": "# Spellgrave 0.14: everything is open in the beta\n\n**While the beta lasts, you can try the whole game at once**\n- All twelve heroes are unlocked\n- All 1,344 items are in your inventory\n- Your souls and your Gravedust never run out: raise items to level 50 and buy every upgrade\n- All four maps, every difficulty down to Abyss 10 and all charms are open\n- The story still waits for real wins: break the three seals to reach the First Mage\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay.\n\n**Smaller things**\n- The Windows download is about half as big as in 0.13\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
@@ -6877,6 +6895,15 @@
   }
  ],
  "spellgrave-android": [
+  {
+   "d": "2026-12-26T20:51:39Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 0.15: The Last Ferry\n\n**A fifth map**\n- The Last Ferry: an old harbour at night, where the dead wait for a boat that does not come. It is the hardest map in the game\n- Lantern Crabs that come in groups, Drowned Sailors and Fog Ghosts\n- Two mini-bosses: The Harbour Master and Old Lanternback\n- A new boss, The Ferrywoman, with six attacks and her own entrance\n- Two new animated story chapters, and new music for the map and its boss\n- Three new achievements\n\n**Fairer heroes**\n- The Mage, the Rogue, the Monk and the Engineer are stronger\n- 17 weak skill paths do more\n\n**Story**\n- While the beta lasts, you can read every chapter in the Collection\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 77517754,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.15.37/Spellgrave.apk",
+   "v": "v0.15.37"
+  },
   {
    "d": "2026-12-26T16:11:18Z",
    "file": "Spellgrave.apk",
