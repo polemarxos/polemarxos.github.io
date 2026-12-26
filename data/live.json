@@ -674,8 +674,8 @@
   "created": "2026-12-24T00:24:27Z",
   "date": "2026-12-26T21:59:53Z",
   "download": "https://github.com/polemarxos/BandApart/releases/download/1.1.0/BandApart-Setup-1.1.0.exe",
-  "downloads": 11,
-  "downloadsLatest": 0,
+  "downloads": 20,
+  "downloadsLatest": 9,
   "file": "BandApart-Setup-1.1.0.exe",
   "first": "2026-12-25T12:27:47Z",
   "forks": 0,
@@ -698,7 +698,7 @@
   "versions": [
    {
     "d": "2026-12-26T21:59:53Z",
-    "n": 0,
+    "n": 9,
     "v": "1.1.0"
    },
    {
@@ -970,22 +970,32 @@
  },
  "cinescout": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-26T01:51:28Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.3/CineScout-Setup-1.14.3.exe",
-  "downloads": 257,
-  "downloadsLatest": 30,
-  "file": "CineScout-Setup-1.14.3.exe",
+  "date": "2026-12-26T22:49:41Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.5/CineScout-Setup-1.14.5.exe",
+  "downloads": 295,
+  "downloadsLatest": 17,
+  "file": "CineScout-Setup-1.14.5.exe",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Windows: Settings → Folder for streaming. The video that you watch is now written in the temp folder of Windows, or in any folder that you choose, for example on another drive. Before, it was always next to the program. If the chosen drive is missing, the temp folder is used and the player says so.\n- While watching, the button for the audio lists only the audio tracks of the video. On a TV it opened the list of the subtitles, with the audio far below. Down still opens both together.\n- The line that turned the sound off is gone from that list, on Windows and Android.",
+  "notes": "- Indexers that don't work are named in the search, on Windows and Android. Before, they counted as answered.\n- A slow indexer no longer delays the further tries when nothing was found: each indexer goes on at its own speed.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.3",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.5",
   "screenshots": [],
-  "size": 91531071,
+  "size": 91534932,
   "stars": 0,
-  "version": "v1.14.3",
+  "version": "v1.14.5",
   "versions": [
+   {
+    "d": "2026-12-26T22:49:41Z",
+    "n": 17,
+    "v": "v1.14.5"
+   },
+   {
+    "d": "2026-12-26T22:09:22Z",
+    "n": 19,
+    "v": "v1.14.4"
+   },
    {
     "d": "2026-12-26T01:51:28Z",
     "n": 30,
@@ -1033,7 +1043,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 21,
+    "n": 23,
     "v": "v1.10.0"
    },
    {
@@ -1045,22 +1055,32 @@
  },
  "cinescout-android": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-26T01:51:28Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.3/CineScout.apk",
-  "downloads": 257,
-  "downloadsLatest": 30,
+  "date": "2026-12-26T22:49:41Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.5/CineScout.apk",
+  "downloads": 295,
+  "downloadsLatest": 17,
   "file": "CineScout.apk",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Windows: Settings → Folder for streaming. The video that you watch is now written in the temp folder of Windows, or in any folder that you choose, for example on another drive. Before, it was always next to the program. If the chosen drive is missing, the temp folder is used and the player says so.\n- While watching, the button for the audio lists only the audio tracks of the video. On a TV it opened the list of the subtitles, with the audio far below. Down still opens both together.\n- The line that turned the sound off is gone from that list, on Windows and Android.",
+  "notes": "- Indexers that don't work are named in the search, on Windows and Android. Before, they counted as answered.\n- A slow indexer no longer delays the further tries when nothing was found: each indexer goes on at its own speed.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.3",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.5",
   "screenshots": [],
-  "size": 63811824,
+  "size": 63816356,
   "stars": 0,
-  "version": "v1.14.3",
+  "version": "v1.14.5",
   "versions": [
+   {
+    "d": "2026-12-26T22:49:41Z",
+    "n": 17,
+    "v": "v1.14.5"
+   },
+   {
+    "d": "2026-12-26T22:09:22Z",
+    "n": 19,
+    "v": "v1.14.4"
+   },
    {
     "d": "2026-12-26T01:51:28Z",
     "n": 30,
@@ -1108,7 +1128,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 21,
+    "n": 23,
     "v": "v1.10.0"
    },
    {
@@ -1626,8 +1646,8 @@
   "created": "2026-12-15T10:00:23Z",
   "date": "2026-12-26T11:50:27Z",
   "download": "https://github.com/polemarxos/Android-Eortologio/releases/download/v1.10.2/Eortologio.apk",
-  "downloads": 61,
-  "downloadsLatest": 9,
+  "downloads": 63,
+  "downloadsLatest": 11,
   "file": "Eortologio.apk",
   "first": "2026-12-15T10:50:06Z",
   "forks": 0,
@@ -1647,7 +1667,7 @@
   "versions": [
    {
     "d": "2026-12-26T11:50:27Z",
-    "n": 9,
+    "n": 11,
     "v": "v1.10.2"
    },
    {
@@ -2189,8 +2209,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 69,
-  "downloadsLatest": 30,
+  "downloads": 70,
+  "downloadsLatest": 31,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2205,7 +2225,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 30,
+    "n": 31,
     "v": "1.0.3"
    },
    {
@@ -2224,8 +2244,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 69,
-  "downloadsLatest": 30,
+  "downloads": 70,
+  "downloadsLatest": 31,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2240,7 +2260,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 30,
+    "n": 31,
     "v": "1.0.3"
    },
    {
@@ -2863,8 +2883,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-26T21:09:05Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.1.1/LightsOut-Windows-Setup.exe",
-  "downloads": 13,
-  "downloadsLatest": 4,
+  "downloads": 14,
+  "downloadsLatest": 5,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2888,7 +2908,7 @@
   "versions": [
    {
     "d": "2026-12-26T21:09:05Z",
-    "n": 4,
+    "n": 5,
     "v": "v1.1.1"
    },
    {
@@ -2907,8 +2927,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-26T21:09:05Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.1.1/LightsOut-Android.apk",
-  "downloads": 13,
-  "downloadsLatest": 4,
+  "downloads": 14,
+  "downloadsLatest": 5,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2932,7 +2952,7 @@
   "versions": [
    {
     "d": "2026-12-26T21:09:05Z",
-    "n": 4,
+    "n": 5,
     "v": "v1.1.1"
    },
    {
@@ -2949,25 +2969,30 @@
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-26T19:05:54Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.31.1/LocalMind-x64-Setup-2.31.1.exe",
-  "downloads": 101,
-  "downloadsLatest": 5,
-  "file": "LocalMind-x64-Setup-2.31.1.exe",
+  "date": "2026-12-26T22:57:58Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.32.0/LocalMind-x64-Setup-2.32.0.exe",
+  "downloads": 104,
+  "downloadsLatest": 3,
+  "file": "LocalMind-x64-Setup-2.32.0.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Changed: Music videos with MiniMax H3 (Ref2VA and its merges): your pictures go straight into the clips\n- Changed: \"She sings and dances\" is shown\n- Changed: Music videos are made faster: first every scene's picture, then every clip\n- Changed: The time estimate learns your PC's real speed\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.31.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- New: 🎤 Music videos with lip sync\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.32.0/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.31.1",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.32.0",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76484915,
+  "size": 76493045,
   "stars": 0,
-  "version": "v2.31.1",
+  "version": "v2.32.0",
   "versions": [
+   {
+    "d": "2026-12-26T22:57:58Z",
+    "n": 3,
+    "v": "v2.32.0"
+   },
    {
     "d": "2026-12-26T19:05:54Z",
     "n": 5,
@@ -4289,6 +4314,40 @@
    }
   ]
  },
+ "scanleaf": {
+  "created": "2026-12-24T01:29:22Z",
+  "date": "2026-12-26T23:11:40Z",
+  "download": "https://github.com/polemarxos/Android-ScanLeaf/releases/download/v1.0.0/ScanLeaf.apk",
+  "downloads": 4,
+  "downloadsLatest": 4,
+  "file": "ScanLeaf.apk",
+  "first": "2026-12-26T23:11:40Z",
+  "forks": 0,
+  "issues": 0,
+  "minSdk": 29,
+  "notes": "## What's new\n- Scan pages with the camera: the edges are found live, you press the button\n- A small neural network on the phone recognises the page, whatever it lies on: a crumpled blanket, a pattern, a dark or a white table. No photo leaves the phone\n- Pages are made flat and get their real shape; corners can be moved by hand with a magnifier\n- Looks: original, no shadows, clean, grey, black and white\n- ID card: both sides on one A4 page, in real size\n- Book: one photo becomes two pages, divided at the fold however the phone is held, also for thin booklets where the fold hardly shows\n- Curved lines are made straight: books near the fold, folded letters, paper that does not lie flat; can be switched off for each page\n- Tap on the live picture to choose what to scan: one sheet, a card, a picture; tap again for the next shape there\n- Thick books: every page gets its own outline, and the leaves below that stick out at the side are cut off\n- Comics: bent pages are made straight along the frames of the pictures, and the clean look keeps their light\n- Reflections on glossy paper are taken out of the photo: for every page (button in the camera) or later for one page (page menu); can be undone. A second photo from a slightly different angle also brings back words that the shine had burnt white\n- Enhanced look: stronger colours and detail; Clean makes print sharper too\n- Automatic photo can be switched on: it focuses on the page first and keeps the sharper of two photos\n- Table that shows at bent edges and round corners of the paper is removed\n- The live outline stays calm: grain, a thumb on the edge or a blurred picture do not make it jump\n- The edges of a page are found on patterned tablecloths, planks and carpets too\n- Comics and magazines: panels and black boxes are not taken for pages, and their colours are kept\n- Several pages in one photo: each sheet becomes its own page; \"Split in two\" for sheets that touch\n- Reads the text of the pages on the phone (30 languages, downloaded when needed): search, copy, and PDFs with searchable text\n- Signatures: draw once, put on any page, turn and resize\n- Folders, search in titles and text, merge documents, move pages to a new document, drag to change the order\n- PDF, pictures or text; three qualities; A4, Letter or as scanned; password (AES-256)\n- PDF tools: merge, split, add or remove a password, open a PDF to edit its pages\n- App lock with fingerprint or the phone's PIN\n- Backup and restore in one zip file\n- Greek and English, light and dark theme\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-ScanLeaf/releases/tag/v1.0.0",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png",
+   "store/screenshots/4.png",
+   "store/screenshots/5.png",
+   "store/screenshots/6.png",
+   "store/screenshots/7.png"
+  ],
+  "size": 37785280,
+  "stars": 0,
+  "version": "v1.0.0",
+  "versions": [
+   {
+    "d": "2026-12-26T23:11:40Z",
+    "n": 4,
+    "v": "v1.0.0"
+   }
+  ]
+ },
  "secure-browsing": {
   "created": "2026-12-19T19:42:13Z",
   "date": "2026-12-22T10:17:49Z",
@@ -4661,8 +4720,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T20:51:39Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.15.37/Spellgrave-Windows.zip",
-  "downloads": 67,
-  "downloadsLatest": 4,
+  "downloads": 69,
+  "downloadsLatest": 6,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4686,7 +4745,7 @@
   "versions": [
    {
     "d": "2026-12-26T20:51:39Z",
-    "n": 4,
+    "n": 6,
     "v": "v0.15.37"
    },
    {
@@ -4760,8 +4819,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T20:51:39Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.15.37/Spellgrave.apk",
-  "downloads": 67,
-  "downloadsLatest": 4,
+  "downloads": 69,
+  "downloadsLatest": 6,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4785,7 +4844,7 @@
   "versions": [
    {
     "d": "2026-12-26T20:51:39Z",
-    "n": 4,
+    "n": 6,
     "v": "v0.15.37"
    },
    {
