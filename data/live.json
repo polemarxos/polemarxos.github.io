@@ -2353,8 +2353,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-26T04:33:27Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.4.0/GyrosOfTheWorld.apk",
-  "downloads": 105,
-  "downloadsLatest": 0,
+  "downloads": 107,
+  "downloadsLatest": 2,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2379,7 +2379,7 @@
   "versions": [
    {
     "d": "2026-12-26T04:33:27Z",
-    "n": 0,
+    "n": 2,
     "v": "v1.4.0"
    },
    {
@@ -3818,27 +3818,31 @@
  },
  "pasttint": {
   "created": "2026-12-24T01:34:41Z",
-  "date": "2026-12-25T18:32:29Z",
-  "download": "https://github.com/polemarxos/PastTint/releases/download/1.2.1/PastTint-Setup-1.2.1.exe",
+  "date": "2026-12-26T05:04:31Z",
+  "download": "https://github.com/polemarxos/PastTint/releases/download/2.0.0/PastTint-Setup-2.0.0.exe",
   "downloads": 25,
-  "downloadsLatest": 6,
-  "file": "PastTint-Setup-1.2.1.exe",
+  "downloadsLatest": 0,
+  "file": "PastTint-Setup-2.0.0.exe",
   "first": "2026-12-24T07:19:16Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Photos covered with cracks no longer lose the people in them. The repair marked so much around every crack that it filled in most of the picture; now each crack is repaired by itself, at double size for small photos.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- New way to restore: Qwen-Image Edit 2511 (Qwen-Image 2.1 on cards with less than 12 GB) looks at the whole photo and draws it again. No smudges, half-filled tears or patchy colours. The old step-by-step repair is gone.\n- A brush brings back the original wherever the AI changed something it should not have.\n- \"Another version\" draws the same photo once more, a little differently.\n- Models and engine of LocalMind and ZoomClear are used from their folders, with CUDA 13 on RTX 50 cards.\n- The Lightning LoRA (few steps) can be switched off in the settings: slower, with the full number of steps.\n- Shows how much graphics memory and RAM is in use, and the most that a restoration needed.\n- Needs a graphics card with 6 GB of memory or more.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/PastTint/releases/tag/1.2.1",
+  "releaseUrl": "https://github.com/polemarxos/PastTint/releases/tag/2.0.0",
   "screenshots": [
-   "docs/screenshots/1-before-after.png",
-   "docs/screenshots/2-street.png",
-   "docs/screenshots/3-repair.png",
-   "docs/screenshots/4-crop.png"
+   "docs/screenshots/before-after.png",
+   "docs/screenshots/original-brush.png",
+   "docs/screenshots/settings.png"
   ],
-  "size": 44654498,
+  "size": 44276036,
   "stars": 0,
-  "version": "1.2.1",
+  "version": "2.0.0",
   "versions": [
+   {
+    "d": "2026-12-26T05:04:31Z",
+    "n": 0,
+    "v": "2.0.0"
+   },
    {
     "d": "2026-12-25T18:32:29Z",
     "n": 6,
@@ -4416,17 +4420,17 @@
  },
  "spellgrave": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-26T03:15:47Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.9.25/Spellgrave-Windows.zip",
+  "date": "2026-12-26T05:05:23Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.10.27/Spellgrave-Windows.zip",
   "downloads": 34,
-  "downloadsLatest": 5,
+  "downloadsLatest": 0,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.9: the First Mage's Tower\n\n**A fourth map: The First Mage's Tower**\n- A round hall full of books, candles and purple carpets. It opens when you win on The Ember Forge. If you have won there before, it is open already\n- New enemies: Ghost Apprentices, who never left their lessons, and Empty Armour with nobody inside\n- New mini-bosses: **The Dark Teacher**, who vanishes and comes back behind you, and **The Hollow Captain** with his blue fire\n- New boss: **The Runaway**, with wings of torn pages. Every line he reads is an attack\n- The hardest map so far, with the most souls. Two Epic sets of every hero drop more often there\n\n**The story moves**\n- The story at the start is now animated, with the heroes and places of the game\n- Two new animated chapters tell of the fourth pupil and the first page. The last one comes only after the First Mage is at rest\n- You can watch them again in the Collection\n\n**Also new**\n- 3 new achievements, and 5 new enemies in the Collection\n- The daily run can now take you to the tower\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 0.10: Greek\n\n**The whole game in Greek**\n- Everything is translated: menus, heroes, skills, enemies, maps, gear, relics, events and the story\n- The game follows the language of your computer or phone. You can also choose English or Greek yourself in Settings, under Language\n- In a game with friends, everyone sees his own language\n\n**Also new**\n- The pause list has room for long skill descriptions\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.9.25",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.10.27",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4437,10 +4441,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 94724378,
+  "size": 94908927,
   "stars": 0,
-  "version": "v0.9.25",
+  "version": "v0.10.27",
   "versions": [
+   {
+    "d": "2026-12-26T05:05:23Z",
+    "n": 0,
+    "v": "v0.10.27"
+   },
    {
     "d": "2026-12-26T03:15:47Z",
     "n": 5,
@@ -4485,17 +4494,17 @@
  },
  "spellgrave-android": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-26T03:15:47Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.9.25/Spellgrave.apk",
+  "date": "2026-12-26T05:05:23Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.10.27/Spellgrave.apk",
   "downloads": 34,
-  "downloadsLatest": 5,
+  "downloadsLatest": 0,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.9: the First Mage's Tower\n\n**A fourth map: The First Mage's Tower**\n- A round hall full of books, candles and purple carpets. It opens when you win on The Ember Forge. If you have won there before, it is open already\n- New enemies: Ghost Apprentices, who never left their lessons, and Empty Armour with nobody inside\n- New mini-bosses: **The Dark Teacher**, who vanishes and comes back behind you, and **The Hollow Captain** with his blue fire\n- New boss: **The Runaway**, with wings of torn pages. Every line he reads is an attack\n- The hardest map so far, with the most souls. Two Epic sets of every hero drop more often there\n\n**The story moves**\n- The story at the start is now animated, with the heroes and places of the game\n- Two new animated chapters tell of the fourth pupil and the first page. The last one comes only after the First Mage is at rest\n- You can watch them again in the Collection\n\n**Also new**\n- 3 new achievements, and 5 new enemies in the Collection\n- The daily run can now take you to the tower\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 0.10: Greek\n\n**The whole game in Greek**\n- Everything is translated: menus, heroes, skills, enemies, maps, gear, relics, events and the story\n- The game follows the language of your computer or phone. You can also choose English or Greek yourself in Settings, under Language\n- In a game with friends, everyone sees his own language\n\n**Also new**\n- The pause list has room for long skill descriptions\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.9.25",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.10.27",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4506,10 +4515,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 77820505,
+  "size": 78038599,
   "stars": 0,
-  "version": "v0.9.25",
+  "version": "v0.10.27",
   "versions": [
+   {
+    "d": "2026-12-26T05:05:23Z",
+    "n": 0,
+    "v": "v0.10.27"
+   },
    {
     "d": "2026-12-26T03:15:47Z",
     "n": 5,
