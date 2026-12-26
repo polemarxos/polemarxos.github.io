@@ -410,8 +410,8 @@
   "created": "2026-12-14T23:43:05Z",
   "date": "2026-12-25T11:47:50Z",
   "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.8/Aspida.apk",
-  "downloads": 262,
-  "downloadsLatest": 10,
+  "downloads": 273,
+  "downloadsLatest": 21,
   "file": "Aspida.apk",
   "first": "2026-12-15T00:27:51Z",
   "forks": 0,
@@ -431,7 +431,7 @@
   "versions": [
    {
     "d": "2026-12-25T11:47:50Z",
-    "n": 10,
+    "n": 21,
     "v": "v1.6.8"
    },
    {
@@ -972,8 +972,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-26T22:49:41Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.5/CineScout-Setup-1.14.5.exe",
-  "downloads": 295,
-  "downloadsLatest": 17,
+  "downloads": 297,
+  "downloadsLatest": 19,
   "file": "CineScout-Setup-1.14.5.exe",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -988,7 +988,7 @@
   "versions": [
    {
     "d": "2026-12-26T22:49:41Z",
-    "n": 17,
+    "n": 19,
     "v": "v1.14.5"
    },
    {
@@ -1057,8 +1057,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-26T22:49:41Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.5/CineScout.apk",
-  "downloads": 295,
-  "downloadsLatest": 17,
+  "downloads": 297,
+  "downloadsLatest": 19,
   "file": "CineScout.apk",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -1073,7 +1073,7 @@
   "versions": [
    {
     "d": "2026-12-26T22:49:41Z",
-    "n": 17,
+    "n": 19,
     "v": "v1.14.5"
    },
    {
