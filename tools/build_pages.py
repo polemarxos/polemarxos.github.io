@@ -504,6 +504,7 @@ def inline_md(s):
 
 def notes_html(md):
     """The small part of Markdown that release notes use: headings, lists, bold, code, links."""
+    md = re.sub(r"<img\b[^>]*>|!\[[^\]]*\]\([^)]*\)", "", md)  # the page shows the pictures itself
     out, items, para = [], [], []
 
     def flush():
