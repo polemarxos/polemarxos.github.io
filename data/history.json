@@ -5758,6 +5758,15 @@
  ],
  "pasttint": [
   {
+   "d": "2026-12-26T05:36:37Z",
+   "file": "PastTint-Setup-2.0.1.exe",
+   "notes": "- At the start PastTint shows the files that earlier versions downloaded and that are no longer needed (about 1.2 GB), and deletes them when you agree.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 44280177,
+   "url": "https://github.com/polemarxos/PastTint/releases/download/2.0.1/PastTint-Setup-2.0.1.exe",
+   "v": "2.0.1"
+  },
+  {
    "d": "2026-12-26T05:04:31Z",
    "file": "PastTint-Setup-2.0.0.exe",
    "notes": "- New way to restore: Qwen-Image Edit 2511 (Qwen-Image 2.1 on cards with less than 12 GB) looks at the whole photo and draws it again. No smudges, half-filled tears or patchy colours. The old step-by-step repair is gone.\n- A brush brings back the original wherever the AI changed something it should not have.\n- \"Another version\" draws the same photo once more, a little differently.\n- Models and engine of LocalMind and ZoomClear are used from their folders, with CUDA 13 on RTX 50 cards.\n- The Lightning LoRA (few steps) can be switched off in the settings: slower, with the full number of steps.\n- Shows how much graphics memory and RAM is in use, and the most that a restoration needed.\n- Needs a graphics card with 6 GB of memory or more.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
@@ -6949,6 +6958,15 @@
   }
  ],
  "zoomclear": [
+  {
+   "d": "2026-12-26T05:36:37Z",
+   "file": "ZoomClear-Setup-1.1.1.exe",
+   "notes": "- A window at the start lists the files that ZoomClear downloaded and no longer needs, with their sizes. You choose which ones to delete; nothing is deleted without asking. Later you find it in Settings > Old files.\n\n---\n\n**Download:** `ZoomClear-Setup-<version>.exe` (installer, recommended) or `ZoomClear-win-x64.zip` - unzip and run `ZoomClear.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 68190121,
+   "url": "https://github.com/polemarxos/ZoomClear/releases/download/1.1.1/ZoomClear-Setup-1.1.1.exe",
+   "v": "1.1.1"
+  },
   {
    "d": "2026-12-26T03:17:36Z",
    "file": "ZoomClear-Setup-1.1.0.exe",

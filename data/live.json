@@ -2353,8 +2353,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-26T04:33:27Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.4.0/GyrosOfTheWorld.apk",
-  "downloads": 107,
-  "downloadsLatest": 2,
+  "downloads": 109,
+  "downloadsLatest": 4,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2379,7 +2379,7 @@
   "versions": [
    {
     "d": "2026-12-26T04:33:27Z",
-    "n": 2,
+    "n": 4,
     "v": "v1.4.0"
    },
    {
@@ -2752,7 +2752,7 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-25T22:41:23Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.30.1/LocalMind-x64-Setup-2.30.1.exe",
-  "downloads": 77,
+  "downloads": 79,
   "downloadsLatest": 3,
   "file": "LocalMind-x64-Setup-2.30.1.exe",
   "first": "2026-11-25T01:56:11Z",
@@ -2816,7 +2816,7 @@
    },
    {
     "d": "2026-11-25T01:56:11Z",
-    "n": 39,
+    "n": 41,
     "v": "engines-cuda13"
    }
   ]
@@ -3818,29 +3818,34 @@
  },
  "pasttint": {
   "created": "2026-12-24T01:34:41Z",
-  "date": "2026-12-26T05:04:31Z",
-  "download": "https://github.com/polemarxos/PastTint/releases/download/2.0.0/PastTint-Setup-2.0.0.exe",
-  "downloads": 25,
+  "date": "2026-12-26T05:36:37Z",
+  "download": "https://github.com/polemarxos/PastTint/releases/download/2.0.1/PastTint-Setup-2.0.1.exe",
+  "downloads": 29,
   "downloadsLatest": 0,
-  "file": "PastTint-Setup-2.0.0.exe",
+  "file": "PastTint-Setup-2.0.1.exe",
   "first": "2026-12-24T07:19:16Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- New way to restore: Qwen-Image Edit 2511 (Qwen-Image 2.1 on cards with less than 12 GB) looks at the whole photo and draws it again. No smudges, half-filled tears or patchy colours. The old step-by-step repair is gone.\n- A brush brings back the original wherever the AI changed something it should not have.\n- \"Another version\" draws the same photo once more, a little differently.\n- Models and engine of LocalMind and ZoomClear are used from their folders, with CUDA 13 on RTX 50 cards.\n- The Lightning LoRA (few steps) can be switched off in the settings: slower, with the full number of steps.\n- Shows how much graphics memory and RAM is in use, and the most that a restoration needed.\n- Needs a graphics card with 6 GB of memory or more.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- At the start PastTint shows the files that earlier versions downloaded and that are no longer needed (about 1.2 GB), and deletes them when you agree.\n\n---\n\n**Download:** `PastTint-Setup-<version>.exe` (installer, recommended) or `PastTint-win-x64.zip` - unzip and run `PastTint.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/PastTint/releases/tag/2.0.0",
+  "releaseUrl": "https://github.com/polemarxos/PastTint/releases/tag/2.0.1",
   "screenshots": [
    "docs/screenshots/before-after.png",
    "docs/screenshots/original-brush.png",
    "docs/screenshots/settings.png"
   ],
-  "size": 44276036,
+  "size": 44280177,
   "stars": 0,
-  "version": "2.0.0",
+  "version": "2.0.1",
   "versions": [
    {
-    "d": "2026-12-26T05:04:31Z",
+    "d": "2026-12-26T05:36:37Z",
     "n": 0,
+    "v": "2.0.1"
+   },
+   {
+    "d": "2026-12-26T05:04:31Z",
+    "n": 4,
     "v": "2.0.0"
    },
    {
@@ -4422,8 +4427,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T05:05:23Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.10.27/Spellgrave-Windows.zip",
-  "downloads": 34,
-  "downloadsLatest": 0,
+  "downloads": 38,
+  "downloadsLatest": 4,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4447,7 +4452,7 @@
   "versions": [
    {
     "d": "2026-12-26T05:05:23Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.10.27"
    },
    {
@@ -4496,8 +4501,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-26T05:05:23Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.10.27/Spellgrave.apk",
-  "downloads": 34,
-  "downloadsLatest": 0,
+  "downloads": 38,
+  "downloadsLatest": 4,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4521,7 +4526,7 @@
   "versions": [
    {
     "d": "2026-12-26T05:05:23Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.10.27"
    },
    {
@@ -4761,17 +4766,17 @@
  },
  "zoomclear": {
   "created": "2026-12-25T08:14:59Z",
-  "date": "2026-12-26T03:17:36Z",
-  "download": "https://github.com/polemarxos/ZoomClear/releases/download/1.1.0/ZoomClear-Setup-1.1.0.exe",
+  "date": "2026-12-26T05:36:37Z",
+  "download": "https://github.com/polemarxos/ZoomClear/releases/download/1.1.1/ZoomClear-Setup-1.1.1.exe",
   "downloads": 9,
-  "downloadsLatest": 4,
-  "file": "ZoomClear-Setup-1.1.0.exe",
+  "downloadsLatest": 0,
+  "file": "ZoomClear-Setup-1.1.1.exe",
   "first": "2026-12-25T15:43:05Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- One way for every spot: a Qwen-Image model zooms in and draws the detail, then SeedVR2 enlarges it to the final size.\n- The model that draws follows the memory of the graphics card: Qwen-Image Edit 2511 (8 steps) from 16 GB, Qwen-Image 2.1 (4 steps) below. You can also choose it yourself. Both are the official models in INT8 and replace Noct Q V4.\n- Choose \"No LoRA\" or a LoRA that LocalMind or PastTint already has. Only those that fit the chosen model are listed; speed LoRAs and LoRAs for adult pictures are not.\n- Files that PastTint already has (SeedVR2 and the AI engine) are used from there, as with LocalMind.\n- No more qualities to choose from: every spot gets the best one. The scale and gentle or strong stay.\n- 4xNomos8kSC, CodeFormer, YuNet and ONNX Runtime are gone. Their files are deleted from the tools folder at the first start.\n\n---\n\n**Download:** `ZoomClear-Setup-<version>.exe` (installer, recommended) or `ZoomClear-win-x64.zip` - unzip and run `ZoomClear.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- A window at the start lists the files that ZoomClear downloaded and no longer needs, with their sizes. You choose which ones to delete; nothing is deleted without asking. Later you find it in Settings > Old files.\n\n---\n\n**Download:** `ZoomClear-Setup-<version>.exe` (installer, recommended) or `ZoomClear-win-x64.zip` - unzip and run `ZoomClear.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/ZoomClear/releases/tag/1.1.0",
+  "releaseUrl": "https://github.com/polemarxos/ZoomClear/releases/tag/1.1.1",
   "screenshots": [
    "docs/screenshots/1-kingfisher.jpg",
    "docs/screenshots/2-before-after-line.png",
@@ -4780,10 +4785,15 @@
    "docs/screenshots/5-wings.jpg",
    "docs/screenshots/6-choose-the-spot.png"
   ],
-  "size": 68186799,
+  "size": 68190121,
   "stars": 0,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "versions": [
+   {
+    "d": "2026-12-26T05:36:37Z",
+    "n": 0,
+    "v": "1.1.1"
+   },
    {
     "d": "2026-12-26T03:17:36Z",
     "n": 4,
