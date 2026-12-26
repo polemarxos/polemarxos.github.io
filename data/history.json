@@ -3748,6 +3748,15 @@
  ],
  "gyros": [
   {
+   "d": "2026-12-26T06:23:27Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Οι φίλοι σου φαίνονται πια στον σωστό τόπο στον χάρτη, πάνω στην ταμπέλα του, και διορθώθηκαν δύο σπάνια λάθη στις φάρσες και στις απαντήσεις.\n\n**English:** Your friends now show at the right place on the map, on its name board, and two rare mistakes with pranks and answers are fixed.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 55542927,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.5.1/GyrosOfTheWorld.apk",
+   "v": "v1.5.1"
+  },
+  {
    "d": "2026-12-26T05:50:11Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "**Ελληνικά:** Απάντησε σε ό,τι λένε οι φίλοι για το τυλιχτό σου, διάβασε τα νέα της παρέας στην κυριακάτικη εφημερίδα και βρες όλα τα παλιά φύλλα στο νέο αρχείο. Οι φάρσες στέκονται πια εκεί που φαίνονται, πάνω από τα κουμπιά.\n\n**English:** Answer what your friends say about your wrap, read the news of the crew in the Sunday paper and find every past issue in the new archive. Pranks now stand where you can see them, above the buttons.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
@@ -6564,6 +6573,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-26T06:22:54Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 0.11: the story moves\n\n**Every chapter is animated now**\n- The Grave Caller, the Winter King and the Forge Lord tell their part in moving scenes, played by the characters of the game\n- See the three seals break and the grave open\n- The ending moves too: the last word, the first dawn, and a last scene of its own for each of the eight heroes\n- Watch every chapter that you have reached again in the Collection, under Story\n\n**Also new**\n- New pictures for the chapters in the Collection\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 93317395,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.11.29/Spellgrave-Windows.zip",
+   "v": "v0.11.29"
+  },
+  {
    "d": "2026-12-26T05:05:23Z",
    "file": "Spellgrave-Windows.zip",
    "notes": "# Spellgrave 0.10: Greek\n\n**The whole game in Greek**\n- Everything is translated: menus, heroes, skills, enemies, maps, gear, relics, events and the story\n- The game follows the language of your computer or phone. You can also choose English or Greek yourself in Settings, under Language\n- In a game with friends, everyone sees his own language\n\n**Also new**\n- The pause list has room for long skill descriptions\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
@@ -6646,6 +6664,15 @@
   }
  ],
  "spellgrave-android": [
+  {
+   "d": "2026-12-26T06:22:54Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 0.11: the story moves\n\n**Every chapter is animated now**\n- The Grave Caller, the Winter King and the Forge Lord tell their part in moving scenes, played by the characters of the game\n- See the three seals break and the grave open\n- The ending moves too: the last word, the first dawn, and a last scene of its own for each of the eight heroes\n- Watch every chapter that you have reached again in the Collection, under Story\n\n**Also new**\n- New pictures for the chapters in the Collection\n\nTo play together, all players need the same version of the game. Your progress stays.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 76466635,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.11.29/Spellgrave.apk",
+   "v": "v0.11.29"
+  },
   {
    "d": "2026-12-26T05:05:23Z",
    "file": "Spellgrave.apk",
@@ -6920,6 +6947,15 @@
   }
  ],
  "what-goes-around": [
+  {
+   "d": "2026-12-26T06:21:42Z",
+   "file": "WhatGoesAround.apk",
+   "notes": "**Ελληνικά:** Πάνω από 1.000 νέες φράσεις σε κάθε γλώσσα, περισσότερες από 1.200 συνολικά, και νέες κατηγορίες: ζώα, μία λέξη, παραμύθια, τόποι στον κόσμο, παιχνίδια και σπορ, φύση και καιρός, γιορτές, αυτά που λέμε συχνά.\n\n**English:** Over 1,000 new phrases in each language, more than 1,200 in all, and new categories: one word, fairy tale, sports and games, weather and nature, things we say all the time.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+   "pre": false,
+   "size": 836704,
+   "url": "https://github.com/polemarxos/Android-What-Goes-Around/releases/download/v0.6.0/WhatGoesAround.apk",
+   "v": "v0.6.0"
+  },
   {
    "d": "2026-12-26T00:44:35Z",
    "file": "WhatGoesAround.apk",
