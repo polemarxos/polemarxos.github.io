@@ -3820,8 +3820,8 @@
   "created": "2026-12-24T01:34:41Z",
   "date": "2026-12-26T05:36:37Z",
   "download": "https://github.com/polemarxos/PastTint/releases/download/2.0.1/PastTint-Setup-2.0.1.exe",
-  "downloads": 29,
-  "downloadsLatest": 0,
+  "downloads": 30,
+  "downloadsLatest": 1,
   "file": "PastTint-Setup-2.0.1.exe",
   "first": "2026-12-24T07:19:16Z",
   "forks": 0,
@@ -3840,7 +3840,7 @@
   "versions": [
    {
     "d": "2026-12-26T05:36:37Z",
-    "n": 0,
+    "n": 1,
     "v": "2.0.1"
    },
    {
@@ -4768,8 +4768,8 @@
   "created": "2026-12-25T08:14:59Z",
   "date": "2026-12-26T05:36:37Z",
   "download": "https://github.com/polemarxos/ZoomClear/releases/download/1.1.1/ZoomClear-Setup-1.1.1.exe",
-  "downloads": 9,
-  "downloadsLatest": 0,
+  "downloads": 10,
+  "downloadsLatest": 1,
   "file": "ZoomClear-Setup-1.1.1.exe",
   "first": "2026-12-25T15:43:05Z",
   "forks": 0,
@@ -4791,7 +4791,7 @@
   "versions": [
    {
     "d": "2026-12-26T05:36:37Z",
-    "n": 0,
+    "n": 1,
     "v": "1.1.1"
    },
    {
