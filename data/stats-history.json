@@ -273,7 +273,7 @@
   "faros": 133,
   "filerevive": 10,
   "fotogramma": 134,
-  "gyros": 109,
+  "gyros": 111,
   "highway-dodge": 69,
   "its-on-me": 7,
   "localmind": 79,
@@ -288,7 +288,7 @@
   "nipsis": 118,
   "oracle-server-dashboard": 78,
   "parkpin": 15,
-  "pasttint": 30,
+  "pasttint": 33,
   "phonevitals": 256,
   "secure-browsing": 41,
   "security-test": 6,
@@ -299,6 +299,6 @@
   "spellgrave-android": 38,
   "subtitle-machine": 79,
   "what-goes-around": 19,
-  "zoomclear": 10
+  "zoomclear": 13
  }
 }

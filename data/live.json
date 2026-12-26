@@ -1713,16 +1713,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-25T23:35:29Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.73/Evolution-Setup-0.1.73.exe",
+  "date": "2026-12-26T06:11:36Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.74/Evolution-Setup-0.1.74.exe",
   "downloads": 129,
-  "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.73.exe",
+  "downloadsLatest": 0,
+  "file": "Evolution-Setup-0.1.74.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.73",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.74",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1733,10 +1733,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138699364,
+  "size": 138707285,
   "stars": 0,
-  "version": "v0.1.73",
+  "version": "v0.1.74",
   "versions": [
+   {
+    "d": "2026-12-26T06:11:36Z",
+    "n": 0,
+    "v": "v0.1.74"
+   },
    {
     "d": "2026-12-25T23:35:29Z",
     "n": 3,
@@ -1931,11 +1936,6 @@
     "d": "2026-12-03T03:15:37Z",
     "n": 1,
     "v": "v0.1.35"
-   },
-   {
-    "d": "2026-12-02T19:37:49Z",
-    "n": 1,
-    "v": "v0.1.34"
    }
   ]
  },
@@ -2353,8 +2353,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-26T05:50:11Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.5.0/GyrosOfTheWorld.apk",
-  "downloads": 109,
-  "downloadsLatest": 0,
+  "downloads": 111,
+  "downloadsLatest": 2,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2379,7 +2379,7 @@
   "versions": [
    {
     "d": "2026-12-26T05:50:11Z",
-    "n": 0,
+    "n": 2,
     "v": "v1.5.0"
    },
    {
@@ -3825,8 +3825,8 @@
   "created": "2026-12-24T01:34:41Z",
   "date": "2026-12-26T05:36:37Z",
   "download": "https://github.com/polemarxos/PastTint/releases/download/2.0.1/PastTint-Setup-2.0.1.exe",
-  "downloads": 30,
-  "downloadsLatest": 1,
+  "downloads": 33,
+  "downloadsLatest": 4,
   "file": "PastTint-Setup-2.0.1.exe",
   "first": "2026-12-24T07:19:16Z",
   "forks": 0,
@@ -3845,7 +3845,7 @@
   "versions": [
    {
     "d": "2026-12-26T05:36:37Z",
-    "n": 1,
+    "n": 4,
     "v": "2.0.1"
    },
    {
@@ -4773,8 +4773,8 @@
   "created": "2026-12-25T08:14:59Z",
   "date": "2026-12-26T05:36:37Z",
   "download": "https://github.com/polemarxos/ZoomClear/releases/download/1.1.1/ZoomClear-Setup-1.1.1.exe",
-  "downloads": 10,
-  "downloadsLatest": 1,
+  "downloads": 13,
+  "downloadsLatest": 4,
   "file": "ZoomClear-Setup-1.1.1.exe",
   "first": "2026-12-25T15:43:05Z",
   "forks": 0,
@@ -4787,7 +4787,6 @@
    "docs/screenshots/2-before-after-line.png",
    "docs/screenshots/3-cat.jpg",
    "docs/screenshots/4-feathers.png",
-   "docs/screenshots/5-wings.jpg",
    "docs/screenshots/6-choose-the-spot.png"
   ],
   "size": 68190121,
@@ -4796,7 +4795,7 @@
   "versions": [
    {
     "d": "2026-12-26T05:36:37Z",
-    "n": 1,
+    "n": 4,
     "v": "1.1.1"
    },
    {

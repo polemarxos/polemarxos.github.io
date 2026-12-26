@@ -2597,6 +2597,15 @@
  ],
  "evolution": [
   {
+   "d": "2026-12-26T06:11:36Z",
+   "file": "Evolution-Setup-0.1.74.exe",
+   "notes": "",
+   "pre": false,
+   "size": 138707285,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.74/Evolution-Setup-0.1.74.exe",
+   "v": "v0.1.74"
+  },
+  {
    "d": "2026-12-25T23:35:29Z",
    "file": "Evolution-Setup-0.1.73.exe",
    "notes": "",
@@ -3126,15 +3135,6 @@
    "size": 168721671,
    "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.15/Evolution-Windows.zip",
    "v": "v0.1.15"
-  },
-  {
-   "d": "2026-11-28T16:35:10Z",
-   "file": "Evolution-Windows.zip",
-   "notes": "",
-   "pre": false,
-   "size": 140291254,
-   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.14/Evolution-Windows.zip",
-   "v": "v0.1.14"
   }
  ],
  "faros": [
