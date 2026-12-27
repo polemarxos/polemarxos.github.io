@@ -2898,7 +2898,6 @@
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
-  "icon": "",
   "issues": 0,
   "minSdk": 26,
   "notes": "**Beta**\n\n**Ελληνικά:** Πρώτη δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 4 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Από εδώ και πέρα ενημερώνεται μόνο του.\n\n**English:** First public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 4 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself from now on. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
@@ -4469,23 +4468,28 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2026-12-27T17:16:11Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.1.1/SandBarons-Windows.zip",
+  "date": "2026-12-27T19:18:28Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.2.2/SandBarons-Windows.zip",
   "downloads": 2,
-  "downloadsLatest": 2,
+  "downloadsLatest": 0,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
   "icon": "",
   "issues": 0,
-  "notes": "**This is a beta.** It is playable from the spoon to the sandworms, but expect bugs, and numbers may still change. Saves may not carry over to later versions.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Παίζεται από το κουταλάκι ως τα σκουλήκια, αλλά περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Ίσως κάποιο αποθηκευμένο παιχνίδι να μην περνάει στις επόμενες εκδόσεις.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is an alpha.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Beta saves open, but keep the old small desert.\n\nNew: buggy and bulldozer, worms you can name, ride and grow, wild worms that raid the base, day and night, batteries, sandstorms, four new lands with a buried city, mirrors, chips and rockets, suits and hats, real sounds and music, and an ending when the last grain is gone.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι alpha.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Τα παιχνίδια της beta ανοίγουν, αλλά κρατούν την παλιά έρημο.\n\nΝέα: μπάγκι και μπουλντόζα, σκουλήκια με όνομα που τα καβαλάς και μεγαλώνουν, άγρια σκουλήκια που χτυπούν τη βάση, μέρα και νύχτα, μπαταρίες, αμμοθύελλες, τέσσερις νέες περιοχές με θαμμένη πόλη, καθρέφτες, τσιπ και πύραυλοι, στολές και καπέλα, αληθινοί ήχοι και μουσική, και φινάλε όταν τελειώσει η άμμος.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.1.1",
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.2.2",
   "screenshots": [],
-  "size": 71357224,
+  "size": 75156162,
   "stars": 0,
-  "version": "v0.1.1",
+  "version": "v0.2.2",
   "versions": [
+   {
+    "d": "2026-12-27T19:18:28Z",
+    "n": 0,
+    "v": "v0.2.2"
+   },
    {
     "d": "2026-12-27T17:16:11Z",
     "n": 2,
@@ -4899,8 +4903,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T19:09:35Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.45/Spellgrave-Windows.zip",
-  "downloads": 91,
-  "downloadsLatest": 0,
+  "downloads": 98,
+  "downloadsLatest": 5,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4924,12 +4928,12 @@
   "versions": [
    {
     "d": "2026-12-27T19:09:35Z",
-    "n": 0,
+    "n": 5,
     "v": "v1.0.45"
    },
    {
     "d": "2026-12-27T15:39:16Z",
-    "n": 3,
+    "n": 5,
     "v": "v0.19.43"
    },
    {
@@ -5018,8 +5022,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T19:09:35Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.45/Spellgrave.apk",
-  "downloads": 91,
-  "downloadsLatest": 0,
+  "downloads": 98,
+  "downloadsLatest": 5,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5043,12 +5047,12 @@
   "versions": [
    {
     "d": "2026-12-27T19:09:35Z",
-    "n": 0,
+    "n": 5,
     "v": "v1.0.45"
    },
    {
     "d": "2026-12-27T15:39:16Z",
-    "n": 3,
+    "n": 5,
     "v": "v0.19.43"
    },
    {
