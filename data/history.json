@@ -7190,6 +7190,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-27T20:16:00Z",
+   "file": "Spellgrave-Setup-1.0.47.exe",
+   "notes": "# Spellgrave 1.0: the beta is over\n\n**New in this update: safer saves between computer and phone**\n- When you come back to the game or start a night, it looks at once whether you have played on your other device\n- If both devices have new progress you still choose one, but now the other one is kept and you can bring it back under Account\n- What you earn while the game is saving is never lost\n- Windows now has a Setup\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a room and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes in 1.0**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Setup and run it. If you prefer no installation, unzip Spellgrave-Windows.zip and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 100235745,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.47/Spellgrave-Setup-1.0.47.exe",
+   "v": "v1.0.47"
+  },
+  {
    "d": "2026-12-27T19:09:35Z",
    "file": "Spellgrave-Setup-1.0.45.exe",
    "notes": "# Spellgrave 1.0: the beta is over\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a room and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
@@ -7353,6 +7362,15 @@
   }
  ],
  "spellgrave-android": [
+  {
+   "d": "2026-12-27T20:16:00Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 1.0: the beta is over\n\n**New in this update: safer saves between computer and phone**\n- When you come back to the game or start a night, it looks at once whether you have played on your other device\n- If both devices have new progress you still choose one, but now the other one is kept and you can bring it back under Account\n- What you earn while the game is saving is never lost\n- Windows now has a Setup\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a room and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes in 1.0**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Setup and run it. If you prefer no installation, unzip Spellgrave-Windows.zip and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 84456258,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.47/Spellgrave.apk",
+   "v": "v1.0.47"
+  },
   {
    "d": "2026-12-27T19:09:35Z",
    "file": "Spellgrave.apk",
