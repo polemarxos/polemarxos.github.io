@@ -1281,7 +1281,11 @@
         "docs/screenshots/08-moon-greenhouse.jpg",
         "docs/screenshots/09-comet.jpg",
         "docs/screenshots/10-street-market.jpg",
-        "docs/screenshots/11-fireworks.jpg"
+        "docs/screenshots/11-fireworks.jpg",
+        "docs/screenshots/12-siege.jpg",
+        "docs/screenshots/13-siege-camp.jpg",
+        "docs/screenshots/14-castle.jpg",
+        "docs/screenshots/15-city-night.jpg"
       ],
       "platform": "windows",
       "badge": "alpha",
