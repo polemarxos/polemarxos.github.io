@@ -3914,6 +3914,15 @@
  ],
  "gyros": [
   {
+   "d": "2026-12-27T11:10:04Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Ο δρόμος ζωντάνεψε. Οι περαστικοί περπατάνε αληθινά, στα μαγαζιά και των 24 τόπων δουλεύουν άνθρωποι, περνάνε σύννεφα και πουλιά, και στον δρόμο κάθεται μια γάτα που θέλει χάδια. Στις Ρυθμίσεις θα βρεις και παλιότερα αντίγραφα της προόδου σου, για να γυρίζεις πίσω όποτε θέλεις. Αν το σφάλμα της εφημερίδας άδειασε το παιχνίδι σου, η έκδοση αυτή ψάχνει ακόμα στο κινητό την παλιά πρόοδο.\n\n**English:** The street has come alive. Passers-by really walk, people work in the shops of all 24 places, clouds and birds go by, and a cat in the street wants to be stroked. In Settings you will also find older copies of your progress, to go back whenever you want. If the newspaper bug emptied your game, this version still looks for the old progress in the phone.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 55762424,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.8.0/GyrosOfTheWorld.apk",
+   "v": "v1.8.0"
+  },
+  {
    "d": "2026-12-27T07:58:14Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "**Ελληνικά:** Αν το παιχνίδι σου άδειασε από το σφάλμα της εφημερίδας, η 1.6.4 ψάχνει στο κινητό τη χαμένη πρόοδο και, αν τη βρει, σε ρωτάει αν τη θέλεις πίσω. Βάλε την όσο πιο γρήγορα μπορείς, από πάνω, χωρίς απεγκατάσταση: όσο παίζεις ή ανοιγοκλείνεις την παλιά έκδοση, η χαμένη πρόοδος σβήνεται οριστικά.\n\n**English:** If the newspaper bug emptied your game, 1.6.4 looks in the phone for the lost progress and, if it finds it, asks whether you want it back. Install it as soon as you can, over the old one, without uninstalling: the more you play or reopen the old version, the more likely the lost progress is gone for good.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
@@ -4598,6 +4607,15 @@
   }
  ],
  "localmind": [
+  {
+   "d": "2026-12-27T09:57:12Z",
+   "file": "LocalMind-x64-Setup-2.37.3.exe",
+   "notes": "- Fixed: One voice, many tones came out quiet and breathy\n- Fixed: Voice clips were very quiet\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.37.3/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+   "pre": false,
+   "size": 76495965,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/v2.37.3/LocalMind-x64-Setup-2.37.3.exe",
+   "v": "v2.37.3"
+  },
   {
    "d": "2026-12-27T08:33:28Z",
    "file": "LocalMind-x64-Setup-2.37.2.exe",
