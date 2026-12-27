@@ -1769,16 +1769,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-27T12:16:32Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.78/Evolution-Setup-0.1.78.exe",
-  "downloads": 146,
+  "date": "2026-12-27T15:39:52Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.79/Evolution-Setup-0.1.79.exe",
+  "downloads": 149,
   "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.78.exe",
+  "file": "Evolution-Setup-0.1.79.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.78",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.79",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1789,10 +1789,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138767328,
+  "size": 138802072,
   "stars": 0,
-  "version": "v0.1.78",
+  "version": "v0.1.79",
   "versions": [
+   {
+    "d": "2026-12-27T15:39:52Z",
+    "n": 3,
+    "v": "v0.1.79"
+   },
    {
     "d": "2026-12-27T12:16:32Z",
     "n": 3,
@@ -1987,11 +1992,6 @@
     "d": "2026-12-03T23:24:10Z",
     "n": 2,
     "v": "v0.1.40"
-   },
-   {
-    "d": "2026-12-03T17:27:59Z",
-    "n": 1,
-    "v": "v0.1.39"
    }
   ]
  },
@@ -1999,8 +1999,8 @@
   "created": "2026-12-15T22:08:48Z",
   "date": "2026-12-27T15:23:29Z",
   "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.23.2/Faros.apk",
-  "downloads": 146,
-  "downloadsLatest": 0,
+  "downloads": 156,
+  "downloadsLatest": 10,
   "file": "Faros.apk",
   "first": "2026-12-15T23:17:27Z",
   "forks": 0,
@@ -2025,7 +2025,7 @@
   "versions": [
    {
     "d": "2026-12-27T15:23:29Z",
-    "n": 0,
+    "n": 10,
     "v": "v1.23.2"
    },
    {
@@ -2229,8 +2229,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 98,
-  "downloadsLatest": 59,
+  "downloads": 102,
+  "downloadsLatest": 63,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2245,7 +2245,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 59,
+    "n": 63,
     "v": "1.0.3"
    },
    {
@@ -2264,8 +2264,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 98,
-  "downloadsLatest": 59,
+  "downloads": 102,
+  "downloadsLatest": 63,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2280,7 +2280,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 59,
+    "n": 63,
     "v": "1.0.3"
    },
    {
@@ -2479,8 +2479,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-27T14:42:09Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.9.2/GyrosOfTheWorld.apk",
-  "downloads": 161,
-  "downloadsLatest": 3,
+  "downloads": 162,
+  "downloadsLatest": 4,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2505,7 +2505,7 @@
   "versions": [
    {
     "d": "2026-12-27T14:42:09Z",
-    "n": 3,
+    "n": 4,
     "v": "v1.9.2"
    },
    {
@@ -2933,8 +2933,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T11:54:29Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.2.0/LightsOut-Windows-Setup.exe",
-  "downloads": 41,
-  "downloadsLatest": 20,
+  "downloads": 44,
+  "downloadsLatest": 23,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2958,7 +2958,7 @@
   "versions": [
    {
     "d": "2026-12-27T11:54:29Z",
-    "n": 20,
+    "n": 23,
     "v": "v1.2.0"
    },
    {
@@ -2982,8 +2982,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T11:54:29Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.2.0/LightsOut-Android.apk",
-  "downloads": 41,
-  "downloadsLatest": 20,
+  "downloads": 44,
+  "downloadsLatest": 23,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3007,7 +3007,7 @@
   "versions": [
    {
     "d": "2026-12-27T11:54:29Z",
-    "n": 20,
+    "n": 23,
     "v": "v1.2.0"
    },
    {
@@ -4828,17 +4828,17 @@
  },
  "spellgrave": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-27T08:07:59Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.17.41/Spellgrave-Windows.zip",
-  "downloads": 88,
-  "downloadsLatest": 9,
+  "date": "2026-12-27T15:39:16Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.19.43/Spellgrave-Windows.zip",
+  "downloads": 91,
+  "downloadsLatest": 3,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.17: everybody speaks\n\n**Voices, in English and Greek**\n- The whole story is told aloud, and every character in it has a voice of his own\n- All twelve heroes speak: when you choose them, when a boss or a mini-boss comes, in the middle of a fight, when it hurts and when they fall. 60 lines for every hero\n- The volume of the voices has its own setting. At 0 they are silent\n\n**Practice (new)**\n- Try every skill, path and fusion against straw men, a crowd, a mini-boss or a boss. Nothing can go wrong there\n\n**After the night**\n- See how much damage every skill did, what hurt you, who dealt the last blow, and one piece of advice for the next night\n- With friends you also see the damage of everyone\n\n**Menu**\n- All twelve heroes are visible, nothing covers them any more\n- Fewer bright buttons. A small light shows where something new is waiting\n- In the beta all colours, weapon looks, enemies and relics are open too\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 0.19: every skill checked\n\n**Skills**\n- All 72 skills were measured at every level, on both paths and with boosted sets. Upgrades that gave almost nothing are stronger now: Shield Toss, Hawk, Splitting Arrow, Iron Hooks, Seraph Feathers, Backstab, Ring of Blades, Arcane Orbs, Lullaby and more\n- Nobody can block without end any more. The Necromancer's bones grow back one after the other, a kill with Backstab gives back one dash, and The Empty Room saves you once every 5 seconds\n- Life steal heals a fixed amount per hit\n- The Necromancer, the Rogue, the Engineer and the Ranger are a little stronger\n\n**What you see**\n- Skills look like what they do: arrows rain from above, hooks pull with real chains, curses fly, cuts cut\n- Skills that hurt a little at a time show their damage too\n- Colours and weapon looks can be seen on the clothes, the weapons and everything you throw\n- The Ferrywoman and the Harbour Master throw their chains for real\n\n**Voices**\n- Much louder. Blows and music step back while somebody speaks\n- The Engineer and the Ranger have new voices\n\n**Phones**\n- A smaller download\n- New setting: Fewer effects. When a phone cannot keep up, the game also does it by itself\n\n**Texts**\n- Gear and relics tell you how many meteors they call, and other small corrections\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.17.41",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.19.43",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4849,10 +4849,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 112060782,
+  "size": 113276595,
   "stars": 0,
-  "version": "v0.17.41",
+  "version": "v0.19.43",
   "versions": [
+   {
+    "d": "2026-12-27T15:39:16Z",
+    "n": 3,
+    "v": "v0.19.43"
+   },
    {
     "d": "2026-12-27T08:07:59Z",
     "n": 9,
@@ -4937,17 +4942,17 @@
  },
  "spellgrave-android": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-27T08:07:59Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.17.41/Spellgrave.apk",
-  "downloads": 88,
-  "downloadsLatest": 9,
+  "date": "2026-12-27T15:39:16Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.19.43/Spellgrave.apk",
+  "downloads": 91,
+  "downloadsLatest": 3,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.17: everybody speaks\n\n**Voices, in English and Greek**\n- The whole story is told aloud, and every character in it has a voice of his own\n- All twelve heroes speak: when you choose them, when a boss or a mini-boss comes, in the middle of a fight, when it hurts and when they fall. 60 lines for every hero\n- The volume of the voices has its own setting. At 0 they are silent\n\n**Practice (new)**\n- Try every skill, path and fusion against straw men, a crowd, a mini-boss or a boss. Nothing can go wrong there\n\n**After the night**\n- See how much damage every skill did, what hurt you, who dealt the last blow, and one piece of advice for the next night\n- With friends you also see the damage of everyone\n\n**Menu**\n- All twelve heroes are visible, nothing covers them any more\n- Fewer bright buttons. A small light shows where something new is waiting\n- In the beta all colours, weapon looks, enemies and relics are open too\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 0.19: every skill checked\n\n**Skills**\n- All 72 skills were measured at every level, on both paths and with boosted sets. Upgrades that gave almost nothing are stronger now: Shield Toss, Hawk, Splitting Arrow, Iron Hooks, Seraph Feathers, Backstab, Ring of Blades, Arcane Orbs, Lullaby and more\n- Nobody can block without end any more. The Necromancer's bones grow back one after the other, a kill with Backstab gives back one dash, and The Empty Room saves you once every 5 seconds\n- Life steal heals a fixed amount per hit\n- The Necromancer, the Rogue, the Engineer and the Ranger are a little stronger\n\n**What you see**\n- Skills look like what they do: arrows rain from above, hooks pull with real chains, curses fly, cuts cut\n- Skills that hurt a little at a time show their damage too\n- Colours and weapon looks can be seen on the clothes, the weapons and everything you throw\n- The Ferrywoman and the Harbour Master throw their chains for real\n\n**Voices**\n- Much louder. Blows and music step back while somebody speaks\n- The Engineer and the Ranger have new voices\n\n**Phones**\n- A smaller download\n- New setting: Fewer effects. When a phone cannot keep up, the game also does it by itself\n\n**Texts**\n- Gear and relics tell you how many meteors they call, and other small corrections\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.17.41",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.19.43",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4958,10 +4963,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 94476902,
+  "size": 84447194,
   "stars": 0,
-  "version": "v0.17.41",
+  "version": "v0.19.43",
   "versions": [
+   {
+    "d": "2026-12-27T15:39:16Z",
+    "n": 3,
+    "v": "v0.19.43"
+   },
    {
     "d": "2026-12-27T08:07:59Z",
     "n": 9,
