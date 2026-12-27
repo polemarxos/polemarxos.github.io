@@ -2891,18 +2891,18 @@
  },
  "i-am-the-monster": {
   "created": "2026-12-27T16:19:25Z",
-  "date": "2026-12-27T21:21:21Z",
-  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.4.0-beta/IAmTheMonster.apk",
-  "downloads": 10,
+  "date": "2026-12-27T21:40:43Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.5.0-beta/IAmTheMonster.apk",
+  "downloads": 12,
   "downloadsLatest": 0,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Beta**\n\n**Νέο:** 20 νέα τέρατα από όλο τον κόσμο (24 συνολικά), ο μύθος του καθενός, 4 νέοι ήρωες και περίπου 650 ατάκες.\n\n**New:** 20 new monsters from around the world (24 in all), the myth behind each one, 4 new heroes and about 650 lines.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Beta**\n\n**Νέο:** οργή, ήρωες των μύθων για τελικοί αρχηγοί (Θησέας, Περσέας, Ηρακλής, Οδυσσέας), πράγματα που σπάνε, ήρωας που γυρίζει για εκδίκηση, αποστολές και επιτεύγματα.\n\n**New:** rage, heroes of myth as final bosses (Theseus, Perseus, Heracles, Odysseus), breakable things, a hero who comes back for revenge, missions and achievements.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.4.0-beta",
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.5.0-beta",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2910,13 +2910,18 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 10845013,
+  "size": 11299613,
   "stars": 0,
-  "version": "v0.4.0-beta",
+  "version": "v0.5.0-beta",
   "versions": [
    {
-    "d": "2026-12-27T21:21:21Z",
+    "d": "2026-12-27T21:40:43Z",
     "n": 0,
+    "v": "v0.5.0-beta"
+   },
+   {
+    "d": "2026-12-27T21:21:21Z",
+    "n": 2,
     "v": "v0.4.0-beta"
    },
    {
@@ -2980,8 +2985,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T21:18:58Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.1/LightsOut-Windows-Setup.exe",
-  "downloads": 89,
-  "downloadsLatest": 0,
+  "downloads": 101,
+  "downloadsLatest": 12,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3005,7 +3010,7 @@
   "versions": [
    {
     "d": "2026-12-27T21:18:58Z",
-    "n": 0,
+    "n": 12,
     "v": "v1.4.1"
    },
    {
@@ -3044,8 +3049,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T21:18:58Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.1/LightsOut-Android.apk",
-  "downloads": 89,
-  "downloadsLatest": 0,
+  "downloads": 101,
+  "downloadsLatest": 12,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3069,7 +3074,7 @@
   "versions": [
    {
     "d": "2026-12-27T21:18:58Z",
-    "n": 0,
+    "n": 12,
     "v": "v1.4.1"
    },
    {
