@@ -2229,8 +2229,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 108,
-  "downloadsLatest": 69,
+  "downloads": 109,
+  "downloadsLatest": 70,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2245,7 +2245,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 69,
+    "n": 70,
     "v": "1.0.3"
    },
    {
@@ -2264,8 +2264,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 108,
-  "downloadsLatest": 69,
+  "downloads": 109,
+  "downloadsLatest": 70,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2280,7 +2280,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 69,
+    "n": 70,
     "v": "1.0.3"
    },
    {
@@ -2891,18 +2891,18 @@
  },
  "i-am-the-monster": {
   "created": "2026-12-27T16:19:25Z",
-  "date": "2026-12-27T19:44:01Z",
-  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.2.1-beta/IAmTheMonster.apk",
-  "downloads": 6,
-  "downloadsLatest": 2,
+  "date": "2026-12-27T20:35:40Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.3.0-beta/IAmTheMonster.apk",
+  "downloads": 7,
+  "downloadsLatest": 0,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Beta**\n\n**Νέο:** νέο εικονίδιο. / **New:** new icon.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 4 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 4 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Beta**\n\n**Νέο:** νέα, ρεαλιστικά γραφικά παντού. Το Τέρας αρπάζει ήρωες και χτυπάει τους άλλους με αυτούς, ο Κύκλωπας τους τρώει. Πιο κοντινή κάμερα.\n\n**New:** realistic new graphics everywhere. The Monster grabs heroes and beats the others with them, the Cyclops eats them. Closer camera.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 4 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 4 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.2.1-beta",
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.3.0-beta",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2910,13 +2910,18 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 924720,
+  "size": 5015732,
   "stars": 0,
-  "version": "v0.2.1-beta",
+  "version": "v0.3.0-beta",
   "versions": [
    {
+    "d": "2026-12-27T20:35:40Z",
+    "n": 0,
+    "v": "v0.3.0-beta"
+   },
+   {
     "d": "2026-12-27T19:44:01Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.2.1-beta"
    },
    {
@@ -2970,8 +2975,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T19:29:54Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.0/LightsOut-Windows-Setup.exe",
-  "downloads": 80,
-  "downloadsLatest": 12,
+  "downloads": 85,
+  "downloadsLatest": 17,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2995,7 +3000,7 @@
   "versions": [
    {
     "d": "2026-12-27T19:29:54Z",
-    "n": 12,
+    "n": 17,
     "v": "v1.4.0"
    },
    {
@@ -3029,8 +3034,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T19:29:54Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.0/LightsOut-Android.apk",
-  "downloads": 80,
-  "downloadsLatest": 12,
+  "downloads": 85,
+  "downloadsLatest": 17,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3054,7 +3059,7 @@
   "versions": [
    {
     "d": "2026-12-27T19:29:54Z",
-    "n": 12,
+    "n": 17,
     "v": "v1.4.0"
    },
    {
@@ -4485,8 +4490,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-27T19:18:28Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.2.2/SandBarons-Windows.zip",
-  "downloads": 4,
-  "downloadsLatest": 2,
+  "downloads": 5,
+  "downloadsLatest": 3,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4502,7 +4507,7 @@
   "versions": [
    {
     "d": "2026-12-27T19:18:28Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.2.2"
    },
    {
@@ -4918,8 +4923,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T20:16:00Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.47/Spellgrave-Setup-1.0.47.exe",
-  "downloads": 115,
-  "downloadsLatest": 0,
+  "downloads": 124,
+  "downloadsLatest": 7,
   "file": "Spellgrave-Setup-1.0.47.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4943,12 +4948,12 @@
   "versions": [
    {
     "d": "2026-12-27T20:16:00Z",
-    "n": 0,
+    "n": 7,
     "v": "v1.0.47"
    },
    {
     "d": "2026-12-27T19:09:35Z",
-    "n": 22,
+    "n": 24,
     "v": "v1.0.45"
    },
    {
@@ -5042,8 +5047,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T20:16:00Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.47/Spellgrave.apk",
-  "downloads": 115,
-  "downloadsLatest": 0,
+  "downloads": 124,
+  "downloadsLatest": 7,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5067,12 +5072,12 @@
   "versions": [
    {
     "d": "2026-12-27T20:16:00Z",
-    "n": 0,
+    "n": 7,
     "v": "v1.0.47"
    },
    {
     "d": "2026-12-27T19:09:35Z",
-    "n": 22,
+    "n": 24,
     "v": "v1.0.45"
    },
    {
