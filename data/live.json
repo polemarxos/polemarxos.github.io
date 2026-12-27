@@ -2229,8 +2229,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 95,
-  "downloadsLatest": 56,
+  "downloads": 96,
+  "downloadsLatest": 57,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2245,7 +2245,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 56,
+    "n": 57,
     "v": "1.0.3"
    },
    {
@@ -2264,8 +2264,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 95,
-  "downloadsLatest": 56,
+  "downloads": 96,
+  "downloadsLatest": 57,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2280,7 +2280,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 56,
+    "n": 57,
     "v": "1.0.3"
    },
    {
@@ -2477,18 +2477,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-27T14:24:40Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.9.1/GyrosOfTheWorld.apk",
-  "downloads": 156,
+  "date": "2026-12-27T14:42:09Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.9.2/GyrosOfTheWorld.apk",
+  "downloads": 158,
   "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Αν είχες χαϊδέψει τη γάτα πριν από την ενημέρωση, δεν έφερνε τίποτα εκείνη τη μέρα και το ημερολόγιό της ήταν άδειο. Τώρα το φέρνει κανονικά. Το όνομά της φαίνεται από πάνω της, και όταν τελειώσουν οι κριτικές, τα ευτράπελα ή οι κουβέντες της οικογένειας, ξαναέρχονται οι πιο παλιές.\n\n**English:** If you had stroked the cat before the update, she brought nothing that day and her diary was empty. Now she does bring it. Her name stands above her, and when you have seen all the reviews, stories or family conversations, the oldest ones come again.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Η γάτα κινείται στο παράθυρό της. Γλείφει το πόδι της, πλένει το αυτί της, χασμουριέται, χτυπάει την ουρά, σε κοιτάει με κακία και σπρώχνει ένα ποτήρι ώσπου να πέσει. Αν την πατήσεις εκεί μέσα, γρατζουνάει.\n\n**English:** The cat moves in her window. She licks her paw, washes her ear, yawns, thumps her tail, gives you the evil eye and pushes a glass until it falls. Tap her in there and she scratches.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.9.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.9.2",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2499,13 +2499,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 55804668,
+  "size": 55808624,
   "stars": 0,
-  "version": "v1.9.1",
+  "version": "v1.9.2",
   "versions": [
    {
-    "d": "2026-12-27T14:24:40Z",
+    "d": "2026-12-27T14:42:09Z",
     "n": 0,
+    "v": "v1.9.2"
+   },
+   {
+    "d": "2026-12-27T14:24:40Z",
+    "n": 2,
     "v": "v1.9.1"
    },
    {
@@ -2697,11 +2702,6 @@
     "d": "2026-12-22T20:26:04Z",
     "n": 6,
     "v": "v0.9.1"
-   },
-   {
-    "d": "2026-12-22T20:14:13Z",
-    "n": 3,
-    "v": "v0.9.0"
    }
   ]
  },
@@ -2933,8 +2933,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T11:54:29Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.2.0/LightsOut-Windows-Setup.exe",
-  "downloads": 37,
-  "downloadsLatest": 16,
+  "downloads": 39,
+  "downloadsLatest": 18,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2958,7 +2958,7 @@
   "versions": [
    {
     "d": "2026-12-27T11:54:29Z",
-    "n": 16,
+    "n": 18,
     "v": "v1.2.0"
    },
    {
@@ -2982,8 +2982,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T11:54:29Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.2.0/LightsOut-Android.apk",
-  "downloads": 37,
-  "downloadsLatest": 16,
+  "downloads": 39,
+  "downloadsLatest": 18,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3007,7 +3007,7 @@
   "versions": [
    {
     "d": "2026-12-27T11:54:29Z",
-    "n": 16,
+    "n": 18,
     "v": "v1.2.0"
    },
    {
