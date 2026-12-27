@@ -410,8 +410,8 @@
   "created": "2026-12-14T23:43:05Z",
   "date": "2026-12-25T11:47:50Z",
   "download": "https://github.com/polemarxos/Android-Aspida/releases/download/v1.6.8/Aspida.apk",
-  "downloads": 273,
-  "downloadsLatest": 21,
+  "downloads": 278,
+  "downloadsLatest": 26,
   "file": "Aspida.apk",
   "first": "2026-12-15T00:27:51Z",
   "forks": 0,
@@ -431,7 +431,7 @@
   "versions": [
    {
     "d": "2026-12-25T11:47:50Z",
-    "n": 21,
+    "n": 26,
     "v": "v1.6.8"
    },
    {
@@ -2459,8 +2459,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-26T12:44:16Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.2/GyrosOfTheWorld.apk",
-  "downloads": 130,
-  "downloadsLatest": 6,
+  "downloads": 133,
+  "downloadsLatest": 9,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2485,7 +2485,7 @@
   "versions": [
    {
     "d": "2026-12-26T12:44:16Z",
-    "n": 6,
+    "n": 9,
     "v": "v1.6.2"
    },
    {
@@ -2971,8 +2971,8 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-26T22:57:58Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.32.0/LocalMind-x64-Setup-2.32.0.exe",
-  "downloads": 104,
-  "downloadsLatest": 3,
+  "downloads": 105,
+  "downloadsLatest": 4,
   "file": "LocalMind-x64-Setup-2.32.0.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
@@ -2990,7 +2990,7 @@
   "versions": [
    {
     "d": "2026-12-26T22:57:58Z",
-    "n": 3,
+    "n": 4,
     "v": "v2.32.0"
    },
    {
@@ -4318,8 +4318,8 @@
   "created": "2026-12-24T01:29:22Z",
   "date": "2026-12-26T23:11:40Z",
   "download": "https://github.com/polemarxos/Android-ScanLeaf/releases/download/v1.0.0/ScanLeaf.apk",
-  "downloads": 4,
-  "downloadsLatest": 4,
+  "downloads": 14,
+  "downloadsLatest": 14,
   "file": "ScanLeaf.apk",
   "first": "2026-12-26T23:11:40Z",
   "forks": 0,
@@ -4343,7 +4343,7 @@
   "versions": [
    {
     "d": "2026-12-26T23:11:40Z",
-    "n": 4,
+    "n": 14,
     "v": "v1.0.0"
    }
   ]
@@ -4718,17 +4718,17 @@
  },
  "spellgrave": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-26T20:51:39Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.15.37/Spellgrave-Windows.zip",
-  "downloads": 69,
-  "downloadsLatest": 6,
+  "date": "2026-12-27T00:54:47Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.16.39/Spellgrave-Windows.zip",
+  "downloads": 70,
+  "downloadsLatest": 0,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.15: The Last Ferry\n\n**A fifth map**\n- The Last Ferry: an old harbour at night, where the dead wait for a boat that does not come. It is the hardest map in the game\n- Lantern Crabs that come in groups, Drowned Sailors and Fog Ghosts\n- Two mini-bosses: The Harbour Master and Old Lanternback\n- A new boss, The Ferrywoman, with six attacks and her own entrance\n- Two new animated story chapters, and new music for the map and its boss\n- Three new achievements\n\n**Fairer heroes**\n- The Mage, the Rogue, the Monk and the Engineer are stronger\n- 17 weak skill paths do more\n\n**Story**\n- While the beta lasts, you can read every chapter in the Collection\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 0.16: cooldowns, buffs and a damage meter\n\n**See what your hero is doing**\n- A dark clock over every skill shows when it comes back. The icon lights up when it is ready\n- A row over your skills shows everything that helps you right now, with the seconds that are left\n- A damage meter with one line for every skill: how much damage it does per second, over the last ten seconds\n- With friends, the meter also shows the damage of every player, with you in the list\n- Click or tap the meter to make it small. You can turn it off in Settings\n\n**Fixes**\n- The hats of the ghosts and the armour in the tower lie on the floor instead of falling through it\n- The Ferrywoman holds her oar at the end of the story, and the First Mage loses his hat when he falls\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.15.37",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.16.39",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4739,13 +4739,18 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 96208550,
+  "size": 96218121,
   "stars": 0,
-  "version": "v0.15.37",
+  "version": "v0.16.39",
   "versions": [
    {
+    "d": "2026-12-27T00:54:47Z",
+    "n": 0,
+    "v": "v0.16.39"
+   },
+   {
     "d": "2026-12-26T20:51:39Z",
-    "n": 6,
+    "n": 7,
     "v": "v0.15.37"
    },
    {
@@ -4817,17 +4822,17 @@
  },
  "spellgrave-android": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-26T20:51:39Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.15.37/Spellgrave.apk",
-  "downloads": 69,
-  "downloadsLatest": 6,
+  "date": "2026-12-27T00:54:47Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.16.39/Spellgrave.apk",
+  "downloads": 70,
+  "downloadsLatest": 0,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.15: The Last Ferry\n\n**A fifth map**\n- The Last Ferry: an old harbour at night, where the dead wait for a boat that does not come. It is the hardest map in the game\n- Lantern Crabs that come in groups, Drowned Sailors and Fog Ghosts\n- Two mini-bosses: The Harbour Master and Old Lanternback\n- A new boss, The Ferrywoman, with six attacks and her own entrance\n- Two new animated story chapters, and new music for the map and its boss\n- Three new achievements\n\n**Fairer heroes**\n- The Mage, the Rogue, the Monk and the Engineer are stronger\n- 17 weak skill paths do more\n\n**Story**\n- While the beta lasts, you can read every chapter in the Collection\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 0.16: cooldowns, buffs and a damage meter\n\n**See what your hero is doing**\n- A dark clock over every skill shows when it comes back. The icon lights up when it is ready\n- A row over your skills shows everything that helps you right now, with the seconds that are left\n- A damage meter with one line for every skill: how much damage it does per second, over the last ten seconds\n- With friends, the meter also shows the damage of every player, with you in the list\n- Click or tap the meter to make it small. You can turn it off in Settings\n\n**Fixes**\n- The hats of the ghosts and the armour in the tower lie on the floor instead of falling through it\n- The Ferrywoman holds her oar at the end of the story, and the First Mage loses his hat when he falls\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.15.37",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.16.39",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4838,13 +4843,18 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 77517754,
+  "size": 77576558,
   "stars": 0,
-  "version": "v0.15.37",
+  "version": "v0.16.39",
   "versions": [
    {
+    "d": "2026-12-27T00:54:47Z",
+    "n": 0,
+    "v": "v0.16.39"
+   },
+   {
     "d": "2026-12-26T20:51:39Z",
-    "n": 6,
+    "n": 7,
     "v": "v0.15.37"
    },
    {

@@ -6871,6 +6871,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-27T00:54:47Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 0.16: cooldowns, buffs and a damage meter\n\n**See what your hero is doing**\n- A dark clock over every skill shows when it comes back. The icon lights up when it is ready\n- A row over your skills shows everything that helps you right now, with the seconds that are left\n- A damage meter with one line for every skill: how much damage it does per second, over the last ten seconds\n- With friends, the meter also shows the damage of every player, with you in the list\n- Click or tap the meter to make it small. You can turn it off in Settings\n\n**Fixes**\n- The hats of the ghosts and the armour in the tower lie on the floor instead of falling through it\n- The Ferrywoman holds her oar at the end of the story, and the First Mage loses his hat when he falls\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 96218121,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.16.39/Spellgrave-Windows.zip",
+   "v": "v0.16.39"
+  },
+  {
    "d": "2026-12-26T20:51:39Z",
    "file": "Spellgrave-Windows.zip",
    "notes": "# Spellgrave 0.15: The Last Ferry\n\n**A fifth map**\n- The Last Ferry: an old harbour at night, where the dead wait for a boat that does not come. It is the hardest map in the game\n- Lantern Crabs that come in groups, Drowned Sailors and Fog Ghosts\n- Two mini-bosses: The Harbour Master and Old Lanternback\n- A new boss, The Ferrywoman, with six attacks and her own entrance\n- Two new animated story chapters, and new music for the map and its boss\n- Three new achievements\n\n**Fairer heroes**\n- The Mage, the Rogue, the Monk and the Engineer are stronger\n- 17 weak skill paths do more\n\n**Story**\n- While the beta lasts, you can read every chapter in the Collection\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
@@ -6998,6 +7007,15 @@
   }
  ],
  "spellgrave-android": [
+  {
+   "d": "2026-12-27T00:54:47Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 0.16: cooldowns, buffs and a damage meter\n\n**See what your hero is doing**\n- A dark clock over every skill shows when it comes back. The icon lights up when it is ready\n- A row over your skills shows everything that helps you right now, with the seconds that are left\n- A damage meter with one line for every skill: how much damage it does per second, over the last ten seconds\n- With friends, the meter also shows the damage of every player, with you in the list\n- Click or tap the meter to make it small. You can turn it off in Settings\n\n**Fixes**\n- The hats of the ghosts and the armour in the tower lie on the floor instead of falling through it\n- The Ferrywoman holds her oar at the end of the story, and the First Mage loses his hat when he falls\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 77576558,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v0.16.39/Spellgrave.apk",
+   "v": "v0.16.39"
+  },
   {
    "d": "2026-12-26T20:51:39Z",
    "file": "Spellgrave.apk",
