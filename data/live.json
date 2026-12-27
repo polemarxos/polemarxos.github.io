@@ -1987,18 +1987,18 @@
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-26T11:20:21Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.22.3/Faros.apk",
-  "downloads": 140,
-  "downloadsLatest": 7,
+  "date": "2026-12-27T09:26:08Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.23.1/Faros.apk",
+  "downloads": 142,
+  "downloadsLatest": 0,
   "file": "Faros.apk",
   "first": "2026-12-15T23:17:27Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Pharmacies and hospitals: on phones or networks where vrisko.gr refuses the app's in-page requests (HTTP 403) but opens its pages normally, the app now opens each page itself in its hidden browser and reads it from there\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Water cuts in Thessaloniki too: EYATH's public list (the JSON behind its customer portal), with estimated start/end, streets and planned/unplanned; asked when you or one of your areas is in the Thessaloniki prefecture\n- Store screenshots updated (Home with the new tile)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.22.3",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.23.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -2009,10 +2009,20 @@
    "store/screenshots/7.png",
    "store/screenshots/8.png"
   ],
-  "size": 5035602,
+  "size": 5113871,
   "stars": 0,
-  "version": "v1.22.3",
+  "version": "v1.23.1",
   "versions": [
+   {
+    "d": "2026-12-27T09:26:08Z",
+    "n": 0,
+    "v": "v1.23.1"
+   },
+   {
+    "d": "2026-12-27T08:54:06Z",
+    "n": 2,
+    "v": "v1.23.0"
+   },
    {
     "d": "2026-12-26T11:20:21Z",
     "n": 7,
@@ -2202,16 +2212,6 @@
     "d": "2026-12-16T08:08:29Z",
     "n": 3,
     "v": "v1.3.0"
-   },
-   {
-    "d": "2026-12-16T07:13:14Z",
-    "n": 3,
-    "v": "v1.2.0"
-   },
-   {
-    "d": "2026-12-16T06:52:32Z",
-    "n": 3,
-    "v": "v1.1.1"
    }
   ]
  },
@@ -2991,8 +2991,8 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-27T08:33:28Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.37.2/LocalMind-x64-Setup-2.37.2.exe",
-  "downloads": 127,
-  "downloadsLatest": 2,
+  "downloads": 128,
+  "downloadsLatest": 3,
   "file": "LocalMind-x64-Setup-2.37.2.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
@@ -3010,7 +3010,7 @@
   "versions": [
    {
     "d": "2026-12-27T08:33:28Z",
-    "n": 2,
+    "n": 3,
     "v": "v2.37.2"
    },
    {
@@ -4780,8 +4780,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T08:07:59Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.17.41/Spellgrave-Windows.zip",
-  "downloads": 83,
-  "downloadsLatest": 4,
+  "downloads": 84,
+  "downloadsLatest": 5,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4805,7 +4805,7 @@
   "versions": [
    {
     "d": "2026-12-27T08:07:59Z",
-    "n": 4,
+    "n": 5,
     "v": "v0.17.41"
    },
    {
@@ -4889,8 +4889,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T08:07:59Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.17.41/Spellgrave.apk",
-  "downloads": 83,
-  "downloadsLatest": 4,
+  "downloads": 84,
+  "downloadsLatest": 5,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4914,7 +4914,7 @@
   "versions": [
    {
     "d": "2026-12-27T08:07:59Z",
-    "n": 4,
+    "n": 5,
     "v": "v0.17.41"
    },
    {

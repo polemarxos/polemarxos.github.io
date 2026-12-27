@@ -3220,6 +3220,24 @@
  ],
  "faros": [
   {
+   "d": "2026-12-27T09:26:08Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Water cuts in Thessaloniki too: EYATH's public list (the JSON behind its customer portal), with estimated start/end, streets and planned/unplanned; asked when you or one of your areas is in the Thessaloniki prefecture\n- Store screenshots updated (Home with the new tile)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 5113871,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.23.1/Faros.apk",
+   "v": "v1.23.1"
+  },
+  {
+   "d": "2026-12-27T08:54:06Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- New section \"Ηλεκτροδότηση / Υδροδότηση\" (Home tile \"Ρεύμα / Νερό\"): HEDNO's planned power cuts (all of Greece, the prefectures of your place and areas) and EYDAP's water cuts (Attica), near you and your areas, grouped Today / Tomorrow / Later, with a filter All / Power / Water\n- New map layer: amber bolt for power, blue drop for water; the pin sits on the street when the phone's geocoder finds it, otherwise at the municipality's centre\n- Notifications for cuts near you or your areas: power the evening before (up to 20 h) and 2 hours before, water as soon as it is announced; two switches in Settings\n- tools/power_areas.py builds the list of HEDNO prefectures and municipalities with map points (assets/power_areas.json)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 5113731,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.23.0/Faros.apk",
+   "v": "v1.23.0"
+  },
+  {
    "d": "2026-12-26T11:20:21Z",
    "file": "Faros.apk",
    "notes": "## What's new\n- Pharmacies and hospitals: on phones or networks where vrisko.gr refuses the app's in-page requests (HTTP 403) but opens its pages normally, the app now opens each page itself in its hidden browser and reads it from there\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
