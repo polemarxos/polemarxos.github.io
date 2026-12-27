@@ -2893,8 +2893,8 @@
   "created": "2026-12-27T16:19:25Z",
   "date": "2026-12-27T17:24:15Z",
   "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.2.0-beta/IAmTheMonster.apk",
-  "downloads": 3,
-  "downloadsLatest": 3,
+  "downloads": 4,
+  "downloadsLatest": 4,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
@@ -2916,7 +2916,7 @@
   "versions": [
    {
     "d": "2026-12-27T17:24:15Z",
-    "n": 3,
+    "n": 4,
     "v": "v0.2.0-beta"
    }
   ]
@@ -4480,8 +4480,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-27T19:18:28Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.2.2/SandBarons-Windows.zip",
-  "downloads": 2,
-  "downloadsLatest": 0,
+  "downloads": 4,
+  "downloadsLatest": 2,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4497,7 +4497,7 @@
   "versions": [
    {
     "d": "2026-12-27T19:18:28Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.2.2"
    },
    {
@@ -4912,10 +4912,10 @@
  "spellgrave": {
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T19:09:35Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.45/Spellgrave-Windows.zip",
-  "downloads": 98,
-  "downloadsLatest": 5,
-  "file": "Spellgrave-Windows.zip",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.45/Spellgrave-Setup-1.0.45.exe",
+  "downloads": 99,
+  "downloadsLatest": 6,
+  "file": "Spellgrave-Setup-1.0.45.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
   "issues": 0,
@@ -4932,13 +4932,13 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 113277763,
+  "size": 100232709,
   "stars": 0,
   "version": "v1.0.45",
   "versions": [
    {
     "d": "2026-12-27T19:09:35Z",
-    "n": 5,
+    "n": 6,
     "v": "v1.0.45"
    },
    {
@@ -5032,8 +5032,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T19:09:35Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.45/Spellgrave.apk",
-  "downloads": 98,
-  "downloadsLatest": 5,
+  "downloads": 99,
+  "downloadsLatest": 6,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5057,7 +5057,7 @@
   "versions": [
    {
     "d": "2026-12-27T19:09:35Z",
-    "n": 5,
+    "n": 6,
     "v": "v1.0.45"
    },
    {
