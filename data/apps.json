@@ -3000,6 +3000,52 @@
       }
     },
     {
+      "id": "i-am-the-monster",
+      "repo": "i-am-the-monster",
+      "name": "Εγώ είμαι το τέρας",
+      "platform": "android",
+      "category": "games",
+      "badge": "beta",
+      "icon": "icons/i-am-the-monster.png",
+      "tagline": {
+        "el": "Είσαι το τελικό boss, και έρχονται 8 παρέες ηρώων να σε σκοτώσουν.",
+        "en": "I Am the Monster: you are the final boss, and 8 parties of heroes come to kill you."
+      },
+      "description": {
+        "el": "Παιχνίδι δράσης από την άλλη πλευρά. Οι ήρωες μπαίνουν στην αίθουσά σου και εσύ τους σταματάς με νύχια, ορμή και εκτελέσεις. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς, και εκείνοι έρχονται προετοιμασμένοι. Και όταν χάσεις, κρατάς τα κόκαλα που μάζεψες και δυναμώνεις τη φωλιά σου. Έχει πολύ αίμα, που κλείνει από την Παύση. Είναι δοκιμαστική έκδοση και αλλάζει συχνά.",
+        "en": "An action game from the other side. Heroes walk into your hall, and you stop them with claws, charges and executions. Whoever escapes tells the next ones how you fight, so they come prepared. Even when you lose, you keep the bones you collected and make your lair stronger. It is very bloody, and the blood can be switched off in the pause menu. This is a test version that changes often. The game is in Greek only for now."
+      },
+      "features": {
+        "el": [
+          "4 τέρατα με δικές τους επιθέσεις: Το Τέρας, Μινώταυρος, Μέδουσα και Κύκλωπας",
+          "Οι ήρωες μαθαίνουν από όσους ξέφυγαν και φέρνουν τον κατάλληλο εξοπλισμό",
+          "3 boss: ο Σερ Καλπάκης, η Γιατρίνα και ο Εκλεκτός",
+          "Φωλιά με μόνιμες αναβαθμίσεις, παγίδες και βοηθούς",
+          "3 αίθουσες και 10 βαθμοί τρόμου",
+          "Παίζεται χωρίς ίντερνετ και ενημερώνεται μόνο του"
+        ],
+        "en": [
+          "4 monsters with attacks of their own: the Monster, the Minotaur, Medusa and the Cyclops",
+          "Heroes learn from those who escaped and bring the right gear",
+          "3 bosses waiting for you along the way",
+          "A lair with permanent upgrades, traps and helpers",
+          "3 halls and 10 dread ranks",
+          "Plays offline and updates itself"
+        ]
+      },
+      "screenshots": [
+        "hub/screens/2.jpg",
+        "hub/screens/3.jpg",
+        "hub/screens/4.jpg",
+        "hub/screens/5.jpg",
+        "hub/screens/1.jpg"
+      ],
+      "seo": {
+        "en": "Free Android action game where you play as the dungeon boss"
+      },
+      "self_update": true
+    },
+    {
       "id": "adbait-web",
       "name": "AdBait Web",
       "platform": "web",
