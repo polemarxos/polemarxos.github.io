@@ -2467,18 +2467,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-27T11:10:04Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.8.0/GyrosOfTheWorld.apk",
-  "downloads": 143,
+  "date": "2026-12-27T11:45:03Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.8.1/GyrosOfTheWorld.apk",
+  "downloads": 147,
   "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Ο δρόμος ζωντάνεψε. Οι περαστικοί περπατάνε αληθινά, στα μαγαζιά και των 24 τόπων δουλεύουν άνθρωποι, περνάνε σύννεφα και πουλιά, και στον δρόμο κάθεται μια γάτα που θέλει χάδια. Στις Ρυθμίσεις θα βρεις και παλιότερα αντίγραφα της προόδου σου, για να γυρίζεις πίσω όποτε θέλεις. Αν το σφάλμα της εφημερίδας άδειασε το παιχνίδι σου, η έκδοση αυτή ψάχνει ακόμα στο κινητό την παλιά πρόοδο.\n\n**English:** The street has come alive. Passers-by really walk, people work in the shops of all 24 places, clouds and birds go by, and a cat in the street wants to be stroked. In Settings you will also find older copies of your progress, to go back whenever you want. If the newspaper bug emptied your game, this version still looks for the old progress in the phone.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Οι άνθρωποι περπατάνε πια σωστά, γιατί έμοιαζαν να πηγαίνουν προς τα πίσω. Το ταξί πάει στη μέση του δρόμου, οι περαστικοί έχουν δικό τους πεζοδρόμιο και η γάτα κάθεται με ασφάλεια στην άκρη, για να τη χαϊδεύεις.\n\n**English:** People now walk properly; before, they looked as if they went backwards. The taxi drives in the middle of the road, passers-by have a pavement of their own, and the cat sits safely at the side, ready to be stroked.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.8.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.8.1",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2489,13 +2489,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 55762424,
+  "size": 55762452,
   "stars": 0,
-  "version": "v1.8.0",
+  "version": "v1.8.1",
   "versions": [
    {
-    "d": "2026-12-27T11:10:04Z",
+    "d": "2026-12-27T11:45:03Z",
     "n": 0,
+    "v": "v1.8.1"
+   },
+   {
+    "d": "2026-12-27T11:10:04Z",
+    "n": 4,
     "v": "v1.8.0"
    },
    {
@@ -2908,8 +2913,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-26T21:09:05Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.1.1/LightsOut-Windows-Setup.exe",
-  "downloads": 17,
-  "downloadsLatest": 8,
+  "downloads": 19,
+  "downloadsLatest": 10,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2933,7 +2938,7 @@
   "versions": [
    {
     "d": "2026-12-26T21:09:05Z",
-    "n": 8,
+    "n": 10,
     "v": "v1.1.1"
    },
    {
@@ -2952,8 +2957,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-26T21:09:05Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.1.1/LightsOut-Android.apk",
-  "downloads": 17,
-  "downloadsLatest": 8,
+  "downloads": 19,
+  "downloadsLatest": 10,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2977,7 +2982,7 @@
   "versions": [
    {
     "d": "2026-12-26T21:09:05Z",
-    "n": 8,
+    "n": 10,
     "v": "v1.1.1"
    },
    {
@@ -2996,8 +3001,8 @@
   "created": "2026-11-23T07:02:21Z",
   "date": "2026-12-27T09:57:12Z",
   "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.37.3/LocalMind-x64-Setup-2.37.3.exe",
-  "downloads": 134,
-  "downloadsLatest": 3,
+  "downloads": 135,
+  "downloadsLatest": 4,
   "file": "LocalMind-x64-Setup-2.37.3.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
@@ -3015,7 +3020,7 @@
   "versions": [
    {
     "d": "2026-12-27T09:57:12Z",
-    "n": 3,
+    "n": 4,
     "v": "v2.37.3"
    },
    {
@@ -4790,8 +4795,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T08:07:59Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.17.41/Spellgrave-Windows.zip",
-  "downloads": 84,
-  "downloadsLatest": 5,
+  "downloads": 85,
+  "downloadsLatest": 6,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4815,7 +4820,7 @@
   "versions": [
    {
     "d": "2026-12-27T08:07:59Z",
-    "n": 5,
+    "n": 6,
     "v": "v0.17.41"
    },
    {
@@ -4899,8 +4904,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T08:07:59Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.17.41/Spellgrave.apk",
-  "downloads": 84,
-  "downloadsLatest": 5,
+  "downloads": 85,
+  "downloadsLatest": 6,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4924,7 +4929,7 @@
   "versions": [
    {
     "d": "2026-12-27T08:07:59Z",
-    "n": 5,
+    "n": 6,
     "v": "v0.17.41"
    },
    {
