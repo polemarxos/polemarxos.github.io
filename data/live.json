@@ -2469,8 +2469,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-27T11:45:03Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.8.1/GyrosOfTheWorld.apk",
-  "downloads": 148,
-  "downloadsLatest": 1,
+  "downloads": 149,
+  "downloadsLatest": 2,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2495,7 +2495,7 @@
   "versions": [
    {
     "d": "2026-12-27T11:45:03Z",
-    "n": 1,
+    "n": 2,
     "v": "v1.8.1"
    },
    {
@@ -3009,25 +3009,30 @@
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-27T09:57:12Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.37.3/LocalMind-x64-Setup-2.37.3.exe",
+  "date": "2026-12-27T11:59:48Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.37.4/LocalMind-x64-Setup-2.37.4.exe",
   "downloads": 135,
-  "downloadsLatest": 4,
-  "file": "LocalMind-x64-Setup-2.37.3.exe",
+  "downloadsLatest": 0,
+  "file": "LocalMind-x64-Setup-2.37.4.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Fixed: One voice, many tones came out quiet and breathy\n- Fixed: Voice clips were very quiet\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.37.3/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- Fixed: Noise in voice clips\n- Changed: VoxCPM2 now uses its full-precision model\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.37.4/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.37.3",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.37.4",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76495965,
+  "size": 76496497,
   "stars": 0,
-  "version": "v2.37.3",
+  "version": "v2.37.4",
   "versions": [
+   {
+    "d": "2026-12-27T11:59:48Z",
+    "n": 0,
+    "v": "v2.37.4"
+   },
    {
     "d": "2026-12-27T09:57:12Z",
     "n": 4,

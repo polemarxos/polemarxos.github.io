@@ -4635,6 +4635,15 @@
  ],
  "localmind": [
   {
+   "d": "2026-12-27T11:59:48Z",
+   "file": "LocalMind-x64-Setup-2.37.4.exe",
+   "notes": "- Fixed: Noise in voice clips\n- Changed: VoxCPM2 now uses its full-precision model\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.37.4/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+   "pre": false,
+   "size": 76496497,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/v2.37.4/LocalMind-x64-Setup-2.37.4.exe",
+   "v": "v2.37.4"
+  },
+  {
    "d": "2026-12-27T09:57:12Z",
    "file": "LocalMind-x64-Setup-2.37.3.exe",
    "notes": "- Fixed: One voice, many tones came out quiet and breathy\n- Fixed: Voice clips were very quiet\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.37.3/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
