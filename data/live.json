@@ -2469,8 +2469,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-27T02:03:35Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.3/GyrosOfTheWorld.apk",
-  "downloads": 133,
-  "downloadsLatest": 0,
+  "downloads": 138,
+  "downloadsLatest": 4,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2495,12 +2495,12 @@
   "versions": [
    {
     "d": "2026-12-27T02:03:35Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.6.3"
    },
    {
     "d": "2026-12-26T12:44:16Z",
-    "n": 9,
+    "n": 10,
     "v": "v1.6.2"
    },
    {
@@ -2984,28 +2984,38 @@
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-27T01:51:23Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.33.2/LocalMind-x64-Setup-2.33.2.exe",
-  "downloads": 113,
-  "downloadsLatest": 0,
-  "file": "LocalMind-x64-Setup-2.33.2.exe",
+  "date": "2026-12-27T03:01:58Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.35.0/LocalMind-x64-Setup-2.35.0.exe",
+  "downloads": 119,
+  "downloadsLatest": 2,
+  "file": "LocalMind-x64-Setup-2.35.0.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Changed: Shorter ways to make speech\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.33.2/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- Changed: VoxCPM2 is the recommended voice model\n- Changed: Greek texts get one voice with many tones too\n- Fixed: VoxCPM2 no longer reads [cues] aloud\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.35.0/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.33.2",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.35.0",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76496158,
+  "size": 76498227,
   "stars": 0,
-  "version": "v2.33.2",
+  "version": "v2.35.0",
   "versions": [
    {
+    "d": "2026-12-27T03:01:58Z",
+    "n": 2,
+    "v": "v2.35.0"
+   },
+   {
+    "d": "2026-12-27T02:43:26Z",
+    "n": 2,
+    "v": "v2.34.0"
+   },
+   {
     "d": "2026-12-27T01:51:23Z",
-    "n": 0,
+    "n": 2,
     "v": "v2.33.2"
    },
    {
@@ -4750,8 +4760,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T00:54:47Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.16.39/Spellgrave-Windows.zip",
-  "downloads": 76,
-  "downloadsLatest": 6,
+  "downloads": 78,
+  "downloadsLatest": 8,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4775,7 +4785,7 @@
   "versions": [
    {
     "d": "2026-12-27T00:54:47Z",
-    "n": 6,
+    "n": 8,
     "v": "v0.16.39"
    },
    {
@@ -4854,8 +4864,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T00:54:47Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.16.39/Spellgrave.apk",
-  "downloads": 76,
-  "downloadsLatest": 6,
+  "downloads": 78,
+  "downloadsLatest": 8,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4879,7 +4889,7 @@
   "versions": [
    {
     "d": "2026-12-27T00:54:47Z",
-    "n": 6,
+    "n": 8,
     "v": "v0.16.39"
    },
    {
