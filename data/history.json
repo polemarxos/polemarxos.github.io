@@ -3238,6 +3238,15 @@
  ],
  "faros": [
   {
+   "d": "2026-12-27T15:23:29Z",
+   "file": "Faros.apk",
+   "notes": "## What's new\n- Power cuts: HEDNO shows 8 cuts a page and only the first page was read (Attica had 67 cuts, the app showed 8) → all pages are read now\n- HEDNO's free-text locations (\"ΕΠΗΡΕΑΖΟΝΤΑΙ ΟΙ ΠΑΡΟΧΕΣ …\") are no longer looked up as a street (they stay at the municipality's centre)\n- Water: area names with their accents (\"Αθήνα · Αμπελόκηποι\", not \"Αθηνα · Αμπελοκηποι\")\n- Cut notifications have their own tag, so they never replace a quake or fire notification\n- The geocoder answers kept on the phone are capped (600)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 5113871,
+   "url": "https://github.com/polemarxos/Android-Faros/releases/download/v1.23.2/Faros.apk",
+   "v": "v1.23.2"
+  },
+  {
    "d": "2026-12-27T09:26:08Z",
    "file": "Faros.apk",
    "notes": "## What's new\n- Water cuts in Thessaloniki too: EYATH's public list (the JSON behind its customer portal), with estimated start/end, streets and planned/unplanned; asked when you or one of your areas is in the Thessaloniki prefecture\n- Store screenshots updated (Home with the new tile)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",

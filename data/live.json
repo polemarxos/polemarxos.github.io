@@ -1997,18 +1997,18 @@
  },
  "faros": {
   "created": "2026-12-15T22:08:48Z",
-  "date": "2026-12-27T09:26:08Z",
-  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.23.1/Faros.apk",
+  "date": "2026-12-27T15:23:29Z",
+  "download": "https://github.com/polemarxos/Android-Faros/releases/download/v1.23.2/Faros.apk",
   "downloads": 146,
-  "downloadsLatest": 4,
+  "downloadsLatest": 0,
   "file": "Faros.apk",
   "first": "2026-12-15T23:17:27Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Water cuts in Thessaloniki too: EYATH's public list (the JSON behind its customer portal), with estimated start/end, streets and planned/unplanned; asked when you or one of your areas is in the Thessaloniki prefecture\n- Store screenshots updated (Home with the new tile)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Power cuts: HEDNO shows 8 cuts a page and only the first page was read (Attica had 67 cuts, the app showed 8) → all pages are read now\n- HEDNO's free-text locations (\"ΕΠΗΡΕΑΖΟΝΤΑΙ ΟΙ ΠΑΡΟΧΕΣ …\") are no longer looked up as a street (they stay at the municipality's centre)\n- Water: area names with their accents (\"Αθήνα · Αμπελόκηποι\", not \"Αθηνα · Αμπελοκηποι\")\n- Cut notifications have their own tag, so they never replace a quake or fire notification\n- The geocoder answers kept on the phone are capped (600)\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.23.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-Faros/releases/tag/v1.23.2",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -2021,8 +2021,13 @@
   ],
   "size": 5113871,
   "stars": 0,
-  "version": "v1.23.1",
+  "version": "v1.23.2",
   "versions": [
+   {
+    "d": "2026-12-27T15:23:29Z",
+    "n": 0,
+    "v": "v1.23.2"
+   },
    {
     "d": "2026-12-27T09:26:08Z",
     "n": 4,
@@ -2217,11 +2222,6 @@
     "d": "2026-12-16T08:38:14Z",
     "n": 3,
     "v": "v1.4.0"
-   },
-   {
-    "d": "2026-12-16T08:08:29Z",
-    "n": 3,
-    "v": "v1.3.0"
    }
   ]
  },
@@ -2229,8 +2229,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 96,
-  "downloadsLatest": 57,
+  "downloads": 98,
+  "downloadsLatest": 59,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2245,7 +2245,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 57,
+    "n": 59,
     "v": "1.0.3"
    },
    {
@@ -2264,8 +2264,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 96,
-  "downloadsLatest": 57,
+  "downloads": 98,
+  "downloadsLatest": 59,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2280,7 +2280,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 57,
+    "n": 59,
     "v": "1.0.3"
    },
    {
@@ -2479,8 +2479,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-27T14:42:09Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.9.2/GyrosOfTheWorld.apk",
-  "downloads": 158,
-  "downloadsLatest": 0,
+  "downloads": 161,
+  "downloadsLatest": 3,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2505,7 +2505,7 @@
   "versions": [
    {
     "d": "2026-12-27T14:42:09Z",
-    "n": 0,
+    "n": 3,
     "v": "v1.9.2"
    },
    {
@@ -2933,8 +2933,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T11:54:29Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.2.0/LightsOut-Windows-Setup.exe",
-  "downloads": 39,
-  "downloadsLatest": 18,
+  "downloads": 41,
+  "downloadsLatest": 20,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2958,7 +2958,7 @@
   "versions": [
    {
     "d": "2026-12-27T11:54:29Z",
-    "n": 18,
+    "n": 20,
     "v": "v1.2.0"
    },
    {
@@ -2982,8 +2982,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T11:54:29Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.2.0/LightsOut-Android.apk",
-  "downloads": 39,
-  "downloadsLatest": 18,
+  "downloads": 41,
+  "downloadsLatest": 20,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3007,7 +3007,7 @@
   "versions": [
    {
     "d": "2026-12-27T11:54:29Z",
-    "n": 18,
+    "n": 20,
     "v": "v1.2.0"
    },
    {
