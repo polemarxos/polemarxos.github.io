@@ -972,8 +972,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-27T13:45:22Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.6/CineScout-Setup-1.14.6.exe",
-  "downloads": 317,
-  "downloadsLatest": 17,
+  "downloads": 319,
+  "downloadsLatest": 19,
   "file": "CineScout-Setup-1.14.6.exe",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -988,7 +988,7 @@
   "versions": [
    {
     "d": "2026-12-27T13:45:22Z",
-    "n": 17,
+    "n": 19,
     "v": "v1.14.6"
    },
    {
@@ -1062,8 +1062,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-27T13:45:22Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.6/CineScout.apk",
-  "downloads": 317,
-  "downloadsLatest": 17,
+  "downloads": 319,
+  "downloadsLatest": 19,
   "file": "CineScout.apk",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -1078,7 +1078,7 @@
   "versions": [
    {
     "d": "2026-12-27T13:45:22Z",
-    "n": 17,
+    "n": 19,
     "v": "v1.14.6"
    },
    {
@@ -2893,8 +2893,8 @@
   "created": "2026-12-27T16:19:25Z",
   "date": "2026-12-27T21:40:43Z",
   "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.5.0-beta/IAmTheMonster.apk",
-  "downloads": 12,
-  "downloadsLatest": 0,
+  "downloads": 14,
+  "downloadsLatest": 2,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
@@ -2916,7 +2916,7 @@
   "versions": [
    {
     "d": "2026-12-27T21:40:43Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.5.0-beta"
    },
    {
@@ -2985,8 +2985,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T21:18:58Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.1/LightsOut-Windows-Setup.exe",
-  "downloads": 101,
-  "downloadsLatest": 12,
+  "downloads": 105,
+  "downloadsLatest": 15,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3010,12 +3010,12 @@
   "versions": [
    {
     "d": "2026-12-27T21:18:58Z",
-    "n": 12,
+    "n": 15,
     "v": "v1.4.1"
    },
    {
     "d": "2026-12-27T19:29:54Z",
-    "n": 21,
+    "n": 22,
     "v": "v1.4.0"
    },
    {
@@ -3049,8 +3049,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T21:18:58Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.1/LightsOut-Android.apk",
-  "downloads": 101,
-  "downloadsLatest": 12,
+  "downloads": 105,
+  "downloadsLatest": 15,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3074,12 +3074,12 @@
   "versions": [
    {
     "d": "2026-12-27T21:18:58Z",
-    "n": 12,
+    "n": 15,
     "v": "v1.4.1"
    },
    {
     "d": "2026-12-27T19:29:54Z",
-    "n": 21,
+    "n": 22,
     "v": "v1.4.0"
    },
    {
