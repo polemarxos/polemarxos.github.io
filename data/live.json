@@ -1574,25 +1574,30 @@
  },
  "ebookscout": {
   "created": "2026-12-25T07:39:06Z",
-  "date": "2026-12-25T14:28:52Z",
-  "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.1.1/EbookScout-Setup-1.1.1.exe",
-  "downloads": 80,
-  "downloadsLatest": 17,
-  "file": "EbookScout-Setup-1.1.1.exe",
+  "date": "2026-12-27T01:51:12Z",
+  "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.2.0/EbookScout-Setup-1.2.0.exe",
+  "downloads": 105,
+  "downloadsLatest": 13,
+  "file": "EbookScout-Setup-1.2.0.exe",
   "first": "2026-12-25T12:51:16Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Windows: after another choice in Network, the catalogue and the covers stopped loading until EbookScout was started again (error 407). They follow the new choice at once now.\n- Windows: when the catalogue can't be reached, it is tried again by itself also while the shelf of last time is shown.\n- Windows: the update button no longer shows an error when the new version is already coming down.\n- Windows: EbookScout says when a rule of the firewall keeps phones out, and the debug log shows whether a phone looked for this computer.",
+  "notes": "- **Results appear as soon as the first indexer answers**, on Windows and Android, for books and audiobooks. Before, the list stayed empty until the slowest one had answered. What you chose and where you scrolled to stay as more results come.\n- Two lines under the results say which indexers are still being waited for and which don't work now.\n- An indexer that fails no longer matters while others answer, and it isn't asked again in the same search.\n- When you want a book in Greek, the note that there is no Greek release comes only after all indexers have answered.\n- Another choice of language asks the indexers again. Before, the results of the earlier choice stayed.\n- The debug log says how long each indexer took and how many results it had.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/EbookScout/releases/tag/v1.1.1",
+  "releaseUrl": "https://github.com/polemarxos/EbookScout/releases/tag/v1.2.0",
   "screenshots": [],
-  "size": 43451905,
+  "size": 43456979,
   "stars": 0,
-  "version": "v1.1.1",
+  "version": "v1.2.0",
   "versions": [
    {
+    "d": "2026-12-27T01:51:12Z",
+    "n": 13,
+    "v": "v1.2.0"
+   },
+   {
     "d": "2026-12-25T14:28:52Z",
-    "n": 17,
+    "n": 29,
     "v": "v1.1.1"
    },
    {
@@ -1609,25 +1614,30 @@
  },
  "ebookscout-android": {
   "created": "2026-12-25T07:39:06Z",
-  "date": "2026-12-25T14:28:52Z",
-  "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.1.1/EbookScout.apk",
-  "downloads": 80,
-  "downloadsLatest": 17,
+  "date": "2026-12-27T01:51:12Z",
+  "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.2.0/EbookScout.apk",
+  "downloads": 105,
+  "downloadsLatest": 13,
   "file": "EbookScout.apk",
   "first": "2026-12-25T12:51:16Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Windows: after another choice in Network, the catalogue and the covers stopped loading until EbookScout was started again (error 407). They follow the new choice at once now.\n- Windows: when the catalogue can't be reached, it is tried again by itself also while the shelf of last time is shown.\n- Windows: the update button no longer shows an error when the new version is already coming down.\n- Windows: EbookScout says when a rule of the firewall keeps phones out, and the debug log shows whether a phone looked for this computer.",
+  "notes": "- **Results appear as soon as the first indexer answers**, on Windows and Android, for books and audiobooks. Before, the list stayed empty until the slowest one had answered. What you chose and where you scrolled to stay as more results come.\n- Two lines under the results say which indexers are still being waited for and which don't work now.\n- An indexer that fails no longer matters while others answer, and it isn't asked again in the same search.\n- When you want a book in Greek, the note that there is no Greek release comes only after all indexers have answered.\n- Another choice of language asks the indexers again. Before, the results of the earlier choice stayed.\n- The debug log says how long each indexer took and how many results it had.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/EbookScout/releases/tag/v1.1.1",
+  "releaseUrl": "https://github.com/polemarxos/EbookScout/releases/tag/v1.2.0",
   "screenshots": [],
-  "size": 19467872,
+  "size": 19473068,
   "stars": 0,
-  "version": "v1.1.1",
+  "version": "v1.2.0",
   "versions": [
    {
+    "d": "2026-12-27T01:51:12Z",
+    "n": 13,
+    "v": "v1.2.0"
+   },
+   {
     "d": "2026-12-25T14:28:52Z",
-    "n": 17,
+    "n": 29,
     "v": "v1.1.1"
    },
    {
@@ -2457,18 +2467,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-26T12:44:16Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.2/GyrosOfTheWorld.apk",
+  "date": "2026-12-27T02:03:35Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.3/GyrosOfTheWorld.apk",
   "downloads": 133,
-  "downloadsLatest": 9,
+  "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Στις Ρυθμίσεις διαλέγεις πια τι γράφουν οι μπάρες των μαγαζιών: τα κέρδη ανά γύρο, όπως ως τώρα, ή ανά δευτερόλεπτο, όπως στο παράθυρο του Ηλία.\n\n**English:** In Settings you now choose what the bars of the shops show: earnings per round, as before, or per second, as in the window of Ilias.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Σημαντική διόρθωση. Μετά την πρώτη εφημερίδα το παιχνίδι ξεκινούσε από την αρχή κάθε φορά που άνοιγε. Τώρα η πρόοδος διαβάζεται σωστά, υπάρχει και δεύτερο αντίγραφο στο κινητό, και το cloud save ρωτάει πριν γράψει λιγότερη πρόοδο πάνω σε περισσότερη. Αν έχασες την πρόοδό σου και είχες cloud save, το παιχνίδι θα σε ρωτήσει μόλις ανοίξει.\n\n**English:** An important fix. After the first newspaper the game started from the beginning every time it was opened. Progress is now read correctly, there is a second copy on the phone, and the cloud save asks before it writes less progress over more. If you lost your progress and had cloud save, the game asks you as soon as it opens.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.6.2",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.6.3",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2479,10 +2489,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 55745932,
+  "size": 55747976,
   "stars": 0,
-  "version": "v1.6.2",
+  "version": "v1.6.3",
   "versions": [
+   {
+    "d": "2026-12-27T02:03:35Z",
+    "n": 0,
+    "v": "v1.6.3"
+   },
    {
     "d": "2026-12-26T12:44:16Z",
     "n": 9,
@@ -2883,8 +2898,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-26T21:09:05Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.1.1/LightsOut-Windows-Setup.exe",
-  "downloads": 14,
-  "downloadsLatest": 5,
+  "downloads": 15,
+  "downloadsLatest": 6,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2908,7 +2923,7 @@
   "versions": [
    {
     "d": "2026-12-26T21:09:05Z",
-    "n": 5,
+    "n": 6,
     "v": "v1.1.1"
    },
    {
@@ -2927,8 +2942,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-26T21:09:05Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.1.1/LightsOut-Android.apk",
-  "downloads": 14,
-  "downloadsLatest": 5,
+  "downloads": 15,
+  "downloadsLatest": 6,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2952,7 +2967,7 @@
   "versions": [
    {
     "d": "2026-12-26T21:09:05Z",
-    "n": 5,
+    "n": 6,
     "v": "v1.1.1"
    },
    {
@@ -2969,28 +2984,33 @@
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-27T01:23:00Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.33.1/LocalMind-x64-Setup-2.33.1.exe",
-  "downloads": 108,
+  "date": "2026-12-27T01:51:23Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.33.2/LocalMind-x64-Setup-2.33.2.exe",
+  "downloads": 113,
   "downloadsLatest": 0,
-  "file": "LocalMind-x64-Setup-2.33.1.exe",
+  "file": "LocalMind-x64-Setup-2.33.2.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Fixed: Fish S2 Pro kept one tone and ignored the [cues]\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.33.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- Changed: Shorter ways to make speech\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.33.2/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.33.1",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.33.2",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76497918,
+  "size": 76496158,
   "stars": 0,
-  "version": "v2.33.1",
+  "version": "v2.33.2",
   "versions": [
    {
-    "d": "2026-12-27T01:23:00Z",
+    "d": "2026-12-27T01:51:23Z",
     "n": 0,
+    "v": "v2.33.2"
+   },
+   {
+    "d": "2026-12-27T01:23:00Z",
+    "n": 5,
     "v": "v2.33.1"
    },
    {
@@ -4730,8 +4750,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T00:54:47Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.16.39/Spellgrave-Windows.zip",
-  "downloads": 75,
-  "downloadsLatest": 5,
+  "downloads": 76,
+  "downloadsLatest": 6,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4755,7 +4775,7 @@
   "versions": [
    {
     "d": "2026-12-27T00:54:47Z",
-    "n": 5,
+    "n": 6,
     "v": "v0.16.39"
    },
    {
@@ -4834,8 +4854,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T00:54:47Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.16.39/Spellgrave.apk",
-  "downloads": 75,
-  "downloadsLatest": 5,
+  "downloads": 76,
+  "downloadsLatest": 6,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4859,7 +4879,7 @@
   "versions": [
    {
     "d": "2026-12-27T00:54:47Z",
-    "n": 5,
+    "n": 6,
     "v": "v0.16.39"
    },
    {
