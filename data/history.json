@@ -4545,6 +4545,24 @@
  ],
  "localmind": [
   {
+   "d": "2026-12-27T01:23:00Z",
+   "file": "LocalMind-x64-Setup-2.33.1.exe",
+   "notes": "- Fixed: Fish S2 Pro kept one tone and ignored the [cues]\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.33.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+   "pre": false,
+   "size": 76497918,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/v2.33.1/LocalMind-x64-Setup-2.33.1.exe",
+   "v": "v2.33.1"
+  },
+  {
+   "d": "2026-12-27T01:10:26Z",
+   "file": "LocalMind-x64-Setup-2.33.0.exe",
+   "notes": "- New: 🗣 Speech without a voice sample\n- Fixed: One voice from start to end\n- Fixed: \"Voice clip\" no longer starts a video\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.33.0/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+   "pre": false,
+   "size": 76497633,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/v2.33.0/LocalMind-x64-Setup-2.33.0.exe",
+   "v": "v2.33.0"
+  },
+  {
    "d": "2026-12-26T22:57:58Z",
    "file": "LocalMind-x64-Setup-2.32.0.exe",
    "notes": "- New: 🎤 Music videos with lip sync\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.32.0/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",

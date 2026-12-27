@@ -2969,25 +2969,35 @@
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-26T22:57:58Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.32.0/LocalMind-x64-Setup-2.32.0.exe",
-  "downloads": 105,
-  "downloadsLatest": 4,
-  "file": "LocalMind-x64-Setup-2.32.0.exe",
+  "date": "2026-12-27T01:23:00Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.33.1/LocalMind-x64-Setup-2.33.1.exe",
+  "downloads": 108,
+  "downloadsLatest": 0,
+  "file": "LocalMind-x64-Setup-2.33.1.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- New: 🎤 Music videos with lip sync\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.32.0/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- Fixed: Fish S2 Pro kept one tone and ignored the [cues]\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.33.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.32.0",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.33.1",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76493045,
+  "size": 76497918,
   "stars": 0,
-  "version": "v2.32.0",
+  "version": "v2.33.1",
   "versions": [
+   {
+    "d": "2026-12-27T01:23:00Z",
+    "n": 0,
+    "v": "v2.33.1"
+   },
+   {
+    "d": "2026-12-27T01:10:26Z",
+    "n": 3,
+    "v": "v2.33.0"
+   },
    {
     "d": "2026-12-26T22:57:58Z",
     "n": 4,
@@ -3591,8 +3601,8 @@
   "created": "2026-12-19T16:50:33Z",
   "date": "2026-12-19T19:46:41Z",
   "download": "https://github.com/polemarxos/Android-MovieRoom/releases/download/v1.0.2/MovieRoom.apk",
-  "downloads": 12,
-  "downloadsLatest": 5,
+  "downloads": 13,
+  "downloadsLatest": 6,
   "file": "MovieRoom.apk",
   "first": "2026-12-19T18:35:08Z",
   "forks": 0,
@@ -3613,7 +3623,7 @@
   "versions": [
    {
     "d": "2026-12-19T19:46:41Z",
-    "n": 5,
+    "n": 6,
     "v": "v1.0.2"
    },
    {
@@ -4720,8 +4730,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T00:54:47Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.16.39/Spellgrave-Windows.zip",
-  "downloads": 70,
-  "downloadsLatest": 0,
+  "downloads": 75,
+  "downloadsLatest": 5,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4745,7 +4755,7 @@
   "versions": [
    {
     "d": "2026-12-27T00:54:47Z",
-    "n": 0,
+    "n": 5,
     "v": "v0.16.39"
    },
    {
@@ -4824,8 +4834,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T00:54:47Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.16.39/Spellgrave.apk",
-  "downloads": 70,
-  "downloadsLatest": 0,
+  "downloads": 75,
+  "downloadsLatest": 5,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4849,7 +4859,7 @@
   "versions": [
    {
     "d": "2026-12-27T00:54:47Z",
-    "n": 0,
+    "n": 5,
     "v": "v0.16.39"
    },
    {
