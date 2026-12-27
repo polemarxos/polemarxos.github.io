@@ -972,8 +972,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-27T13:45:22Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.6/CineScout-Setup-1.14.6.exe",
-  "downloads": 299,
-  "downloadsLatest": 0,
+  "downloads": 317,
+  "downloadsLatest": 17,
   "file": "CineScout-Setup-1.14.6.exe",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -988,7 +988,7 @@
   "versions": [
    {
     "d": "2026-12-27T13:45:22Z",
-    "n": 0,
+    "n": 17,
     "v": "v1.14.6"
    },
    {
@@ -1048,7 +1048,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 23,
+    "n": 24,
     "v": "v1.10.0"
    },
    {
@@ -1062,8 +1062,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-27T13:45:22Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.6/CineScout.apk",
-  "downloads": 299,
-  "downloadsLatest": 0,
+  "downloads": 317,
+  "downloadsLatest": 17,
   "file": "CineScout.apk",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -1078,7 +1078,7 @@
   "versions": [
    {
     "d": "2026-12-27T13:45:22Z",
-    "n": 0,
+    "n": 17,
     "v": "v1.14.6"
    },
    {
@@ -1138,7 +1138,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 23,
+    "n": 24,
     "v": "v1.10.0"
    },
    {
@@ -2477,18 +2477,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-27T13:49:08Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.9.0/GyrosOfTheWorld.apk",
-  "downloads": 152,
+  "date": "2026-12-27T14:24:40Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.9.1/GyrosOfTheWorld.apk",
+  "downloads": 156,
   "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Η γάτα του δρόμου γίνεται δική σου. Δώσε της όνομα και κολάρο και χάιδεψέ την μία φορά τη μέρα: σου φέρνει κάτι και σου λέει τι σκέφτεται για σένα. Κάθε καινούριο αντικείμενο δίνει +1% κέρδη για πάντα και μπαίνει στο ράφι της, που χωράει 100. Οι σκέψεις της μένουν σε ημερολόγιο και τις στέλνεις και σε φίλους.\n\n**English:** The street cat is yours now. Give her a name and a collar and stroke her once a day: she brings you something and tells you what she thinks of you. Every new find gives +1% earnings for good and goes on her shelf, which holds 100. Her thoughts stay in a diary, and you can send them to friends too.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Αν είχες χαϊδέψει τη γάτα πριν από την ενημέρωση, δεν έφερνε τίποτα εκείνη τη μέρα και το ημερολόγιό της ήταν άδειο. Τώρα το φέρνει κανονικά. Το όνομά της φαίνεται από πάνω της, και όταν τελειώσουν οι κριτικές, τα ευτράπελα ή οι κουβέντες της οικογένειας, ξαναέρχονται οι πιο παλιές.\n\n**English:** If you had stroked the cat before the update, she brought nothing that day and her diary was empty. Now she does bring it. Her name stands above her, and when you have seen all the reviews, stories or family conversations, the oldest ones come again.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.9.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.9.1",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2499,13 +2499,18 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 55804248,
+  "size": 55804668,
   "stars": 0,
-  "version": "v1.9.0",
+  "version": "v1.9.1",
   "versions": [
    {
-    "d": "2026-12-27T13:49:08Z",
+    "d": "2026-12-27T14:24:40Z",
     "n": 0,
+    "v": "v1.9.1"
+   },
+   {
+    "d": "2026-12-27T13:49:08Z",
+    "n": 4,
     "v": "v1.9.0"
    },
    {
@@ -3555,8 +3560,8 @@
   "created": "2026-12-19T06:07:15Z",
   "date": "2026-12-19T11:16:11Z",
   "download": "https://github.com/polemarxos/Android-MetaPin/releases/download/v1.0.1/MetaPin.apk",
-  "downloads": 6,
-  "downloadsLatest": 4,
+  "downloads": 8,
+  "downloadsLatest": 6,
   "file": "MetaPin.apk",
   "first": "2026-12-19T10:44:16Z",
   "forks": 0,
@@ -3576,7 +3581,7 @@
   "versions": [
    {
     "d": "2026-12-19T11:16:11Z",
-    "n": 4,
+    "n": 6,
     "v": "v1.0.1"
    },
    {
@@ -3696,8 +3701,8 @@
   "created": "2026-12-19T16:50:33Z",
   "date": "2026-12-19T19:46:41Z",
   "download": "https://github.com/polemarxos/Android-MovieRoom/releases/download/v1.0.2/MovieRoom.apk",
-  "downloads": 13,
-  "downloadsLatest": 6,
+  "downloads": 14,
+  "downloadsLatest": 7,
   "file": "MovieRoom.apk",
   "first": "2026-12-19T18:35:08Z",
   "forks": 0,
@@ -3718,7 +3723,7 @@
   "versions": [
    {
     "d": "2026-12-19T19:46:41Z",
-    "n": 6,
+    "n": 7,
     "v": "v1.0.2"
    },
    {
@@ -4825,8 +4830,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T08:07:59Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.17.41/Spellgrave-Windows.zip",
-  "downloads": 87,
-  "downloadsLatest": 8,
+  "downloads": 88,
+  "downloadsLatest": 9,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4850,7 +4855,7 @@
   "versions": [
    {
     "d": "2026-12-27T08:07:59Z",
-    "n": 8,
+    "n": 9,
     "v": "v0.17.41"
    },
    {
@@ -4934,8 +4939,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T08:07:59Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.17.41/Spellgrave.apk",
-  "downloads": 87,
-  "downloadsLatest": 8,
+  "downloads": 88,
+  "downloadsLatest": 9,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4959,7 +4964,7 @@
   "versions": [
    {
     "d": "2026-12-27T08:07:59Z",
-    "n": 8,
+    "n": 9,
     "v": "v0.17.41"
    },
    {
