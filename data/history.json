@@ -4600,6 +4600,17 @@
    "v": "v0.1.0-build1"
   }
  ],
+ "i-am-the-monster": [
+  {
+   "d": "2026-12-27T17:24:15Z",
+   "file": "IAmTheMonster.apk",
+   "notes": "**Beta**\n\n**Ελληνικά:** Πρώτη δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 4 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Από εδώ και πέρα ενημερώνεται μόνο του.\n\n**English:** First public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 4 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself from now on. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+   "pre": true,
+   "size": 1267556,
+   "url": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.2.0-beta/IAmTheMonster.apk",
+   "v": "v0.2.0-beta"
+  }
+ ],
  "its-on-me": [
   {
    "d": "2026-12-24T12:01:52Z",
@@ -7143,6 +7154,15 @@
  ],
  "spellgrave": [
   {
+   "d": "2026-12-27T19:09:35Z",
+   "file": "Spellgrave-Windows.zip",
+   "notes": "# Spellgrave 1.0: the beta is over\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a room and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 113277763,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.45/Spellgrave-Windows.zip",
+   "v": "v1.0.45"
+  },
+  {
    "d": "2026-12-27T15:39:16Z",
    "file": "Spellgrave-Windows.zip",
    "notes": "# Spellgrave 0.19: every skill checked\n\n**Skills**\n- All 72 skills were measured at every level, on both paths and with boosted sets. Upgrades that gave almost nothing are stronger now: Shield Toss, Hawk, Splitting Arrow, Iron Hooks, Seraph Feathers, Backstab, Ring of Blades, Arcane Orbs, Lullaby and more\n- Nobody can block without end any more. The Necromancer's bones grow back one after the other, a kill with Backstab gives back one dash, and The Empty Room saves you once every 5 seconds\n- Life steal heals a fixed amount per hit\n- The Necromancer, the Rogue, the Engineer and the Ranger are a little stronger\n\n**What you see**\n- Skills look like what they do: arrows rain from above, hooks pull with real chains, curses fly, cuts cut\n- Skills that hurt a little at a time show their damage too\n- Colours and weapon looks can be seen on the clothes, the weapons and everything you throw\n- The Ferrywoman and the Harbour Master throw their chains for real\n\n**Voices**\n- Much louder. Blows and music step back while somebody speaks\n- The Engineer and the Ranger have new voices\n\n**Phones**\n- A smaller download\n- New setting: Fewer effects. When a phone cannot keep up, the game also does it by itself\n\n**Texts**\n- Gear and relics tell you how many meteors they call, and other small corrections\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
@@ -7297,6 +7317,15 @@
   }
  ],
  "spellgrave-android": [
+  {
+   "d": "2026-12-27T19:09:35Z",
+   "file": "Spellgrave.apk",
+   "notes": "# Spellgrave 1.0: the beta is over\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a room and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+   "pre": false,
+   "size": 84452154,
+   "url": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.45/Spellgrave.apk",
+   "v": "v1.0.45"
+  },
   {
    "d": "2026-12-27T15:39:16Z",
    "file": "Spellgrave.apk",

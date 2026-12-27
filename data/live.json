@@ -2229,8 +2229,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 106,
-  "downloadsLatest": 67,
+  "downloads": 108,
+  "downloadsLatest": 69,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2245,7 +2245,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 67,
+    "n": 69,
     "v": "1.0.3"
    },
    {
@@ -2264,8 +2264,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 106,
-  "downloadsLatest": 67,
+  "downloads": 108,
+  "downloadsLatest": 69,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2280,7 +2280,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 67,
+    "n": 69,
     "v": "1.0.3"
    },
    {
@@ -2479,8 +2479,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-27T17:16:09Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.10.0/GyrosOfTheWorld.apk",
-  "downloads": 162,
-  "downloadsLatest": 0,
+  "downloads": 167,
+  "downloadsLatest": 5,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2505,7 +2505,7 @@
   "versions": [
    {
     "d": "2026-12-27T17:16:09Z",
-    "n": 0,
+    "n": 5,
     "v": "v1.10.0"
    },
    {
@@ -2889,6 +2889,39 @@
    }
   ]
  },
+ "i-am-the-monster": {
+  "created": "2026-12-27T16:19:25Z",
+  "date": "2026-12-27T17:24:15Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.2.0-beta/IAmTheMonster.apk",
+  "downloads": 3,
+  "downloadsLatest": 3,
+  "file": "IAmTheMonster.apk",
+  "first": "2026-12-27T17:24:15Z",
+  "forks": 0,
+  "icon": "",
+  "issues": 0,
+  "minSdk": 26,
+  "notes": "**Beta**\n\n**Ελληνικά:** Πρώτη δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 4 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Από εδώ και πέρα ενημερώνεται μόνο του.\n\n**English:** First public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 4 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself from now on. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "prerelease": true,
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.2.0-beta",
+  "screenshots": [
+   "hub/screens/1.jpg",
+   "hub/screens/2.jpg",
+   "hub/screens/3.jpg",
+   "hub/screens/4.jpg",
+   "hub/screens/5.jpg"
+  ],
+  "size": 1267556,
+  "stars": 0,
+  "version": "v0.2.0-beta",
+  "versions": [
+   {
+    "d": "2026-12-27T17:24:15Z",
+    "n": 3,
+    "v": "v0.2.0-beta"
+   }
+  ]
+ },
  "its-on-me": {
   "created": "2026-12-24T00:39:11Z",
   "date": "2026-12-24T12:01:52Z",
@@ -2933,8 +2966,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T16:28:58Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.3.0/LightsOut-Windows-Setup.exe",
-  "downloads": 61,
-  "downloadsLatest": 15,
+  "downloads": 66,
+  "downloadsLatest": 20,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -2958,7 +2991,7 @@
   "versions": [
    {
     "d": "2026-12-27T16:28:58Z",
-    "n": 15,
+    "n": 20,
     "v": "v1.3.0"
    },
    {
@@ -2987,8 +3020,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T16:28:58Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.3.0/LightsOut-Android.apk",
-  "downloads": 61,
-  "downloadsLatest": 15,
+  "downloads": 66,
+  "downloadsLatest": 20,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3012,7 +3045,7 @@
   "versions": [
    {
     "d": "2026-12-27T16:28:58Z",
-    "n": 15,
+    "n": 20,
     "v": "v1.3.0"
    },
    {
@@ -3752,8 +3785,8 @@
   "created": "2026-12-01T21:50:38Z",
   "date": "2026-12-22T10:15:51Z",
   "download": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.7.3/MusicDownloader-Setup-2.7.3.exe",
-  "downloads": 59,
-  "downloadsLatest": 8,
+  "downloads": 60,
+  "downloadsLatest": 9,
   "file": "MusicDownloader-Setup-2.7.3.exe",
   "first": "2026-12-01T22:19:45Z",
   "forks": 0,
@@ -3771,7 +3804,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:15:51Z",
-    "n": 8,
+    "n": 9,
     "v": "v2.7.3"
    },
    {
@@ -4438,8 +4471,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-27T17:16:11Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.1.1/SandBarons-Windows.zip",
-  "downloads": 0,
-  "downloadsLatest": 0,
+  "downloads": 2,
+  "downloadsLatest": 2,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4455,7 +4488,7 @@
   "versions": [
    {
     "d": "2026-12-27T17:16:11Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.1.1"
    }
   ]
@@ -4864,17 +4897,17 @@
  },
  "spellgrave": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-27T15:39:16Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.19.43/Spellgrave-Windows.zip",
+  "date": "2026-12-27T19:09:35Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.45/Spellgrave-Windows.zip",
   "downloads": 91,
-  "downloadsLatest": 3,
+  "downloadsLatest": 0,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.19: every skill checked\n\n**Skills**\n- All 72 skills were measured at every level, on both paths and with boosted sets. Upgrades that gave almost nothing are stronger now: Shield Toss, Hawk, Splitting Arrow, Iron Hooks, Seraph Feathers, Backstab, Ring of Blades, Arcane Orbs, Lullaby and more\n- Nobody can block without end any more. The Necromancer's bones grow back one after the other, a kill with Backstab gives back one dash, and The Empty Room saves you once every 5 seconds\n- Life steal heals a fixed amount per hit\n- The Necromancer, the Rogue, the Engineer and the Ranger are a little stronger\n\n**What you see**\n- Skills look like what they do: arrows rain from above, hooks pull with real chains, curses fly, cuts cut\n- Skills that hurt a little at a time show their damage too\n- Colours and weapon looks can be seen on the clothes, the weapons and everything you throw\n- The Ferrywoman and the Harbour Master throw their chains for real\n\n**Voices**\n- Much louder. Blows and music step back while somebody speaks\n- The Engineer and the Ranger have new voices\n\n**Phones**\n- A smaller download\n- New setting: Fewer effects. When a phone cannot keep up, the game also does it by itself\n\n**Texts**\n- Gear and relics tell you how many meteors they call, and other small corrections\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 1.0: the beta is over\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a room and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.19.43",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v1.0.45",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4885,10 +4918,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 113276595,
+  "size": 113277763,
   "stars": 0,
-  "version": "v0.19.43",
+  "version": "v1.0.45",
   "versions": [
+   {
+    "d": "2026-12-27T19:09:35Z",
+    "n": 0,
+    "v": "v1.0.45"
+   },
    {
     "d": "2026-12-27T15:39:16Z",
     "n": 3,
@@ -4978,17 +5016,17 @@
  },
  "spellgrave-android": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-27T15:39:16Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.19.43/Spellgrave.apk",
+  "date": "2026-12-27T19:09:35Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.45/Spellgrave.apk",
   "downloads": 91,
-  "downloadsLatest": 3,
+  "downloadsLatest": 0,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 0.19: every skill checked\n\n**Skills**\n- All 72 skills were measured at every level, on both paths and with boosted sets. Upgrades that gave almost nothing are stronger now: Shield Toss, Hawk, Splitting Arrow, Iron Hooks, Seraph Feathers, Backstab, Ring of Blades, Arcane Orbs, Lullaby and more\n- Nobody can block without end any more. The Necromancer's bones grow back one after the other, a kill with Backstab gives back one dash, and The Empty Room saves you once every 5 seconds\n- Life steal heals a fixed amount per hit\n- The Necromancer, the Rogue, the Engineer and the Ranger are a little stronger\n\n**What you see**\n- Skills look like what they do: arrows rain from above, hooks pull with real chains, curses fly, cuts cut\n- Skills that hurt a little at a time show their damage too\n- Colours and weapon looks can be seen on the clothes, the weapons and everything you throw\n- The Ferrywoman and the Harbour Master throw their chains for real\n\n**Voices**\n- Much louder. Blows and music step back while somebody speaks\n- The Engineer and the Ranger have new voices\n\n**Phones**\n- A smaller download\n- New setting: Fewer effects. When a phone cannot keep up, the game also does it by itself\n\n**Texts**\n- Gear and relics tell you how many meteors they call, and other small corrections\n\n**This update starts everyone from zero,** as every update does until the beta ends. Your account and your settings stay. Everything is still open: all heroes, items, maps and charms, with endless souls.\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 1.0: the beta is over\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a room and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Windows.zip, unzip it and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v0.19.43",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v1.0.45",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -4999,10 +5037,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 84447194,
+  "size": 84452154,
   "stars": 0,
-  "version": "v0.19.43",
+  "version": "v1.0.45",
   "versions": [
+   {
+    "d": "2026-12-27T19:09:35Z",
+    "n": 0,
+    "v": "v1.0.45"
+   },
    {
     "d": "2026-12-27T15:39:16Z",
     "n": 3,
