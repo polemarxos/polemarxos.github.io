@@ -2219,8 +2219,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 78,
-  "downloadsLatest": 39,
+  "downloads": 81,
+  "downloadsLatest": 42,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2235,7 +2235,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 39,
+    "n": 42,
     "v": "1.0.3"
    },
    {
@@ -2254,8 +2254,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 78,
-  "downloadsLatest": 39,
+  "downloads": 81,
+  "downloadsLatest": 42,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2270,7 +2270,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 39,
+    "n": 42,
     "v": "1.0.3"
    },
    {
@@ -2469,8 +2469,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-27T07:58:14Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.6.4/GyrosOfTheWorld.apk",
-  "downloads": 140,
-  "downloadsLatest": 1,
+  "downloads": 143,
+  "downloadsLatest": 4,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2495,7 +2495,7 @@
   "versions": [
    {
     "d": "2026-12-27T07:58:14Z",
-    "n": 1,
+    "n": 4,
     "v": "v1.6.4"
    },
    {
@@ -2989,33 +2989,38 @@
  },
  "localmind": {
   "created": "2026-11-23T07:02:21Z",
-  "date": "2026-12-27T07:58:27Z",
-  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.37.1/LocalMind-x64-Setup-2.37.1.exe",
-  "downloads": 121,
-  "downloadsLatest": 0,
-  "file": "LocalMind-x64-Setup-2.37.1.exe",
+  "date": "2026-12-27T08:33:28Z",
+  "download": "https://github.com/polemarxos/LocalMind/releases/download/v2.37.2/LocalMind-x64-Setup-2.37.2.exe",
+  "downloads": 127,
+  "downloadsLatest": 2,
+  "file": "LocalMind-x64-Setup-2.37.2.exe",
   "first": "2026-11-25T01:56:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Fixed: Voice mode had the same microphone icon as the talk buttons\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.37.1/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
+  "notes": "- Fixed: Recommended models still showed Fish Audio S2 Pro\n\nDownload: [LocalMind-win-x64.zip](https://github.com/polemarxos/LocalMind/releases/download/v2.37.2/LocalMind-win-x64.zip) (unzip and run LocalMind.exe)\nAll details: [CHANGELOG](https://github.com/polemarxos/LocalMind/blob/main/CHANGELOG.md)",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.37.1",
+  "releaseUrl": "https://github.com/polemarxos/LocalMind/releases/tag/v2.37.2",
   "screenshots": [
    "docs/screenshots/chat.png",
    "docs/screenshots/model-manager.png"
   ],
-  "size": 76493904,
+  "size": 76493910,
   "stars": 0,
-  "version": "v2.37.1",
+  "version": "v2.37.2",
   "versions": [
    {
+    "d": "2026-12-27T08:33:28Z",
+    "n": 2,
+    "v": "v2.37.2"
+   },
+   {
     "d": "2026-12-27T07:58:27Z",
-    "n": 0,
+    "n": 3,
     "v": "v2.37.1"
    },
    {
     "d": "2026-12-27T07:34:52Z",
-    "n": 2,
+    "n": 3,
     "v": "v2.37.0"
    },
    {
@@ -4476,8 +4481,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-23T23:31:16Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.5/SimpleFirewall-Setup-2.14.5.exe",
-  "downloads": 297,
-  "downloadsLatest": 17,
+  "downloads": 299,
+  "downloadsLatest": 19,
   "file": "SimpleFirewall-Setup-2.14.5.exe",
   "first": "2026-12-09T12:30:42Z",
   "forks": 0,
@@ -4497,7 +4502,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:31:16Z",
-    "n": 17,
+    "n": 19,
     "v": "2.14.5"
    },
    {
@@ -4775,8 +4780,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T08:07:59Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.17.41/Spellgrave-Windows.zip",
-  "downloads": 79,
-  "downloadsLatest": 0,
+  "downloads": 83,
+  "downloadsLatest": 4,
   "file": "Spellgrave-Windows.zip",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -4800,7 +4805,7 @@
   "versions": [
    {
     "d": "2026-12-27T08:07:59Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.17.41"
    },
    {
@@ -4884,8 +4889,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T08:07:59Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v0.17.41/Spellgrave.apk",
-  "downloads": 79,
-  "downloadsLatest": 0,
+  "downloads": 83,
+  "downloadsLatest": 4,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -4909,7 +4914,7 @@
   "versions": [
    {
     "d": "2026-12-27T08:07:59Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.17.41"
    },
    {
