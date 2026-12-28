@@ -1303,8 +1303,8 @@
   "created": "2026-12-20T01:01:32Z",
   "date": "2026-12-22T10:21:33Z",
   "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.3.1/DiskSentry-Setup-1.3.1.exe",
-  "downloads": 38,
-  "downloadsLatest": 10,
+  "downloads": 40,
+  "downloadsLatest": 12,
   "file": "DiskSentry-Setup-1.3.1.exe",
   "first": "2026-12-20T01:32:58Z",
   "forks": 0,
@@ -1326,7 +1326,7 @@
   "versions": [
    {
     "d": "2026-12-22T10:21:33Z",
-    "n": 10,
+    "n": 12,
     "v": "1.3.1"
    },
    {
@@ -2913,8 +2913,8 @@
   "created": "2026-12-27T16:19:25Z",
   "date": "2026-12-28T09:24:51Z",
   "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.9.1-beta/IAmTheMonster.apk",
-  "downloads": 27,
-  "downloadsLatest": 2,
+  "downloads": 28,
+  "downloadsLatest": 3,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
@@ -2936,7 +2936,7 @@
   "versions": [
    {
     "d": "2026-12-28T09:24:51Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.9.1-beta"
    },
    {
@@ -3030,8 +3030,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T10:14:52Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.4/LightsOut-Windows-Setup.exe",
-  "downloads": 187,
-  "downloadsLatest": 27,
+  "downloads": 191,
+  "downloadsLatest": 31,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3055,7 +3055,7 @@
   "versions": [
    {
     "d": "2026-12-28T10:14:52Z",
-    "n": 27,
+    "n": 31,
     "v": "v1.4.4"
    },
    {
@@ -3109,8 +3109,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T10:14:52Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.4/LightsOut-Android.apk",
-  "downloads": 187,
-  "downloadsLatest": 27,
+  "downloads": 191,
+  "downloadsLatest": 31,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3134,7 +3134,7 @@
   "versions": [
    {
     "d": "2026-12-28T10:14:52Z",
-    "n": 27,
+    "n": 31,
     "v": "v1.4.4"
    },
    {
@@ -4583,17 +4583,17 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2026-12-28T08:41:52Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.5.5/SandBarons-Windows.zip",
+  "date": "2026-12-28T11:14:12Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.6.6/SandBarons-Windows.zip",
   "downloads": 9,
-  "downloadsLatest": 2,
+  "downloadsLatest": 0,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "**This is an alpha.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Beta saves open, but keep the old small desert.\n\nNew: water pumps that turn bare rock into an oasis, date gardens, flying robots that repair, carry and dig, harpoon towers and glass cannons, and the mother of the worms to fight. Licences, prices and the ending are balanced anew: the desert can now really be finished.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι alpha.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Τα παιχνίδια της beta ανοίγουν, αλλά κρατούν την παλιά έρημο.\n\nΝέα: αντλίες νερού που κάνουν τον γυμνό βράχο όαση, φοινικόκηποι, ιπτάμενα ρομπότ που επισκευάζουν, κουβαλάνε και σκάβουν, πύργοι με καμάκι και κανόνια γυαλιού, και μάχη με τη μάνα των σκουληκιών. Νέα ισορροπία σε άδειες, τιμές και τέλος: η έρημος πια τελειώνει στ' αλήθεια.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: everything is solid now, for you and for the vehicles. A digger that has run dry drives on by itself and lays its belt behind it. A big tent is your home now, walk in. The buggy and the bulldozer have weight: springs, drifting, jumps, knocks, tracks in the sand, and a view from the seat (V). Sand runs down by itself wherever something takes it away: a digger stands still and opens a crater, the dune flows to it like an hourglass, and at the end its arm reaches further out.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: όλα είναι πια στέρεα, για εσένα και για τα οχήματα. Εσκαφέας που ξέμεινε προχωράει μόνος του και στρώνει ιμάντα πίσω του. Σπίτι σου είναι τώρα μια μεγάλη σκηνή, μπες μέσα. Το buggy και η μπουλντόζα έχουν βάρος: αναρτήσεις, γλιστρήματα, άλματα, χτυπήματα, ίχνη στην άμμο και κάμερα από τη θέση του οδηγού (V). Η άμμος κατεβαίνει μόνη της όπου κάτι τη μαζεύει: ο εσκαφέας μένει ακίνητος και ανοίγει κρατήρα, ο αμμόλοφος κυλάει προς τα εκεί σαν κλεψύδρα, και στο τέλος ο βραχίονάς του φτάνει πιο μακριά.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.5.5",
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.6.6",
   "screenshots": [
    "docs/screenshots/01-train.jpg",
    "docs/screenshots/02-mother.jpg",
@@ -4604,10 +4604,15 @@
    "docs/screenshots/07-cave.jpg",
    "docs/screenshots/08-map.jpg"
   ],
-  "size": 87583821,
+  "size": 88357335,
   "stars": 0,
-  "version": "v0.5.5",
+  "version": "v0.6.6",
   "versions": [
+   {
+    "d": "2026-12-28T11:14:12Z",
+    "n": 0,
+    "v": "v0.6.6"
+   },
    {
     "d": "2026-12-28T08:41:52Z",
     "n": 2,
