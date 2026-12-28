@@ -2911,18 +2911,18 @@
  },
  "i-am-the-monster": {
   "created": "2026-12-27T16:19:25Z",
-  "date": "2026-12-28T18:29:08Z",
-  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.16.0-beta/IAmTheMonster.apk",
-  "downloads": 56,
-  "downloadsLatest": 2,
+  "date": "2026-12-28T19:41:42Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.17.0-beta/IAmTheMonster.apk",
+  "downloads": 57,
+  "downloadsLatest": 0,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Beta**\n\n**Νέο:** Τελική μάχη: φάε και τους 9 θεούς και ξυπνάει ο Τυφώνας, ο πατέρας όλων των τεράτων. Πέντε φάσεις, δική του φωνή. Όποιο τέρας φάει τον Τυφώνα παίρνει μπλε φλόγα. Σκηνές τέλους για τις 3 μεγάλες πόλεις. Δύο νέα επιτεύγματα.\n\n**New:** Final battle: eat all 9 gods and Typhon wakes, the father of all monsters. Five phases, his own voice. Any monster that eats Typhon gets a blue flame. Ending scenes for the 3 big cities. Two new achievements.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Beta**\n\n**Νέο:** Νέο κεντρικό μενού: βλέπεις ολόκληρο το τέρας σου, και αλλάζεις με τα βελάκια ή με σύρσιμο. Και τα 24 τέρατα σε μία οθόνη με εικόνες. Νέα, ίδια εμφάνιση σε όλες τις οθόνες, και ρυθμίσεις για ήχο, φωνές, αίμα και γλώσσα. Η πόρτα και οι παγίδες δεν φαίνονται πια μπροστά στους θεούς, και το κομμένο χέρι δεν ξαναεμφανίζεται.\n\n**New:** New main menu: see your whole monster, and switch with the arrows or a swipe. All 24 monsters on one screen, with pictures. One new look for every screen, plus settings for sound, voices, blood and language. The door and traps no longer show in front of the gods, and a severed hand no longer comes back.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.16.0-beta",
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.17.0-beta",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2930,13 +2930,18 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 35086057,
+  "size": 35195004,
   "stars": 0,
-  "version": "v0.16.0-beta",
+  "version": "v0.17.0-beta",
   "versions": [
    {
+    "d": "2026-12-28T19:41:42Z",
+    "n": 0,
+    "v": "v0.17.0-beta"
+   },
+   {
     "d": "2026-12-28T18:29:08Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.16.0-beta"
    },
    {
@@ -3090,8 +3095,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T18:08:11Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.6.0/LightsOut-Windows-Setup.exe",
-  "downloads": 246,
-  "downloadsLatest": 15,
+  "downloads": 247,
+  "downloadsLatest": 16,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3115,7 +3120,7 @@
   "versions": [
    {
     "d": "2026-12-28T18:08:11Z",
-    "n": 15,
+    "n": 16,
     "v": "v1.6.0"
    },
    {
@@ -3184,8 +3189,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T18:08:11Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.6.0/LightsOut-Android.apk",
-  "downloads": 246,
-  "downloadsLatest": 15,
+  "downloads": 247,
+  "downloadsLatest": 16,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3209,7 +3214,7 @@
   "versions": [
    {
     "d": "2026-12-28T18:08:11Z",
-    "n": 15,
+    "n": 16,
     "v": "v1.6.0"
    },
    {
@@ -5183,17 +5188,17 @@
  },
  "spellgrave": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-27T20:16:00Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.47/Spellgrave-Setup-1.0.47.exe",
+  "date": "2026-12-28T19:38:41Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.49/Spellgrave-Setup-1.0.49.exe",
   "downloads": 126,
-  "downloadsLatest": 9,
-  "file": "Spellgrave-Setup-1.0.47.exe",
+  "downloadsLatest": 0,
+  "file": "Spellgrave-Setup-1.0.49.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 1.0: the beta is over\n\n**New in this update: safer saves between computer and phone**\n- When you come back to the game or start a night, it looks at once whether you have played on your other device\n- If both devices have new progress you still choose one, but now the other one is kept and you can bring it back under Account\n- What you earn while the game is saving is never lost\n- Windows now has a Setup\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a room and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes in 1.0**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Setup and run it. If you prefer no installation, unzip Spellgrave-Windows.zip and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 1.0: the beta is over\n\n**New in this update**\n- Twin Gates look like gates now: enemies fall into the blue one and are thrown out of the orange one\n- What heals you is a red heart now. It was a green gem and looked too much like experience\n- The page of a Legendary set shows the power of each of its seven pieces\n\n**New in 1.0.47**\n- When you come back to the game or start a night, it looks at once whether you have played on your other device\n- If both devices have new progress you still choose one, but the other one is kept and you can bring it back under Account\n- Windows has a Setup\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a room and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes in 1.0**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Setup and run it. If you prefer no installation, unzip Spellgrave-Windows.zip and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v1.0.47",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v1.0.49",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -5204,10 +5209,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 100235745,
+  "size": 100232385,
   "stars": 0,
-  "version": "v1.0.47",
+  "version": "v1.0.49",
   "versions": [
+   {
+    "d": "2026-12-28T19:38:41Z",
+    "n": 0,
+    "v": "v1.0.49"
+   },
    {
     "d": "2026-12-27T20:16:00Z",
     "n": 9,
@@ -5307,17 +5317,17 @@
  },
  "spellgrave-android": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-27T20:16:00Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.47/Spellgrave.apk",
+  "date": "2026-12-28T19:38:41Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.49/Spellgrave.apk",
   "downloads": 126,
-  "downloadsLatest": 9,
+  "downloadsLatest": 0,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 1.0: the beta is over\n\n**New in this update: safer saves between computer and phone**\n- When you come back to the game or start a night, it looks at once whether you have played on your other device\n- If both devices have new progress you still choose one, but now the other one is kept and you can bring it back under Account\n- What you earn while the game is saving is never lost\n- Windows now has a Setup\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a room and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes in 1.0**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Setup and run it. If you prefer no installation, unzip Spellgrave-Windows.zip and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
+  "notes": "# Spellgrave 1.0: the beta is over\n\n**New in this update**\n- Twin Gates look like gates now: enemies fall into the blue one and are thrown out of the orange one\n- What heals you is a red heart now. It was a green gem and looked too much like experience\n- The page of a Legendary set shows the power of each of its seven pieces\n\n**New in 1.0.47**\n- When you come back to the game or start a night, it looks at once whether you have played on your other device\n- If both devices have new progress you still choose one, but the other one is kept and you can bring it back under Account\n- Windows has a Setup\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a room and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes in 1.0**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Setup and run it. If you prefer no installation, unzip Spellgrave-Windows.zip and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on your phone. If you have it already, press Update in the menu.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v1.0.47",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v1.0.49",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -5328,10 +5338,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 84456258,
+  "size": 84464546,
   "stars": 0,
-  "version": "v1.0.47",
+  "version": "v1.0.49",
   "versions": [
+   {
+    "d": "2026-12-28T19:38:41Z",
+    "n": 0,
+    "v": "v1.0.49"
+   },
    {
     "d": "2026-12-27T20:16:00Z",
     "n": 9,
