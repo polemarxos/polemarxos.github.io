@@ -2911,18 +2911,18 @@
  },
  "i-am-the-monster": {
   "created": "2026-12-27T16:19:25Z",
-  "date": "2026-12-28T20:05:27Z",
-  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.17.1-beta/IAmTheMonster.apk",
+  "date": "2026-12-28T21:02:19Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.18.0-beta/IAmTheMonster.apk",
   "downloads": 63,
-  "downloadsLatest": 3,
+  "downloadsLatest": 0,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Beta**\n\n**Νέο:** Μιλάει ένας τη φορά, με ένα δευτερόλεπτο κενό ανάμεσα. Οι αρχηγοί, οι θεοί και ο Τυφώνας μιλάνε πιο αραιά και δεν λένε συνέχεια τα ίδια.\n\n**New:** Only one voice at a time, with a one second pause in between. Leaders, gods and Typhon talk less often and repeat themselves less.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Beta**\n\n**Νέο:** Νέο end game, η Κάθοδος: 30 όροφοι κάτω από το βουνό, ανοίγει μετά τον Τυφώνα. Κατεβαίνεις με όλα σου τα τέρατα, κρατάνε τις πληγές τους, και όποιο πέσει βγαίνει ως το τέλος. Πολύ XP, διπλό στα μικρά επίπεδα. Στον τελευταίο όροφο περιμένει ο Χάρος. Διορθώθηκε μια μάχη με τον Ζήτη που χαλούσε αν πατούσες οργή την ώρα που σε τραβούσε.\n\n**New:** New end game, the Descent: 30 floors under the mountain, open after Typhon. Go down with all your monsters. They keep their wounds, and one that falls is out until the end. Lots of XP, double for low levels. Charon waits on the last floor. Fixed a fight with Zetes that broke if you used rage while he was pulling you.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.17.1-beta",
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.18.0-beta",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2930,10 +2930,15 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 35196516,
+  "size": 35641226,
   "stars": 0,
-  "version": "v0.17.1-beta",
+  "version": "v0.18.0-beta",
   "versions": [
+   {
+    "d": "2026-12-28T21:02:19Z",
+    "n": 0,
+    "v": "v0.18.0-beta"
+   },
    {
     "d": "2026-12-28T20:05:27Z",
     "n": 3,
