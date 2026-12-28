@@ -2911,18 +2911,18 @@
  },
  "i-am-the-monster": {
   "created": "2026-12-27T16:19:25Z",
-  "date": "2026-12-28T07:09:13Z",
-  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.9.0-beta/IAmTheMonster.apk",
-  "downloads": 23,
-  "downloadsLatest": 2,
+  "date": "2026-12-28T09:24:51Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.9.1-beta/IAmTheMonster.apk",
+  "downloads": 25,
+  "downloadsLatest": 0,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Beta**\n\n**Νέο:** 16 ήρωες των μύθων ως τελικοί αρχηγοί, ιστορία με 120 κεφάλαια, επίθεση στο κάστρο, καιρός, το τέρας μεγαλώνει και φαίνεται, στατιστικά.\n\n**New:** 16 mythic heroes as final bosses, a story with 120 chapters, castle attacks, weather, monsters that visibly grow, statistics.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Beta**\n\n**Νέο:** οι πρώτες 422 αγγλικές φωνές, 16 ήρωες των μύθων ως τελικοί αρχηγοί, ιστορία με 120 κεφάλαια, επίθεση στο κάστρο, καιρός, το τέρας μεγαλώνει και φαίνεται, στατιστικά.\n\n**New:** the first 422 English voices, 16 mythic heroes as final bosses, a story with 120 chapters, castle attacks, weather, monsters that visibly grow, statistics.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.9.0-beta",
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.9.1-beta",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2930,13 +2930,18 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 22657395,
+  "size": 25717797,
   "stars": 0,
-  "version": "v0.9.0-beta",
+  "version": "v0.9.1-beta",
   "versions": [
    {
+    "d": "2026-12-28T09:24:51Z",
+    "n": 0,
+    "v": "v0.9.1-beta"
+   },
+   {
     "d": "2026-12-28T07:09:13Z",
-    "n": 2,
+    "n": 4,
     "v": "v0.9.0-beta"
    },
    {
@@ -3025,8 +3030,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T08:45:02Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.3/LightsOut-Windows-Setup.exe",
-  "downloads": 125,
-  "downloadsLatest": 0,
+  "downloads": 146,
+  "downloadsLatest": 17,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3050,12 +3055,12 @@
   "versions": [
    {
     "d": "2026-12-28T08:45:02Z",
-    "n": 0,
+    "n": 17,
     "v": "v1.4.3"
    },
    {
     "d": "2026-12-28T03:51:00Z",
-    "n": 17,
+    "n": 20,
     "v": "v1.4.2"
    },
    {
@@ -3065,7 +3070,7 @@
    },
    {
     "d": "2026-12-27T19:29:54Z",
-    "n": 22,
+    "n": 23,
     "v": "v1.4.0"
    },
    {
@@ -3099,8 +3104,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T08:45:02Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.3/LightsOut-Android.apk",
-  "downloads": 125,
-  "downloadsLatest": 0,
+  "downloads": 146,
+  "downloadsLatest": 17,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3124,12 +3129,12 @@
   "versions": [
    {
     "d": "2026-12-28T08:45:02Z",
-    "n": 0,
+    "n": 17,
     "v": "v1.4.3"
    },
    {
     "d": "2026-12-28T03:51:00Z",
-    "n": 17,
+    "n": 20,
     "v": "v1.4.2"
    },
    {
@@ -3139,7 +3144,7 @@
    },
    {
     "d": "2026-12-27T19:29:54Z",
-    "n": 22,
+    "n": 23,
     "v": "v1.4.0"
    },
    {
@@ -4570,8 +4575,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-28T08:41:52Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.5.5/SandBarons-Windows.zip",
-  "downloads": 7,
-  "downloadsLatest": 0,
+  "downloads": 9,
+  "downloadsLatest": 2,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4595,7 +4600,7 @@
   "versions": [
    {
     "d": "2026-12-28T08:41:52Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.5.5"
    },
    {
@@ -4658,8 +4663,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2026-12-28T05:53:33Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.4.9/ScorchedMandate-Windows.zip",
-  "downloads": 2,
-  "downloadsLatest": 1,
+  "downloads": 3,
+  "downloadsLatest": 2,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -4683,7 +4688,7 @@
   "versions": [
    {
     "d": "2026-12-28T05:53:33Z",
-    "n": 1,
+    "n": 2,
     "v": "v0.4.9"
    },
    {
