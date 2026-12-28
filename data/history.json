@@ -2732,6 +2732,15 @@
  ],
  "evolution": [
   {
+   "d": "2026-12-28T14:58:36Z",
+   "file": "Evolution-Setup-0.1.81.exe",
+   "notes": "",
+   "pre": false,
+   "size": 138791615,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.81/Evolution-Setup-0.1.81.exe",
+   "v": "v0.1.81"
+  },
+  {
    "d": "2026-12-27T22:52:15Z",
    "file": "Evolution-Setup-0.1.80.exe",
    "notes": "",
@@ -3261,15 +3270,6 @@
    "size": 168921239,
    "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.22/Evolution-Windows.zip",
    "v": "v0.1.22"
-  },
-  {
-   "d": "2026-11-29T13:28:20Z",
-   "file": "Evolution-Windows.zip",
-   "notes": "",
-   "pre": false,
-   "size": 168908046,
-   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.21/Evolution-Windows.zip",
-   "v": "v0.1.21"
   }
  ],
  "faros": [
@@ -4682,6 +4682,15 @@
   }
  ],
  "i-am-the-monster": [
+  {
+   "d": "2026-12-28T15:31:58Z",
+   "file": "IAmTheMonster.apk",
+   "notes": "**Beta**\n\n**Νέο:** Πιο καθαρό μενού, και διόρθωση σε μάχες που δεν τελείωναν ποτέ.\n\n**New:** A simpler menu, and a fix for fights that never ended.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+   "pre": true,
+   "size": 33754322,
+   "url": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.12.1-beta/IAmTheMonster.apk",
+   "v": "v0.12.1-beta"
+  },
   {
    "d": "2026-12-28T14:42:08Z",
    "file": "IAmTheMonster.apk",
