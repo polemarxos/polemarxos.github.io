@@ -2911,18 +2911,18 @@
  },
  "i-am-the-monster": {
   "created": "2026-12-27T16:19:25Z",
-  "date": "2026-12-28T19:41:42Z",
-  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.17.0-beta/IAmTheMonster.apk",
+  "date": "2026-12-28T20:05:27Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.17.1-beta/IAmTheMonster.apk",
   "downloads": 60,
-  "downloadsLatest": 3,
+  "downloadsLatest": 0,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Beta**\n\n**Νέο:** Νέο κεντρικό μενού: βλέπεις ολόκληρο το τέρας σου, και αλλάζεις με τα βελάκια ή με σύρσιμο. Και τα 24 τέρατα σε μία οθόνη με εικόνες. Νέα, ίδια εμφάνιση σε όλες τις οθόνες, και ρυθμίσεις για ήχο, φωνές, αίμα και γλώσσα. Η πόρτα και οι παγίδες δεν φαίνονται πια μπροστά στους θεούς, και το κομμένο χέρι δεν ξαναεμφανίζεται.\n\n**New:** New main menu: see your whole monster, and switch with the arrows or a swipe. All 24 monsters on one screen, with pictures. One new look for every screen, plus settings for sound, voices, blood and language. The door and traps no longer show in front of the gods, and a severed hand no longer comes back.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Beta**\n\n**Νέο:** Μιλάει ένας τη φορά, με ένα δευτερόλεπτο κενό ανάμεσα. Οι αρχηγοί, οι θεοί και ο Τυφώνας μιλάνε πιο αραιά και δεν λένε συνέχεια τα ίδια.\n\n**New:** Only one voice at a time, with a one second pause in between. Leaders, gods and Typhon talk less often and repeat themselves less.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.17.0-beta",
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.17.1-beta",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2930,10 +2930,15 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 35195004,
+  "size": 35196516,
   "stars": 0,
-  "version": "v0.17.0-beta",
+  "version": "v0.17.1-beta",
   "versions": [
+   {
+    "d": "2026-12-28T20:05:27Z",
+    "n": 0,
+    "v": "v0.17.1-beta"
+   },
    {
     "d": "2026-12-28T19:41:42Z",
     "n": 3,
@@ -3095,8 +3100,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T18:08:11Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.6.0/LightsOut-Windows-Setup.exe",
-  "downloads": 247,
-  "downloadsLatest": 16,
+  "downloads": 249,
+  "downloadsLatest": 18,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3120,7 +3125,7 @@
   "versions": [
    {
     "d": "2026-12-28T18:08:11Z",
-    "n": 16,
+    "n": 18,
     "v": "v1.6.0"
    },
    {
@@ -3189,8 +3194,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T18:08:11Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.6.0/LightsOut-Android.apk",
-  "downloads": 247,
-  "downloadsLatest": 16,
+  "downloads": 249,
+  "downloadsLatest": 18,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3214,7 +3219,7 @@
   "versions": [
    {
     "d": "2026-12-28T18:08:11Z",
-    "n": 16,
+    "n": 18,
     "v": "v1.6.0"
    },
    {
@@ -4678,17 +4683,17 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2026-12-28T16:46:36Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.7.7/SandBarons-Windows.zip",
+  "date": "2026-12-28T20:05:44Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.8.8/SandBarons-Windows.zip",
   "downloads": 11,
-  "downloadsLatest": 1,
+  "downloadsLatest": 0,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: the game is now about one thing, emptying the desert. Glass, chips, rockets and dates are gone: you earn from sand alone. It lies in layers, light, red and black, and the deeper it is the more it pays. A bar always shows how much is left, the map turns green where you reached the floor, and every land you empty pays a reward. The sandstorm is the enemy now: it fills machines, pushes you and carries sand back onto clean ground. Stop it with walls, trees and blowers. And under the sand waits an old world: a sea floor with a whale, a city with mosaics, black lava, and glass that shines. Saves from 0.6 open, and the money for the old machines comes back.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: το παιχνίδι έχει πια έναν σκοπό, να αδειάσεις την έρημο. Γυαλί, τσιπ, πύραυλοι και χουρμάδες έφυγαν: βγάζεις λεφτά μόνο από την άμμο. Είναι σε στρώματα, ανοιχτή, κόκκινη και μαύρη, και όσο πιο βαθιά τόσο πιο ακριβή. Μια μπάρα δείχνει πάντα πόση μένει, ο χάρτης πρασινίζει όπου έφτασες στον πάτο, και κάθε περιοχή που αδειάζεις δίνει αμοιβή. Η αμμοθύελλα είναι πια ο αντίπαλος: γεμίζει τις μηχανές, σε σπρώχνει και φέρνει πίσω άμμο. Τη σταματάς με τοίχους, δέντρα και φυσητήρες. Και κάτω από την άμμο περιμένει ένας παλιός κόσμος: βυθός με φάλαινα, πόλη με ψηφιδωτά, μαύρη λάβα και γυαλί που λάμπει. Τα παιχνίδια της 0.6 ανοίγουν, και τα λεφτά για τις παλιές μηχανές επιστρέφονται.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: you are a traveller of the desert now, with turban, goggles and rucksack, and everybody moves far better. A giant storm comes over the horizon like a wall and gives you two minutes. Pieces of old maps lead to three tombs with spikes, blades and a golden mask. Dig out the houses of the buried city and people move in, light their torches and give you jobs. The tent works: a bed for the night, a chest that sells at sunrise, a shelf for your finds. A truck for 300 loads, a second seat in buggy and truck, and a giant digger 26 m long. And after the last grain a new, rougher desert, with one gift you keep. Saves from 0.7 open.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: είσαι πια ταξιδιώτης της ερήμου, με μαντίλι, γυαλιά και σακίδιο, και όλοι κινούνται πολύ καλύτερα. Η γιγαντοθύελλα φαίνεται στον ορίζοντα σαν τοίχος και σου δίνει δύο λεπτά. Κομμάτια από παλιούς χάρτες οδηγούν σε τρεις τάφους με καρφιά, λεπίδες και χρυσή μάσκα. Ξέθαψε τα σπίτια της θαμμένης πόλης και έρχονται κάτοικοι, ανάβουν δαυλούς και σου δίνουν δουλειές. Η σκηνή δουλεύει: κρεβάτι για τη νύχτα, σεντούκι που πουλάει με την ανατολή, ράφι για τα ευρήματά σου. Φορτηγό για 300 φορτία, δεύτερη θέση σε μπάγκι και φορτηγό, και γιγάντιος εκσκαφέας 26 μέτρων. Μετά τον τελευταίο κόκκο, νέα και πιο δύσκολη έρημος με ένα δώρο που κρατάς. Τα παιχνίδια της 0.7 ανοίγουν.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.7.7",
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.8.8",
   "screenshots": [
    "docs/screenshots/01-train.jpg",
    "docs/screenshots/02-mother.jpg",
@@ -4699,10 +4704,15 @@
    "docs/screenshots/07-cave.jpg",
    "docs/screenshots/08-map.jpg"
   ],
-  "size": 93515355,
+  "size": 97043222,
   "stars": 0,
-  "version": "v0.7.7",
+  "version": "v0.8.8",
   "versions": [
+   {
+    "d": "2026-12-28T20:05:44Z",
+    "n": 0,
+    "v": "v0.8.8"
+   },
    {
     "d": "2026-12-28T16:46:36Z",
     "n": 1,

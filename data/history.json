@@ -4692,6 +4692,15 @@
  ],
  "i-am-the-monster": [
   {
+   "d": "2026-12-28T20:05:27Z",
+   "file": "IAmTheMonster.apk",
+   "notes": "**Beta**\n\n**Νέο:** Μιλάει ένας τη φορά, με ένα δευτερόλεπτο κενό ανάμεσα. Οι αρχηγοί, οι θεοί και ο Τυφώνας μιλάνε πιο αραιά και δεν λένε συνέχεια τα ίδια.\n\n**New:** Only one voice at a time, with a one second pause in between. Leaders, gods and Typhon talk less often and repeat themselves less.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+   "pre": true,
+   "size": 35196516,
+   "url": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.17.1-beta/IAmTheMonster.apk",
+   "v": "v0.17.1-beta"
+  },
+  {
    "d": "2026-12-28T19:41:42Z",
    "file": "IAmTheMonster.apk",
    "notes": "**Beta**\n\n**Νέο:** Νέο κεντρικό μενού: βλέπεις ολόκληρο το τέρας σου, και αλλάζεις με τα βελάκια ή με σύρσιμο. Και τα 24 τέρατα σε μία οθόνη με εικόνες. Νέα, ίδια εμφάνιση σε όλες τις οθόνες, και ρυθμίσεις για ήχο, φωνές, αίμα και γλώσσα. Η πόρτα και οι παγίδες δεν φαίνονται πια μπροστά στους θεούς, και το κομμένο χέρι δεν ξαναεμφανίζεται.\n\n**New:** New main menu: see your whole monster, and switch with the arrows or a swipe. All 24 monsters on one screen, with pictures. One new look for every screen, plus settings for sound, voices, blood and language. The door and traps no longer show in front of the gods, and a severed hand no longer comes back.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
@@ -7112,6 +7121,15 @@
   }
  ],
  "sand-barons": [
+  {
+   "d": "2026-12-28T20:05:44Z",
+   "file": "SandBarons-Windows.zip",
+   "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: you are a traveller of the desert now, with turban, goggles and rucksack, and everybody moves far better. A giant storm comes over the horizon like a wall and gives you two minutes. Pieces of old maps lead to three tombs with spikes, blades and a golden mask. Dig out the houses of the buried city and people move in, light their torches and give you jobs. The tent works: a bed for the night, a chest that sells at sunrise, a shelf for your finds. A truck for 300 loads, a second seat in buggy and truck, and a giant digger 26 m long. And after the last grain a new, rougher desert, with one gift you keep. Saves from 0.7 open.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: είσαι πια ταξιδιώτης της ερήμου, με μαντίλι, γυαλιά και σακίδιο, και όλοι κινούνται πολύ καλύτερα. Η γιγαντοθύελλα φαίνεται στον ορίζοντα σαν τοίχος και σου δίνει δύο λεπτά. Κομμάτια από παλιούς χάρτες οδηγούν σε τρεις τάφους με καρφιά, λεπίδες και χρυσή μάσκα. Ξέθαψε τα σπίτια της θαμμένης πόλης και έρχονται κάτοικοι, ανάβουν δαυλούς και σου δίνουν δουλειές. Η σκηνή δουλεύει: κρεβάτι για τη νύχτα, σεντούκι που πουλάει με την ανατολή, ράφι για τα ευρήματά σου. Φορτηγό για 300 φορτία, δεύτερη θέση σε μπάγκι και φορτηγό, και γιγάντιος εκσκαφέας 26 μέτρων. Μετά τον τελευταίο κόκκο, νέα και πιο δύσκολη έρημος με ένα δώρο που κρατάς. Τα παιχνίδια της 0.7 ανοίγουν.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+   "pre": false,
+   "size": 97043222,
+   "url": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.8.8/SandBarons-Windows.zip",
+   "v": "v0.8.8"
+  },
   {
    "d": "2026-12-28T16:46:36Z",
    "file": "SandBarons-Windows.zip",
