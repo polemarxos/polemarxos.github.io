@@ -7090,6 +7090,15 @@
  ],
  "scorched-mandate": [
   {
+   "d": "2026-12-28T15:52:35Z",
+   "file": "ScorchedMandate-Windows.zip",
+   "notes": "# Scorched Mandate 0.6 (alpha)\nEvery vehicle, aircraft, ship and building has a new realistic model. Every country has its own battle tank.\nShips: a shipyard, patrol boat, landing ship, frigate and destroyer, and three new maps with sea.\nSave a battle at any time and carry on later (F5 saves, F9 loads). The game also saves by itself every three minutes.\nNight battles and sandstorms: choose the weather before you start. Bases light up at night and go dark without power.\nOil pumps move, workers build by hand, and burnt vehicles stay on the battlefield.\nNew glass bar at the bottom, with icons for the strengths of every unit and building.\nGraphs of money, army and losses at the end of every battle.\nA real airfield: planes taxi, take off, land and park to rearm.\nThe small map shows the real battlefield, with oil and supply icons. Your flag rises on every derrick you capture.\nRadar Truck for every country. Rocket vehicles reach twice as far but cannot hit up close.\nLarge maps: twice the area for 2 players, four times for 4, six times for 8.\nWithout enough power the small map goes dark and buildings stop until power is back.",
+   "pre": false,
+   "size": 165453323,
+   "url": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.6.12/ScorchedMandate-Windows.zip",
+   "v": "v0.6.12"
+  },
+  {
    "d": "2026-12-28T05:53:33Z",
    "file": "ScorchedMandate-Windows.zip",
    "notes": "# Scorched Mandate 0.4 (alpha)\nSeven heroes, one for each country, from rank 2 in the Barracks. Each has an ability on the F key: Nightjar, Red Lotus, Bear, Kara, Hermes, Shade and Raven.\nNew soldiers: real figures with gear that run, aim and fall.\nClearer picture with less glare, and new balance between the countries.",
