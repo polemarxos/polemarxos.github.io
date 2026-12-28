@@ -1769,16 +1769,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-27T15:39:52Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.79/Evolution-Setup-0.1.79.exe",
-  "downloads": 149,
+  "date": "2026-12-27T22:52:15Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.80/Evolution-Setup-0.1.80.exe",
+  "downloads": 152,
   "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.79.exe",
+  "file": "Evolution-Setup-0.1.80.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.79",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.80",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1789,10 +1789,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138802072,
+  "size": 138791208,
   "stars": 0,
-  "version": "v0.1.79",
+  "version": "v0.1.80",
   "versions": [
+   {
+    "d": "2026-12-27T22:52:15Z",
+    "n": 3,
+    "v": "v0.1.80"
+   },
    {
     "d": "2026-12-27T15:39:52Z",
     "n": 3,
@@ -1987,11 +1992,6 @@
     "d": "2026-12-07T18:06:55Z",
     "n": 1,
     "v": "v0.1.41"
-   },
-   {
-    "d": "2026-12-03T23:24:10Z",
-    "n": 2,
-    "v": "v0.1.40"
    }
   ]
  },
@@ -2479,8 +2479,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-27T17:16:09Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.10.0/GyrosOfTheWorld.apk",
-  "downloads": 167,
-  "downloadsLatest": 5,
+  "downloads": 168,
+  "downloadsLatest": 6,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2505,7 +2505,7 @@
   "versions": [
    {
     "d": "2026-12-27T17:16:09Z",
-    "n": 5,
+    "n": 6,
     "v": "v1.10.0"
    },
    {
@@ -2891,18 +2891,18 @@
  },
  "i-am-the-monster": {
   "created": "2026-12-27T16:19:25Z",
-  "date": "2026-12-27T21:40:43Z",
-  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.5.0-beta/IAmTheMonster.apk",
+  "date": "2026-12-28T00:16:30Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.6.0-beta/IAmTheMonster.apk",
   "downloads": 14,
-  "downloadsLatest": 2,
+  "downloadsLatest": 0,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Beta**\n\n**Νέο:** οργή, ήρωες των μύθων για τελικοί αρχηγοί (Θησέας, Περσέας, Ηρακλής, Οδυσσέας), πράγματα που σπάνε, ήρωας που γυρίζει για εκδίκηση, αποστολές και επιτεύγματα.\n\n**New:** rage, heroes of myth as final bosses (Theseus, Perseus, Heracles, Odysseus), breakable things, a hero who comes back for revenge, missions and achievements.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Beta**\n\n**Νέο:** οι ήρωες μιλάνε. Πάνω από 420 ατάκες με φωνή, διαφορετική για κάθε ήρωα.\n\n**New:** the heroes speak. More than 420 spoken lines in Greek, a different voice for each hero.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.5.0-beta",
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.6.0-beta",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2910,10 +2910,15 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 11299613,
+  "size": 14348786,
   "stars": 0,
-  "version": "v0.5.0-beta",
+  "version": "v0.6.0-beta",
   "versions": [
+   {
+    "d": "2026-12-28T00:16:30Z",
+    "n": 0,
+    "v": "v0.6.0-beta"
+   },
    {
     "d": "2026-12-27T21:40:43Z",
     "n": 2,
@@ -2985,8 +2990,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T21:18:58Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.1/LightsOut-Windows-Setup.exe",
-  "downloads": 105,
-  "downloadsLatest": 15,
+  "downloads": 107,
+  "downloadsLatest": 17,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3010,7 +3015,7 @@
   "versions": [
    {
     "d": "2026-12-27T21:18:58Z",
-    "n": 15,
+    "n": 17,
     "v": "v1.4.1"
    },
    {
@@ -3049,8 +3054,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-27T21:18:58Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.1/LightsOut-Android.apk",
-  "downloads": 105,
-  "downloadsLatest": 15,
+  "downloads": 107,
+  "downloadsLatest": 17,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3074,7 +3079,7 @@
   "versions": [
    {
     "d": "2026-12-27T21:18:58Z",
-    "n": 15,
+    "n": 17,
     "v": "v1.4.1"
    },
    {
