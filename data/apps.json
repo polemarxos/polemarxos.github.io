@@ -533,7 +533,7 @@
       "repo": "PastTint",
       "name": "PastTint",
       "platform": "windows",
-      "category": "media",
+      "category": "ai",
       "icon": "icons/pasttint.png",
       "tagline": {
         "el": "Ξαναζωγραφίζει παλιές φωτογραφίες χωρίς φθορές και τους δίνει χρώμα.",
@@ -590,7 +590,7 @@
       "repo": "ZoomClear",
       "name": "ZoomClear",
       "platform": "windows",
-      "category": "media",
+      "category": "ai",
       "icon": "icons/zoomclear.png",
       "tagline": {
         "el": "Ζουμ σε ένα σημείο της φωτογραφίας, και βγαίνει καθαρό.",
