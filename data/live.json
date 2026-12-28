@@ -2229,8 +2229,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 113,
-  "downloadsLatest": 74,
+  "downloads": 114,
+  "downloadsLatest": 75,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2245,7 +2245,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 74,
+    "n": 75,
     "v": "1.0.3"
    },
    {
@@ -2264,8 +2264,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 113,
-  "downloadsLatest": 74,
+  "downloads": 114,
+  "downloadsLatest": 75,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2280,7 +2280,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 74,
+    "n": 75,
     "v": "1.0.3"
    },
    {
@@ -2893,8 +2893,8 @@
   "created": "2026-12-27T16:19:25Z",
   "date": "2026-12-28T00:16:30Z",
   "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.6.0-beta/IAmTheMonster.apk",
-  "downloads": 14,
-  "downloadsLatest": 0,
+  "downloads": 16,
+  "downloadsLatest": 2,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
@@ -2916,7 +2916,7 @@
   "versions": [
    {
     "d": "2026-12-28T00:16:30Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.6.0-beta"
    },
    {
