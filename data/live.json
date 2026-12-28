@@ -2249,8 +2249,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 117,
-  "downloadsLatest": 78,
+  "downloads": 118,
+  "downloadsLatest": 79,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2265,7 +2265,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 78,
+    "n": 79,
     "v": "1.0.3"
    },
    {
@@ -2284,8 +2284,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 117,
-  "downloadsLatest": 78,
+  "downloads": 118,
+  "downloadsLatest": 79,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2300,7 +2300,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 78,
+    "n": 79,
     "v": "1.0.3"
    },
    {
@@ -2499,8 +2499,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-28T13:42:20Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.12.0/GyrosOfTheWorld.apk",
-  "downloads": 186,
-  "downloadsLatest": 0,
+  "downloads": 190,
+  "downloadsLatest": 3,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2525,12 +2525,12 @@
   "versions": [
    {
     "d": "2026-12-28T13:42:20Z",
-    "n": 0,
+    "n": 3,
     "v": "v1.12.0"
    },
    {
     "d": "2026-12-28T12:23:31Z",
-    "n": 3,
+    "n": 4,
     "v": "v1.11.3"
    },
    {
@@ -2911,18 +2911,18 @@
  },
  "i-am-the-monster": {
   "created": "2026-12-27T16:19:25Z",
-  "date": "2026-12-28T13:34:44Z",
-  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.11.0-beta/IAmTheMonster.apk",
-  "downloads": 32,
+  "date": "2026-12-28T13:58:52Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.11.1-beta/IAmTheMonster.apk",
+  "downloads": 35,
   "downloadsLatest": 0,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Beta**\n\n**Νέο:** Χάρτης του κόσμου με 28 περιοχές που καίγονται πίσω σου, και εννέα γίγαντες θεοί.\n\n**New:** A world map with 28 areas that burn behind you, and nine giant gods.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Beta**\n\n**Νέο:** Η πρόοδος στον χάρτη δεν χάνεται πια στο κλείσιμο, και δεν υπάρχουν αόρατα σπίτια.\n\n**New:** Map progress is no longer lost when you close the game, and no more invisible houses.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.11.0-beta",
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.11.1-beta",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2930,13 +2930,18 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 33580491,
+  "size": 33580551,
   "stars": 0,
-  "version": "v0.11.0-beta",
+  "version": "v0.11.1-beta",
   "versions": [
    {
-    "d": "2026-12-28T13:34:44Z",
+    "d": "2026-12-28T13:58:52Z",
     "n": 0,
+    "v": "v0.11.1-beta"
+   },
+   {
+    "d": "2026-12-28T13:34:44Z",
+    "n": 3,
     "v": "v0.11.0-beta"
    },
    {
@@ -3045,8 +3050,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T13:29:15Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.5.0/LightsOut-Windows-Setup.exe",
-  "downloads": 212,
-  "downloadsLatest": 0,
+  "downloads": 225,
+  "downloadsLatest": 13,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3070,7 +3075,7 @@
   "versions": [
    {
     "d": "2026-12-28T13:29:15Z",
-    "n": 0,
+    "n": 13,
     "v": "v1.5.0"
    },
    {
@@ -3134,8 +3139,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T13:29:15Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.5.0/LightsOut-Android.apk",
-  "downloads": 212,
-  "downloadsLatest": 0,
+  "downloads": 225,
+  "downloadsLatest": 13,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3159,7 +3164,7 @@
   "versions": [
    {
     "d": "2026-12-28T13:29:15Z",
-    "n": 0,
+    "n": 13,
     "v": "v1.5.0"
    },
    {
