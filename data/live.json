@@ -2913,8 +2913,8 @@
   "created": "2026-12-27T16:19:25Z",
   "date": "2026-12-28T05:26:46Z",
   "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.8.0-beta/IAmTheMonster.apk",
-  "downloads": 19,
-  "downloadsLatest": 0,
+  "downloads": 21,
+  "downloadsLatest": 2,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
@@ -2936,7 +2936,7 @@
   "versions": [
    {
     "d": "2026-12-28T05:26:46Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.8.0-beta"
    },
    {
@@ -4553,23 +4553,28 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2026-12-28T03:47:29Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.3.3/SandBarons-Windows.zip",
+  "date": "2026-12-28T05:39:48Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.4.4/SandBarons-Windows.zip",
   "downloads": 6,
-  "downloadsLatest": 1,
+  "downloadsLatest": 0,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
   "icon": "",
   "issues": 0,
-  "notes": "**This is an alpha.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Beta saves open, but keep the old small desert.\n\nNew: belts bend, climb dunes and join from the side, a building lesson in the main menu (and F1 for help), arrows for what goes in and out, new hands and digging movements, moving parts on more machines.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι alpha.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Τα παιχνίδια της beta ανοίγουν, αλλά κρατούν την παλιά έρημο.\n\nΝέα: οι ιμάντες στρίβουν, ανεβαίνουν αμμόλοφους και ενώνονται από το πλάι, μάθημα χτισίματος στο αρχικό μενού (και F1 για βοήθεια), βέλη για το τι μπαίνει και τι βγαίνει, νέα χέρια και κινήσεις στο σκάψιμο, περισσότερες μηχανές που κινούνται.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is an alpha.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Beta saves open, but keep the old small desert.\n\nNew: a filter for belts (choose with E which material goes straight on), a map with what every line earns (M), 27 achievements that open hats, suits and colours (O), five caves under the rock with crystals and worm nests, a desert train between two stations, single grains in the sand.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι alpha.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Τα παιχνίδια της beta ανοίγουν, αλλά κρατούν την παλιά έρημο.\n\nΝέα: φίλτρο για τους ιμάντες (με E διαλέγεις ποιο υλικό περνάει ίσια), χάρτης με το τι βγάζει κάθε γραμμή (M), 27 επιτεύγματα που ανοίγουν καπέλα, στολές και χρώματα (O), πέντε σπηλιές κάτω από τον βράχο με κρυστάλλους και φωλιές σκουληκιών, τρένο της ερήμου ανάμεσα σε δύο σταθμούς, άμμος με ξεχωριστούς κόκκους.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.3.3",
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.4.4",
   "screenshots": [],
-  "size": 76730594,
+  "size": 86538899,
   "stars": 0,
-  "version": "v0.3.3",
+  "version": "v0.4.4",
   "versions": [
+   {
+    "d": "2026-12-28T05:39:48Z",
+    "n": 0,
+    "v": "v0.4.4"
+   },
    {
     "d": "2026-12-28T03:47:29Z",
     "n": 1,
