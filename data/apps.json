@@ -1435,6 +1435,71 @@
       "self_update": true
     },
     {
+      "id": "sand-barons",
+      "repo": "Sand-Barons",
+      "name": "Sand Barons",
+      "category": "games",
+      "badge": "beta",
+      "icon": "icons/sand-barons.png",
+      "tagline": {
+        "el": "Ξεκινάς με ένα κουτάλι και αδειάζεις ολόκληρη έρημο.",
+        "en": "Start with a spoon and empty a whole desert."
+      },
+      "description": {
+        "el": "Σκάβεις άμμο, την πουλάς και χτίζεις εργοστάσιο: εκσκαφείς, ιμάντες, φούρνους, τρένα και ρομπότ. Κάτω από τους αμμόλοφους ζουν τεράστια σκουλήκια, που μπορείς να τα ημερέψεις και να τα καβαλήσεις. Παίζεις μόνος ή με έως τρεις φίλους. Είναι έκδοση beta: αλλάζει συχνά και μπορεί να έχει λάθη.",
+        "en": "Dig sand, sell it and build a factory: diggers, belts, furnaces, trains and robots. Giant worms live under the dunes, and you can tame and ride them. Play alone or with up to three friends. This is a beta: it changes often and may have bugs."
+      },
+      "features": {
+        "el": [
+          "Άμμος που σκάβεται και κυλάει παντού",
+          "32 κτίσματα και 2 οχήματα",
+          "Σκουλήκια που ημερεύεις, μεγαλώνεις και καβαλάς, και η μάνα τους για μεγάλη μάχη",
+          "Σπηλιές με κρυστάλλους, αμμοθύελλες, μέρα και νύχτα",
+          "Οάσεις εκεί που καθάρισες την άμμο",
+          "31 επιτεύγματα που ανοίγουν καπέλα και στολές",
+          "Μάθημα χτισίματος για αρχή",
+          "Ενημερώνεται μόνο του"
+        ],
+        "en": [
+          "Sand you can dig anywhere, and it slides",
+          "32 buildings and 2 vehicles",
+          "Worms to tame, raise and ride, and their mother for a big fight",
+          "Caves with crystals, sandstorms, day and night",
+          "Oases where you have cleared the sand",
+          "31 achievements that open hats and suits",
+          "A building lesson to start with",
+          "Updates itself"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/01-train.jpg",
+        "docs/screenshots/02-mother.jpg",
+        "docs/screenshots/03-oasis.jpg",
+        "docs/screenshots/04-belts.jpg",
+        "docs/screenshots/05-night.jpg",
+        "docs/screenshots/06-storm.jpg",
+        "docs/screenshots/07-cave.jpg",
+        "docs/screenshots/08-map.jpg"
+      ],
+      "platform": "windows",
+      "requires": {
+        "el": [
+          "Ελληνικά και αγγλικά",
+          "Παίζεται με ποντίκι και πληκτρολόγιο",
+          "Στο co-op όλοι χρειάζονται την ίδια έκδοση"
+        ],
+        "en": [
+          "Greek and English",
+          "Played with mouse and keyboard",
+          "In co-op everyone needs the same version"
+        ]
+      },
+      "seo": {
+        "en": "Free co-op desert factory game for Windows, 1 to 4 players"
+      },
+      "self_update": true
+    },
+    {
       "id": "lights-out",
       "repo": "Light-Out-Patient-Zero",
       "name": "Lights Out: Patient Zero",
