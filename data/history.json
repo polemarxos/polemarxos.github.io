@@ -3941,6 +3941,15 @@
  ],
  "gyros": [
   {
+   "d": "2026-12-28T03:39:52Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Εκατοντάδες καινούριες ατάκες με φωνή. Κάθε τόπος έχει τώρα 25 ντόπιους αντί για 10, οι συγγενείς ξέρουν 250 χαιρετισμούς και οι φίλοι σου 50 ατάκες, που αλλάζουν ανάλογα με το ποιος είναι μπροστά, ποιος κέρασε και τι ώρα είναι. Στο άλμπουμ, κάθε καινούριος ντόπιος που γνωρίζεις δίνει +1% κέρδη για πάντα. Οι πρώτοι δέκα κάθε μέρους δίνουν όλοι μαζί +5%, όπως πριν.\n\n**English:** Hundreds of new voiced lines, in Greek with English text. Every place now has 25 locals instead of 10, the relatives know 250 greetings, and your friends have 50 lines that depend on who is ahead, who treated whom and what time it is. In the album, each new local you meet gives +1% earnings for good. The first ten of a place together still give +5%.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 76253836,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.11.0/GyrosOfTheWorld.apk",
+   "v": "v1.11.0"
+  },
+  {
    "d": "2026-12-27T17:16:09Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "**Ελληνικά:** Οι γάτες των φίλων σου έρχονται επίσκεψη, μία τη μέρα. Διαβάζεις τι σκέφτεται η καθεμία για την άλλη και μετά τσακώνονται σε συννεφάκι, όπως στα καρτούν. Η δική σου διαλέγει κάθε μέρα άλλη θέση, έχει πέντε γούνες, φοράει στολή στις γιορτές με το ζόρι και απέκτησε στήλη στην εφημερίδα της Κυριακής. Για να έρθει η γάτα ενός φίλου, χρειάζεται κι εκείνος αυτή την έκδοση και όνομα στη γάτα του.\n\n**English:** Your friends’ cats come to visit, one a day. You read what the two think of each other, and then they fight in a ball of dust, as in the cartoons. Your own cat picks another spot every day, comes in five furs, wears a costume in the holidays against her will, and has a column in the Sunday paper. For a friend’s cat to come, your friend needs this version too and a name for the cat.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
@@ -6798,6 +6807,17 @@
    "size": 37785280,
    "url": "https://github.com/polemarxos/Android-ScanLeaf/releases/download/v1.0.0/ScanLeaf.apk",
    "v": "v1.0.0"
+  }
+ ],
+ "scorched-mandate": [
+  {
+   "d": "2026-12-28T03:40:33Z",
+   "file": "ScorchedMandate-Windows.zip",
+   "notes": "# Scorched Mandate 0.3 (alpha)\nSound: recorded weapons, engines and explosions, music that follows the battle, an announcer in Greek and English, and units that answer in their own language.\nMore realistic picture: ground photographed from the air, film-like light, dust in the air, worn paint.\nThe game looks for new versions by itself and installs them from the menu.",
+   "pre": false,
+   "size": 144635468,
+   "url": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.3.6/ScorchedMandate-Windows.zip",
+   "v": "v0.3.6"
   }
  ],
  "secure-browsing": [

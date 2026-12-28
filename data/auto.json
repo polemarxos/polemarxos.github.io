@@ -20,5 +20,27 @@
   },
   "screenshots": [],
   "auto": true
+ },
+ {
+  "id": "scorched-mandate",
+  "repo": "Scorched-Mandate",
+  "name": "Scorched Mandate",
+  "platform": "windows",
+  "category": "games",
+  "icon": "",
+  "tagline": {
+   "el": "A real-time strategy game for Windows.",
+   "en": "A real-time strategy game for Windows."
+  },
+  "description": {
+   "el": "A real-time strategy game for Windows. Seven countries, base building, ranks and powers, super vehicles, battles for up to eight players against the computer.",
+   "en": "A real-time strategy game for Windows. Seven countries, base building, ranks and powers, super vehicles, battles for up to eight players against the computer."
+  },
+  "features": {
+   "el": [],
+   "en": []
+  },
+  "screenshots": [],
+  "auto": true
  }
 ]
