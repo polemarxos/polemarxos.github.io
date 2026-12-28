@@ -2911,18 +2911,18 @@
  },
  "i-am-the-monster": {
   "created": "2026-12-27T16:19:25Z",
-  "date": "2026-12-28T18:01:33Z",
-  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.15.0-beta/IAmTheMonster.apk",
-  "downloads": 52,
+  "date": "2026-12-28T18:29:08Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.16.0-beta/IAmTheMonster.apk",
+  "downloads": 54,
   "downloadsLatest": 0,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Beta**\n\n**Νέο:** Αρχηγοί με δεύτερη φάση, και κατάρες για πιο πολλά κρανία.\n\n**New:** Leaders with a second phase, and curses for more skulls.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Beta**\n\n**Νέο:** Τελική μάχη: φάε και τους 9 θεούς και ξυπνάει ο Τυφώνας, ο πατέρας όλων των τεράτων. Πέντε φάσεις, δική του φωνή. Όποιο τέρας φάει τον Τυφώνα παίρνει μπλε φλόγα. Σκηνές τέλους για τις 3 μεγάλες πόλεις. Δύο νέα επιτεύγματα.\n\n**New:** Final battle: eat all 9 gods and Typhon wakes, the father of all monsters. Five phases, his own voice. Any monster that eats Typhon gets a blue flame. Ending scenes for the 3 big cities. Two new achievements.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.15.0-beta",
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.16.0-beta",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2930,13 +2930,18 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 34317532,
+  "size": 35086057,
   "stars": 0,
-  "version": "v0.15.0-beta",
+  "version": "v0.16.0-beta",
   "versions": [
    {
-    "d": "2026-12-28T18:01:33Z",
+    "d": "2026-12-28T18:29:08Z",
     "n": 0,
+    "v": "v0.16.0-beta"
+   },
+   {
+    "d": "2026-12-28T18:01:33Z",
+    "n": 2,
     "v": "v0.15.0-beta"
    },
    {
@@ -3083,17 +3088,17 @@
  },
  "lights-out": {
   "created": "2026-12-26T18:35:59Z",
-  "date": "2026-12-28T13:29:15Z",
-  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.5.0/LightsOut-Windows-Setup.exe",
-  "downloads": 231,
-  "downloadsLatest": 19,
+  "date": "2026-12-28T18:08:11Z",
+  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.6.0/LightsOut-Windows-Setup.exe",
+  "downloads": 243,
+  "downloadsLatest": 12,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
   "issues": 0,
-  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.5\n- Countries react in the streets: quarantine empties them, people wear masks, protests with signs, queues for tests and for the vaccine.\n- Patient Zero has a story that follows your game. Read it in World and at the end.\n- A map at the end shows how the disease spread, ready to share or save.\n- Three goals for each strain. Each opens a new look after a real laboratory method: electron microscope, fluorescence, gold coating.\n- The map at the end plays as a film, and you can share it as an upright video with the music of the game.\n- Brutal can be won with every strain again. The fungus was almost impossible.\n\n### Νέα στην 1.5\n- Οι χώρες αντιδρούν στους δρόμους: η καραντίνα τους αδειάζει, ο κόσμος φοράει μάσκες, διαδηλώσεις με πλακάτ, ουρές για εξετάσεις και για το εμβόλιο.\n- Ο Patient Zero έχει ιστορία που ακολουθεί την παρτίδα σου. Τη διαβάζεις στον Κόσμο και στο τέλος.\n- Στο τέλος ένας χάρτης δείχνει πώς απλώθηκε η αρρώστια, έτοιμος για κοινοποίηση ή αποθήκευση.\n- Τρεις στόχοι για κάθε στέλεχος. Ο καθένας ανοίγει νέα εμφάνιση από αληθινή μέθοδο εργαστηρίου: ηλεκτρονικό μικροσκόπιο, φθορισμός, επιχρύσωση.\n- Ο χάρτης στο τέλος παίζει σαν ταινία, και τον στέλνεις σαν κάθετο βίντεο με τη μουσική του παιχνιδιού.\n- Η Βάναυση κερδίζεται ξανά με κάθε στέλεχος. Ο μύκητας ήταν σχεδόν αδύνατος.\n\n### New in 1.4.5\n- Cloud save keeps phone and computer the same by itself: wins, achievements, legacies, records and the running game.\n- Progress from two devices is joined, so nothing is lost. The game asks only when each device has a different game running.\n- The game saves to the cloud after every win or lost game, every minute, and when you leave it.\n\n### Νέα στην 1.4.5\n- Το Cloud save κρατάει μόνο του ίδια το κινητό και τον υπολογιστή: νίκες, επιτεύγματα, κληρονομιές, ρεκόρ και την παρτίδα που παίζεις.\n- Η πρόοδος από δύο συσκευές ενώνεται, οπότε δεν χάνεται τίποτα. Ρωτάει μόνο όταν κάθε συσκευή έχει άλλη παρτίδα.\n- Αποθηκεύει στο cloud μετά από κάθε νίκη ή ήττα, κάθε λεπτό, και όταν βγαίνεις.\n\n### New in 1.4.4\n- People, cars and birds in the cities follow the speed you choose.\n- When you pause, everything stands still: the streets, the clouds, and day and night on the Earth.\n- The version of the game is shown at the bottom right.\n\n### Νέα στην 1.4.4\n- Άνθρωποι, αυτοκίνητα και πουλιά στις πόλεις ακολουθούν την ταχύτητα που διαλέγεις.\n- Στην παύση σταματούν όλα: οι δρόμοι, τα σύννεφα, και η μέρα με τη νύχτα στη Γη.\n- Η έκδοση του παιχνιδιού φαίνεται κάτω δεξιά.\n\n### New in 1.4.3\n- The speed you choose is the speed you get, inside the cities too.\n- No more mutations: neither the cards nor the free traits. The game is harder.\n- Two Legacy perks that worked with mutations have a new effect: Reassortment and Cloud of variants.\n- On Windows the game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4.3\n- Το παιχνίδι τρέχει με την ταχύτητα που διαλέγεις, και μέσα στις πόλεις.\n- Τέλος οι μεταλλάξεις: ούτε κάρτες ούτε δωρεάν ιδιότητες. Το παιχνίδι είναι πιο δύσκολο.\n- Δύο κληρονομιές που δούλευαν με τις μεταλλάξεις έχουν νέα επίδραση: το Ανακάτεμα γονιδίων και το Σμήνος παραλλαγών.\n- Στα Windows το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### New in 1.4.2\n- Houses no longer hide Patient Zero or the street: the camera finds the open side and looks over the roofs.\n\n### Νέα στην 1.4.2\n- Τα σπίτια δεν κρύβουν πια τον Patient Zero ούτε τον δρόμο: η κάμερα βρίσκει την ανοιχτή πλευρά και κοιτάει πάνω από τις στέγες.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map ",
+  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.6\n- A News button: a list of what happens in the world. Tap a story and the game takes you there: riots, protests, quarantine, field hospitals, the army.\n- Closed borders, airports and ports now show on the map.\n- Harsher horror in the cities: blood, bodies under sheets, burning barricades, smoke, people running in panic. You can turn the blood off in the menu.\n- The red dots now follow the real number of the sick. Before, dozens showed up close even with a handful of infected.\n\n### Νέα στην 1.6\n- Κουμπί «Ειδήσεις»: λίστα με όσα συμβαίνουν στον κόσμο. Πατάς μία και το παιχνίδι σε πάει εκεί: ταραχές, διαδηλώσεις, καραντίνα, σκηνές νοσοκομείων, στρατός.\n- Τα κλειστά σύνορα, αεροδρόμια και λιμάνια φαίνονται πια στον χάρτη.\n- Πιο σκληρός τρόμος στις πόλεις: αίμα, σκεπασμένοι νεκροί, φλεγόμενα οδοφράγματα, καπνός, πλήθος που τρέχει πανικόβλητο. Το αίμα κλείνει από το μενού.\n- Οι κόκκινες κουκκίδες ακολουθούν τον πραγματικό αριθμό των αρρώστων. Πριν, έβγαιναν δεκάδες από κοντά ακόμα και με ελάχιστους μολυσμένους.\n\n### New in 1.5\n- Countries react in the streets: quarantine empties them, people wear masks, protests with signs, queues for tests and for the vaccine.\n- Patient Zero has a story that follows your game. Read it in World and at the end.\n- A map at the end shows how the disease spread, ready to share or save.\n- Three goals for each strain. Each opens a new look after a real laboratory method: electron microscope, fluorescence, gold coating.\n- The map at the end plays as a film, and you can share it as an upright video with the music of the game.\n- Brutal can be won with every strain again. The fungus was almost impossible.\n\n### Νέα στην 1.5\n- Οι χώρες αντιδρούν στους δρόμους: η καραντίνα τους αδειάζει, ο κόσμος φοράει μάσκες, διαδηλώσεις με πλακάτ, ουρές για εξετάσεις και για το εμβόλιο.\n- Ο Patient Zero έχει ιστορία που ακολουθεί την παρτίδα σου. Τη διαβάζεις στον Κόσμο και στο τέλος.\n- Στο τέλος ένας χάρτης δείχνει πώς απλώθηκε η αρρώστια, έτοιμος για κοινοποίηση ή αποθήκευση.\n- Τρεις στόχοι για κάθε στέλεχος. Ο καθένας ανοίγει νέα εμφάνιση από αληθινή μέθοδο εργαστηρίου: ηλεκτρονικό μικροσκόπιο, φθορισμός, επιχρύσωση.\n- Ο χάρτης στο τέλος παίζει σαν ταινία, και τον στέλνεις σαν κάθετο βίντεο με τη μουσική του παιχνιδιού.\n- Η Βάναυση κερδίζεται ξανά με κάθε στέλεχος. Ο μύκητας ήταν σχεδόν αδύνατος.\n\n### New in 1.4.5\n- Cloud save keeps phone and computer the same by itself: wins, achievements, legacies, records and the running game.\n- Progress from two devices is joined, so nothing is lost. The game asks only when each device has a different game running.\n- The game saves to the cloud after every win or lost game, every minute, and when you leave it.\n\n### Νέα στην 1.4.5\n- Το Cloud save κρατάει μόνο του ίδια το κινητό και τον υπολογιστή: νίκες, επιτεύγματα, κληρονομιές, ρεκόρ και την παρτίδα που παίζεις.\n- Η πρόοδος από δύο συσκευές ενώνεται, οπότε δεν χάνεται τίποτα. Ρωτάει μόνο όταν κάθε συσκευή έχει άλλη παρτίδα.\n- Αποθηκεύει στο cloud μετά από κάθε νίκη ή ήττα, κάθε λεπτό, και όταν βγαίνεις.\n\n### New in 1.4.4\n- People, cars and birds in the cities follow the speed you choose.\n- When you pause, everything stands still: the streets, the clouds, and day and night on the Earth.\n- The version of the game is shown at the bottom right.\n\n### Νέα στην 1.4.4\n- Άνθρωποι, αυτοκίνητα και πουλιά στις πόλεις ακολουθούν την ταχύτητα που διαλέγεις.\n- Στην παύση σταματούν όλα: οι δρόμοι, τα σύννεφα, και η μέρα με τη νύχτα στη Γη.\n- Η έκδοση του παιχνιδιού φαίνεται κάτω δεξιά.\n\n### New in 1.4.3\n- The speed you choose is the speed you get, inside the cities too.\n- No more mutations: neither the cards nor the free traits. The game is harder.\n- Two Legacy perks that worked with mutations have a new effect: Reassortment and Cloud of variants.\n- On Windows the game asks again for an update wh",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.5.0",
+  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.6.0",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -3104,10 +3109,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 327038835,
+  "size": 327044984,
   "stars": 0,
-  "version": "v1.5.0",
+  "version": "v1.6.0",
   "versions": [
+   {
+    "d": "2026-12-28T18:08:11Z",
+    "n": 12,
+    "v": "v1.6.0"
+   },
    {
     "d": "2026-12-28T13:29:15Z",
     "n": 19,
@@ -3172,17 +3182,17 @@
  },
  "lights-out-android": {
   "created": "2026-12-26T18:35:59Z",
-  "date": "2026-12-28T13:29:15Z",
-  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.5.0/LightsOut-Android.apk",
-  "downloads": 231,
-  "downloadsLatest": 19,
+  "date": "2026-12-28T18:08:11Z",
+  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.6.0/LightsOut-Android.apk",
+  "downloads": 243,
+  "downloadsLatest": 12,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
   "issues": 0,
-  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.5\n- Countries react in the streets: quarantine empties them, people wear masks, protests with signs, queues for tests and for the vaccine.\n- Patient Zero has a story that follows your game. Read it in World and at the end.\n- A map at the end shows how the disease spread, ready to share or save.\n- Three goals for each strain. Each opens a new look after a real laboratory method: electron microscope, fluorescence, gold coating.\n- The map at the end plays as a film, and you can share it as an upright video with the music of the game.\n- Brutal can be won with every strain again. The fungus was almost impossible.\n\n### Νέα στην 1.5\n- Οι χώρες αντιδρούν στους δρόμους: η καραντίνα τους αδειάζει, ο κόσμος φοράει μάσκες, διαδηλώσεις με πλακάτ, ουρές για εξετάσεις και για το εμβόλιο.\n- Ο Patient Zero έχει ιστορία που ακολουθεί την παρτίδα σου. Τη διαβάζεις στον Κόσμο και στο τέλος.\n- Στο τέλος ένας χάρτης δείχνει πώς απλώθηκε η αρρώστια, έτοιμος για κοινοποίηση ή αποθήκευση.\n- Τρεις στόχοι για κάθε στέλεχος. Ο καθένας ανοίγει νέα εμφάνιση από αληθινή μέθοδο εργαστηρίου: ηλεκτρονικό μικροσκόπιο, φθορισμός, επιχρύσωση.\n- Ο χάρτης στο τέλος παίζει σαν ταινία, και τον στέλνεις σαν κάθετο βίντεο με τη μουσική του παιχνιδιού.\n- Η Βάναυση κερδίζεται ξανά με κάθε στέλεχος. Ο μύκητας ήταν σχεδόν αδύνατος.\n\n### New in 1.4.5\n- Cloud save keeps phone and computer the same by itself: wins, achievements, legacies, records and the running game.\n- Progress from two devices is joined, so nothing is lost. The game asks only when each device has a different game running.\n- The game saves to the cloud after every win or lost game, every minute, and when you leave it.\n\n### Νέα στην 1.4.5\n- Το Cloud save κρατάει μόνο του ίδια το κινητό και τον υπολογιστή: νίκες, επιτεύγματα, κληρονομιές, ρεκόρ και την παρτίδα που παίζεις.\n- Η πρόοδος από δύο συσκευές ενώνεται, οπότε δεν χάνεται τίποτα. Ρωτάει μόνο όταν κάθε συσκευή έχει άλλη παρτίδα.\n- Αποθηκεύει στο cloud μετά από κάθε νίκη ή ήττα, κάθε λεπτό, και όταν βγαίνεις.\n\n### New in 1.4.4\n- People, cars and birds in the cities follow the speed you choose.\n- When you pause, everything stands still: the streets, the clouds, and day and night on the Earth.\n- The version of the game is shown at the bottom right.\n\n### Νέα στην 1.4.4\n- Άνθρωποι, αυτοκίνητα και πουλιά στις πόλεις ακολουθούν την ταχύτητα που διαλέγεις.\n- Στην παύση σταματούν όλα: οι δρόμοι, τα σύννεφα, και η μέρα με τη νύχτα στη Γη.\n- Η έκδοση του παιχνιδιού φαίνεται κάτω δεξιά.\n\n### New in 1.4.3\n- The speed you choose is the speed you get, inside the cities too.\n- No more mutations: neither the cards nor the free traits. The game is harder.\n- Two Legacy perks that worked with mutations have a new effect: Reassortment and Cloud of variants.\n- On Windows the game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4.3\n- Το παιχνίδι τρέχει με την ταχύτητα που διαλέγεις, και μέσα στις πόλεις.\n- Τέλος οι μεταλλάξεις: ούτε κάρτες ούτε δωρεάν ιδιότητες. Το παιχνίδι είναι πιο δύσκολο.\n- Δύο κληρονομιές που δούλευαν με τις μεταλλάξεις έχουν νέα επίδραση: το Ανακάτεμα γονιδίων και το Σμήνος παραλλαγών.\n- Στα Windows το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### New in 1.4.2\n- Houses no longer hide Patient Zero or the street: the camera finds the open side and looks over the roofs.\n\n### Νέα στην 1.4.2\n- Τα σπίτια δεν κρύβουν πια τον Patient Zero ούτε τον δρόμο: η κάμερα βρίσκει την ανοιχτή πλευρά και κοιτάει πάνω από τις στέγες.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map ",
+  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.6\n- A News button: a list of what happens in the world. Tap a story and the game takes you there: riots, protests, quarantine, field hospitals, the army.\n- Closed borders, airports and ports now show on the map.\n- Harsher horror in the cities: blood, bodies under sheets, burning barricades, smoke, people running in panic. You can turn the blood off in the menu.\n- The red dots now follow the real number of the sick. Before, dozens showed up close even with a handful of infected.\n\n### Νέα στην 1.6\n- Κουμπί «Ειδήσεις»: λίστα με όσα συμβαίνουν στον κόσμο. Πατάς μία και το παιχνίδι σε πάει εκεί: ταραχές, διαδηλώσεις, καραντίνα, σκηνές νοσοκομείων, στρατός.\n- Τα κλειστά σύνορα, αεροδρόμια και λιμάνια φαίνονται πια στον χάρτη.\n- Πιο σκληρός τρόμος στις πόλεις: αίμα, σκεπασμένοι νεκροί, φλεγόμενα οδοφράγματα, καπνός, πλήθος που τρέχει πανικόβλητο. Το αίμα κλείνει από το μενού.\n- Οι κόκκινες κουκκίδες ακολουθούν τον πραγματικό αριθμό των αρρώστων. Πριν, έβγαιναν δεκάδες από κοντά ακόμα και με ελάχιστους μολυσμένους.\n\n### New in 1.5\n- Countries react in the streets: quarantine empties them, people wear masks, protests with signs, queues for tests and for the vaccine.\n- Patient Zero has a story that follows your game. Read it in World and at the end.\n- A map at the end shows how the disease spread, ready to share or save.\n- Three goals for each strain. Each opens a new look after a real laboratory method: electron microscope, fluorescence, gold coating.\n- The map at the end plays as a film, and you can share it as an upright video with the music of the game.\n- Brutal can be won with every strain again. The fungus was almost impossible.\n\n### Νέα στην 1.5\n- Οι χώρες αντιδρούν στους δρόμους: η καραντίνα τους αδειάζει, ο κόσμος φοράει μάσκες, διαδηλώσεις με πλακάτ, ουρές για εξετάσεις και για το εμβόλιο.\n- Ο Patient Zero έχει ιστορία που ακολουθεί την παρτίδα σου. Τη διαβάζεις στον Κόσμο και στο τέλος.\n- Στο τέλος ένας χάρτης δείχνει πώς απλώθηκε η αρρώστια, έτοιμος για κοινοποίηση ή αποθήκευση.\n- Τρεις στόχοι για κάθε στέλεχος. Ο καθένας ανοίγει νέα εμφάνιση από αληθινή μέθοδο εργαστηρίου: ηλεκτρονικό μικροσκόπιο, φθορισμός, επιχρύσωση.\n- Ο χάρτης στο τέλος παίζει σαν ταινία, και τον στέλνεις σαν κάθετο βίντεο με τη μουσική του παιχνιδιού.\n- Η Βάναυση κερδίζεται ξανά με κάθε στέλεχος. Ο μύκητας ήταν σχεδόν αδύνατος.\n\n### New in 1.4.5\n- Cloud save keeps phone and computer the same by itself: wins, achievements, legacies, records and the running game.\n- Progress from two devices is joined, so nothing is lost. The game asks only when each device has a different game running.\n- The game saves to the cloud after every win or lost game, every minute, and when you leave it.\n\n### Νέα στην 1.4.5\n- Το Cloud save κρατάει μόνο του ίδια το κινητό και τον υπολογιστή: νίκες, επιτεύγματα, κληρονομιές, ρεκόρ και την παρτίδα που παίζεις.\n- Η πρόοδος από δύο συσκευές ενώνεται, οπότε δεν χάνεται τίποτα. Ρωτάει μόνο όταν κάθε συσκευή έχει άλλη παρτίδα.\n- Αποθηκεύει στο cloud μετά από κάθε νίκη ή ήττα, κάθε λεπτό, και όταν βγαίνεις.\n\n### New in 1.4.4\n- People, cars and birds in the cities follow the speed you choose.\n- When you pause, everything stands still: the streets, the clouds, and day and night on the Earth.\n- The version of the game is shown at the bottom right.\n\n### Νέα στην 1.4.4\n- Άνθρωποι, αυτοκίνητα και πουλιά στις πόλεις ακολουθούν την ταχύτητα που διαλέγεις.\n- Στην παύση σταματούν όλα: οι δρόμοι, τα σύννεφα, και η μέρα με τη νύχτα στη Γη.\n- Η έκδοση του παιχνιδιού φαίνεται κάτω δεξιά.\n\n### New in 1.4.3\n- The speed you choose is the speed you get, inside the cities too.\n- No more mutations: neither the cards nor the free traits. The game is harder.\n- Two Legacy perks that worked with mutations have a new effect: Reassortment and Cloud of variants.\n- On Windows the game asks again for an update wh",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.5.0",
+  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.6.0",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -3193,10 +3203,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 216853004,
+  "size": 216860844,
   "stars": 0,
-  "version": "v1.5.0",
+  "version": "v1.6.0",
   "versions": [
+   {
+    "d": "2026-12-28T18:08:11Z",
+    "n": 12,
+    "v": "v1.6.0"
+   },
    {
     "d": "2026-12-28T13:29:15Z",
     "n": 19,
