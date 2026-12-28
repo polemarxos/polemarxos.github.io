@@ -4683,6 +4683,15 @@
  ],
  "i-am-the-monster": [
   {
+   "d": "2026-12-28T16:45:53Z",
+   "file": "IAmTheMonster.apk",
+   "notes": "**Beta**\n\n**Νέο:** Μεταμόρφωση ως πέντε αστέρια, φωλιά που χτίζεται, νέοι κύκλοι στον χάρτη.\n\n**New:** Transformation up to five stars, a lair you build, new map cycles.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+   "pre": true,
+   "size": 34308628,
+   "url": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.13.0-beta/IAmTheMonster.apk",
+   "v": "v0.13.0-beta"
+  },
+  {
    "d": "2026-12-28T16:03:39Z",
    "file": "IAmTheMonster.apk",
    "notes": "**Beta**\n\n**Νέο:** Το πίσω του κινητού δουλεύει σε κάθε οθόνη.\n\n**New:** The phone's back button works on every screen.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
@@ -7031,6 +7040,15 @@
   }
  ],
  "sand-barons": [
+  {
+   "d": "2026-12-28T16:46:36Z",
+   "file": "SandBarons-Windows.zip",
+   "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: the game is now about one thing, emptying the desert. Glass, chips, rockets and dates are gone: you earn from sand alone. It lies in layers, light, red and black, and the deeper it is the more it pays. A bar always shows how much is left, the map turns green where you reached the floor, and every land you empty pays a reward. The sandstorm is the enemy now: it fills machines, pushes you and carries sand back onto clean ground. Stop it with walls, trees and blowers. And under the sand waits an old world: a sea floor with a whale, a city with mosaics, black lava, and glass that shines. Saves from 0.6 open, and the money for the old machines comes back.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: το παιχνίδι έχει πια έναν σκοπό, να αδειάσεις την έρημο. Γυαλί, τσιπ, πύραυλοι και χουρμάδες έφυγαν: βγάζεις λεφτά μόνο από την άμμο. Είναι σε στρώματα, ανοιχτή, κόκκινη και μαύρη, και όσο πιο βαθιά τόσο πιο ακριβή. Μια μπάρα δείχνει πάντα πόση μένει, ο χάρτης πρασινίζει όπου έφτασες στον πάτο, και κάθε περιοχή που αδειάζεις δίνει αμοιβή. Η αμμοθύελλα είναι πια ο αντίπαλος: γεμίζει τις μηχανές, σε σπρώχνει και φέρνει πίσω άμμο. Τη σταματάς με τοίχους, δέντρα και φυσητήρες. Και κάτω από την άμμο περιμένει ένας παλιός κόσμος: βυθός με φάλαινα, πόλη με ψηφιδωτά, μαύρη λάβα και γυαλί που λάμπει. Τα παιχνίδια της 0.6 ανοίγουν, και τα λεφτά για τις παλιές μηχανές επιστρέφονται.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+   "pre": false,
+   "size": 93515355,
+   "url": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.7.7/SandBarons-Windows.zip",
+   "v": "v0.7.7"
+  },
   {
    "d": "2026-12-28T11:14:12Z",
    "file": "SandBarons-Windows.zip",

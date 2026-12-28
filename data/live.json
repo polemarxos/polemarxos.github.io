@@ -2249,8 +2249,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 118,
-  "downloadsLatest": 79,
+  "downloads": 121,
+  "downloadsLatest": 82,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2265,7 +2265,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 79,
+    "n": 82,
     "v": "1.0.3"
    },
    {
@@ -2284,8 +2284,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 118,
-  "downloadsLatest": 79,
+  "downloads": 121,
+  "downloadsLatest": 82,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2300,7 +2300,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 79,
+    "n": 82,
     "v": "1.0.3"
    },
    {
@@ -2911,18 +2911,18 @@
  },
  "i-am-the-monster": {
   "created": "2026-12-27T16:19:25Z",
-  "date": "2026-12-28T16:03:39Z",
-  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.12.2-beta/IAmTheMonster.apk",
-  "downloads": 42,
-  "downloadsLatest": 0,
+  "date": "2026-12-28T16:45:53Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.13.0-beta/IAmTheMonster.apk",
+  "downloads": 47,
+  "downloadsLatest": 3,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Beta**\n\n**Νέο:** Το πίσω του κινητού δουλεύει σε κάθε οθόνη.\n\n**New:** The phone's back button works on every screen.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Beta**\n\n**Νέο:** Μεταμόρφωση ως πέντε αστέρια, φωλιά που χτίζεται, νέοι κύκλοι στον χάρτη.\n\n**New:** Transformation up to five stars, a lair you build, new map cycles.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.12.2-beta",
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.13.0-beta",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2930,13 +2930,18 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 33754546,
+  "size": 34308628,
   "stars": 0,
-  "version": "v0.12.2-beta",
+  "version": "v0.13.0-beta",
   "versions": [
    {
+    "d": "2026-12-28T16:45:53Z",
+    "n": 3,
+    "v": "v0.13.0-beta"
+   },
+   {
     "d": "2026-12-28T16:03:39Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.12.2-beta"
    },
    {
@@ -3065,8 +3070,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T13:29:15Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.5.0/LightsOut-Windows-Setup.exe",
-  "downloads": 225,
-  "downloadsLatest": 13,
+  "downloads": 229,
+  "downloadsLatest": 17,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3090,7 +3095,7 @@
   "versions": [
    {
     "d": "2026-12-28T13:29:15Z",
-    "n": 13,
+    "n": 17,
     "v": "v1.5.0"
    },
    {
@@ -3154,8 +3159,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T13:29:15Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.5.0/LightsOut-Android.apk",
-  "downloads": 225,
-  "downloadsLatest": 13,
+  "downloads": 229,
+  "downloadsLatest": 17,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3179,7 +3184,7 @@
   "versions": [
    {
     "d": "2026-12-28T13:29:15Z",
-    "n": 13,
+    "n": 17,
     "v": "v1.5.0"
    },
    {
@@ -4638,17 +4643,17 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2026-12-28T11:14:12Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.6.6/SandBarons-Windows.zip",
-  "downloads": 10,
+  "date": "2026-12-28T16:46:36Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.7.7/SandBarons-Windows.zip",
+  "downloads": 11,
   "downloadsLatest": 1,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: everything is solid now, for you and for the vehicles. A digger that has run dry drives on by itself and lays its belt behind it. A big tent is your home now, walk in. The buggy and the bulldozer have weight: springs, drifting, jumps, knocks, tracks in the sand, and a view from the seat (V). Sand runs down by itself wherever something takes it away: a digger stands still and opens a crater, the dune flows to it like an hourglass, and at the end its arm reaches further out.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: όλα είναι πια στέρεα, για εσένα και για τα οχήματα. Εσκαφέας που ξέμεινε προχωράει μόνος του και στρώνει ιμάντα πίσω του. Σπίτι σου είναι τώρα μια μεγάλη σκηνή, μπες μέσα. Το buggy και η μπουλντόζα έχουν βάρος: αναρτήσεις, γλιστρήματα, άλματα, χτυπήματα, ίχνη στην άμμο και κάμερα από τη θέση του οδηγού (V). Η άμμος κατεβαίνει μόνη της όπου κάτι τη μαζεύει: ο εσκαφέας μένει ακίνητος και ανοίγει κρατήρα, ο αμμόλοφος κυλάει προς τα εκεί σαν κλεψύδρα, και στο τέλος ο βραχίονάς του φτάνει πιο μακριά.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: the game is now about one thing, emptying the desert. Glass, chips, rockets and dates are gone: you earn from sand alone. It lies in layers, light, red and black, and the deeper it is the more it pays. A bar always shows how much is left, the map turns green where you reached the floor, and every land you empty pays a reward. The sandstorm is the enemy now: it fills machines, pushes you and carries sand back onto clean ground. Stop it with walls, trees and blowers. And under the sand waits an old world: a sea floor with a whale, a city with mosaics, black lava, and glass that shines. Saves from 0.6 open, and the money for the old machines comes back.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: το παιχνίδι έχει πια έναν σκοπό, να αδειάσεις την έρημο. Γυαλί, τσιπ, πύραυλοι και χουρμάδες έφυγαν: βγάζεις λεφτά μόνο από την άμμο. Είναι σε στρώματα, ανοιχτή, κόκκινη και μαύρη, και όσο πιο βαθιά τόσο πιο ακριβή. Μια μπάρα δείχνει πάντα πόση μένει, ο χάρτης πρασινίζει όπου έφτασες στον πάτο, και κάθε περιοχή που αδειάζεις δίνει αμοιβή. Η αμμοθύελλα είναι πια ο αντίπαλος: γεμίζει τις μηχανές, σε σπρώχνει και φέρνει πίσω άμμο. Τη σταματάς με τοίχους, δέντρα και φυσητήρες. Και κάτω από την άμμο περιμένει ένας παλιός κόσμος: βυθός με φάλαινα, πόλη με ψηφιδωτά, μαύρη λάβα και γυαλί που λάμπει. Τα παιχνίδια της 0.6 ανοίγουν, και τα λεφτά για τις παλιές μηχανές επιστρέφονται.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.6.6",
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.7.7",
   "screenshots": [
    "docs/screenshots/01-train.jpg",
    "docs/screenshots/02-mother.jpg",
@@ -4659,10 +4664,15 @@
    "docs/screenshots/07-cave.jpg",
    "docs/screenshots/08-map.jpg"
   ],
-  "size": 88357335,
+  "size": 93515355,
   "stars": 0,
-  "version": "v0.6.6",
+  "version": "v0.7.7",
   "versions": [
+   {
+    "d": "2026-12-28T16:46:36Z",
+    "n": 1,
+    "v": "v0.7.7"
+   },
    {
     "d": "2026-12-28T11:14:12Z",
     "n": 1,
@@ -4733,8 +4743,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2026-12-28T15:52:35Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.6.12/ScorchedMandate-Windows.zip",
-  "downloads": 3,
-  "downloadsLatest": 0,
+  "downloads": 5,
+  "downloadsLatest": 2,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -4758,7 +4768,7 @@
   "versions": [
    {
     "d": "2026-12-28T15:52:35Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.6.12"
    },
    {
@@ -4846,8 +4856,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-23T23:31:16Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.5/SimpleFirewall-Setup-2.14.5.exe",
-  "downloads": 301,
-  "downloadsLatest": 21,
+  "downloads": 303,
+  "downloadsLatest": 23,
   "file": "SimpleFirewall-Setup-2.14.5.exe",
   "first": "2026-12-09T12:30:42Z",
   "forks": 0,
@@ -4867,7 +4877,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:31:16Z",
-    "n": 21,
+    "n": 23,
     "v": "2.14.5"
    },
    {
