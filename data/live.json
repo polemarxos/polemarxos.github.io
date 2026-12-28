@@ -3105,8 +3105,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T20:24:13Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.7.0/LightsOut-Windows-Setup.exe",
-  "downloads": 268,
-  "downloadsLatest": 17,
+  "downloads": 270,
+  "downloadsLatest": 19,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3130,7 +3130,7 @@
   "versions": [
    {
     "d": "2026-12-28T20:24:13Z",
-    "n": 17,
+    "n": 19,
     "v": "v1.7.0"
    },
    {
@@ -3204,8 +3204,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T20:24:13Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.7.0/LightsOut-Android.apk",
-  "downloads": 268,
-  "downloadsLatest": 17,
+  "downloads": 270,
+  "downloadsLatest": 19,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3229,7 +3229,7 @@
   "versions": [
    {
     "d": "2026-12-28T20:24:13Z",
-    "n": 17,
+    "n": 19,
     "v": "v1.7.0"
    },
    {
@@ -5220,8 +5220,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-28T21:10:44Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.51/Spellgrave-Setup-1.0.51.exe",
-  "downloads": 133,
-  "downloadsLatest": 0,
+  "downloads": 139,
+  "downloadsLatest": 6,
   "file": "Spellgrave-Setup-1.0.51.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -5245,7 +5245,7 @@
   "versions": [
    {
     "d": "2026-12-28T21:10:44Z",
-    "n": 0,
+    "n": 6,
     "v": "v1.0.51"
    },
    {
@@ -5354,8 +5354,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-28T21:10:44Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.51/Spellgrave.apk",
-  "downloads": 133,
-  "downloadsLatest": 0,
+  "downloads": 139,
+  "downloadsLatest": 6,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5379,7 +5379,7 @@
   "versions": [
    {
     "d": "2026-12-28T21:10:44Z",
-    "n": 0,
+    "n": 6,
     "v": "v1.0.51"
    },
    {
