@@ -2497,18 +2497,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-28T12:23:31Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.11.3/GyrosOfTheWorld.apk",
+  "date": "2026-12-28T13:42:20Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.12.0/GyrosOfTheWorld.apk",
   "downloads": 186,
-  "downloadsLatest": 3,
+  "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Μικρές διορθώσεις στην εμφάνιση. Το κουμπί της οικογενειακής συνομιλίας δεν μένει πια για λίγο πάνω στις άλλες καρτέλες. Τα ονόματα στα στολίδια χωράνε όλα στο κουτάκι τους. Οι κριτικές δεν γράφουν πια «Τις απάντησες όλες!» πριν έρθει η πρώτη.\n\n**English:** Small visual fixes. The button of the family chat no longer lingers on the other tabs. The names of the ornaments all fit in their boxes. The reviews no longer say “You have answered them all!” before the first one has come.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** 28 μπλούζες που ξεκλειδώνεις για τη φιγούρα σου, μία από κάθε τόπο που τελειώνεις και τέσσερις από κατορθώματα. Όλα τα καπέλα μαζί σε μία λίστα. Και στις δύο λίστες δοκιμάζεις όσα θέλεις πριν διαλέξεις. Για να δουν οι φίλοι σου τις νέες μπλούζες, θέλουν κι αυτοί αυτή την έκδοση.\n\n**English:** 28 shirts to unlock for your figure, one from every place you finish and four for great deeds. All the hats are now together in one list. In both lists you can try on as many as you like before you choose. Your friends need this version too to see your new shirts.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.11.3",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.12.0",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2519,10 +2519,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 76254252,
+  "size": 76259910,
   "stars": 0,
-  "version": "v1.11.3",
+  "version": "v1.12.0",
   "versions": [
+   {
+    "d": "2026-12-28T13:42:20Z",
+    "n": 0,
+    "v": "v1.12.0"
+   },
    {
     "d": "2026-12-28T12:23:31Z",
     "n": 3,
@@ -2717,11 +2722,6 @@
     "d": "2026-12-23T00:50:09Z",
     "n": 3,
     "v": "v0.9.7"
-   },
-   {
-    "d": "2026-12-23T00:17:02Z",
-    "n": 3,
-    "v": "v0.9.6"
    }
   ]
  },
