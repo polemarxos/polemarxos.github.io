@@ -4766,8 +4766,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-23T23:31:16Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.5/SimpleFirewall-Setup-2.14.5.exe",
-  "downloads": 299,
-  "downloadsLatest": 19,
+  "downloads": 301,
+  "downloadsLatest": 21,
   "file": "SimpleFirewall-Setup-2.14.5.exe",
   "first": "2026-12-09T12:30:42Z",
   "forks": 0,
@@ -4787,7 +4787,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:31:16Z",
-    "n": 19,
+    "n": 21,
     "v": "2.14.5"
    },
    {
