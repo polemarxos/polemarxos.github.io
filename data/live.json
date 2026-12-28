@@ -3023,17 +3023,17 @@
  },
  "lights-out": {
   "created": "2026-12-26T18:35:59Z",
-  "date": "2026-12-28T03:51:00Z",
-  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.2/LightsOut-Windows-Setup.exe",
+  "date": "2026-12-28T08:45:02Z",
+  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.3/LightsOut-Windows-Setup.exe",
   "downloads": 125,
-  "downloadsLatest": 17,
+  "downloadsLatest": 0,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
   "issues": 0,
-  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.4.2\n- Houses no longer hide Patient Zero or the street: the camera finds the open side and looks over the roofs.\n\n### Νέα στην 1.4.2\n- Τα σπίτια δεν κρύβουν πια τον Patient Zero ούτε τον δρόμο: η κάμερα βρίσκει την ανοιχτή πλευρά και κοιτάει πάνω από τις στέγες.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map and in the cities, instead of whole areas turning red. The more people infected, the more dots.\n\n### Νέα στην 1.4.1\n- Τα μέρη από το ίντερνετ ανοίγουν πολύ πιο γρήγορα: τα σπίτια δεν περιμένουν πια τις φωτογραφίες του χάρτη, και το φόρτωμα αρχίζει ενώ ακόμα ζουμάρεις.\n- Μια μικρή ένδειξη δείχνει ότι στήνεται ένα μέρος.\n- Το κουμπί Patient Zero πάνω στον χάρτη σε πάει κατευθείαν δίπλα του.\n- Οι μολυσμένοι είναι κόκκινες κουκκίδες, στον χάρτη και στις πόλεις, αντί να κοκκινίζουν ολόκληρες περιοχές. Όσο περισσότεροι μολυσμένοι, τόσο περισσότερες κουκκίδες.\n\n### New in 1.4\n- The whole Earth in 3D: zoom in anywhere and the real houses, streets, woods and hills of that place are built in a few seconds. Needs internet.\n- Places you have seen stay on the device and open again without internet.\n- Patient Zero walks in the capital where your game began. Tap the name to follow.\n- In the streets the disease passes only between people who come close, and you see it happen.\n- Normal speed is slower, and time slows down even more when you zoom into a city.\n- Hills, fields and towns reach the horizon around every city when there is internet.\n- The game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4\n- Όλη η Γη σε 3D: ζούμαρε οπουδήποτε, και τα αληθινά σπίτια, οι δρόμοι, τα δάση και οι λόφοι εκείνου του μέρους στήνονται σε λίγα δευτερόλεπτα. Θέλει ίντερνετ.\n- Τα μέρη που έχεις δει μένουν στη συσκευή και ανοίγουν ξανά χωρίς ίντερνετ.\n- Ο Patient Zero περπατάει στην πρωτεύουσα όπου ξεκίνησε το παιχνίδι σου. Πάτα το όνομά του για να τον ακολουθήσεις.\n- Στους δρόμους η αρρώστια περνάει μόνο ανάμεσα σε ανθρώπους που πλησιάζουν, και το βλέπεις να συμβαίνει.\n- Ο κανονικός ρυθμός είναι πιο αργός, και ο χρόνος πάει ακόμα πιο αργά όταν ζουμάρεις σε πόλη.\n- Λόφοι, χωράφια και κωμοπόλεις μέχρι τον ορίζοντα γύρω από κάθε πόλη, όταν υπάρχει ίντερνετ.\n- Το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### The game\n**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ads, plays offline; only the places outside the game's 502 cities need internet, once. An account only if you want cloud save\n\n### Download\n- **Android 8 or newer:** `LightsOut-Android.apk`\n- **Windows 10 or 11 (64-bit):** `LightsOut-Windows-Setup.exe`, or `LightsOut-Windows-Portable.zip` without installation\n- `LightsOut-GooglePlay.aab` is only for uploading to Google Play\n\nWindows may say \"Windows protected your PC\", because the program has no paid certificate. Choose **More info**, then **Run anyway**.\n\n---\n\n**Ελληνικά:** Παιχνίδι στρατηγικής και τρόμου. Εσύ είσαι η αρρώστια. Για Android κατέβασε το `LightsOut-Android.apk`. Για Windows το `LightsOut-Windows-Setup.exe`. Αν τα Windows δείξουν προειδοποίηση, πάτα «Περισσότερες πληροφορίες» και μετ",
+  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.4.3\n- The speed you choose is the speed you get, inside the cities too.\n- No more mutations: neither the cards nor the free traits. The game is harder.\n- Two Legacy perks that worked with mutations have a new effect: Reassortment and Cloud of variants.\n- On Windows the game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4.3\n- Το παιχνίδι τρέχει με την ταχύτητα που διαλέγεις, και μέσα στις πόλεις.\n- Τέλος οι μεταλλάξεις: ούτε κάρτες ούτε δωρεάν ιδιότητες. Το παιχνίδι είναι πιο δύσκολο.\n- Δύο κληρονομιές που δούλευαν με τις μεταλλάξεις έχουν νέα επίδραση: το Ανακάτεμα γονιδίων και το Σμήνος παραλλαγών.\n- Στα Windows το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### New in 1.4.2\n- Houses no longer hide Patient Zero or the street: the camera finds the open side and looks over the roofs.\n\n### Νέα στην 1.4.2\n- Τα σπίτια δεν κρύβουν πια τον Patient Zero ούτε τον δρόμο: η κάμερα βρίσκει την ανοιχτή πλευρά και κοιτάει πάνω από τις στέγες.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map and in the cities, instead of whole areas turning red. The more people infected, the more dots.\n\n### Νέα στην 1.4.1\n- Τα μέρη από το ίντερνετ ανοίγουν πολύ πιο γρήγορα: τα σπίτια δεν περιμένουν πια τις φωτογραφίες του χάρτη, και το φόρτωμα αρχίζει ενώ ακόμα ζουμάρεις.\n- Μια μικρή ένδειξη δείχνει ότι στήνεται ένα μέρος.\n- Το κουμπί Patient Zero πάνω στον χάρτη σε πάει κατευθείαν δίπλα του.\n- Οι μολυσμένοι είναι κόκκινες κουκκίδες, στον χάρτη και στις πόλεις, αντί να κοκκινίζουν ολόκληρες περιοχές. Όσο περισσότεροι μολυσμένοι, τόσο περισσότερες κουκκίδες.\n\n### New in 1.4\n- The whole Earth in 3D: zoom in anywhere and the real houses, streets, woods and hills of that place are built in a few seconds. Needs internet.\n- Places you have seen stay on the device and open again without internet.\n- Patient Zero walks in the capital where your game began. Tap the name to follow.\n- In the streets the disease passes only between people who come close, and you see it happen.\n- Normal speed is slower, and time slows down even more when you zoom into a city.\n- Hills, fields and towns reach the horizon around every city when there is internet.\n- The game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4\n- Όλη η Γη σε 3D: ζούμαρε οπουδήποτε, και τα αληθινά σπίτια, οι δρόμοι, τα δάση και οι λόφοι εκείνου του μέρους στήνονται σε λίγα δευτερόλεπτα. Θέλει ίντερνετ.\n- Τα μέρη που έχεις δει μένουν στη συσκευή και ανοίγουν ξανά χωρίς ίντερνετ.\n- Ο Patient Zero περπατάει στην πρωτεύουσα όπου ξεκίνησε το παιχνίδι σου. Πάτα το όνομά του για να τον ακολουθήσεις.\n- Στους δρόμους η αρρώστια περνάει μόνο ανάμεσα σε ανθρώπους που πλησιάζουν, και το βλέπεις να συμβαίνει.\n- Ο κανονικός ρυθμός είναι πιο αργός, και ο χρόνος πάει ακόμα πιο αργά όταν ζουμάρεις σε πόλη.\n- Λόφοι, χωράφια και κωμοπόλεις μέχρι τον ορίζοντα γύρω από κάθε πόλη, όταν υπάρχει ίντερνετ.\n- Το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### The game\n**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.4.2",
+  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.4.3",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -3044,10 +3044,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 323616246,
+  "size": 323613889,
   "stars": 0,
-  "version": "v1.4.2",
+  "version": "v1.4.3",
   "versions": [
+   {
+    "d": "2026-12-28T08:45:02Z",
+    "n": 0,
+    "v": "v1.4.3"
+   },
    {
     "d": "2026-12-28T03:51:00Z",
     "n": 17,
@@ -3092,17 +3097,17 @@
  },
  "lights-out-android": {
   "created": "2026-12-26T18:35:59Z",
-  "date": "2026-12-28T03:51:00Z",
-  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.2/LightsOut-Android.apk",
+  "date": "2026-12-28T08:45:02Z",
+  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.3/LightsOut-Android.apk",
   "downloads": 125,
-  "downloadsLatest": 17,
+  "downloadsLatest": 0,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
   "issues": 0,
-  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.4.2\n- Houses no longer hide Patient Zero or the street: the camera finds the open side and looks over the roofs.\n\n### Νέα στην 1.4.2\n- Τα σπίτια δεν κρύβουν πια τον Patient Zero ούτε τον δρόμο: η κάμερα βρίσκει την ανοιχτή πλευρά και κοιτάει πάνω από τις στέγες.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map and in the cities, instead of whole areas turning red. The more people infected, the more dots.\n\n### Νέα στην 1.4.1\n- Τα μέρη από το ίντερνετ ανοίγουν πολύ πιο γρήγορα: τα σπίτια δεν περιμένουν πια τις φωτογραφίες του χάρτη, και το φόρτωμα αρχίζει ενώ ακόμα ζουμάρεις.\n- Μια μικρή ένδειξη δείχνει ότι στήνεται ένα μέρος.\n- Το κουμπί Patient Zero πάνω στον χάρτη σε πάει κατευθείαν δίπλα του.\n- Οι μολυσμένοι είναι κόκκινες κουκκίδες, στον χάρτη και στις πόλεις, αντί να κοκκινίζουν ολόκληρες περιοχές. Όσο περισσότεροι μολυσμένοι, τόσο περισσότερες κουκκίδες.\n\n### New in 1.4\n- The whole Earth in 3D: zoom in anywhere and the real houses, streets, woods and hills of that place are built in a few seconds. Needs internet.\n- Places you have seen stay on the device and open again without internet.\n- Patient Zero walks in the capital where your game began. Tap the name to follow.\n- In the streets the disease passes only between people who come close, and you see it happen.\n- Normal speed is slower, and time slows down even more when you zoom into a city.\n- Hills, fields and towns reach the horizon around every city when there is internet.\n- The game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4\n- Όλη η Γη σε 3D: ζούμαρε οπουδήποτε, και τα αληθινά σπίτια, οι δρόμοι, τα δάση και οι λόφοι εκείνου του μέρους στήνονται σε λίγα δευτερόλεπτα. Θέλει ίντερνετ.\n- Τα μέρη που έχεις δει μένουν στη συσκευή και ανοίγουν ξανά χωρίς ίντερνετ.\n- Ο Patient Zero περπατάει στην πρωτεύουσα όπου ξεκίνησε το παιχνίδι σου. Πάτα το όνομά του για να τον ακολουθήσεις.\n- Στους δρόμους η αρρώστια περνάει μόνο ανάμεσα σε ανθρώπους που πλησιάζουν, και το βλέπεις να συμβαίνει.\n- Ο κανονικός ρυθμός είναι πιο αργός, και ο χρόνος πάει ακόμα πιο αργά όταν ζουμάρεις σε πόλη.\n- Λόφοι, χωράφια και κωμοπόλεις μέχρι τον ορίζοντα γύρω από κάθε πόλη, όταν υπάρχει ίντερνετ.\n- Το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### The game\n**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ads, plays offline; only the places outside the game's 502 cities need internet, once. An account only if you want cloud save\n\n### Download\n- **Android 8 or newer:** `LightsOut-Android.apk`\n- **Windows 10 or 11 (64-bit):** `LightsOut-Windows-Setup.exe`, or `LightsOut-Windows-Portable.zip` without installation\n- `LightsOut-GooglePlay.aab` is only for uploading to Google Play\n\nWindows may say \"Windows protected your PC\", because the program has no paid certificate. Choose **More info**, then **Run anyway**.\n\n---\n\n**Ελληνικά:** Παιχνίδι στρατηγικής και τρόμου. Εσύ είσαι η αρρώστια. Για Android κατέβασε το `LightsOut-Android.apk`. Για Windows το `LightsOut-Windows-Setup.exe`. Αν τα Windows δείξουν προειδοποίηση, πάτα «Περισσότερες πληροφορίες» και μετ",
+  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.4.3\n- The speed you choose is the speed you get, inside the cities too.\n- No more mutations: neither the cards nor the free traits. The game is harder.\n- Two Legacy perks that worked with mutations have a new effect: Reassortment and Cloud of variants.\n- On Windows the game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4.3\n- Το παιχνίδι τρέχει με την ταχύτητα που διαλέγεις, και μέσα στις πόλεις.\n- Τέλος οι μεταλλάξεις: ούτε κάρτες ούτε δωρεάν ιδιότητες. Το παιχνίδι είναι πιο δύσκολο.\n- Δύο κληρονομιές που δούλευαν με τις μεταλλάξεις έχουν νέα επίδραση: το Ανακάτεμα γονιδίων και το Σμήνος παραλλαγών.\n- Στα Windows το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### New in 1.4.2\n- Houses no longer hide Patient Zero or the street: the camera finds the open side and looks over the roofs.\n\n### Νέα στην 1.4.2\n- Τα σπίτια δεν κρύβουν πια τον Patient Zero ούτε τον δρόμο: η κάμερα βρίσκει την ανοιχτή πλευρά και κοιτάει πάνω από τις στέγες.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map and in the cities, instead of whole areas turning red. The more people infected, the more dots.\n\n### Νέα στην 1.4.1\n- Τα μέρη από το ίντερνετ ανοίγουν πολύ πιο γρήγορα: τα σπίτια δεν περιμένουν πια τις φωτογραφίες του χάρτη, και το φόρτωμα αρχίζει ενώ ακόμα ζουμάρεις.\n- Μια μικρή ένδειξη δείχνει ότι στήνεται ένα μέρος.\n- Το κουμπί Patient Zero πάνω στον χάρτη σε πάει κατευθείαν δίπλα του.\n- Οι μολυσμένοι είναι κόκκινες κουκκίδες, στον χάρτη και στις πόλεις, αντί να κοκκινίζουν ολόκληρες περιοχές. Όσο περισσότεροι μολυσμένοι, τόσο περισσότερες κουκκίδες.\n\n### New in 1.4\n- The whole Earth in 3D: zoom in anywhere and the real houses, streets, woods and hills of that place are built in a few seconds. Needs internet.\n- Places you have seen stay on the device and open again without internet.\n- Patient Zero walks in the capital where your game began. Tap the name to follow.\n- In the streets the disease passes only between people who come close, and you see it happen.\n- Normal speed is slower, and time slows down even more when you zoom into a city.\n- Hills, fields and towns reach the horizon around every city when there is internet.\n- The game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4\n- Όλη η Γη σε 3D: ζούμαρε οπουδήποτε, και τα αληθινά σπίτια, οι δρόμοι, τα δάση και οι λόφοι εκείνου του μέρους στήνονται σε λίγα δευτερόλεπτα. Θέλει ίντερνετ.\n- Τα μέρη που έχεις δει μένουν στη συσκευή και ανοίγουν ξανά χωρίς ίντερνετ.\n- Ο Patient Zero περπατάει στην πρωτεύουσα όπου ξεκίνησε το παιχνίδι σου. Πάτα το όνομά του για να τον ακολουθήσεις.\n- Στους δρόμους η αρρώστια περνάει μόνο ανάμεσα σε ανθρώπους που πλησιάζουν, και το βλέπεις να συμβαίνει.\n- Ο κανονικός ρυθμός είναι πιο αργός, και ο χρόνος πάει ακόμα πιο αργά όταν ζουμάρεις σε πόλη.\n- Λόφοι, χωράφια και κωμοπόλεις μέχρι τον ορίζοντα γύρω από κάθε πόλη, όταν υπάρχει ίντερνετ.\n- Το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### The game\n**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.4.2",
+  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.4.3",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -3113,10 +3118,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 212287407,
+  "size": 212286515,
   "stars": 0,
-  "version": "v1.4.2",
+  "version": "v1.4.3",
   "versions": [
+   {
+    "d": "2026-12-28T08:45:02Z",
+    "n": 0,
+    "v": "v1.4.3"
+   },
    {
     "d": "2026-12-28T03:51:00Z",
     "n": 17,
@@ -4558,23 +4568,36 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2026-12-28T05:39:48Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.4.4/SandBarons-Windows.zip",
+  "date": "2026-12-28T08:41:52Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.5.5/SandBarons-Windows.zip",
   "downloads": 7,
-  "downloadsLatest": 1,
+  "downloadsLatest": 0,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
-  "icon": "",
   "issues": 0,
-  "notes": "**This is an alpha.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Beta saves open, but keep the old small desert.\n\nNew: a filter for belts (choose with E which material goes straight on), a map with what every line earns (M), 27 achievements that open hats, suits and colours (O), five caves under the rock with crystals and worm nests, a desert train between two stations, single grains in the sand.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι alpha.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Τα παιχνίδια της beta ανοίγουν, αλλά κρατούν την παλιά έρημο.\n\nΝέα: φίλτρο για τους ιμάντες (με E διαλέγεις ποιο υλικό περνάει ίσια), χάρτης με το τι βγάζει κάθε γραμμή (M), 27 επιτεύγματα που ανοίγουν καπέλα, στολές και χρώματα (O), πέντε σπηλιές κάτω από τον βράχο με κρυστάλλους και φωλιές σκουληκιών, τρένο της ερήμου ανάμεσα σε δύο σταθμούς, άμμος με ξεχωριστούς κόκκους.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is an alpha.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Beta saves open, but keep the old small desert.\n\nNew: water pumps that turn bare rock into an oasis, date gardens, flying robots that repair, carry and dig, harpoon towers and glass cannons, and the mother of the worms to fight. Licences, prices and the ending are balanced anew: the desert can now really be finished.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι alpha.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Τα παιχνίδια της beta ανοίγουν, αλλά κρατούν την παλιά έρημο.\n\nΝέα: αντλίες νερού που κάνουν τον γυμνό βράχο όαση, φοινικόκηποι, ιπτάμενα ρομπότ που επισκευάζουν, κουβαλάνε και σκάβουν, πύργοι με καμάκι και κανόνια γυαλιού, και μάχη με τη μάνα των σκουληκιών. Νέα ισορροπία σε άδειες, τιμές και τέλος: η έρημος πια τελειώνει στ' αλήθεια.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.4.4",
-  "screenshots": [],
-  "size": 86538899,
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.5.5",
+  "screenshots": [
+   "docs/screenshots/01-train.jpg",
+   "docs/screenshots/02-mother.jpg",
+   "docs/screenshots/03-oasis.jpg",
+   "docs/screenshots/04-belts.jpg",
+   "docs/screenshots/05-night.jpg",
+   "docs/screenshots/06-storm.jpg",
+   "docs/screenshots/07-cave.jpg",
+   "docs/screenshots/08-map.jpg"
+  ],
+  "size": 87583821,
   "stars": 0,
-  "version": "v0.4.4",
+  "version": "v0.5.5",
   "versions": [
+   {
+    "d": "2026-12-28T08:41:52Z",
+    "n": 0,
+    "v": "v0.5.5"
+   },
    {
     "d": "2026-12-28T05:39:48Z",
     "n": 1,
