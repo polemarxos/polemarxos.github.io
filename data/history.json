@@ -1479,6 +1479,15 @@
  ],
  "cinescout": [
   {
+   "d": "2026-12-28T04:03:16Z",
+   "file": "CineScout-Setup-1.14.7.exe",
+   "notes": "- When CineScout opens for the first time after this update, it says once, on Windows and Android, that it is for lawful use only and that the user is responsible for what is searched for, watched or downloaded. The same text is in the README.",
+   "pre": false,
+   "size": 91530555,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.14.7/CineScout-Setup-1.14.7.exe",
+   "v": "v1.14.7"
+  },
+  {
    "d": "2026-12-27T13:45:22Z",
    "file": "CineScout-Setup-1.14.6.exe",
    "notes": "- Windows: after changing the network, posters and the catalogue go on loading. Before, they stopped until CineScout was started again.",
@@ -1606,6 +1615,15 @@
   }
  ],
  "cinescout-android": [
+  {
+   "d": "2026-12-28T04:03:16Z",
+   "file": "CineScout.apk",
+   "notes": "- When CineScout opens for the first time after this update, it says once, on Windows and Android, that it is for lawful use only and that the user is responsible for what is searched for, watched or downloaded. The same text is in the README.",
+   "pre": false,
+   "size": 63819556,
+   "url": "https://github.com/polemarxos/CineScout/releases/download/v1.14.7/CineScout.apk",
+   "v": "v1.14.7"
+  },
   {
    "d": "2026-12-27T13:45:22Z",
    "file": "CineScout.apk",
@@ -2474,6 +2492,15 @@
  ],
  "ebookscout": [
   {
+   "d": "2026-12-28T03:51:46Z",
+   "file": "EbookScout-Setup-1.2.1.exe",
+   "notes": "- A text about lawful use and the responsibility of the user is shown once, before the app starts, on Windows and Android. It is in the README too.",
+   "pre": false,
+   "size": 43464208,
+   "url": "https://github.com/polemarxos/EbookScout/releases/download/v1.2.1/EbookScout-Setup-1.2.1.exe",
+   "v": "v1.2.1"
+  },
+  {
    "d": "2026-12-27T01:51:12Z",
    "file": "EbookScout-Setup-1.2.0.exe",
    "notes": "- **Results appear as soon as the first indexer answers**, on Windows and Android, for books and audiobooks. Before, the list stayed empty until the slowest one had answered. What you chose and where you scrolled to stay as more results come.\n- Two lines under the results say which indexers are still being waited for and which don't work now.\n- An indexer that fails no longer matters while others answer, and it isn't asked again in the same search.\n- When you want a book in Greek, the note that there is no Greek release comes only after all indexers have answered.\n- Another choice of language asks the indexers again. Before, the results of the earlier choice stayed.\n- The debug log says how long each indexer took and how many results it had.",
@@ -2511,6 +2538,15 @@
   }
  ],
  "ebookscout-android": [
+  {
+   "d": "2026-12-28T03:51:46Z",
+   "file": "EbookScout.apk",
+   "notes": "- A text about lawful use and the responsibility of the user is shown once, before the app starts, on Windows and Android. It is in the README too.",
+   "pre": false,
+   "size": 19478848,
+   "url": "https://github.com/polemarxos/EbookScout/releases/download/v1.2.1/EbookScout.apk",
+   "v": "v1.2.1"
+  },
   {
    "d": "2026-12-27T01:51:12Z",
    "file": "EbookScout.apk",
@@ -4696,6 +4732,15 @@
  ],
  "lights-out": [
   {
+   "d": "2026-12-28T03:51:00Z",
+   "file": "LightsOut-Windows-Setup.exe",
+   "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.4.2\n- Houses no longer hide Patient Zero or the street: the camera finds the open side and looks over the roofs.\n\n### Νέα στην 1.4.2\n- Τα σπίτια δεν κρύβουν πια τον Patient Zero ούτε τον δρόμο: η κάμερα βρίσκει την ανοιχτή πλευρά και κοιτάει πάνω από τις στέγες.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map and in the cities, instead of whole areas turning red. The more people infected, the more dots.\n\n### Νέα στην 1.4.1\n- Τα μέρη από το ίντερνετ ανοίγουν πολύ πιο γρήγορα: τα σπίτια δεν περιμένουν πια τις φωτογραφίες του χάρτη, και το φόρτωμα αρχίζει ενώ ακόμα ζουμάρεις.\n- Μια μικρή ένδειξη δείχνει ότι στήνεται ένα μέρος.\n- Το κουμπί Patient Zero πάνω στον χάρτη σε πάει κατευθείαν δίπλα του.\n- Οι μολυσμένοι είναι κόκκινες κουκκίδες, στον χάρτη και στις πόλεις, αντί να κοκκινίζουν ολόκληρες περιοχές. Όσο περισσότεροι μολυσμένοι, τόσο περισσότερες κουκκίδες.\n\n### New in 1.4\n- The whole Earth in 3D: zoom in anywhere and the real houses, streets, woods and hills of that place are built in a few seconds. Needs internet.\n- Places you have seen stay on the device and open again without internet.\n- Patient Zero walks in the capital where your game began. Tap the name to follow.\n- In the streets the disease passes only between people who come close, and you see it happen.\n- Normal speed is slower, and time slows down even more when you zoom into a city.\n- Hills, fields and towns reach the horizon around every city when there is internet.\n- The game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4\n- Όλη η Γη σε 3D: ζούμαρε οπουδήποτε, και τα αληθινά σπίτια, οι δρόμοι, τα δάση και οι λόφοι εκείνου του μέρους στήνονται σε λίγα δευτερόλεπτα. Θέλει ίντερνετ.\n- Τα μέρη που έχεις δει μένουν στη συσκευή και ανοίγουν ξανά χωρίς ίντερνετ.\n- Ο Patient Zero περπατάει στην πρωτεύουσα όπου ξεκίνησε το παιχνίδι σου. Πάτα το όνομά του για να τον ακολουθήσεις.\n- Στους δρόμους η αρρώστια περνάει μόνο ανάμεσα σε ανθρώπους που πλησιάζουν, και το βλέπεις να συμβαίνει.\n- Ο κανονικός ρυθμός είναι πιο αργός, και ο χρόνος πάει α",
+   "pre": false,
+   "size": 323616246,
+   "url": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.2/LightsOut-Windows-Setup.exe",
+   "v": "v1.4.2"
+  },
+  {
    "d": "2026-12-27T21:18:58Z",
    "file": "LightsOut-Windows-Setup.exe",
    "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map and in the cities, instead of whole areas turning red. The more people infected, the more dots.\n\n### Νέα στην 1.4.1\n- Τα μέρη από το ίντερνετ ανοίγουν πολύ πιο γρήγορα: τα σπίτια δεν περιμένουν πια τις φωτογραφίες του χάρτη, και το φόρτωμα αρχίζει ενώ ακόμα ζουμάρεις.\n- Μια μικρή ένδειξη δείχνει ότι στήνεται ένα μέρος.\n- Το κουμπί Patient Zero πάνω στον χάρτη σε πάει κατευθείαν δίπλα του.\n- Οι μολυσμένοι είναι κόκκινες κουκκίδες, στον χάρτη και στις πόλεις, αντί να κοκκινίζουν ολόκληρες περιοχές. Όσο περισσότεροι μολυσμένοι, τόσο περισσότερες κουκκίδες.\n\n### New in 1.4\n- The whole Earth in 3D: zoom in anywhere and the real houses, streets, woods and hills of that place are built in a few seconds. Needs internet.\n- Places you have seen stay on the device and open again without internet.\n- Patient Zero walks in the capital where your game began. Tap the name to follow.\n- In the streets the disease passes only between people who come close, and you see it happen.\n- Normal speed is slower, and time slows down even more when you zoom into a city.\n- Hills, fields and towns reach the horizon around every city when there is internet.\n- The game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4\n- Όλη η Γη σε 3D: ζούμαρε οπουδήποτε, και τα αληθινά σπίτια, οι δρόμοι, τα δάση και οι λόφοι εκείνου του μέρους στήνονται σε λίγα δευτερόλεπτα. Θέλει ίντερνετ.\n- Τα μέρη που έχεις δει μένουν στη συσκευή και ανοίγουν ξανά χωρίς ίντερνετ.\n- Ο Patient Zero περπατάει στην πρωτεύουσα όπου ξεκίνησε το παιχνίδι σου. Πάτα το όνομά του για να τον ακολουθήσεις.\n- Στους δρόμους η αρρώστια περνάει μόνο ανάμεσα σε ανθρώπους που πλησιάζουν, και το βλέπεις να συμβαίνει.\n- Ο κανονικός ρυθμός είναι πιο αργός, και ο χρόνος πάει ακόμα πιο αργά όταν ζουμάρεις σε πόλη.\n- Λόφοι, χωράφια και κωμοπόλεις μέχρι τον ορίζοντα γύρω από κάθε πόλη, όταν υπάρχει ίντερνετ.\n- Το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### The game\n**Lights Out: Patient Zero** is a pandemic strateg",
@@ -4760,6 +4805,15 @@
   }
  ],
  "lights-out-android": [
+  {
+   "d": "2026-12-28T03:51:00Z",
+   "file": "LightsOut-Android.apk",
+   "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.4.2\n- Houses no longer hide Patient Zero or the street: the camera finds the open side and looks over the roofs.\n\n### Νέα στην 1.4.2\n- Τα σπίτια δεν κρύβουν πια τον Patient Zero ούτε τον δρόμο: η κάμερα βρίσκει την ανοιχτή πλευρά και κοιτάει πάνω από τις στέγες.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map and in the cities, instead of whole areas turning red. The more people infected, the more dots.\n\n### Νέα στην 1.4.1\n- Τα μέρη από το ίντερνετ ανοίγουν πολύ πιο γρήγορα: τα σπίτια δεν περιμένουν πια τις φωτογραφίες του χάρτη, και το φόρτωμα αρχίζει ενώ ακόμα ζουμάρεις.\n- Μια μικρή ένδειξη δείχνει ότι στήνεται ένα μέρος.\n- Το κουμπί Patient Zero πάνω στον χάρτη σε πάει κατευθείαν δίπλα του.\n- Οι μολυσμένοι είναι κόκκινες κουκκίδες, στον χάρτη και στις πόλεις, αντί να κοκκινίζουν ολόκληρες περιοχές. Όσο περισσότεροι μολυσμένοι, τόσο περισσότερες κουκκίδες.\n\n### New in 1.4\n- The whole Earth in 3D: zoom in anywhere and the real houses, streets, woods and hills of that place are built in a few seconds. Needs internet.\n- Places you have seen stay on the device and open again without internet.\n- Patient Zero walks in the capital where your game began. Tap the name to follow.\n- In the streets the disease passes only between people who come close, and you see it happen.\n- Normal speed is slower, and time slows down even more when you zoom into a city.\n- Hills, fields and towns reach the horizon around every city when there is internet.\n- The game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4\n- Όλη η Γη σε 3D: ζούμαρε οπουδήποτε, και τα αληθινά σπίτια, οι δρόμοι, τα δάση και οι λόφοι εκείνου του μέρους στήνονται σε λίγα δευτερόλεπτα. Θέλει ίντερνετ.\n- Τα μέρη που έχεις δει μένουν στη συσκευή και ανοίγουν ξανά χωρίς ίντερνετ.\n- Ο Patient Zero περπατάει στην πρωτεύουσα όπου ξεκίνησε το παιχνίδι σου. Πάτα το όνομά του για να τον ακολουθήσεις.\n- Στους δρόμους η αρρώστια περνάει μόνο ανάμεσα σε ανθρώπους που πλησιάζουν, και το βλέπεις να συμβαίνει.\n- Ο κανονικός ρυθμός είναι πιο αργός, και ο χρόνος πάει α",
+   "pre": false,
+   "size": 212287407,
+   "url": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.2/LightsOut-Android.apk",
+   "v": "v1.4.2"
+  },
   {
    "d": "2026-12-27T21:18:58Z",
    "file": "LightsOut-Android.apk",
@@ -6779,6 +6833,15 @@
   }
  ],
  "sand-barons": [
+  {
+   "d": "2026-12-28T03:47:29Z",
+   "file": "SandBarons-Windows.zip",
+   "notes": "**This is an alpha.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Beta saves open, but keep the old small desert.\n\nNew: belts bend, climb dunes and join from the side, a building lesson in the main menu (and F1 for help), arrows for what goes in and out, new hands and digging movements, moving parts on more machines.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι alpha.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Τα παιχνίδια της beta ανοίγουν, αλλά κρατούν την παλιά έρημο.\n\nΝέα: οι ιμάντες στρίβουν, ανεβαίνουν αμμόλοφους και ενώνονται από το πλάι, μάθημα χτισίματος στο αρχικό μενού (και F1 για βοήθεια), βέλη για το τι μπαίνει και τι βγαίνει, νέα χέρια και κινήσεις στο σκάψιμο, περισσότερες μηχανές που κινούνται.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+   "pre": false,
+   "size": 76730594,
+   "url": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.3.3/SandBarons-Windows.zip",
+   "v": "v0.3.3"
+  },
   {
    "d": "2026-12-27T19:18:28Z",
    "file": "SandBarons-Windows.zip",

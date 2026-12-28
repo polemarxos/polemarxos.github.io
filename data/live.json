@@ -970,22 +970,27 @@
  },
  "cinescout": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-27T13:45:22Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.6/CineScout-Setup-1.14.6.exe",
-  "downloads": 319,
-  "downloadsLatest": 19,
-  "file": "CineScout-Setup-1.14.6.exe",
+  "date": "2026-12-28T04:03:16Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.7/CineScout-Setup-1.14.7.exe",
+  "downloads": 333,
+  "downloadsLatest": 13,
+  "file": "CineScout-Setup-1.14.7.exe",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Windows: after changing the network, posters and the catalogue go on loading. Before, they stopped until CineScout was started again.",
+  "notes": "- When CineScout opens for the first time after this update, it says once, on Windows and Android, that it is for lawful use only and that the user is responsible for what is searched for, watched or downloaded. The same text is in the README.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.6",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.7",
   "screenshots": [],
-  "size": 91537883,
+  "size": 91530555,
   "stars": 0,
-  "version": "v1.14.6",
+  "version": "v1.14.7",
   "versions": [
+   {
+    "d": "2026-12-28T04:03:16Z",
+    "n": 13,
+    "v": "v1.14.7"
+   },
    {
     "d": "2026-12-27T13:45:22Z",
     "n": 19,
@@ -1048,7 +1053,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 24,
+    "n": 25,
     "v": "v1.10.0"
    },
    {
@@ -1060,22 +1065,27 @@
  },
  "cinescout-android": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-27T13:45:22Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.6/CineScout.apk",
-  "downloads": 319,
-  "downloadsLatest": 19,
+  "date": "2026-12-28T04:03:16Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.7/CineScout.apk",
+  "downloads": 333,
+  "downloadsLatest": 13,
   "file": "CineScout.apk",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Windows: after changing the network, posters and the catalogue go on loading. Before, they stopped until CineScout was started again.",
+  "notes": "- When CineScout opens for the first time after this update, it says once, on Windows and Android, that it is for lawful use only and that the user is responsible for what is searched for, watched or downloaded. The same text is in the README.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.6",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.7",
   "screenshots": [],
-  "size": 63816356,
+  "size": 63819556,
   "stars": 0,
-  "version": "v1.14.6",
+  "version": "v1.14.7",
   "versions": [
+   {
+    "d": "2026-12-28T04:03:16Z",
+    "n": 13,
+    "v": "v1.14.7"
+   },
    {
     "d": "2026-12-27T13:45:22Z",
     "n": 19,
@@ -1138,7 +1148,7 @@
    },
    {
     "d": "2026-12-22T21:47:40Z",
-    "n": 24,
+    "n": 25,
     "v": "v1.10.0"
    },
    {
@@ -1584,25 +1594,30 @@
  },
  "ebookscout": {
   "created": "2026-12-25T07:39:06Z",
-  "date": "2026-12-27T01:51:12Z",
-  "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.2.0/EbookScout-Setup-1.2.0.exe",
-  "downloads": 105,
+  "date": "2026-12-28T03:51:46Z",
+  "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.2.1/EbookScout-Setup-1.2.1.exe",
+  "downloads": 130,
   "downloadsLatest": 13,
-  "file": "EbookScout-Setup-1.2.0.exe",
+  "file": "EbookScout-Setup-1.2.1.exe",
   "first": "2026-12-25T12:51:16Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- **Results appear as soon as the first indexer answers**, on Windows and Android, for books and audiobooks. Before, the list stayed empty until the slowest one had answered. What you chose and where you scrolled to stay as more results come.\n- Two lines under the results say which indexers are still being waited for and which don't work now.\n- An indexer that fails no longer matters while others answer, and it isn't asked again in the same search.\n- When you want a book in Greek, the note that there is no Greek release comes only after all indexers have answered.\n- Another choice of language asks the indexers again. Before, the results of the earlier choice stayed.\n- The debug log says how long each indexer took and how many results it had.",
+  "notes": "- A text about lawful use and the responsibility of the user is shown once, before the app starts, on Windows and Android. It is in the README too.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/EbookScout/releases/tag/v1.2.0",
+  "releaseUrl": "https://github.com/polemarxos/EbookScout/releases/tag/v1.2.1",
   "screenshots": [],
-  "size": 43456979,
+  "size": 43464208,
   "stars": 0,
-  "version": "v1.2.0",
+  "version": "v1.2.1",
   "versions": [
    {
-    "d": "2026-12-27T01:51:12Z",
+    "d": "2026-12-28T03:51:46Z",
     "n": 13,
+    "v": "v1.2.1"
+   },
+   {
+    "d": "2026-12-27T01:51:12Z",
+    "n": 25,
     "v": "v1.2.0"
    },
    {
@@ -1624,25 +1639,30 @@
  },
  "ebookscout-android": {
   "created": "2026-12-25T07:39:06Z",
-  "date": "2026-12-27T01:51:12Z",
-  "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.2.0/EbookScout.apk",
-  "downloads": 105,
+  "date": "2026-12-28T03:51:46Z",
+  "download": "https://github.com/polemarxos/EbookScout/releases/download/v1.2.1/EbookScout.apk",
+  "downloads": 130,
   "downloadsLatest": 13,
   "file": "EbookScout.apk",
   "first": "2026-12-25T12:51:16Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- **Results appear as soon as the first indexer answers**, on Windows and Android, for books and audiobooks. Before, the list stayed empty until the slowest one had answered. What you chose and where you scrolled to stay as more results come.\n- Two lines under the results say which indexers are still being waited for and which don't work now.\n- An indexer that fails no longer matters while others answer, and it isn't asked again in the same search.\n- When you want a book in Greek, the note that there is no Greek release comes only after all indexers have answered.\n- Another choice of language asks the indexers again. Before, the results of the earlier choice stayed.\n- The debug log says how long each indexer took and how many results it had.",
+  "notes": "- A text about lawful use and the responsibility of the user is shown once, before the app starts, on Windows and Android. It is in the README too.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/EbookScout/releases/tag/v1.2.0",
+  "releaseUrl": "https://github.com/polemarxos/EbookScout/releases/tag/v1.2.1",
   "screenshots": [],
-  "size": 19473068,
+  "size": 19478848,
   "stars": 0,
-  "version": "v1.2.0",
+  "version": "v1.2.1",
   "versions": [
    {
-    "d": "2026-12-27T01:51:12Z",
+    "d": "2026-12-28T03:51:46Z",
     "n": 13,
+    "v": "v1.2.1"
+   },
+   {
+    "d": "2026-12-27T01:51:12Z",
+    "n": 25,
     "v": "v1.2.0"
    },
    {
@@ -2479,8 +2499,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-28T03:39:52Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.11.0/GyrosOfTheWorld.apk",
-  "downloads": 168,
-  "downloadsLatest": 0,
+  "downloads": 171,
+  "downloadsLatest": 3,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2505,7 +2525,7 @@
   "versions": [
    {
     "d": "2026-12-28T03:39:52Z",
-    "n": 0,
+    "n": 3,
     "v": "v1.11.0"
    },
    {
@@ -2893,8 +2913,8 @@
   "created": "2026-12-27T16:19:25Z",
   "date": "2026-12-28T03:26:43Z",
   "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.7.0-beta/IAmTheMonster.apk",
-  "downloads": 17,
-  "downloadsLatest": 1,
+  "downloads": 19,
+  "downloadsLatest": 3,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
@@ -2916,7 +2936,7 @@
   "versions": [
    {
     "d": "2026-12-28T03:26:43Z",
-    "n": 1,
+    "n": 3,
     "v": "v0.7.0-beta"
    },
    {
@@ -2993,17 +3013,17 @@
  },
  "lights-out": {
   "created": "2026-12-26T18:35:59Z",
-  "date": "2026-12-27T21:18:58Z",
-  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.1/LightsOut-Windows-Setup.exe",
-  "downloads": 107,
-  "downloadsLatest": 17,
+  "date": "2026-12-28T03:51:00Z",
+  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.2/LightsOut-Windows-Setup.exe",
+  "downloads": 115,
+  "downloadsLatest": 8,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
   "issues": 0,
-  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map and in the cities, instead of whole areas turning red. The more people infected, the more dots.\n\n### Νέα στην 1.4.1\n- Τα μέρη από το ίντερνετ ανοίγουν πολύ πιο γρήγορα: τα σπίτια δεν περιμένουν πια τις φωτογραφίες του χάρτη, και το φόρτωμα αρχίζει ενώ ακόμα ζουμάρεις.\n- Μια μικρή ένδειξη δείχνει ότι στήνεται ένα μέρος.\n- Το κουμπί Patient Zero πάνω στον χάρτη σε πάει κατευθείαν δίπλα του.\n- Οι μολυσμένοι είναι κόκκινες κουκκίδες, στον χάρτη και στις πόλεις, αντί να κοκκινίζουν ολόκληρες περιοχές. Όσο περισσότεροι μολυσμένοι, τόσο περισσότερες κουκκίδες.\n\n### New in 1.4\n- The whole Earth in 3D: zoom in anywhere and the real houses, streets, woods and hills of that place are built in a few seconds. Needs internet.\n- Places you have seen stay on the device and open again without internet.\n- Patient Zero walks in the capital where your game began. Tap the name to follow.\n- In the streets the disease passes only between people who come close, and you see it happen.\n- Normal speed is slower, and time slows down even more when you zoom into a city.\n- Hills, fields and towns reach the horizon around every city when there is internet.\n- The game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4\n- Όλη η Γη σε 3D: ζούμαρε οπουδήποτε, και τα αληθινά σπίτια, οι δρόμοι, τα δάση και οι λόφοι εκείνου του μέρους στήνονται σε λίγα δευτερόλεπτα. Θέλει ίντερνετ.\n- Τα μέρη που έχεις δει μένουν στη συσκευή και ανοίγουν ξανά χωρίς ίντερνετ.\n- Ο Patient Zero περπατάει στην πρωτεύουσα όπου ξεκίνησε το παιχνίδι σου. Πάτα το όνομά του για να τον ακολουθήσεις.\n- Στους δρόμους η αρρώστια περνάει μόνο ανάμεσα σε ανθρώπους που πλησιάζουν, και το βλέπεις να συμβαίνει.\n- Ο κανονικός ρυθμός είναι πιο αργός, και ο χρόνος πάει ακόμα πιο αργά όταν ζουμάρεις σε πόλη.\n- Λόφοι, χωράφια και κωμοπόλεις μέχρι τον ορίζοντα γύρω από κάθε πόλη, όταν υπάρχει ίντερνετ.\n- Το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### The game\n**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ads, plays offline; only the places outside the game's 502 cities need internet, once. An account only if you want cloud save\n\n### Download\n- **Android 8 or newer:** `LightsOut-Android.apk`\n- **Windows 10 or 11 (64-bit):** `LightsOut-Windows-Setup.exe`, or `LightsOut-Windows-Portable.zip` without installation\n- `LightsOut-GooglePlay.aab` is only for uploading to Google Play\n\nWindows may say \"Windows protected your PC\", because the program has no paid certificate. Choose **More info**, then **Run anyway**.\n\n---\n\n**Ελληνικά:** Παιχνίδι στρατηγικής και τρόμου. Εσύ είσαι η αρρώστια. Για Android κατέβασε το `LightsOut-Android.apk`. Για Windows το `LightsOut-Windows-Setup.exe`. Αν τα Windows δείξουν προειδοποίηση, πάτα «Περισσότερες πληροφορίες» και μετά «Εκτέλεση».",
+  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.4.2\n- Houses no longer hide Patient Zero or the street: the camera finds the open side and looks over the roofs.\n\n### Νέα στην 1.4.2\n- Τα σπίτια δεν κρύβουν πια τον Patient Zero ούτε τον δρόμο: η κάμερα βρίσκει την ανοιχτή πλευρά και κοιτάει πάνω από τις στέγες.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map and in the cities, instead of whole areas turning red. The more people infected, the more dots.\n\n### Νέα στην 1.4.1\n- Τα μέρη από το ίντερνετ ανοίγουν πολύ πιο γρήγορα: τα σπίτια δεν περιμένουν πια τις φωτογραφίες του χάρτη, και το φόρτωμα αρχίζει ενώ ακόμα ζουμάρεις.\n- Μια μικρή ένδειξη δείχνει ότι στήνεται ένα μέρος.\n- Το κουμπί Patient Zero πάνω στον χάρτη σε πάει κατευθείαν δίπλα του.\n- Οι μολυσμένοι είναι κόκκινες κουκκίδες, στον χάρτη και στις πόλεις, αντί να κοκκινίζουν ολόκληρες περιοχές. Όσο περισσότεροι μολυσμένοι, τόσο περισσότερες κουκκίδες.\n\n### New in 1.4\n- The whole Earth in 3D: zoom in anywhere and the real houses, streets, woods and hills of that place are built in a few seconds. Needs internet.\n- Places you have seen stay on the device and open again without internet.\n- Patient Zero walks in the capital where your game began. Tap the name to follow.\n- In the streets the disease passes only between people who come close, and you see it happen.\n- Normal speed is slower, and time slows down even more when you zoom into a city.\n- Hills, fields and towns reach the horizon around every city when there is internet.\n- The game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4\n- Όλη η Γη σε 3D: ζούμαρε οπουδήποτε, και τα αληθινά σπίτια, οι δρόμοι, τα δάση και οι λόφοι εκείνου του μέρους στήνονται σε λίγα δευτερόλεπτα. Θέλει ίντερνετ.\n- Τα μέρη που έχεις δει μένουν στη συσκευή και ανοίγουν ξανά χωρίς ίντερνετ.\n- Ο Patient Zero περπατάει στην πρωτεύουσα όπου ξεκίνησε το παιχνίδι σου. Πάτα το όνομά του για να τον ακολουθήσεις.\n- Στους δρόμους η αρρώστια περνάει μόνο ανάμεσα σε ανθρώπους που πλησιάζουν, και το βλέπεις να συμβαίνει.\n- Ο κανονικός ρυθμός είναι πιο αργός, και ο χρόνος πάει ακόμα πιο αργά όταν ζουμάρεις σε πόλη.\n- Λόφοι, χωράφια και κωμοπόλεις μέχρι τον ορίζοντα γύρω από κάθε πόλη, όταν υπάρχει ίντερνετ.\n- Το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### The game\n**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ads, plays offline; only the places outside the game's 502 cities need internet, once. An account only if you want cloud save\n\n### Download\n- **Android 8 or newer:** `LightsOut-Android.apk`\n- **Windows 10 or 11 (64-bit):** `LightsOut-Windows-Setup.exe`, or `LightsOut-Windows-Portable.zip` without installation\n- `LightsOut-GooglePlay.aab` is only for uploading to Google Play\n\nWindows may say \"Windows protected your PC\", because the program has no paid certificate. Choose **More info**, then **Run anyway**.\n\n---\n\n**Ελληνικά:** Παιχνίδι στρατηγικής και τρόμου. Εσύ είσαι η αρρώστια. Για Android κατέβασε το `LightsOut-Android.apk`. Για Windows το `LightsOut-Windows-Setup.exe`. Αν τα Windows δείξουν προειδοποίηση, πάτα «Περισσότερες πληροφορίες» και μετ",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.4.1",
+  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.4.2",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -3014,10 +3034,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 323615733,
+  "size": 323616246,
   "stars": 0,
-  "version": "v1.4.1",
+  "version": "v1.4.2",
   "versions": [
+   {
+    "d": "2026-12-28T03:51:00Z",
+    "n": 8,
+    "v": "v1.4.2"
+   },
    {
     "d": "2026-12-27T21:18:58Z",
     "n": 17,
@@ -3057,17 +3082,17 @@
  },
  "lights-out-android": {
   "created": "2026-12-26T18:35:59Z",
-  "date": "2026-12-27T21:18:58Z",
-  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.1/LightsOut-Android.apk",
-  "downloads": 107,
-  "downloadsLatest": 17,
+  "date": "2026-12-28T03:51:00Z",
+  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.4.2/LightsOut-Android.apk",
+  "downloads": 115,
+  "downloadsLatest": 8,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
   "issues": 0,
-  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map and in the cities, instead of whole areas turning red. The more people infected, the more dots.\n\n### Νέα στην 1.4.1\n- Τα μέρη από το ίντερνετ ανοίγουν πολύ πιο γρήγορα: τα σπίτια δεν περιμένουν πια τις φωτογραφίες του χάρτη, και το φόρτωμα αρχίζει ενώ ακόμα ζουμάρεις.\n- Μια μικρή ένδειξη δείχνει ότι στήνεται ένα μέρος.\n- Το κουμπί Patient Zero πάνω στον χάρτη σε πάει κατευθείαν δίπλα του.\n- Οι μολυσμένοι είναι κόκκινες κουκκίδες, στον χάρτη και στις πόλεις, αντί να κοκκινίζουν ολόκληρες περιοχές. Όσο περισσότεροι μολυσμένοι, τόσο περισσότερες κουκκίδες.\n\n### New in 1.4\n- The whole Earth in 3D: zoom in anywhere and the real houses, streets, woods and hills of that place are built in a few seconds. Needs internet.\n- Places you have seen stay on the device and open again without internet.\n- Patient Zero walks in the capital where your game began. Tap the name to follow.\n- In the streets the disease passes only between people who come close, and you see it happen.\n- Normal speed is slower, and time slows down even more when you zoom into a city.\n- Hills, fields and towns reach the horizon around every city when there is internet.\n- The game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4\n- Όλη η Γη σε 3D: ζούμαρε οπουδήποτε, και τα αληθινά σπίτια, οι δρόμοι, τα δάση και οι λόφοι εκείνου του μέρους στήνονται σε λίγα δευτερόλεπτα. Θέλει ίντερνετ.\n- Τα μέρη που έχεις δει μένουν στη συσκευή και ανοίγουν ξανά χωρίς ίντερνετ.\n- Ο Patient Zero περπατάει στην πρωτεύουσα όπου ξεκίνησε το παιχνίδι σου. Πάτα το όνομά του για να τον ακολουθήσεις.\n- Στους δρόμους η αρρώστια περνάει μόνο ανάμεσα σε ανθρώπους που πλησιάζουν, και το βλέπεις να συμβαίνει.\n- Ο κανονικός ρυθμός είναι πιο αργός, και ο χρόνος πάει ακόμα πιο αργά όταν ζουμάρεις σε πόλη.\n- Λόφοι, χωράφια και κωμοπόλεις μέχρι τον ορίζοντα γύρω από κάθε πόλη, όταν υπάρχει ίντερνετ.\n- Το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### The game\n**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ads, plays offline; only the places outside the game's 502 cities need internet, once. An account only if you want cloud save\n\n### Download\n- **Android 8 or newer:** `LightsOut-Android.apk`\n- **Windows 10 or 11 (64-bit):** `LightsOut-Windows-Setup.exe`, or `LightsOut-Windows-Portable.zip` without installation\n- `LightsOut-GooglePlay.aab` is only for uploading to Google Play\n\nWindows may say \"Windows protected your PC\", because the program has no paid certificate. Choose **More info**, then **Run anyway**.\n\n---\n\n**Ελληνικά:** Παιχνίδι στρατηγικής και τρόμου. Εσύ είσαι η αρρώστια. Για Android κατέβασε το `LightsOut-Android.apk`. Για Windows το `LightsOut-Windows-Setup.exe`. Αν τα Windows δείξουν προειδοποίηση, πάτα «Περισσότερες πληροφορίες» και μετά «Εκτέλεση».",
+  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.4.2\n- Houses no longer hide Patient Zero or the street: the camera finds the open side and looks over the roofs.\n\n### Νέα στην 1.4.2\n- Τα σπίτια δεν κρύβουν πια τον Patient Zero ούτε τον δρόμο: η κάμερα βρίσκει την ανοιχτή πλευρά και κοιτάει πάνω από τις στέγες.\n\n### New in 1.4.1\n- Places from the internet open much faster: the houses no longer wait for the photos of the map, and loading starts while you are still zooming in.\n- A small sign shows that a place is being built.\n- A Patient Zero button on the map takes you straight to him.\n- The infected are red dots, on the map and in the cities, instead of whole areas turning red. The more people infected, the more dots.\n\n### Νέα στην 1.4.1\n- Τα μέρη από το ίντερνετ ανοίγουν πολύ πιο γρήγορα: τα σπίτια δεν περιμένουν πια τις φωτογραφίες του χάρτη, και το φόρτωμα αρχίζει ενώ ακόμα ζουμάρεις.\n- Μια μικρή ένδειξη δείχνει ότι στήνεται ένα μέρος.\n- Το κουμπί Patient Zero πάνω στον χάρτη σε πάει κατευθείαν δίπλα του.\n- Οι μολυσμένοι είναι κόκκινες κουκκίδες, στον χάρτη και στις πόλεις, αντί να κοκκινίζουν ολόκληρες περιοχές. Όσο περισσότεροι μολυσμένοι, τόσο περισσότερες κουκκίδες.\n\n### New in 1.4\n- The whole Earth in 3D: zoom in anywhere and the real houses, streets, woods and hills of that place are built in a few seconds. Needs internet.\n- Places you have seen stay on the device and open again without internet.\n- Patient Zero walks in the capital where your game began. Tap the name to follow.\n- In the streets the disease passes only between people who come close, and you see it happen.\n- Normal speed is slower, and time slows down even more when you zoom into a city.\n- Hills, fields and towns reach the horizon around every city when there is internet.\n- The game asks again for an update when the server does not answer the first time.\n\n### Νέα στην 1.4\n- Όλη η Γη σε 3D: ζούμαρε οπουδήποτε, και τα αληθινά σπίτια, οι δρόμοι, τα δάση και οι λόφοι εκείνου του μέρους στήνονται σε λίγα δευτερόλεπτα. Θέλει ίντερνετ.\n- Τα μέρη που έχεις δει μένουν στη συσκευή και ανοίγουν ξανά χωρίς ίντερνετ.\n- Ο Patient Zero περπατάει στην πρωτεύουσα όπου ξεκίνησε το παιχνίδι σου. Πάτα το όνομά του για να τον ακολουθήσεις.\n- Στους δρόμους η αρρώστια περνάει μόνο ανάμεσα σε ανθρώπους που πλησιάζουν, και το βλέπεις να συμβαίνει.\n- Ο κανονικός ρυθμός είναι πιο αργός, και ο χρόνος πάει ακόμα πιο αργά όταν ζουμάρεις σε πόλη.\n- Λόφοι, χωράφια και κωμοπόλεις μέχρι τον ορίζοντα γύρω από κάθε πόλη, όταν υπάρχει ίντερνετ.\n- Το παιχνίδι ξαναζητάει την ενημέρωση όταν ο server δεν απαντήσει με την πρώτη.\n\n### The game\n**Lights Out: Patient Zero** is a pandemic strategy game with a horror mood. You are the disease. Every light that goes out was someone.\n\n- Six pathogens, 40 real biological traits each, and combinations you can see before you buy\n- The whole Earth from satellite pictures, with real day and night and seasons\n- Choose who Patient Zero is, and watch countries fall from full hospitals to silence\n- 7 special worlds and 6 scenarios from history, an encyclopaedia with sources, 18 achievements\n- English and Greek. No ads, plays offline; only the places outside the game's 502 cities need internet, once. An account only if you want cloud save\n\n### Download\n- **Android 8 or newer:** `LightsOut-Android.apk`\n- **Windows 10 or 11 (64-bit):** `LightsOut-Windows-Setup.exe`, or `LightsOut-Windows-Portable.zip` without installation\n- `LightsOut-GooglePlay.aab` is only for uploading to Google Play\n\nWindows may say \"Windows protected your PC\", because the program has no paid certificate. Choose **More info**, then **Run anyway**.\n\n---\n\n**Ελληνικά:** Παιχνίδι στρατηγικής και τρόμου. Εσύ είσαι η αρρώστια. Για Android κατέβασε το `LightsOut-Android.apk`. Για Windows το `LightsOut-Windows-Setup.exe`. Αν τα Windows δείξουν προειδοποίηση, πάτα «Περισσότερες πληροφορίες» και μετ",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.4.1",
+  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.4.2",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -3078,10 +3103,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 212286871,
+  "size": 212287407,
   "stars": 0,
-  "version": "v1.4.1",
+  "version": "v1.4.2",
   "versions": [
+   {
+    "d": "2026-12-28T03:51:00Z",
+    "n": 8,
+    "v": "v1.4.2"
+   },
    {
     "d": "2026-12-27T21:18:58Z",
     "n": 17,
@@ -4518,23 +4548,28 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2026-12-27T19:18:28Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.2.2/SandBarons-Windows.zip",
-  "downloads": 5,
-  "downloadsLatest": 3,
+  "date": "2026-12-28T03:47:29Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.3.3/SandBarons-Windows.zip",
+  "downloads": 6,
+  "downloadsLatest": 1,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
   "icon": "",
   "issues": 0,
-  "notes": "**This is an alpha.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Beta saves open, but keep the old small desert.\n\nNew: buggy and bulldozer, worms you can name, ride and grow, wild worms that raid the base, day and night, batteries, sandstorms, four new lands with a buried city, mirrors, chips and rockets, suits and hats, real sounds and music, and an ending when the last grain is gone.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι alpha.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Τα παιχνίδια της beta ανοίγουν, αλλά κρατούν την παλιά έρημο.\n\nΝέα: μπάγκι και μπουλντόζα, σκουλήκια με όνομα που τα καβαλάς και μεγαλώνουν, άγρια σκουλήκια που χτυπούν τη βάση, μέρα και νύχτα, μπαταρίες, αμμοθύελλες, τέσσερις νέες περιοχές με θαμμένη πόλη, καθρέφτες, τσιπ και πύραυλοι, στολές και καπέλα, αληθινοί ήχοι και μουσική, και φινάλε όταν τελειώσει η άμμος.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is an alpha.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Beta saves open, but keep the old small desert.\n\nNew: belts bend, climb dunes and join from the side, a building lesson in the main menu (and F1 for help), arrows for what goes in and out, new hands and digging movements, moving parts on more machines.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι alpha.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Τα παιχνίδια της beta ανοίγουν, αλλά κρατούν την παλιά έρημο.\n\nΝέα: οι ιμάντες στρίβουν, ανεβαίνουν αμμόλοφους και ενώνονται από το πλάι, μάθημα χτισίματος στο αρχικό μενού (και F1 για βοήθεια), βέλη για το τι μπαίνει και τι βγαίνει, νέα χέρια και κινήσεις στο σκάψιμο, περισσότερες μηχανές που κινούνται.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.2.2",
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.3.3",
   "screenshots": [],
-  "size": 75156162,
+  "size": 76730594,
   "stars": 0,
-  "version": "v0.2.2",
+  "version": "v0.3.3",
   "versions": [
+   {
+    "d": "2026-12-28T03:47:29Z",
+    "n": 1,
+    "v": "v0.3.3"
+   },
    {
     "d": "2026-12-27T19:18:28Z",
     "n": 3,
@@ -4585,12 +4620,11 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2026-12-28T03:40:33Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.3.6/ScorchedMandate-Windows.zip",
-  "downloads": 0,
-  "downloadsLatest": 0,
+  "downloads": 1,
+  "downloadsLatest": 1,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
-  "icon": "",
   "issues": 0,
   "notes": "# Scorched Mandate 0.3 (alpha)\nSound: recorded weapons, engines and explosions, music that follows the battle, an announcer in Greek and English, and units that answer in their own language.\nMore realistic picture: ground photographed from the air, film-like light, dust in the air, worn paint.\nThe game looks for new versions by itself and installs them from the menu.",
   "prerelease": false,
@@ -4611,7 +4645,7 @@
   "versions": [
    {
     "d": "2026-12-28T03:40:33Z",
-    "n": 0,
+    "n": 1,
     "v": "v0.3.6"
    }
   ]
@@ -4988,8 +5022,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T20:16:00Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.47/Spellgrave-Setup-1.0.47.exe",
-  "downloads": 125,
-  "downloadsLatest": 8,
+  "downloads": 126,
+  "downloadsLatest": 9,
   "file": "Spellgrave-Setup-1.0.47.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -5013,7 +5047,7 @@
   "versions": [
    {
     "d": "2026-12-27T20:16:00Z",
-    "n": 8,
+    "n": 9,
     "v": "v1.0.47"
    },
    {
@@ -5112,8 +5146,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-27T20:16:00Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.47/Spellgrave.apk",
-  "downloads": 125,
-  "downloadsLatest": 8,
+  "downloads": 126,
+  "downloadsLatest": 9,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5137,7 +5171,7 @@
   "versions": [
    {
     "d": "2026-12-27T20:16:00Z",
-    "n": 8,
+    "n": 9,
     "v": "v1.0.47"
    },
    {
