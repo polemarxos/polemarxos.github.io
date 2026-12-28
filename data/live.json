@@ -4628,17 +4628,17 @@
  },
  "scorched-mandate": {
   "created": "2026-12-27T12:28:47Z",
-  "date": "2026-12-28T03:40:33Z",
-  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.3.6/ScorchedMandate-Windows.zip",
+  "date": "2026-12-28T05:53:33Z",
+  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.4.9/ScorchedMandate-Windows.zip",
   "downloads": 1,
-  "downloadsLatest": 1,
+  "downloadsLatest": 0,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Scorched Mandate 0.3 (alpha)\nSound: recorded weapons, engines and explosions, music that follows the battle, an announcer in Greek and English, and units that answer in their own language.\nMore realistic picture: ground photographed from the air, film-like light, dust in the air, worn paint.\nThe game looks for new versions by itself and installs them from the menu.",
+  "notes": "# Scorched Mandate 0.4 (alpha)\nSeven heroes, one for each country, from rank 2 in the Barracks. Each has an ability on the F key: Nightjar, Red Lotus, Bear, Kara, Hermes, Shade and Raven.\nNew soldiers: real figures with gear that run, aim and fall.\nClearer picture with less glare, and new balance between the countries.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Scorched-Mandate/releases/tag/v0.3.6",
+  "releaseUrl": "https://github.com/polemarxos/Scorched-Mandate/releases/tag/v0.4.9",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -4649,10 +4649,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 144635468,
+  "size": 149927843,
   "stars": 0,
-  "version": "v0.3.6",
+  "version": "v0.4.9",
   "versions": [
+   {
+    "d": "2026-12-28T05:53:33Z",
+    "n": 0,
+    "v": "v0.4.9"
+   },
    {
     "d": "2026-12-28T03:40:33Z",
     "n": 1,
