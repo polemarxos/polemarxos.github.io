@@ -1564,6 +1564,16 @@
         "en": [
           "Greek and English"
         ]
+      },
+      "video": {
+        "el": {
+          "src": "videos/lights-out-el.mp4",
+          "poster": "videos/lights-out-el.jpg"
+        },
+        "en": {
+          "src": "videos/lights-out-en.mp4",
+          "poster": "videos/lights-out-en.jpg"
+        }
       }
     },
     {
@@ -1701,6 +1711,16 @@
         "en": [
           "Greek and English"
         ]
+      },
+      "video": {
+        "el": {
+          "src": "videos/lights-out-el.mp4",
+          "poster": "videos/lights-out-el.jpg"
+        },
+        "en": {
+          "src": "videos/lights-out-en.mp4",
+          "poster": "videos/lights-out-en.jpg"
+        }
       }
     },
     {
