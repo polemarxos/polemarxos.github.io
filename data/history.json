@@ -4683,6 +4683,15 @@
  ],
  "i-am-the-monster": [
   {
+   "d": "2026-12-28T14:42:08Z",
+   "file": "IAmTheMonster.apk",
+   "notes": "**Beta**\n\n**Νέο:** Εννέα μπουντρούμια, τρεις μεγάλες πόλεις, και τέρατα που ελευθερώνεις παίζοντας.\n\n**New:** Nine dungeons, three great cities, and monsters you free by playing.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+   "pre": true,
+   "size": 33754222,
+   "url": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.12.0-beta/IAmTheMonster.apk",
+   "v": "v0.12.0-beta"
+  },
+  {
    "d": "2026-12-28T13:58:52Z",
    "file": "IAmTheMonster.apk",
    "notes": "**Beta**\n\n**Νέο:** Η πρόοδος στον χάρτη δεν χάνεται πια στο κλείσιμο, και δεν υπάρχουν αόρατα σπίτια.\n\n**New:** Map progress is no longer lost when you close the game, and no more invisible houses.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
@@ -5277,11 +5286,11 @@
   },
   {
    "d": "2026-11-25T01:56:11Z",
-   "file": "sd-master-1339-75c49f8-r24-bin-win-cuda13-x64.zip",
+   "file": "sd-master-1352-400a530-r25-bin-win-cuda13-x64.zip",
    "notes": "stable-diffusion.cpp and whisper.cpp built for CUDA 13. LocalMind downloads these by itself when the GPU backend is CUDA 13; you don't need to download anything here.",
    "pre": true,
-   "size": 815669385,
-   "url": "https://github.com/polemarxos/LocalMind/releases/download/engines-cuda13/sd-master-1339-75c49f8-r24-bin-win-cuda13-x64.zip",
+   "size": 784385602,
+   "url": "https://github.com/polemarxos/LocalMind/releases/download/engines-cuda13/sd-master-1352-400a530-r25-bin-win-cuda13-x64.zip",
    "v": "engines-cuda13"
   }
  ],
