@@ -2913,8 +2913,8 @@
   "created": "2026-12-27T16:19:25Z",
   "date": "2026-12-28T07:09:13Z",
   "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.9.0-beta/IAmTheMonster.apk",
-  "downloads": 21,
-  "downloadsLatest": 0,
+  "downloads": 23,
+  "downloadsLatest": 2,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
@@ -2936,7 +2936,7 @@
   "versions": [
    {
     "d": "2026-12-28T07:09:13Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.9.0-beta"
    },
    {
