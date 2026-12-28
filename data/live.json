@@ -2911,18 +2911,18 @@
  },
  "i-am-the-monster": {
   "created": "2026-12-27T16:19:25Z",
-  "date": "2026-12-28T17:52:36Z",
-  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.14.1-beta/IAmTheMonster.apk",
-  "downloads": 50,
+  "date": "2026-12-28T18:01:33Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.15.0-beta/IAmTheMonster.apk",
+  "downloads": 52,
   "downloadsLatest": 0,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Beta**\n\n**Νέο:** Πιο ομαλό, χωρίς μικρά κολλήματα, και διαφανές τέρας όταν κρύβεται.\n\n**New:** Smoother, without short freezes, and a see-through monster when it hides.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Beta**\n\n**Νέο:** Αρχηγοί με δεύτερη φάση, και κατάρες για πιο πολλά κρανία.\n\n**New:** Leaders with a second phase, and curses for more skulls.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.14.1-beta",
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.15.0-beta",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2930,13 +2930,18 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 34311816,
+  "size": 34317532,
   "stars": 0,
-  "version": "v0.14.1-beta",
+  "version": "v0.15.0-beta",
   "versions": [
    {
-    "d": "2026-12-28T17:52:36Z",
+    "d": "2026-12-28T18:01:33Z",
     "n": 0,
+    "v": "v0.15.0-beta"
+   },
+   {
+    "d": "2026-12-28T17:52:36Z",
+    "n": 2,
     "v": "v0.14.1-beta"
    },
    {
@@ -3080,8 +3085,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T13:29:15Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.5.0/LightsOut-Windows-Setup.exe",
-  "downloads": 229,
-  "downloadsLatest": 17,
+  "downloads": 231,
+  "downloadsLatest": 19,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3105,7 +3110,7 @@
   "versions": [
    {
     "d": "2026-12-28T13:29:15Z",
-    "n": 17,
+    "n": 19,
     "v": "v1.5.0"
    },
    {
@@ -3169,8 +3174,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T13:29:15Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.5.0/LightsOut-Android.apk",
-  "downloads": 229,
-  "downloadsLatest": 17,
+  "downloads": 231,
+  "downloadsLatest": 19,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3194,7 +3199,7 @@
   "versions": [
    {
     "d": "2026-12-28T13:29:15Z",
-    "n": 17,
+    "n": 19,
     "v": "v1.5.0"
    },
    {
