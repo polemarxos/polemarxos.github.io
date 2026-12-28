@@ -1376,6 +1376,65 @@
       }
     },
     {
+      "id": "scorched-mandate",
+      "repo": "Scorched-Mandate",
+      "name": "Scorched Mandate",
+      "category": "games",
+      "badge": "alpha",
+      "icon": "icons/scorched-mandate.png",
+      "tagline": {
+        "el": "Χτίσε βάση, πάρε τα πετρέλαια, ισοπέδωσε τον αντίπαλο.",
+        "en": "Build a base, take the oil, flatten the enemy."
+      },
+      "description": {
+        "el": "Στρατηγική σε πραγματικό χρόνο, σαν τα κλασικά παιχνίδια με στρατηγούς. Διαλέγεις μία από επτά χώρες, χτίζεις τη βάση σου, μαζεύεις εφόδια και στέλνεις στρατό. Όσο καταστρέφεις τον εχθρό ανεβαίνεις βαθμό και ανοίγεις νέες δυνάμεις, μέχρι το υπερόχημα της χώρας σου. Είναι έκδοση alpha: αλλάζει συχνά και μπορεί να έχει λάθη.",
+        "en": "A real-time strategy game in the spirit of the classic general games. Choose one of seven countries, build your base, gather supplies and send your army. Destroying the enemy raises your rank and opens new powers, up to the super vehicle of your country. This is an alpha: it changes often and may have bugs."
+      },
+      "features": {
+        "el": [
+          "USA, China, Russia, Turkey, Greece, Iran και Israel, η καθεμία με δικές της δυνάμεις, υπερόπλο και υπερόχημα",
+          "Έως οκτώ παίκτες στον χάρτη, εσύ και ο υπολογιστής, με ομάδες",
+          "Έξι χάρτες: έρημος, χιόνι και πράσινο",
+          "Στρατιώτες μέσα σε σπίτια και οχήματα που τους μεταφέρουν",
+          "Εκφωνητής στα ελληνικά και στα αγγλικά, και στρατιώτες που μιλούν τη γλώσσα της χώρας τους",
+          "Ενημερώνεται μόνο του"
+        ],
+        "en": [
+          "USA, China, Russia, Turkey, Greece, Iran and Israel, each with its own powers, superweapon and super vehicle",
+          "Up to eight players on the map, you and the computer, with teams",
+          "Six maps: desert, snow and green land",
+          "Soldiers inside houses, and vehicles that carry them",
+          "An announcer in Greek and English, and soldiers who speak the language of their country",
+          "Updates itself"
+        ]
+      },
+      "screenshots": [
+        "hub/screens/2.jpg",
+        "hub/screens/1.jpg",
+        "hub/screens/3.jpg",
+        "hub/screens/4.jpg",
+        "hub/screens/7.jpg",
+        "hub/screens/5.jpg",
+        "hub/screens/6.jpg",
+        "hub/screens/8.jpg"
+      ],
+      "platform": "windows",
+      "requires": {
+        "el": [
+          "Ελληνικά και αγγλικά",
+          "Παίζεται με ποντίκι και πληκτρολόγιο"
+        ],
+        "en": [
+          "Greek and English",
+          "Played with mouse and keyboard"
+        ]
+      },
+      "seo": {
+        "en": "Free real-time strategy game for Windows with seven countries"
+      },
+      "self_update": true
+    },
+    {
       "id": "lights-out",
       "repo": "Light-Out-Patient-Zero",
       "name": "Lights Out: Patient Zero",
