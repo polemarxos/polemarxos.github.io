@@ -4748,17 +4748,17 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2026-12-29T04:30:38Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.9.9/SandBarons-Windows.zip",
+  "date": "2026-12-29T06:38:54Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.10.10/SandBarons-Windows.zip",
   "downloads": 13,
-  "downloadsLatest": 1,
+  "downloadsLatest": 0,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: pumps suck the sand off a dune and send it through pipes, cranes load trucks and trains, dynamite blows a dune apart, and your vehicles get better engines, tyres, blade and box. The desert answers back: quicksand (slow steps, or a rope with E), camels that carry and sell your sand, scorpions, and bandits who come at night for your stores. Calls for help on the radio: a plane, a lost traveller, a satellite. Play with a gamepad, talk inside the game (hold T), give signs (G) and set marks (middle mouse button). Saves from 0.8 open.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: αντλίες ρουφάνε την άμμο και τη στέλνουν με σωλήνες, γερανοί φορτώνουν φορτηγά και τρένα, ο δυναμίτης διαλύει αμμόλοφους, και τα οχήματα παίρνουν καλύτερη μηχανή, λάστιχα, λεπίδα και καρότσα. Η έρημος απαντάει: κινούμενη άμμος (αργά βήματα ή σκοινί με E), καμήλες που κουβαλάνε και πουλάνε την άμμο σου, σκορπιοί, και ληστές που έρχονται τη νύχτα για τα σιλό σου. Κλήσεις στον ασύρματο: ένα αεροπλάνο, ένας χαμένος ταξιδιώτης, ένας δορυφόρος. Παίξε με χειριστήριο, μίλα μέσα στο παιχνίδι (κράτα T), κάνε νοήματα (G) και βάλε σημάδια (μεσαίο κουμπί). Τα παιχνίδια της 0.8 ανοίγουν.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: an airship that flies to far sand, sucks up 2,000 loads and sells them, alone or with you at the wheel. Workers from the old city who dig and repair for a wage. Whirlwinds that lift sand and cars. A lost ship under the dunes: dig it out and explore its cabins. A hose for the vacuum, so the sand goes straight to the trade pad, extra pay for the thin rest that machines leave, and a sixth tool. The first hour leads you with 18 small goals. Open games: walk in at any time, without an invitation. Smoother saving. Saves from 0.9 open.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: αερόπλοιο που πετάει σε μακρινή άμμο, ρουφάει 2.000 φορτία και τα πουλάει, μόνο του ή με εσένα στο τιμόνι. Εργάτες από την παλιά πόλη που σκάβουν και επισκευάζουν με μισθό. Ανεμοστρόβιλοι που σηκώνουν άμμο και οχήματα. Ένα χαμένο πλοίο κάτω από τους αμμόλοφους: ξέθαψέ το και ψάξε τις καμπίνες του. Λάστιχο για τον ρουφηχτήρα, ώστε η άμμος να πηγαίνει κατευθείαν στην πίστα, τριπλή πληρωμή για τα υπολείμματα που αφήνουν οι μηχανές, και έκτο εργαλείο. Η πρώτη ώρα σε οδηγεί με 18 μικρούς στόχους. Ανοιχτά παιχνίδια: μπαίνεις όποτε θέλεις, χωρίς πρόσκληση. Η αποθήκευση δεν κολλάει πια το παιχνίδι. Τα παιχνίδια της 0.9 ανοίγουν κανονικά.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.9.9",
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.10.10",
   "screenshots": [
    "docs/screenshots/01-train.jpg",
    "docs/screenshots/02-mother.jpg",
@@ -4769,10 +4769,15 @@
    "docs/screenshots/07-cave.jpg",
    "docs/screenshots/08-map.jpg"
   ],
-  "size": 99411664,
+  "size": 100892980,
   "stars": 0,
-  "version": "v0.9.9",
+  "version": "v0.10.10",
   "versions": [
+   {
+    "d": "2026-12-29T06:38:54Z",
+    "n": 0,
+    "v": "v0.10.10"
+   },
    {
     "d": "2026-12-29T04:30:38Z",
     "n": 1,
