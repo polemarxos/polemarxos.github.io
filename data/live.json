@@ -1789,16 +1789,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-28T14:58:36Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.81/Evolution-Setup-0.1.81.exe",
-  "downloads": 155,
+  "date": "2026-12-28T21:56:37Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.82/Evolution-Setup-0.1.82.exe",
+  "downloads": 158,
   "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.81.exe",
+  "file": "Evolution-Setup-0.1.82.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.81",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.82",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1809,10 +1809,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138791615,
+  "size": 138819412,
   "stars": 0,
-  "version": "v0.1.81",
+  "version": "v0.1.82",
   "versions": [
+   {
+    "d": "2026-12-28T21:56:37Z",
+    "n": 3,
+    "v": "v0.1.82"
+   },
    {
     "d": "2026-12-28T14:58:36Z",
     "n": 3,
@@ -2007,11 +2012,6 @@
     "d": "2026-12-10T11:01:20Z",
     "n": 4,
     "v": "v0.1.43"
-   },
-   {
-    "d": "2026-12-09T11:50:18Z",
-    "n": 1,
-    "v": "v0.1.42"
    }
   ]
  },
@@ -2249,8 +2249,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 122,
-  "downloadsLatest": 83,
+  "downloads": 124,
+  "downloadsLatest": 85,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2265,7 +2265,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 83,
+    "n": 85,
     "v": "1.0.3"
    },
    {
@@ -2284,8 +2284,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 122,
-  "downloadsLatest": 83,
+  "downloads": 124,
+  "downloadsLatest": 85,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2300,7 +2300,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 83,
+    "n": 85,
     "v": "1.0.3"
    },
    {
@@ -2913,8 +2913,8 @@
   "created": "2026-12-27T16:19:25Z",
   "date": "2026-12-28T21:02:19Z",
   "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.18.0-beta/IAmTheMonster.apk",
-  "downloads": 65,
-  "downloadsLatest": 2,
+  "downloads": 67,
+  "downloadsLatest": 4,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
@@ -2936,7 +2936,7 @@
   "versions": [
    {
     "d": "2026-12-28T21:02:19Z",
-    "n": 2,
+    "n": 4,
     "v": "v0.18.0-beta"
    },
    {
@@ -3105,8 +3105,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T21:44:46Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.7.1/LightsOut-Windows-Setup.exe",
-  "downloads": 270,
-  "downloadsLatest": 0,
+  "downloads": 284,
+  "downloadsLatest": 14,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3130,7 +3130,7 @@
   "versions": [
    {
     "d": "2026-12-28T21:44:46Z",
-    "n": 0,
+    "n": 14,
     "v": "v1.7.1"
    },
    {
@@ -3209,8 +3209,8 @@
   "created": "2026-12-26T18:35:59Z",
   "date": "2026-12-28T21:44:46Z",
   "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.7.1/LightsOut-Android.apk",
-  "downloads": 270,
-  "downloadsLatest": 0,
+  "downloads": 284,
+  "downloadsLatest": 14,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
@@ -3234,7 +3234,7 @@
   "versions": [
    {
     "d": "2026-12-28T21:44:46Z",
-    "n": 0,
+    "n": 14,
     "v": "v1.7.1"
    },
    {
@@ -5230,8 +5230,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-28T21:10:44Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.51/Spellgrave-Setup-1.0.51.exe",
-  "downloads": 139,
-  "downloadsLatest": 6,
+  "downloads": 142,
+  "downloadsLatest": 9,
   "file": "Spellgrave-Setup-1.0.51.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -5255,7 +5255,7 @@
   "versions": [
    {
     "d": "2026-12-28T21:10:44Z",
-    "n": 6,
+    "n": 9,
     "v": "v1.0.51"
    },
    {
@@ -5364,8 +5364,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-28T21:10:44Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.51/Spellgrave.apk",
-  "downloads": 139,
-  "downloadsLatest": 6,
+  "downloads": 142,
+  "downloadsLatest": 9,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5389,7 +5389,7 @@
   "versions": [
    {
     "d": "2026-12-28T21:10:44Z",
-    "n": 6,
+    "n": 9,
     "v": "v1.0.51"
    },
    {
