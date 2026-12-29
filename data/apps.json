@@ -3161,15 +3161,14 @@
       "name": "Εγώ είμαι το τέρας",
       "platform": "android",
       "category": "games",
-      "badge": "beta",
       "icon": "icons/i-am-the-monster.png",
       "tagline": {
         "el": "Είσαι το τελικό boss, και έρχονται 8 παρέες ηρώων να σε σκοτώσουν.",
         "en": "I Am the Monster: you are the final boss, and 8 parties of heroes come to kill you."
       },
       "description": {
-        "el": "Παιχνίδι δράσης από την άλλη πλευρά. Οι ήρωες μπαίνουν στην αίθουσά σου και εσύ τους σταματάς με νύχια, ορμή και εκτελέσεις. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς, και εκείνοι έρχονται προετοιμασμένοι. 24 τέρατα από την ελληνική μυθολογία και όλο τον κόσμο, το καθένα στον τόπο του, με δικό του δέντρο ικανοτήτων, ιστορία πέντε κεφαλαίων και έναν ήρωα από τον μύθο του ως τελικό αρχηγό. Όταν τελειώσει η ιστορία, κατεβαίνει ο θεός του μύθου, ένας γίγαντας που τον κομματιάζεις. Βγαίνεις και έξω, σε χάρτη με 28 περιοχές που καίγονται πίσω σου. Και όταν χάσεις, κρατάς τα κόκαλα που μάζεψες και δυναμώνεις τη φωλιά σου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ελληνικά και αγγλικά. Είναι δοκιμαστική έκδοση και αλλάζει συχνά.",
-        "en": "An action game from the other side. Heroes walk into your hall, and you stop them with claws, charges and executions. Whoever escapes tells the next ones how you fight, so they come prepared. 24 monsters from Greek myth and around the world, each in its own place, with its own skill tree, a story of five chapters and a hero from its myth as the final boss. When the story ends, the god of the myth comes down, a giant you take apart piece by piece. You can also go out and conquer a map of 28 areas that burn behind you. Even when you lose, you keep the bones you collected and make your lair stronger. It is very bloody, and the blood can be switched off in the pause menu. In English and Greek. This is a test version and changes often."
+        "el": "Παιχνίδι δράσης από την άλλη πλευρά. Οι ήρωες μπαίνουν στην αίθουσά σου και εσύ τους σταματάς με νύχια, ορμή και εκτελέσεις. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς, και εκείνοι έρχονται προετοιμασμένοι. 24 τέρατα από την ελληνική μυθολογία και όλο τον κόσμο, το καθένα στον τόπο του, με δικό του δέντρο ικανοτήτων, ιστορία πέντε κεφαλαίων και έναν ήρωα από τον μύθο του ως τελικό αρχηγό. Όταν τελειώσει η ιστορία, κατεβαίνει ο θεός του μύθου, ένας γίγαντας που τον κομματιάζεις. Βγαίνεις και έξω, σε χάρτη με 28 περιοχές που καίγονται πίσω σου. Και όταν χάσεις, κρατάς τα κόκαλα που μάζεψες και δυναμώνεις τη φωλιά σου. Έχει πολύ αίμα, που κλείνει από την Παύση. Στο τέλος σε περιμένουν ο Τυφώνας και η Κάθοδος, 30 όροφοι ως τον Χάρο. Ελληνικά και αγγλικά.",
+        "en": "An action game from the other side. Heroes walk into your hall, and you stop them with claws, charges and executions. Whoever escapes tells the next ones how you fight, so they come prepared. 24 monsters from Greek myth and around the world, each in its own place, with its own skill tree, a story of five chapters and a hero from its myth as the final boss. When the story ends, the god of the myth comes down, a giant you take apart piece by piece. You can also go out and conquer a map of 28 areas that burn behind you. Even when you lose, you keep the bones you collected and make your lair stronger. It is very bloody, and the blood can be switched off in the pause menu. At the very end wait Typhon and the Descent, 30 floors down to Charon. In English and Greek."
       },
       "features": {
         "el": [
@@ -3177,7 +3176,8 @@
           "Κάθε τέρας ανεβαίνει ως το επίπεδο 20, με 30 ικανότητες για να διαλέξεις",
           "Ιστορία με 120 κεφάλαια, βγαλμένα από τους μύθους",
           "20 ήρωες των μύθων ως τελικοί αρχηγοί, από τον Ηρακλή ως τον Μπέογουλφ",
-          "Επιθέσεις σε χωριά και κάστρα",
+          "Χάρτης με 28 περιοχές, χωριά, τρεις μεγάλες πόλεις και εξεγέρσεις με αρχηγό",
+          "9 μπουντρούμια, 9 γίγαντες θεοί, ο Τυφώνας και η Κάθοδος με 30 ορόφους",
           "Οι ήρωες μαθαίνουν από όσους ξέφυγαν και φέρνουν τον κατάλληλο εξοπλισμό",
           "Φωνές και κείμενα στα ελληνικά και στα αγγλικά",
           "Παίζεται χωρίς ίντερνετ και ενημερώνεται μόνο του"
@@ -3187,7 +3187,8 @@
           "Every monster levels up to 20, with 30 skills to choose from",
           "A story of 120 chapters, taken from the myths",
           "20 mythic heroes as final bosses, from Heracles to Beowulf",
-          "Attacks on villages and castles",
+          "A map of 28 areas with villages, three great cities and revolts with a leader",
+          "9 dungeons, 9 giant gods, Typhon and the 30 floors of the Descent",
           "Heroes learn from those who escaped and bring the right gear",
           "Voices and text in English and Greek",
           "Plays offline and updates itself"
