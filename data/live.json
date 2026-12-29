@@ -2249,8 +2249,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 132,
-  "downloadsLatest": 93,
+  "downloads": 136,
+  "downloadsLatest": 97,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2265,7 +2265,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 93,
+    "n": 97,
     "v": "1.0.3"
    },
    {
@@ -2284,8 +2284,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 132,
-  "downloadsLatest": 93,
+  "downloads": 136,
+  "downloadsLatest": 97,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2300,7 +2300,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 93,
+    "n": 97,
     "v": "1.0.3"
    },
    {
@@ -4891,17 +4891,17 @@
  },
  "scorched-mandate": {
   "created": "2026-12-27T12:28:47Z",
-  "date": "2026-12-29T15:54:54Z",
-  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.9.18/ScorchedMandate-Windows.zip",
+  "date": "2026-12-29T21:49:24Z",
+  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.10.20/ScorchedMandate-Windows.zip",
   "downloads": 16,
-  "downloadsLatest": 4,
+  "downloadsLatest": 0,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Scorched Mandate 0.9 (alpha)\nRadar now works like the real thing: while it is on it sees far, but the enemy can hear it. Switch it off with R, or leave it on Automatic.\nMissiles against radar for every country: HARM, AARGM, Kh-31P and YJ-91 from jets, Hormuz-1 and Harpy from trucks. If the radar goes silent early, the missile misses. Harpy circles and waits.\nAir defence batteries carry a limited number of missiles, guide only a few at a time and have to reload. Many rockets at once get through.\nRadar jammers: Krasukha-4, Koral, Scorpius-G, Cobra V8, and the jets EA-18G and J-16D.\nAn anti-drone vehicle for every country, for example Kentavros for Greece and Drone Dome for Israel.\nDrones are no longer invisible: radar sees them from afar, the eye only from very close.\nNew Guard order (key G) for every unit that fights: pick a place, a building or a unit, and it defends it and comes back. Planes take turns.\nFour more powers for every country, taken from what its army really has: Tomahawk, B-2 with GBU-57, DF-17, Iskander-M, Kinzhal, Lancet, SOM, Bora, SCALP EG, Apache patrol, Shahed-136, Fattah, Harop and more. The first five are used with Y U I O P, the others with Shift.\nPowers now take ammunition from the store: 250 at rank 1 up to 2200 at rank 5. What is missing is paid with money.\nA superweapon launch takes a large amount of ammunition, 2300 to 5400 depending on its range.\nDamage checked for every unit. Rifles and machine guns hardly scratch tanks any more. Tanks have a machine gun and kill soldiers in a couple of seconds instead of ten. Anti-tank teams hit tanks harder, but slower.\nRockets, shells and bombs fly a proper path: out of the tube, nose along the path, with flame and a closed smoke trail. Bombs now fall behind the jets. Paratroopers come from a transport aircraft, and the USA has a real B-2.\nNumbers of missiles and ranges are approximate, and simplified for the game.\nBattles saved with an older version cannot be loaded.",
+  "notes": "# Scorched Mandate 0.10 (alpha)\nThe computer opponent plays much smarter. In test battles with equal countries the new one beats the old one about nine times out of ten.\nIt gathers its army and moves together, waits for stragglers, keeps artillery and air defence behind the front and attacks where the defence is thin.\nIt remembers what it has seen, goes back in time when it is losing, sends badly hit vehicles to be repaired, steps out of the way of falling bombs and shares out its targets.\nIt takes oil derricks early, searches for the last buildings of a beaten enemy, and buys ammunition in time.\nEasy still plays the simple way. Normal and Hard use the new one, and Hard reacts faster.\nBuildings can be turned before you place them: press R, or hold the left button and pull to where the front should look. Vehicles, soldiers and planes come out of the front.\nWithout ammunition nothing fires any more, not even with money in the bank. Super vehicles still fire free.\nThe Ammo Depot can buy by itself: switch on Automatic and it orders a truck when the store falls below 1800. These trucks cost 25% more than those you order yourself. You can build more than one depot.\nShots no longer go through rocks and buildings. Whoever has no open line of fire moves until it does. Artillery, aircraft and ships shoot over them, towers and soldiers in houses shoot over buildings.\nThe countries have been balanced again for all this.\nNumbers of missiles and ranges are approximate, and simplified for the game.\nBattles saved with an older version cannot be loaded.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Scorched-Mandate/releases/tag/v0.9.18",
+  "releaseUrl": "https://github.com/polemarxos/Scorched-Mandate/releases/tag/v0.10.20",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -4912,10 +4912,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 187653753,
+  "size": 187705132,
   "stars": 0,
-  "version": "v0.9.18",
+  "version": "v0.10.20",
   "versions": [
+   {
+    "d": "2026-12-29T21:49:24Z",
+    "n": 0,
+    "v": "v0.10.20"
+   },
    {
     "d": "2026-12-29T15:54:54Z",
     "n": 4,
@@ -5320,8 +5325,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-29T19:38:10Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.57/Spellgrave-Setup-1.0.57.exe",
-  "downloads": 163,
-  "downloadsLatest": 0,
+  "downloads": 169,
+  "downloadsLatest": 6,
   "file": "Spellgrave-Setup-1.0.57.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -5345,7 +5350,7 @@
   "versions": [
    {
     "d": "2026-12-29T19:38:10Z",
-    "n": 0,
+    "n": 6,
     "v": "v1.0.57"
    },
    {
@@ -5469,8 +5474,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-29T19:38:10Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.57/Spellgrave.apk",
-  "downloads": 163,
-  "downloadsLatest": 0,
+  "downloads": 169,
+  "downloadsLatest": 6,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5494,7 +5499,7 @@
   "versions": [
    {
     "d": "2026-12-29T19:38:10Z",
-    "n": 0,
+    "n": 6,
     "v": "v1.0.57"
    },
    {
