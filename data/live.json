@@ -2913,8 +2913,8 @@
   "created": "2026-12-27T16:19:25Z",
   "date": "2026-12-29T05:52:19Z",
   "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v1.0.0/IAmTheMonster.apk",
-  "downloads": 71,
-  "downloadsLatest": 0,
+  "downloads": 76,
+  "downloadsLatest": 1,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
@@ -2936,17 +2936,17 @@
   "versions": [
    {
     "d": "2026-12-29T05:52:19Z",
-    "n": 0,
+    "n": 1,
     "v": "v1.0.0"
    },
    {
     "d": "2026-12-29T05:45:35Z",
-    "n": 0,
+    "n": 3,
     "v": "v0.20.0-beta"
    },
    {
     "d": "2026-12-29T05:29:43Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.19.0-beta"
    },
    {
@@ -3123,17 +3123,17 @@
  },
  "lights-out": {
   "created": "2026-12-26T18:35:59Z",
-  "date": "2026-12-29T05:03:10Z",
-  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.7.2/LightsOut-Windows-Setup.exe",
+  "date": "2026-12-29T06:06:39Z",
+  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.7.3/LightsOut-Windows-Setup.exe",
   "downloads": 298,
-  "downloadsLatest": 14,
+  "downloadsLatest": 0,
   "file": "LightsOut-Windows-Setup.exe",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
   "issues": 0,
-  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.7.2\n- A power that needs a country (Spore cloud, Puppets) shows a panel with what it does and what it waits for, and it stays until you tap a country or close it.\n- Labs and bubbles no longer hide behind the buttons at the top left.\n\n### Νέα στην 1.7.2\n- Η δύναμη που θέλει χώρα (Νέφος σπορίων, Μαριονέτες) δείχνει παράθυρο με το τι κάνει και τι περιμένει, και μένει ώσπου να πατήσεις χώρα ή να το κλείσεις.\n- Τα εργαστήρια και οι φυσαλίδες δεν κρύβονται πια πίσω από τα κουμπιά πάνω αριστερά.\n\n### New in 1.7.1\n- The film of the spread is drawn picture by picture and no longer recorded from the screen. It does not freeze when you switch to another window, and it is ready sooner.\n- Corrections in the texts, Greek and English.\n\n### Νέα στην 1.7.1\n- Το βίντεο της εξάπλωσης φτιάχνεται καρέ καρέ και όχι από την οθόνη. Δεν παγώνει όταν αλλάζεις παράθυρο, και είναι έτοιμο πιο γρήγορα.\n- Διορθώσεις στα κείμενα, ελληνικά και αγγλικά.\n\n### New in 1.7\n- Real scenes in the cities: riots with petrol bombs, barricades, smashed shops, looters and a police line with shields and a water cannon; the army with armoured carriers, check points, patrols and a helicopter; field hospitals with stretchers; protests with banners and flares; a jammed exodus out of the city; crews who collect the dead.\n- New shapes for people, cars, ambulances, police and army vehicles.\n- In quarantine the streets are empty, except for the police and the crews who disinfect.\n- Cars stop for people and turn round where a street is taken.\n- A story from the News no longer ends the pause, and the camera stays where you take it, off the road too.\n\n### Νέα στην 1.7\n- Αληθινές σκηνές στις πόλεις: ταραχές με μολότοφ, οδοφράγματα, σπασμένα μαγαζιά, πλιάτσικο, γραμμή αστυνομίας με ασπίδες και αύρα. Στρατός με θωρακισμένα, μπλόκα, περιπολίες και ελικόπτερο. Νοσοκομεία με φορεία, διαδηλώσεις με πανό και καπνογόνα, έξοδος με μποτιλιάρισμα, συνεργεία που μαζεύουν τους νεκρούς.\n- Νέες μορφές για ανθρώπους, αυτοκίνητα, ασθενοφόρα, οχήματα αστυνομίας και στρατού.\n- Σε καραντίνα οι δρόμοι είναι άδειοι, εκτός από την αστυνομία και τα συνεργεία απολύμανσης.\n- Τα αυτοκίνητα σταματούν για τον κόσμο και γυρίζουν πίσω όπου ο δρόμος είναι πιασμένος.\n- Μια είδηση δεν χαλάει πια την παύση, και η κάμερα μένει όπου την πας, και έξω από τον δρόμο.\n\n### New in 1.6\n- A News button: a list of what happens in the world. Tap a story and the game takes you there: riots, protests, quarantine, field hospitals, the army.\n- Closed borders, airports and ports now show on the map.\n- Harsher horror in the cities: blood, bodies under sheets, burning barricades, smoke, people running in panic. You can turn the blood off in the menu.\n- The red dots now follow the real number of the sick. Before, dozens showed up close even with a handful of infected.\n\n### Νέα στην 1.6\n- Κουμπί «Ειδήσεις»: λίστα με όσα συμβαίνουν στον κόσμο. Πατάς μία και το παιχνίδι σε πάει εκεί: ταραχές, διαδηλώσεις, καραντίνα, σκηνές νοσοκομείων, στρατός.\n- Τα κλειστά σύνορα, αεροδρόμια και λιμάνια φαίνονται πια στον χάρτη.\n- Πιο σκληρός τρόμος στις πόλεις: αίμα, σκεπασμένοι νεκροί, φλεγόμενα οδοφράγματα, καπνός, πλήθος που τρέχει πανικόβλητο. Το αίμα κλείνει από το μενού.\n- Οι κόκκινες κουκκίδες ακολουθούν τον πραγματικό αριθμό των αρρώστων. Πριν, έβγαιναν δεκάδες από κοντά ακόμα και με ελάχιστους μολυσμένους.\n\n### New in 1.5\n- Countries react in the streets: quarantine empties them, people wear masks, protests with signs, queues for tests and for the vaccine.\n- Patient Zero has a story that follows your game. Read it in World and at the end.\n- A map at the end shows how the disease spread, ready to share or save.\n- Three goals for each strain. Each opens a new look after a real laboratory method: electron microscope, fluorescence, gold coating.\n- The map at the end plays as a film, and you can sha",
+  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.7.3\n- Patient Zero and News are now icons at the right edge, off the countries.\n- When a power asks for a country, its message shows at the bottom, off the map, so Greenland and Canada can be tapped too.\n\n### Νέα στην 1.7.3\n- Ο Patient Zero και οι Ειδήσεις έγιναν εικονίδια στη δεξιά άκρη, μακριά από τις χώρες.\n- Όταν η δύναμη ζητάει χώρα, το μήνυμα βγαίνει κάτω, έξω από τον χάρτη, και μπορείς να πατήσεις και τη Γροιλανδία και τον Καναδά.\n\n### New in 1.7.2\n- A power that needs a country (Spore cloud, Puppets) shows a panel with what it does and what it waits for, and it stays until you tap a country or close it.\n- Labs and bubbles no longer hide behind the buttons at the top left.\n\n### Νέα στην 1.7.2\n- Η δύναμη που θέλει χώρα (Νέφος σπορίων, Μαριονέτες) δείχνει παράθυρο με το τι κάνει και τι περιμένει, και μένει ώσπου να πατήσεις χώρα ή να το κλείσεις.\n- Τα εργαστήρια και οι φυσαλίδες δεν κρύβονται πια πίσω από τα κουμπιά πάνω αριστερά.\n\n### New in 1.7.1\n- The film of the spread is drawn picture by picture and no longer recorded from the screen. It does not freeze when you switch to another window, and it is ready sooner.\n- Corrections in the texts, Greek and English.\n\n### Νέα στην 1.7.1\n- Το βίντεο της εξάπλωσης φτιάχνεται καρέ καρέ και όχι από την οθόνη. Δεν παγώνει όταν αλλάζεις παράθυρο, και είναι έτοιμο πιο γρήγορα.\n- Διορθώσεις στα κείμενα, ελληνικά και αγγλικά.\n\n### New in 1.7\n- Real scenes in the cities: riots with petrol bombs, barricades, smashed shops, looters and a police line with shields and a water cannon; the army with armoured carriers, check points, patrols and a helicopter; field hospitals with stretchers; protests with banners and flares; a jammed exodus out of the city; crews who collect the dead.\n- New shapes for people, cars, ambulances, police and army vehicles.\n- In quarantine the streets are empty, except for the police and the crews who disinfect.\n- Cars stop for people and turn round where a street is taken.\n- A story from the News no longer ends the pause, and the camera stays where you take it, off the road too.\n\n### Νέα στην 1.7\n- Αληθινές σκηνές στις πόλεις: ταραχές με μολότοφ, οδοφράγματα, σπασμένα μαγαζιά, πλιάτσικο, γραμμή αστυνομίας με ασπίδες και αύρα. Στρατός με θωρακισμένα, μπλόκα, περιπολίες και ελικόπτερο. Νοσοκομεία με φορεία, διαδηλώσεις με πανό και καπνογόνα, έξοδος με μποτιλιάρισμα, συνεργεία που μαζεύουν τους νεκρούς.\n- Νέες μορφές για ανθρώπους, αυτοκίνητα, ασθενοφόρα, οχήματα αστυνομίας και στρατού.\n- Σε καραντίνα οι δρόμοι είναι άδειοι, εκτός από την αστυνομία και τα συνεργεία απολύμανσης.\n- Τα αυτοκίνητα σταματούν για τον κόσμο και γυρίζουν πίσω όπου ο δρόμος είναι πιασμένος.\n- Μια είδηση δεν χαλάει πια την παύση, και η κάμερα μένει όπου την πας, και έξω από τον δρόμο.\n\n### New in 1.6\n- A News button: a list of what happens in the world. Tap a story and the game takes you there: riots, protests, quarantine, field hospitals, the army.\n- Closed borders, airports and ports now show on the map.\n- Harsher horror in the cities: blood, bodies under sheets, burning barricades, smoke, people running in panic. You can turn the blood off in the menu.\n- The red dots now follow the real number of the sick. Before, dozens showed up close even with a handful of infected.\n\n### Νέα στην 1.6\n- Κουμπί «Ειδήσεις»: λίστα με όσα συμβαίνουν στον κόσμο. Πατάς μία και το παιχνίδι σε πάει εκεί: ταραχές, διαδηλώσεις, καραντίνα, σκηνές νοσοκομείων, στρατός.\n- Τα κλειστά σύνορα, αεροδρόμια και λιμάνια φαίνονται πια στον χάρτη.\n- Πιο σκληρός τρόμος στις πόλεις: αίμα, σκεπασμένοι νεκροί, φλεγόμενα οδοφράγματα, καπνός, πλήθος που τρέχει πανικόβλητο. Το αίμα κλείνει από το μενού.\n- Οι κόκκινες κουκκίδες ακολουθούν τον πραγματικό αριθμό των αρρώστων. Πριν, έβγαιναν δεκάδες από κοντά ακόμα και με ελάχιστους μολυσμένους.\n\n### New in 1.5\n- Countries react in the ",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.7.2",
+  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.7.3",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -3144,10 +3144,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 327062465,
+  "size": 327062682,
   "stars": 0,
-  "version": "v1.7.2",
+  "version": "v1.7.3",
   "versions": [
+   {
+    "d": "2026-12-29T06:06:39Z",
+    "n": 0,
+    "v": "v1.7.3"
+   },
    {
     "d": "2026-12-29T05:03:10Z",
     "n": 14,
@@ -3232,17 +3237,17 @@
  },
  "lights-out-android": {
   "created": "2026-12-26T18:35:59Z",
-  "date": "2026-12-29T05:03:10Z",
-  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.7.2/LightsOut-Android.apk",
+  "date": "2026-12-29T06:06:39Z",
+  "download": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/download/v1.7.3/LightsOut-Android.apk",
   "downloads": 298,
-  "downloadsLatest": 14,
+  "downloadsLatest": 0,
   "file": "LightsOut-Android.apk",
   "first": "2026-12-26T19:36:28Z",
   "forks": 0,
   "issues": 0,
-  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.7.2\n- A power that needs a country (Spore cloud, Puppets) shows a panel with what it does and what it waits for, and it stays until you tap a country or close it.\n- Labs and bubbles no longer hide behind the buttons at the top left.\n\n### Νέα στην 1.7.2\n- Η δύναμη που θέλει χώρα (Νέφος σπορίων, Μαριονέτες) δείχνει παράθυρο με το τι κάνει και τι περιμένει, και μένει ώσπου να πατήσεις χώρα ή να το κλείσεις.\n- Τα εργαστήρια και οι φυσαλίδες δεν κρύβονται πια πίσω από τα κουμπιά πάνω αριστερά.\n\n### New in 1.7.1\n- The film of the spread is drawn picture by picture and no longer recorded from the screen. It does not freeze when you switch to another window, and it is ready sooner.\n- Corrections in the texts, Greek and English.\n\n### Νέα στην 1.7.1\n- Το βίντεο της εξάπλωσης φτιάχνεται καρέ καρέ και όχι από την οθόνη. Δεν παγώνει όταν αλλάζεις παράθυρο, και είναι έτοιμο πιο γρήγορα.\n- Διορθώσεις στα κείμενα, ελληνικά και αγγλικά.\n\n### New in 1.7\n- Real scenes in the cities: riots with petrol bombs, barricades, smashed shops, looters and a police line with shields and a water cannon; the army with armoured carriers, check points, patrols and a helicopter; field hospitals with stretchers; protests with banners and flares; a jammed exodus out of the city; crews who collect the dead.\n- New shapes for people, cars, ambulances, police and army vehicles.\n- In quarantine the streets are empty, except for the police and the crews who disinfect.\n- Cars stop for people and turn round where a street is taken.\n- A story from the News no longer ends the pause, and the camera stays where you take it, off the road too.\n\n### Νέα στην 1.7\n- Αληθινές σκηνές στις πόλεις: ταραχές με μολότοφ, οδοφράγματα, σπασμένα μαγαζιά, πλιάτσικο, γραμμή αστυνομίας με ασπίδες και αύρα. Στρατός με θωρακισμένα, μπλόκα, περιπολίες και ελικόπτερο. Νοσοκομεία με φορεία, διαδηλώσεις με πανό και καπνογόνα, έξοδος με μποτιλιάρισμα, συνεργεία που μαζεύουν τους νεκρούς.\n- Νέες μορφές για ανθρώπους, αυτοκίνητα, ασθενοφόρα, οχήματα αστυνομίας και στρατού.\n- Σε καραντίνα οι δρόμοι είναι άδειοι, εκτός από την αστυνομία και τα συνεργεία απολύμανσης.\n- Τα αυτοκίνητα σταματούν για τον κόσμο και γυρίζουν πίσω όπου ο δρόμος είναι πιασμένος.\n- Μια είδηση δεν χαλάει πια την παύση, και η κάμερα μένει όπου την πας, και έξω από τον δρόμο.\n\n### New in 1.6\n- A News button: a list of what happens in the world. Tap a story and the game takes you there: riots, protests, quarantine, field hospitals, the army.\n- Closed borders, airports and ports now show on the map.\n- Harsher horror in the cities: blood, bodies under sheets, burning barricades, smoke, people running in panic. You can turn the blood off in the menu.\n- The red dots now follow the real number of the sick. Before, dozens showed up close even with a handful of infected.\n\n### Νέα στην 1.6\n- Κουμπί «Ειδήσεις»: λίστα με όσα συμβαίνουν στον κόσμο. Πατάς μία και το παιχνίδι σε πάει εκεί: ταραχές, διαδηλώσεις, καραντίνα, σκηνές νοσοκομείων, στρατός.\n- Τα κλειστά σύνορα, αεροδρόμια και λιμάνια φαίνονται πια στον χάρτη.\n- Πιο σκληρός τρόμος στις πόλεις: αίμα, σκεπασμένοι νεκροί, φλεγόμενα οδοφράγματα, καπνός, πλήθος που τρέχει πανικόβλητο. Το αίμα κλείνει από το μενού.\n- Οι κόκκινες κουκκίδες ακολουθούν τον πραγματικό αριθμό των αρρώστων. Πριν, έβγαιναν δεκάδες από κοντά ακόμα και με ελάχιστους μολυσμένους.\n\n### New in 1.5\n- Countries react in the streets: quarantine empties them, people wear masks, protests with signs, queues for tests and for the vaccine.\n- Patient Zero has a story that follows your game. Read it in World and at the end.\n- A map at the end shows how the disease spread, ready to share or save.\n- Three goals for each strain. Each opens a new look after a real laboratory method: electron microscope, fluorescence, gold coating.\n- The map at the end plays as a film, and you can sha",
+  "notes": "> **Your progress stays.** The game finds this version by itself.\n>\n> **Η πρόοδός σου μένει.** Το παιχνίδι βρίσκει μόνο του αυτή την έκδοση.\n\n### New in 1.7.3\n- Patient Zero and News are now icons at the right edge, off the countries.\n- When a power asks for a country, its message shows at the bottom, off the map, so Greenland and Canada can be tapped too.\n\n### Νέα στην 1.7.3\n- Ο Patient Zero και οι Ειδήσεις έγιναν εικονίδια στη δεξιά άκρη, μακριά από τις χώρες.\n- Όταν η δύναμη ζητάει χώρα, το μήνυμα βγαίνει κάτω, έξω από τον χάρτη, και μπορείς να πατήσεις και τη Γροιλανδία και τον Καναδά.\n\n### New in 1.7.2\n- A power that needs a country (Spore cloud, Puppets) shows a panel with what it does and what it waits for, and it stays until you tap a country or close it.\n- Labs and bubbles no longer hide behind the buttons at the top left.\n\n### Νέα στην 1.7.2\n- Η δύναμη που θέλει χώρα (Νέφος σπορίων, Μαριονέτες) δείχνει παράθυρο με το τι κάνει και τι περιμένει, και μένει ώσπου να πατήσεις χώρα ή να το κλείσεις.\n- Τα εργαστήρια και οι φυσαλίδες δεν κρύβονται πια πίσω από τα κουμπιά πάνω αριστερά.\n\n### New in 1.7.1\n- The film of the spread is drawn picture by picture and no longer recorded from the screen. It does not freeze when you switch to another window, and it is ready sooner.\n- Corrections in the texts, Greek and English.\n\n### Νέα στην 1.7.1\n- Το βίντεο της εξάπλωσης φτιάχνεται καρέ καρέ και όχι από την οθόνη. Δεν παγώνει όταν αλλάζεις παράθυρο, και είναι έτοιμο πιο γρήγορα.\n- Διορθώσεις στα κείμενα, ελληνικά και αγγλικά.\n\n### New in 1.7\n- Real scenes in the cities: riots with petrol bombs, barricades, smashed shops, looters and a police line with shields and a water cannon; the army with armoured carriers, check points, patrols and a helicopter; field hospitals with stretchers; protests with banners and flares; a jammed exodus out of the city; crews who collect the dead.\n- New shapes for people, cars, ambulances, police and army vehicles.\n- In quarantine the streets are empty, except for the police and the crews who disinfect.\n- Cars stop for people and turn round where a street is taken.\n- A story from the News no longer ends the pause, and the camera stays where you take it, off the road too.\n\n### Νέα στην 1.7\n- Αληθινές σκηνές στις πόλεις: ταραχές με μολότοφ, οδοφράγματα, σπασμένα μαγαζιά, πλιάτσικο, γραμμή αστυνομίας με ασπίδες και αύρα. Στρατός με θωρακισμένα, μπλόκα, περιπολίες και ελικόπτερο. Νοσοκομεία με φορεία, διαδηλώσεις με πανό και καπνογόνα, έξοδος με μποτιλιάρισμα, συνεργεία που μαζεύουν τους νεκρούς.\n- Νέες μορφές για ανθρώπους, αυτοκίνητα, ασθενοφόρα, οχήματα αστυνομίας και στρατού.\n- Σε καραντίνα οι δρόμοι είναι άδειοι, εκτός από την αστυνομία και τα συνεργεία απολύμανσης.\n- Τα αυτοκίνητα σταματούν για τον κόσμο και γυρίζουν πίσω όπου ο δρόμος είναι πιασμένος.\n- Μια είδηση δεν χαλάει πια την παύση, και η κάμερα μένει όπου την πας, και έξω από τον δρόμο.\n\n### New in 1.6\n- A News button: a list of what happens in the world. Tap a story and the game takes you there: riots, protests, quarantine, field hospitals, the army.\n- Closed borders, airports and ports now show on the map.\n- Harsher horror in the cities: blood, bodies under sheets, burning barricades, smoke, people running in panic. You can turn the blood off in the menu.\n- The red dots now follow the real number of the sick. Before, dozens showed up close even with a handful of infected.\n\n### Νέα στην 1.6\n- Κουμπί «Ειδήσεις»: λίστα με όσα συμβαίνουν στον κόσμο. Πατάς μία και το παιχνίδι σε πάει εκεί: ταραχές, διαδηλώσεις, καραντίνα, σκηνές νοσοκομείων, στρατός.\n- Τα κλειστά σύνορα, αεροδρόμια και λιμάνια φαίνονται πια στον χάρτη.\n- Πιο σκληρός τρόμος στις πόλεις: αίμα, σκεπασμένοι νεκροί, φλεγόμενα οδοφράγματα, καπνός, πλήθος που τρέχει πανικόβλητο. Το αίμα κλείνει από το μενού.\n- Οι κόκκινες κουκκίδες ακολουθούν τον πραγματικό αριθμό των αρρώστων. Πριν, έβγαιναν δεκάδες από κοντά ακόμα και με ελάχιστους μολυσμένους.\n\n### New in 1.5\n- Countries react in the ",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.7.2",
+  "releaseUrl": "https://github.com/polemarxos/Light-Out-Patient-Zero/releases/tag/v1.7.3",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -3253,10 +3258,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 216882052,
+  "size": 216882128,
   "stars": 0,
-  "version": "v1.7.2",
+  "version": "v1.7.3",
   "versions": [
+   {
+    "d": "2026-12-29T06:06:39Z",
+    "n": 0,
+    "v": "v1.7.3"
+   },
    {
     "d": "2026-12-29T05:03:10Z",
     "n": 14,
