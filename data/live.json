@@ -1789,16 +1789,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-28T21:56:37Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.82/Evolution-Setup-0.1.82.exe",
-  "downloads": 158,
+  "date": "2026-12-29T03:49:42Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.83/Evolution-Setup-0.1.83.exe",
+  "downloads": 161,
   "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.82.exe",
+  "file": "Evolution-Setup-0.1.83.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.82",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.83",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1809,10 +1809,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138819412,
+  "size": 138811950,
   "stars": 0,
-  "version": "v0.1.82",
+  "version": "v0.1.83",
   "versions": [
+   {
+    "d": "2026-12-29T03:49:42Z",
+    "n": 3,
+    "v": "v0.1.83"
+   },
    {
     "d": "2026-12-28T21:56:37Z",
     "n": 3,
@@ -2007,11 +2012,6 @@
     "d": "2026-12-11T11:33:26Z",
     "n": 1,
     "v": "v0.1.44"
-   },
-   {
-    "d": "2026-12-10T11:01:20Z",
-    "n": 4,
-    "v": "v0.1.43"
    }
   ]
  },
@@ -2497,18 +2497,18 @@
  },
  "gyros": {
   "created": "2026-12-22T19:40:12Z",
-  "date": "2026-12-28T19:59:55Z",
-  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.13.0/GyrosOfTheWorld.apk",
+  "date": "2026-12-29T04:40:40Z",
+  "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.14.0/GyrosOfTheWorld.apk",
   "downloads": 194,
-  "downloadsLatest": 3,
+  "downloadsLatest": 0,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Ελληνικά:** Οι θαμώνες: 24 παράξενοι πελάτες, ένας από κάθε τόπο, με δική τους φωνή. Την πρώτη μέρα σου λένε τι θέλουν, μετά μόνο «Το γνωστό». Θυμήσου το πέντε φορές και ο καθένας δίνει +2% κέρδη για πάντα και μία φωτογραφία στον τοίχο. Τα διπλά της γάτας μπαίνουν πια σε κουτί: με πέντε διπλά διαλέγεις ένα εύρημα που σου λείπει, +1% για πάντα.\n\n**English:** The regulars: 24 odd customers, one from each place, each with a voice. On the first day they tell you what they want, after that only “The usual”. Remember it five times and each one gives +2% earnings for good and a photo on the wall. The cat’s doubles now go into a box: for five of them you choose a find you are missing, +1% for good.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+  "notes": "**Ελληνικά:** Μεγάλες ευκαιρίες: τρεις τη μέρα, με χρυσό πλαίσιο και 24 νέες ιστορίες. Παίρνεις το σίγουρο, ρισκάρεις ή παίζεις όλα ή τίποτα για 8 ώρες κέρδη. Αν χάσεις, έχεις μισά κέρδη για λίγο. Τα απλά γεγονότα δίνουν περίπου πέντε φορές περισσότερα και τα μπόνους τους κρατάνε 5 με 7 λεπτά. Αν τρέχουν δύο μαζί, μετράει το μεγαλύτερο.\n\n**English:** Big chances: three a day, with a gold ring and 24 new stories. Take the sure money, a risk, or go all or nothing for 8 hours of earnings. If you lose, earnings are halved for a while. Ordinary events pay about five times more and their bonuses last 5 to 7 minutes. When two run together, the bigger one counts.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.13.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/tag/v1.14.0",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2519,10 +2519,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 77868444,
+  "size": 77882875,
   "stars": 0,
-  "version": "v1.13.0",
+  "version": "v1.14.0",
   "versions": [
+   {
+    "d": "2026-12-29T04:40:40Z",
+    "n": 0,
+    "v": "v1.14.0"
+   },
    {
     "d": "2026-12-28T19:59:55Z",
     "n": 3,
@@ -2717,11 +2722,6 @@
     "d": "2026-12-23T18:29:48Z",
     "n": 5,
     "v": "v1.0.0"
-   },
-   {
-    "d": "2026-12-23T11:56:04Z",
-    "n": 11,
-    "v": "v0.9.8"
    }
   ]
  },
@@ -3877,8 +3877,8 @@
   "created": "2026-12-24T01:39:24Z",
   "date": "2026-12-24T07:00:31Z",
   "download": "https://github.com/polemarxos/MetaPin/releases/download/1.0.0/MetaPin-Setup-1.0.0.exe",
-  "downloads": 10,
-  "downloadsLatest": 10,
+  "downloads": 11,
+  "downloadsLatest": 11,
   "file": "MetaPin-Setup-1.0.0.exe",
   "first": "2026-12-24T07:00:31Z",
   "forks": 0,
@@ -3900,7 +3900,7 @@
   "versions": [
    {
     "d": "2026-12-24T07:00:31Z",
-    "n": 10,
+    "n": 11,
     "v": "1.0.0"
    }
   ]
@@ -4708,17 +4708,17 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2026-12-28T20:05:44Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.8.8/SandBarons-Windows.zip",
+  "date": "2026-12-29T04:30:38Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.9.9/SandBarons-Windows.zip",
   "downloads": 12,
-  "downloadsLatest": 1,
+  "downloadsLatest": 0,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: you are a traveller of the desert now, with turban, goggles and rucksack, and everybody moves far better. A giant storm comes over the horizon like a wall and gives you two minutes. Pieces of old maps lead to three tombs with spikes, blades and a golden mask. Dig out the houses of the buried city and people move in, light their torches and give you jobs. The tent works: a bed for the night, a chest that sells at sunrise, a shelf for your finds. A truck for 300 loads, a second seat in buggy and truck, and a giant digger 26 m long. And after the last grain a new, rougher desert, with one gift you keep. Saves from 0.7 open.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: είσαι πια ταξιδιώτης της ερήμου, με μαντίλι, γυαλιά και σακίδιο, και όλοι κινούνται πολύ καλύτερα. Η γιγαντοθύελλα φαίνεται στον ορίζοντα σαν τοίχος και σου δίνει δύο λεπτά. Κομμάτια από παλιούς χάρτες οδηγούν σε τρεις τάφους με καρφιά, λεπίδες και χρυσή μάσκα. Ξέθαψε τα σπίτια της θαμμένης πόλης και έρχονται κάτοικοι, ανάβουν δαυλούς και σου δίνουν δουλειές. Η σκηνή δουλεύει: κρεβάτι για τη νύχτα, σεντούκι που πουλάει με την ανατολή, ράφι για τα ευρήματά σου. Φορτηγό για 300 φορτία, δεύτερη θέση σε μπάγκι και φορτηγό, και γιγάντιος εκσκαφέας 26 μέτρων. Μετά τον τελευταίο κόκκο, νέα και πιο δύσκολη έρημος με ένα δώρο που κρατάς. Τα παιχνίδια της 0.7 ανοίγουν.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: pumps suck the sand off a dune and send it through pipes, cranes load trucks and trains, dynamite blows a dune apart, and your vehicles get better engines, tyres, blade and box. The desert answers back: quicksand (slow steps, or a rope with E), camels that carry and sell your sand, scorpions, and bandits who come at night for your stores. Calls for help on the radio: a plane, a lost traveller, a satellite. Play with a gamepad, talk inside the game (hold T), give signs (G) and set marks (middle mouse button). Saves from 0.8 open.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: αντλίες ρουφάνε την άμμο και τη στέλνουν με σωλήνες, γερανοί φορτώνουν φορτηγά και τρένα, ο δυναμίτης διαλύει αμμόλοφους, και τα οχήματα παίρνουν καλύτερη μηχανή, λάστιχα, λεπίδα και καρότσα. Η έρημος απαντάει: κινούμενη άμμος (αργά βήματα ή σκοινί με E), καμήλες που κουβαλάνε και πουλάνε την άμμο σου, σκορπιοί, και ληστές που έρχονται τη νύχτα για τα σιλό σου. Κλήσεις στον ασύρματο: ένα αεροπλάνο, ένας χαμένος ταξιδιώτης, ένας δορυφόρος. Παίξε με χειριστήριο, μίλα μέσα στο παιχνίδι (κράτα T), κάνε νοήματα (G) και βάλε σημάδια (μεσαίο κουμπί). Τα παιχνίδια της 0.8 ανοίγουν.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.8.8",
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.9.9",
   "screenshots": [
    "docs/screenshots/01-train.jpg",
    "docs/screenshots/02-mother.jpg",
@@ -4729,10 +4729,15 @@
    "docs/screenshots/07-cave.jpg",
    "docs/screenshots/08-map.jpg"
   ],
-  "size": 97043222,
+  "size": 99411664,
   "stars": 0,
-  "version": "v0.8.8",
+  "version": "v0.9.9",
   "versions": [
+   {
+    "d": "2026-12-29T04:30:38Z",
+    "n": 0,
+    "v": "v0.9.9"
+   },
    {
     "d": "2026-12-28T20:05:44Z",
     "n": 1,
