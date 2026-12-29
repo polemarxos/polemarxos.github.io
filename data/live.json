@@ -1789,16 +1789,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-29T03:49:42Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.83/Evolution-Setup-0.1.83.exe",
-  "downloads": 161,
+  "date": "2026-12-29T11:04:53Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.85/Evolution-Setup-0.1.85.exe",
+  "downloads": 167,
   "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.83.exe",
+  "file": "Evolution-Setup-0.1.85.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.83",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.85",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1809,10 +1809,20 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138811950,
+  "size": 138844587,
   "stars": 0,
-  "version": "v0.1.83",
+  "version": "v0.1.85",
   "versions": [
+   {
+    "d": "2026-12-29T11:04:53Z",
+    "n": 3,
+    "v": "v0.1.85"
+   },
+   {
+    "d": "2026-12-29T11:03:42Z",
+    "n": 3,
+    "v": "v0.1.84"
+   },
    {
     "d": "2026-12-29T03:49:42Z",
     "n": 3,
@@ -2002,16 +2012,6 @@
     "d": "2026-12-12T11:10:04Z",
     "n": 1,
     "v": "v0.1.46"
-   },
-   {
-    "d": "2026-12-12T02:33:37Z",
-    "n": 1,
-    "v": "v0.1.45"
-   },
-   {
-    "d": "2026-12-11T11:33:26Z",
-    "n": 1,
-    "v": "v0.1.44"
    }
   ]
  },
@@ -4755,8 +4755,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-29T06:38:54Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.10.10/SandBarons-Windows.zip",
-  "downloads": 15,
-  "downloadsLatest": 2,
+  "downloads": 16,
+  "downloadsLatest": 3,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4780,7 +4780,7 @@
   "versions": [
    {
     "d": "2026-12-29T06:38:54Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.10.10"
    },
    {
