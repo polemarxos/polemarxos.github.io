@@ -2042,6 +2042,68 @@
       "self_update": true
     },
     {
+      "id": "taploop",
+      "repo": "TapLoop",
+      "name": "TapLoop",
+      "platform": "android",
+      "category": "tools",
+      "icon": "icons/taploop.png",
+      "tagline": {
+        "el": "Πατάει την οθόνη για σένα, όσες φορές θέλεις.",
+        "en": "Taps the screen for you, as many times as you like."
+      },
+      "description": {
+        "el": "Ανοίγεις την εφαρμογή ή το παιχνίδι, σέρνεις τα σημεία εκεί που θέλεις και πατάς έναρξη. Το TapLoop πατάει, κρατάει πατημένο ή σέρνει με τη σειρά που έβαλες, μέχρι να το σταματήσεις ή για όσες φορές και όση ώρα πεις. Σταματά με την μπάρα ή με το κουμπί της έντασης, ακόμα κι όταν πατάει πολύ γρήγορα.",
+        "en": "Open the app or game, drag the points where you want them and press start. TapLoop taps, holds or swipes in the order you set, until you stop it or for as many times and as long as you say. It stops with the panel or a volume key, even when it taps very fast."
+      },
+      "features": {
+        "el": [
+          "Όσα σημεία θέλεις: πάτημα, παρατεταμένο πάτημα και σύρσιμο",
+          "Δικός του χρόνος σε κάθε σημείο, από 1 χιλιοστό του δευτερολέπτου",
+          "Αλλάζεις χρόνους και επανάληψη χωρίς να φύγεις από το παιχνίδι",
+          "Κρατάει όσα σενάρια φτιάξεις",
+          "Το κουμπί για το σταμάτημα πάει μόνο του στην άκρη, για να μην πατηθεί κατά λάθος",
+          "Δεν βλέπει τι έχει η οθόνη σου και δεν χρειάζεται root"
+        ],
+        "en": [
+          "Any number of points: tap, long press and swipe",
+          "Own times for every point, from 1 millisecond",
+          "Change times and repeats without leaving the game",
+          "Keeps all the clickers you make",
+          "The stop button moves out of the way, so a tap never lands on it",
+          "It can't see what is on your screen and needs no root"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png",
+        "store/screenshots/4.png",
+        "store/screenshots/5.png",
+        "store/screenshots/6.png"
+      ],
+      "screenshots_el": [
+        "store/screenshots/el/1.png",
+        "store/screenshots/el/2.png",
+        "store/screenshots/el/3.png",
+        "store/screenshots/el/4.png",
+        "store/screenshots/el/5.png",
+        "store/screenshots/el/6.png"
+      ],
+      "requires": {
+        "el": [
+          "Την άδεια «Προσβασιμότητα». Αν είναι γκρι, η εφαρμογή δείχνει βήμα βήμα πώς ξεκλειδώνει"
+        ],
+        "en": [
+          "The Accessibility permission. If it is grey, the app shows step by step how to unlock it"
+        ]
+      },
+      "seo": {
+        "en": "Free auto clicker for Android: taps and swipes by itself, no ads, no root"
+      },
+      "self_update": true
+    },
+    {
       "id": "deskreach-android",
       "repo": "DeskReach",
       "name": "DeskReach",

@@ -284,7 +284,9 @@ def icon_html(app, live, cls="icon"):
             f'hsl({(h + 50) % 360} 60% 32%))">{e(letters)}</div>')
 
 
-def shots_of(app, live):
+def shots_of(app, live, lang):
+    if lang == "el" and app.get("screenshots_el"):
+        return app["screenshots_el"]
     found = (live.get(app["id"]) or {}).get("screenshots") or []
     return found or app.get("screenshots") or []
 
@@ -695,7 +697,7 @@ def build_app(cfg, live, app, lang):
     if lang == "en" and (app.get("seo") or {}).get("en"):
         title = f"{app['name']}: {app['seo']['en']}"
     meta_desc = (desc if len(desc) <= 300 else desc[:297].rsplit(" ", 1)[0] + "…")
-    shots = [raw(CFG_OWNER, app["repo"], s) for s in shots_of(app, live)]
+    shots = [raw(CFG_OWNER, app["repo"], s) for s in shots_of(app, live, lang)]
     icon = icon_src(app, live)
     repo_url = f"https://github.com/{CFG_OWNER}/{app['repo']}"
     schema = {

@@ -24,6 +24,7 @@ so don't edit `index.html`, `app/` or `en/` by hand: change `data/apps.json` ins
 - Screenshots are loaded straight from each app's repo, so new screenshots there appear here by themselves.
   If an app lists none, the workflow looks in `docs/screenshots`, `store/screenshots`, `screenshots` and
   `hub/screens`.
+  With `screenshots_el` in its entry, an app shows those pictures on its Greek page instead.
 - Icons live in `icons/`. Apps without an icon get a coloured tile with their initials.
 
 Only public repos are listed.
