@@ -2249,8 +2249,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 124,
-  "downloadsLatest": 85,
+  "downloads": 131,
+  "downloadsLatest": 92,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2265,7 +2265,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 85,
+    "n": 92,
     "v": "1.0.3"
    },
    {
@@ -2284,8 +2284,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 124,
-  "downloadsLatest": 85,
+  "downloads": 131,
+  "downloadsLatest": 92,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2300,7 +2300,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 85,
+    "n": 92,
     "v": "1.0.3"
    },
    {
@@ -2499,8 +2499,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-29T07:04:46Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.14.1/GyrosOfTheWorld.apk",
-  "downloads": 203,
-  "downloadsLatest": 3,
+  "downloads": 205,
+  "downloadsLatest": 5,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2525,7 +2525,7 @@
   "versions": [
    {
     "d": "2026-12-29T07:04:46Z",
-    "n": 3,
+    "n": 5,
     "v": "v1.14.1"
    },
    {
@@ -2913,8 +2913,8 @@
   "created": "2026-12-27T16:19:25Z",
   "date": "2026-12-29T07:55:06Z",
   "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v1.0.1/IAmTheMonster.apk",
-  "downloads": 78,
-  "downloadsLatest": 0,
+  "downloads": 90,
+  "downloadsLatest": 12,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
@@ -2936,7 +2936,7 @@
   "versions": [
    {
     "d": "2026-12-29T07:55:06Z",
-    "n": 0,
+    "n": 12,
     "v": "v1.0.1"
    },
    {
@@ -4755,8 +4755,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-29T06:38:54Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.10.10/SandBarons-Windows.zip",
-  "downloads": 14,
-  "downloadsLatest": 1,
+  "downloads": 15,
+  "downloadsLatest": 2,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4780,7 +4780,7 @@
   "versions": [
    {
     "d": "2026-12-29T06:38:54Z",
-    "n": 1,
+    "n": 2,
     "v": "v0.10.10"
    },
    {
@@ -4868,8 +4868,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2026-12-29T05:03:43Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.8.16/ScorchedMandate-Windows.zip",
-  "downloads": 11,
-  "downloadsLatest": 2,
+  "downloads": 12,
+  "downloadsLatest": 3,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -4893,7 +4893,7 @@
   "versions": [
    {
     "d": "2026-12-29T05:03:43Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.8.16"
    },
    {
@@ -4991,8 +4991,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-23T23:31:16Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.5/SimpleFirewall-Setup-2.14.5.exe",
-  "downloads": 303,
-  "downloadsLatest": 23,
+  "downloads": 305,
+  "downloadsLatest": 25,
   "file": "SimpleFirewall-Setup-2.14.5.exe",
   "first": "2026-12-09T12:30:42Z",
   "forks": 0,
@@ -5012,7 +5012,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:31:16Z",
-    "n": 23,
+    "n": 25,
     "v": "2.14.5"
    },
    {
