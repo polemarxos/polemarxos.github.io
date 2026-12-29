@@ -2911,18 +2911,18 @@
  },
  "i-am-the-monster": {
   "created": "2026-12-27T16:19:25Z",
-  "date": "2026-12-29T05:29:43Z",
-  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.19.0-beta/IAmTheMonster.apk",
-  "downloads": 68,
+  "date": "2026-12-29T05:45:35Z",
+  "download": "https://github.com/polemarxos/i-am-the-monster/releases/download/v0.20.0-beta/IAmTheMonster.apk",
+  "downloads": 71,
   "downloadsLatest": 0,
   "file": "IAmTheMonster.apk",
   "first": "2026-12-27T17:24:15Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 26,
-  "notes": "**Beta**\n\n**Νέο:** Νέα Μπάμπα Γιάγκα: μια γριά με σιδερένια δόντια που φοράει το σπίτι της. Τα τέρατα στο μενού στέκονται φυσικά, ανασαίνουν, κοιτάνε γύρω τους και τεντώνονται.\n\n**New:** New Baba Yaga: an old woman with iron teeth who wears her house. Monsters in the menu stand naturally, breathe, look around and stretch.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
+  "notes": "**Beta**\n\n**Νέο:** οι εξεγέρσεις έχουν αρχηγό με όνομα και πρέπει να τις πνίξεις για να προχωρήσεις στον χάρτη.\n\n**New:** revolts have a named leader, and you must put them down to move on across the map.\n\n**Ελληνικά:** Δημόσια δοκιμαστική έκδοση. Είσαι το τέρας και έρχονται 8 παρέες ηρώων να σε σκοτώσουν. Όποιος ξεφύγει λέει στους επόμενους πώς πολεμάς. 24 τέρατα, 3 boss, εκτελέσεις, φωλιά με μόνιμες αναβαθμίσεις, 10 βαθμοί τρόμου. Έχει πολύ αίμα, που κλείνει από την Παύση. Ενημερώνεται μόνο του.\n\n**English:** Public test version. You are the monster, and 8 parties of heroes come to kill you. Whoever escapes tells the next ones how you fight. 24 monsters, 3 bosses, executions, a lair with permanent upgrades, 10 dread ranks. Very bloody; the blood can be switched off in the pause menu. It updates itself. The game is in Greek only for now.\n\nAndroid 8 ή νεότερο / Android 8 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.19.0-beta",
+  "releaseUrl": "https://github.com/polemarxos/i-am-the-monster/releases/tag/v0.20.0-beta",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -2930,18 +2930,23 @@
    "hub/screens/4.jpg",
    "hub/screens/5.jpg"
   ],
-  "size": 35860266,
+  "size": 35861622,
   "stars": 0,
-  "version": "v0.19.0-beta",
+  "version": "v0.20.0-beta",
   "versions": [
    {
-    "d": "2026-12-29T05:29:43Z",
+    "d": "2026-12-29T05:45:35Z",
     "n": 0,
+    "v": "v0.20.0-beta"
+   },
+   {
+    "d": "2026-12-29T05:29:43Z",
+    "n": 2,
     "v": "v0.19.0-beta"
    },
    {
     "d": "2026-12-29T05:17:36Z",
-    "n": 1,
+    "n": 2,
     "v": "v0.18.1-beta"
    },
    {
