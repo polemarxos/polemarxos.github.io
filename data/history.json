@@ -3977,6 +3977,15 @@
  ],
  "gyros": [
   {
+   "d": "2026-12-29T14:17:04Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Οι ιστορίες που συνεχίζονται δεν χάνονται πια: η συνέχεια ξανάρχεται ώσπου να την απαντήσεις. Στο παράθυρο των συνταγών βλέπεις πόσες βρήκες σε αυτόν τον τόπο και πόσες συνολικά. Πιο καθαρά κείμενα: τι δίνει η απάντηση που πληρώνει αργότερα, και τι ξεκινάει από την αρχή όταν αλλάζεις τόπο.\n\n**English:** Stories that go on are no longer lost: the next part comes back until you answer it. The recipes window shows how many you found in this place and how many in all. Clearer texts: what the answer that pays later gives, and what starts over when you change place.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 77885179,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.14.2/GyrosOfTheWorld.apk",
+   "v": "v1.14.2"
+  },
+  {
    "d": "2026-12-29T07:04:46Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "**Ελληνικά:** Τα απλά γεγονότα δεν δίνουν πια προσωρινά μπόνους (×2, ×3, ×4, ×5). Δίνουν λεφτά αμέσως. Σε σχεδόν κάθε γεγονός η μία απάντηση είναι σίγουρη και η άλλη ρίσκο με μεγαλύτερο κέρδος. Το κουμπί γράφει τις πιθανότητες. 51 νέες καταλήξεις, για όταν το ρίσκο δεν πετύχει. Η μπουγάτσα της Θεσσαλονίκης δίνει τώρα τέσσερις μεγάλες ευκαιρίες τη μέρα αντί για τρεις.\n\n**English:** Ordinary events no longer give short bonuses (×2, ×3, ×4, ×5). They pay money at once. In almost every event one answer is sure and the other is a risk that pays more. The button shows the odds. 51 new endings, for when the risk doesn’t work out. The bougatsa of Thessaloniki now gives four big chances a day instead of three.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
@@ -7283,6 +7292,15 @@
   }
  ],
  "sand-barons": [
+  {
+   "d": "2026-12-29T12:56:31Z",
+   "file": "SandBarons-Windows.zip",
+   "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: belts join each other every way you drag them. Pull a line out of the middle of another one and a splitter sets itself, run a line into or across another one and it joins, start at the wrong end and the line turns itself round. No sand stays in the tent or at its door any more, so nobody gets shut in, and the tent sinks with the desert as you dig it away. Saves from 0.10 open.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: οι ιμάντες ενώνονται μεταξύ τους όπως κι αν τους τραβήξεις. Τράβα γραμμή από τη μέση μιας άλλης και μπαίνει μόνος του διαχωριστής, φέρε γραμμή πάνω σε άλλη και ενώνεται, ξεκίνα από τη λάθος άκρη και γυρίζει μόνη της. Στη σκηνή και μπροστά στην πόρτα της δεν μένει πια άμμος, άρα κανείς δεν κλείνεται μέσα, και η σκηνή κατεβαίνει μαζί με την έρημο όσο σκάβεις. Τα παιχνίδια της 0.10 ανοίγουν κανονικά.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+   "pre": false,
+   "size": 100897381,
+   "url": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.11.11/SandBarons-Windows.zip",
+   "v": "v0.11.11"
+  },
   {
    "d": "2026-12-29T06:38:54Z",
    "file": "SandBarons-Windows.zip",
