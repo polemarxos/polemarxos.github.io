@@ -3977,6 +3977,15 @@
  ],
  "gyros": [
   {
+   "d": "2026-12-29T15:47:33Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Το παιχνίδι μετράει πόσοι παίζουν και πόσοι είναι online, ανώνυμα και χωρίς να στέλνει κανένα στοιχείο σου.\n\n**English:** The game counts how many people play and how many are online, anonymously and without sending anything about you.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 77888644,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.15.0/GyrosOfTheWorld.apk",
+   "v": "v1.15.0"
+  },
+  {
    "d": "2026-12-29T14:17:04Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "**Ελληνικά:** Οι ιστορίες που συνεχίζονται δεν χάνονται πια: η συνέχεια ξανάρχεται ώσπου να την απαντήσεις. Στο παράθυρο των συνταγών βλέπεις πόσες βρήκες σε αυτόν τον τόπο και πόσες συνολικά. Πιο καθαρά κείμενα: τι δίνει η απάντηση που πληρώνει αργότερα, και τι ξεκινάει από την αρχή όταν αλλάζεις τόπο.\n\n**English:** Stories that go on are no longer lost: the next part comes back until you answer it. The recipes window shows how many you found in this place and how many in all. Clearer texts: what the answer that pays later gives, and what starts over when you change place.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
@@ -7292,6 +7301,15 @@
   }
  ],
  "sand-barons": [
+  {
+   "d": "2026-12-29T14:35:13Z",
+   "file": "SandBarons-Windows.zip",
+   "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: every machine can be made better where it stands (look at it, U) up to level 3, and picked up and moved with all that is in it (C). Faster belts among the upgrades. Better sand with long wind ripples, clouds with shadows, sand blowing off the crests, trembling heat. New houses, trees, crystals and lightning glass. Diggers with sand in their buckets, loads that pour, exhaust. Your own hands climb, repair and hold the wheel; people climb into cars, rest and cover their faces in a storm. A smaller vacuum and a cleaner screen. Cranes now also feed thumpers, worm docks and the great drum. Saves from 0.11 open.\n\nUnzip and run SandBarons.exe. Steam has to be running for invites. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: κάθε μηχάνημα αναβαθμίζεται εκεί που στέκεται (κοίτα το, U) ως το επίπεδο 3, και μετακινείται με ό,τι έχει μέσα (C). Πιο γρήγοροι ιμάντες στις αναβαθμίσεις. Καλύτερη άμμος με ρυτίδες του ανέμου, σύννεφα με σκιές, άμμος που σηκώνεται από τις κορυφές, ζέστη που τρεμοπαίζει. Νέα σπίτια, δέντρα, κρύσταλλα και γυαλί του κεραυνού. Εκσκαφείς με άμμο στους κουβάδες, φορτία που χύνονται, καυσαέρια. Τα χέρια σου σκαρφαλώνουν, επισκευάζουν και κρατάνε το τιμόνι· οι παίκτες ανεβαίνουν στα οχήματα, ξεκουράζονται και σκεπάζουν το πρόσωπο στη θύελλα. Μικρότερος ρουφηχτήρας και πιο καθαρή οθόνη. Οι γερανοί γεμίζουν πια και σφυροκόπους, αποβάθρες και το μεγάλο τύμπανο. Τα παιχνίδια της 0.11 ανοίγουν κανονικά.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Για προσκλήσεις πρέπει να είναι ανοιχτό το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+   "pre": false,
+   "size": 102562002,
+   "url": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.12.12/SandBarons-Windows.zip",
+   "v": "v0.12.12"
+  },
   {
    "d": "2026-12-29T12:56:31Z",
    "file": "SandBarons-Windows.zip",
