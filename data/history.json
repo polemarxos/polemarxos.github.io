@@ -7309,6 +7309,26 @@
    "v": "v1.0.0"
   }
  ],
+ "routercaptain": [
+  {
+   "d": "2026-12-30T09:24:45Z",
+   "file": "RouterCaptain.apk",
+   "notes": "## What's new\n- Alerts: choose the server key in the app as well, and it copies one finished command that installs the server program and sends a test. The key is not saved on the phone\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4307133,
+   "url": "https://github.com/polemarxos/RouterCaptain/releases/download/v1.6.0/RouterCaptain.apk",
+   "v": "v1.6.0"
+  },
+  {
+   "d": "2026-12-30T08:51:29Z",
+   "file": "RouterCaptain.apk",
+   "notes": "## What's new\n- Alert when the internet at home is down: RouterCaptain Watch, a small program for your own server (folder `server`), sends it through your own Firebase project. The app reads `google-services.json` and gives you the finished install command. Nothing runs on the phone\n- The server program updates itself with `sudo routercaptain-watch update`\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4304561,
+   "url": "https://github.com/polemarxos/RouterCaptain/releases/download/v1.5.0/RouterCaptain.apk",
+   "v": "v1.5.0"
+  }
+ ],
  "sand-barons": [
   {
    "d": "2026-12-30T07:46:37Z",
