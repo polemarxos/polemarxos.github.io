@@ -2499,8 +2499,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-30T11:42:30Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.17.0/GyrosOfTheWorld.apk",
-  "downloads": 224,
-  "downloadsLatest": 0,
+  "downloads": 228,
+  "downloadsLatest": 4,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2525,7 +2525,7 @@
   "versions": [
    {
     "d": "2026-12-30T11:42:30Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.17.0"
    },
    {
@@ -5069,8 +5069,8 @@
   "created": "2026-12-30T08:30:17Z",
   "date": "2026-12-30T10:52:59Z",
   "download": "https://github.com/polemarxos/ShapeWalk/releases/download/1.0.0/ShapeWalk-Setup-1.0.0.exe",
-  "downloads": 8,
-  "downloadsLatest": 8,
+  "downloads": 13,
+  "downloadsLatest": 13,
   "file": "ShapeWalk-Setup-1.0.0.exe",
   "first": "2026-12-30T10:52:59Z",
   "forks": 0,
@@ -5085,7 +5085,7 @@
   "versions": [
    {
     "d": "2026-12-30T10:52:59Z",
-    "n": 8,
+    "n": 13,
     "v": "1.0.0"
    }
   ]
@@ -5094,8 +5094,8 @@
   "created": "2026-12-30T08:30:17Z",
   "date": "2026-12-30T10:52:59Z",
   "download": "https://github.com/polemarxos/ShapeWalk/releases/download/1.0.0/ShapeWalk.apk",
-  "downloads": 8,
-  "downloadsLatest": 8,
+  "downloads": 13,
+  "downloadsLatest": 13,
   "file": "ShapeWalk.apk",
   "first": "2026-12-30T10:52:59Z",
   "forks": 0,
@@ -5110,7 +5110,7 @@
   "versions": [
    {
     "d": "2026-12-30T10:52:59Z",
-    "n": 8,
+    "n": 13,
     "v": "1.0.0"
    }
   ]
@@ -5416,17 +5416,17 @@
  },
  "spellgrave": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-30T10:16:56Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.59/Spellgrave-Setup-1.0.59.exe",
+  "date": "2026-12-30T12:05:42Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.61/Spellgrave-Setup-1.0.61.exe",
   "downloads": 180,
-  "downloadsLatest": 8,
-  "file": "Spellgrave-Setup-1.0.59.exe",
+  "downloadsLatest": 0,
+  "file": "Spellgrave-Setup-1.0.61.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 1.0: the beta is over\n\n**New in this update**\n- Monsters no longer get stuck on trees, walls and other things: they find their way round\n- The daily run is gone\n\n**New in 1.0.57**\n- Friends now form a group that stays together: after every night everybody can see to his gear and spend his souls, and then you play on together. Everybody sees who is ready and who is still at the gear\n- The code of a group has five digits, no letters\n- Gamepads: PlayStation as well as Xbox, on the computer and on the phone. The pad shakes when you are hurt, types the code of a group, slides the lists on the phone and pauses the night when it is unplugged\n- Better items on harder nights: Legendary items drop only from Oblivion on (8% from a boss, 18% in Abyss 10), and Epic items are rare on the first difficulty (5%). The gear page shows the chances. What you already own stays yours\n- Paladin: Sun Shield comes back after 6 seconds instead of 11 (4 instead of 7 from level 3), and its burst hurts twice as much\n- 21 skill levels that did next to nothing (only a stun, a little more reach) now also bring more damage\n- Whoever types the code while the group is in a night comes in as soon as it ends\n\n**New in 1.0.55**\n- Every night is much harder: enemies have 60% more health and hurt 50% more, and bosses last much longer. Upgrades and gear matter now. The harbour gets less of it, and Abyss 10 and deeper stay as they were\n- The Bard and the Rogue are stronger\n\n**New in 1.0.53**\n- Warlock: Life Drain gives back a share of your whole health, so it stays useful when you grow stronger\n- Paladin: hits big enemies twice as hard\n- All texts were checked for grammar and spelling, in Greek and in English, and 14 spoken lines were recorded again\n\n**New in 1.0.51**\n- Enemies hurt you as soon as they touch you. Don't let them get close!\n- Arrows, orbs and other shots hurt 60% less\n- Knight, Barbarian, Paladin and Monk are used to being touched and lose less health. The Warlock has more health, the Necromancer a little less\n- All 48 Legendary sets were measured, and the 23 weak ones are much stronger now\n\n**New in 1.0.49**\n- Twin Gates look like gates: enemies fall into the blue one and are thrown out of the orange one\n- What heals you is a red heart now. It was a green gem and looked too much like experience\n- The page of a Legendary set shows the power of each of its seven pieces\n\n**New in 1.0.47**\n- When you come back to the game or start a night, it looks at once whether you have played on your other device\n- If both devices have new progress you still choose one, but the other one is kept and you can bring it back under Account\n- Windows has a Setup\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a group and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes in 1.0**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Setup and run it. If you prefer no installation, unzip Spellgrave-Windows.zip and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on y",
+  "notes": "# Spellgrave 1.0: the beta is over\n\n**New in this update**\n- 300 achievements instead of 30. Every hero has 20 of his own: for his fusions, his skills, the way he fights and the long road. 30 more are for everybody\n- The achievements have a page for each hero, and they pay souls\n- For a night with friends everybody needs this version\n\n**New in 1.0.59**\n- Monsters no longer get stuck on trees, walls and other things: they find their way round\n- The daily run is gone\n\n**New in 1.0.57**\n- Friends now form a group that stays together: after every night everybody can see to his gear and spend his souls, and then you play on together. Everybody sees who is ready and who is still at the gear\n- The code of a group has five digits, no letters\n- Gamepads: PlayStation as well as Xbox, on the computer and on the phone. The pad shakes when you are hurt, types the code of a group, slides the lists on the phone and pauses the night when it is unplugged\n- Better items on harder nights: Legendary items drop only from Oblivion on (8% from a boss, 18% in Abyss 10), and Epic items are rare on the first difficulty (5%). The gear page shows the chances. What you already own stays yours\n- Paladin: Sun Shield comes back after 6 seconds instead of 11 (4 instead of 7 from level 3), and its burst hurts twice as much\n- 21 skill levels that did next to nothing (only a stun, a little more reach) now also bring more damage\n- Whoever types the code while the group is in a night comes in as soon as it ends\n\n**New in 1.0.55**\n- Every night is much harder: enemies have 60% more health and hurt 50% more, and bosses last much longer. Upgrades and gear matter now. The harbour gets less of it, and Abyss 10 and deeper stay as they were\n- The Bard and the Rogue are stronger\n\n**New in 1.0.53**\n- Warlock: Life Drain gives back a share of your whole health, so it stays useful when you grow stronger\n- Paladin: hits big enemies twice as hard\n- All texts were checked for grammar and spelling, in Greek and in English, and 14 spoken lines were recorded again\n\n**New in 1.0.51**\n- Enemies hurt you as soon as they touch you. Don't let them get close!\n- Arrows, orbs and other shots hurt 60% less\n- Knight, Barbarian, Paladin and Monk are used to being touched and lose less health. The Warlock has more health, the Necromancer a little less\n- All 48 Legendary sets were measured, and the 23 weak ones are much stronger now\n\n**New in 1.0.49**\n- Twin Gates look like gates: enemies fall into the blue one and are thrown out of the orange one\n- What heals you is a red heart now. It was a green gem and looked too much like experience\n- The page of a Legendary set shows the power of each of its seven pieces\n\n**New in 1.0.47**\n- When you come back to the game or start a night, it looks at once whether you have played on your other device\n- If both devices have new progress you still choose one, but the other one is kept and you can bring it back under Account\n- Windows has a Setup\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a group and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes in 1.0**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play t",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v1.0.59",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v1.0.61",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -5437,10 +5437,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 100239021,
+  "size": 101078969,
   "stars": 0,
-  "version": "v1.0.59",
+  "version": "v1.0.61",
   "versions": [
+   {
+    "d": "2026-12-30T12:05:42Z",
+    "n": 0,
+    "v": "v1.0.61"
+   },
    {
     "d": "2026-12-30T10:16:56Z",
     "n": 8,
@@ -5570,17 +5575,17 @@
  },
  "spellgrave-android": {
   "created": "2026-12-24T11:01:56Z",
-  "date": "2026-12-30T10:16:56Z",
-  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.59/Spellgrave.apk",
+  "date": "2026-12-30T12:05:42Z",
+  "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.61/Spellgrave.apk",
   "downloads": 180,
-  "downloadsLatest": 8,
+  "downloadsLatest": 0,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Spellgrave 1.0: the beta is over\n\n**New in this update**\n- Monsters no longer get stuck on trees, walls and other things: they find their way round\n- The daily run is gone\n\n**New in 1.0.57**\n- Friends now form a group that stays together: after every night everybody can see to his gear and spend his souls, and then you play on together. Everybody sees who is ready and who is still at the gear\n- The code of a group has five digits, no letters\n- Gamepads: PlayStation as well as Xbox, on the computer and on the phone. The pad shakes when you are hurt, types the code of a group, slides the lists on the phone and pauses the night when it is unplugged\n- Better items on harder nights: Legendary items drop only from Oblivion on (8% from a boss, 18% in Abyss 10), and Epic items are rare on the first difficulty (5%). The gear page shows the chances. What you already own stays yours\n- Paladin: Sun Shield comes back after 6 seconds instead of 11 (4 instead of 7 from level 3), and its burst hurts twice as much\n- 21 skill levels that did next to nothing (only a stun, a little more reach) now also bring more damage\n- Whoever types the code while the group is in a night comes in as soon as it ends\n\n**New in 1.0.55**\n- Every night is much harder: enemies have 60% more health and hurt 50% more, and bosses last much longer. Upgrades and gear matter now. The harbour gets less of it, and Abyss 10 and deeper stay as they were\n- The Bard and the Rogue are stronger\n\n**New in 1.0.53**\n- Warlock: Life Drain gives back a share of your whole health, so it stays useful when you grow stronger\n- Paladin: hits big enemies twice as hard\n- All texts were checked for grammar and spelling, in Greek and in English, and 14 spoken lines were recorded again\n\n**New in 1.0.51**\n- Enemies hurt you as soon as they touch you. Don't let them get close!\n- Arrows, orbs and other shots hurt 60% less\n- Knight, Barbarian, Paladin and Monk are used to being touched and lose less health. The Warlock has more health, the Necromancer a little less\n- All 48 Legendary sets were measured, and the 23 weak ones are much stronger now\n\n**New in 1.0.49**\n- Twin Gates look like gates: enemies fall into the blue one and are thrown out of the orange one\n- What heals you is a red heart now. It was a green gem and looked too much like experience\n- The page of a Legendary set shows the power of each of its seven pieces\n\n**New in 1.0.47**\n- When you come back to the game or start a night, it looks at once whether you have played on your other device\n- If both devices have new progress you still choose one, but the other one is kept and you can bring it back under Account\n- Windows has a Setup\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a group and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes in 1.0**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play together, all players need the same version of the game.\n- **Windows:** download Spellgrave-Setup and run it. If you prefer no installation, unzip Spellgrave-Windows.zip and run Spellgrave.exe. Older versions update by themselves.\n- **Android 8 or newer:** download Spellgrave.apk and open it on y",
+  "notes": "# Spellgrave 1.0: the beta is over\n\n**New in this update**\n- 300 achievements instead of 30. Every hero has 20 of his own: for his fusions, his skills, the way he fights and the long road. 30 more are for everybody\n- The achievements have a page for each hero, and they pay souls\n- For a night with friends everybody needs this version\n\n**New in 1.0.59**\n- Monsters no longer get stuck on trees, walls and other things: they find their way round\n- The daily run is gone\n\n**New in 1.0.57**\n- Friends now form a group that stays together: after every night everybody can see to his gear and spend his souls, and then you play on together. Everybody sees who is ready and who is still at the gear\n- The code of a group has five digits, no letters\n- Gamepads: PlayStation as well as Xbox, on the computer and on the phone. The pad shakes when you are hurt, types the code of a group, slides the lists on the phone and pauses the night when it is unplugged\n- Better items on harder nights: Legendary items drop only from Oblivion on (8% from a boss, 18% in Abyss 10), and Epic items are rare on the first difficulty (5%). The gear page shows the chances. What you already own stays yours\n- Paladin: Sun Shield comes back after 6 seconds instead of 11 (4 instead of 7 from level 3), and its burst hurts twice as much\n- 21 skill levels that did next to nothing (only a stun, a little more reach) now also bring more damage\n- Whoever types the code while the group is in a night comes in as soon as it ends\n\n**New in 1.0.55**\n- Every night is much harder: enemies have 60% more health and hurt 50% more, and bosses last much longer. Upgrades and gear matter now. The harbour gets less of it, and Abyss 10 and deeper stay as they were\n- The Bard and the Rogue are stronger\n\n**New in 1.0.53**\n- Warlock: Life Drain gives back a share of your whole health, so it stays useful when you grow stronger\n- Paladin: hits big enemies twice as hard\n- All texts were checked for grammar and spelling, in Greek and in English, and 14 spoken lines were recorded again\n\n**New in 1.0.51**\n- Enemies hurt you as soon as they touch you. Don't let them get close!\n- Arrows, orbs and other shots hurt 60% less\n- Knight, Barbarian, Paladin and Monk are used to being touched and lose less health. The Warlock has more health, the Necromancer a little less\n- All 48 Legendary sets were measured, and the 23 weak ones are much stronger now\n\n**New in 1.0.49**\n- Twin Gates look like gates: enemies fall into the blue one and are thrown out of the orange one\n- What heals you is a red heart now. It was a green gem and looked too much like experience\n- The page of a Legendary set shows the power of each of its seven pieces\n\n**New in 1.0.47**\n- When you come back to the game or start a night, it looks at once whether you have played on your other device\n- If both devices have new progress you still choose one, but the other one is kept and you can bring it back under Account\n- Windows has a Setup\n\n**From now on your progress stays**\n- Everyone starts from zero one last time, so that the beginning is fair for all. After that no update touches your progress again, on the computer or on the phone. Your account and your settings are still here\n- The Mage is free. The other eleven heroes cost 15,000 souls each\n- Souls, gear, maps, difficulties and charms are earned by playing\n\n**Play online with friends**\n- 2 to 4 players in the same night, computers and phones together\n- Press \"With friends\", open a group and send the code. Whoever falls can be helped up again\n- Everyone keeps his own souls, gear and mastery\n- More players no longer make the night easier: enemies grow tougher with every friend\n\n**Changed heroes in 1.0**\n- Ranger: a little more health and damage\n- Necromancer: Bone Shield is now Bone Circle. The bones only deal damage, they stop no blows. New path: Three Skulls. He is tougher to make up for it\n- Rogue: Backstab no longer gives dashes back. Whoever it kills throws six knives around him\n\nTo play t",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v1.0.59",
+  "releaseUrl": "https://github.com/polemarxos/Spellgrave/releases/tag/v1.0.61",
   "screenshots": [
    "docs/screenshots/01-mage.jpg",
    "docs/screenshots/02-menu.jpg",
@@ -5591,10 +5596,15 @@
    "docs/screenshots/07-barbarian.jpg",
    "docs/screenshots/08-collection.jpg"
   ],
-  "size": 84489298,
+  "size": 85772702,
   "stars": 0,
-  "version": "v1.0.59",
+  "version": "v1.0.61",
   "versions": [
+   {
+    "d": "2026-12-30T12:05:42Z",
+    "n": 0,
+    "v": "v1.0.61"
+   },
    {
     "d": "2026-12-30T10:16:56Z",
     "n": 8,
