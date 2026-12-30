@@ -434,10 +434,11 @@ def new_row(cfg, live, lang, plat, newest, rss):
     t = T[lang]
     cards = []
     for a in newest:
+        badge = paused_badge(lang) if paused(a, live) else f' <span class="badge">{e(a["badge"])}</span>' if a.get("badge") else ""
         cards.append(
             f'<a class="new-card" href="{page_url(a, lang)}">{icon_html(a, live)}'
             f'<div><span class="new-date">{e(fmt_date(added_date(a, live), lang))}</span>'
-            f'<h3>{e(a["name"])}</h3><p>{e(L(a["tagline"], lang))}</p></div></a>')
+            f'<h3>{e(a["name"])}{badge}</h3><p>{e(L(a["tagline"], lang))}</p></div></a>')
     icon = plat_svg(plat["id"])
     link = f'<a class="rss" href="{rss}" title="RSS">{RSS_SVG}RSS</a>' if rss else ""
     return (f'<div class="new-block" data-platform="{plat["id"]}"><h2 class="section-title new-title">{icon}'
