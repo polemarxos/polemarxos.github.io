@@ -886,6 +886,76 @@
       }
     },
     {
+      "id": "shapewalk",
+      "repo": "ShapeWalk",
+      "name": "ShapeWalk",
+      "platform": "windows",
+      "category": "tools",
+      "icon": "icons/shapewalk.png",
+      "tagline": {
+        "el": "Φτιάχνει 3D μοντέλα από φωτογραφίες ή βίντεο ενός αντικειμένου.",
+        "en": "Makes 3D models from photos or a video of an object."
+      },
+      "description": {
+        "el": "Περπατάς γύρω από κάτι, το φωτογραφίζεις από όλες τις πλευρές και παίρνεις ένα 3D μοντέλο του με τα πραγματικά του χρώματα. Βάζεις τις φωτογραφίες ή ένα βίντεο, πατάς Δημιουργία μοντέλου και περιμένεις. Μετά κόβεις ό,τι περισσεύει, κλείνεις τις τρύπες, ορίζεις το πραγματικό μέγεθος και το αποθηκεύεις για 3D εκτύπωση ή για παιχνίδια. Όλα γίνονται στον υπολογιστή σου. Με την εφαρμογή για Android οι φωτογραφίες έρχονται κατευθείαν από το κινητό.",
+        "en": "Walk around something, photograph it from every side and get a 3D model of it in its real colours. Add the photos or a video, press Build the model and wait. Then cut away what you don't need, close the holes, set the real size and save it for 3D printing or games. Everything runs on your own PC. With the Android app, the photos come straight from the phone."
+      },
+      "features": {
+        "el": [
+          "Από φωτογραφίες ή από βίντεο",
+          "Αφαιρεί το φόντο και το τραπέζι",
+          "Κόψιμο, κλείσιμο τρυπών, λείανση και αναίρεση",
+          "Πραγματικό μέγεθος σε χιλιοστά",
+          "Αποθήκευση σε 3MF, STL, GLB, OBJ, PLY ή σε βίντεο που γυρίζει",
+          "Δύο μηχανές για να διαλέξεις: COLMAP + OpenMVS ή Spirula Studio"
+        ],
+        "en": [
+          "From photos or from a video",
+          "Removes the background and the table",
+          "Cut, close holes, smooth and undo",
+          "Real size in millimetres",
+          "Saves as 3MF, STL, GLB, OBJ, PLY or as a spinning video",
+          "Two engines to choose from: COLMAP + OpenMVS or Spirula Studio"
+        ]
+      },
+      "screenshots": [
+        "docs/windows-model-en.png",
+        "docs/windows-photos-en.png"
+      ],
+      "screenshots_el": [
+        "docs/windows-model-el.png",
+        "docs/windows-photos-el.png"
+      ],
+      "requires": {
+        "el": [
+          "Windows 10 ή 11 (64-bit)",
+          "Κάρτα NVIDIA για γρήγορο αποτέλεσμα. Χωρίς αυτήν δουλεύει, αλλά αργεί",
+          "Internet την πρώτη φορά, για να κατέβουν οι μηχανές"
+        ],
+        "en": [
+          "Windows 10 or 11 (64-bit)",
+          "An NVIDIA card for quick results. It works without one, but slowly",
+          "Internet the first time, to download the engines"
+        ]
+      },
+      "seo": {
+        "en": "Free photogrammetry app for Windows: turn photos or a video of an object into a 3D model for 3D printing and games"
+      },
+      "self_update": true,
+      "video": {
+        "el": {
+          "src": "videos/shapewalk-el.mp4",
+          "poster": "videos/shapewalk-el.jpg",
+          "tall": true
+        },
+        "en": {
+          "src": "videos/shapewalk-en.mp4",
+          "poster": "videos/shapewalk-en.jpg",
+          "tall": true
+        }
+      }
+    },
+    {
       "id": "oracle-server-dashboard",
       "repo": "Oracle-Server-Dashboard",
       "name": "Oracle Server Dashboard",
@@ -2350,6 +2420,75 @@
         "en": {
           "src": "videos/fileleap-en.mp4",
           "poster": "videos/fileleap-en.jpg",
+          "tall": true
+        }
+      }
+    },
+    {
+      "id": "shapewalk-android",
+      "repo": "ShapeWalk",
+      "name": "ShapeWalk",
+      "platform": "android",
+      "category": "tools",
+      "icon": "icons/shapewalk.png",
+      "tagline": {
+        "el": "Σε οδηγεί γύρω από ένα αντικείμενο και βγάζει τις φωτογραφίες για το 3D μοντέλο.",
+        "en": "Guides you around an object and takes the photos for its 3D model."
+      },
+      "description": {
+        "el": "Ένας κύκλος στην οθόνη δείχνει ποιες πλευρές έχεις φωτογραφίσει και προς τα πού να συνεχίσεις. Οι φωτογραφίες βγαίνουν μόνες τους καθώς περπατάς, με σταθερή εστίαση και φως, και όσες κουνήθηκαν ξαναβγαίνουν. Στο τέλος πατάς Αποστολή και πάνε στον υπολογιστή, όπου το ShapeWalk για Windows φτιάχνει το μοντέλο. Συνδέεις τα δύο μία φορά, με ένα QR.",
+        "en": "A ring on the screen shows which sides you have photographed and which way to go on. The photos are taken by themselves as you walk, with steady focus and light, and shaken ones are taken again. At the end press Send and they go to your PC, where ShapeWalk for Windows builds the model. You connect the two once, with a QR code."
+      },
+      "features": {
+        "el": [
+          "Αυτόματες φωτογραφίες ή μία μία με το κουμπί",
+          "Και με βίντεο, ή με φωτογραφίες που έχεις ήδη",
+          "Για αντικείμενα, αυτοκίνητα και αγάλματα, ανθρώπους και δωμάτια",
+          "Δουλεύει και με περιστρεφόμενη βάση",
+          "Κρυπτογραφημένη αποστολή στο δικό σου Wi-Fi"
+        ],
+        "en": [
+          "Automatic photos, or one by one with the button",
+          "Video too, or photos you already have",
+          "For objects, cars and statues, people and rooms",
+          "Works with a rotating plate too",
+          "Encrypted sending over your own Wi-Fi"
+        ]
+      },
+      "screenshots": [
+        "docs/android-camera-en.png",
+        "docs/android-home-en.png",
+        "docs/android-new-en.png",
+        "docs/android-scan-en.png"
+      ],
+      "screenshots_el": [
+        "docs/android-camera-el.png",
+        "docs/android-home-el.png",
+        "docs/android-new-el.png",
+        "docs/android-scan-el.png"
+      ],
+      "requires": {
+        "el": [
+          "Android 10 ή νεότερο",
+          "Το ShapeWalk και στον υπολογιστή, στο ίδιο Wi-Fi"
+        ],
+        "en": [
+          "Android 10 or newer",
+          "ShapeWalk on the PC too, on the same Wi-Fi"
+        ]
+      },
+      "seo": {
+        "en": "Free Android app that guides you around an object and takes the photos for a 3D model, built on your Windows PC"
+      },
+      "video": {
+        "el": {
+          "src": "videos/shapewalk-el.mp4",
+          "poster": "videos/shapewalk-el.jpg",
+          "tall": true
+        },
+        "en": {
+          "src": "videos/shapewalk-en.mp4",
+          "poster": "videos/shapewalk-en.jpg",
           "tall": true
         }
       }
