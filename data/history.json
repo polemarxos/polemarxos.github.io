@@ -2732,6 +2732,15 @@
  ],
  "evolution": [
   {
+   "d": "2026-12-30T17:56:54Z",
+   "file": "Evolution-Windows.zip",
+   "notes": "",
+   "pre": false,
+   "size": 173715585,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.88/Evolution-Windows.zip",
+   "v": "v0.1.88"
+  },
+  {
    "d": "2026-12-30T00:56:04Z",
    "file": "Evolution-Setup-0.1.87.exe",
    "notes": "",
@@ -3261,15 +3270,6 @@
    "size": 168952088,
    "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.29/Evolution-Windows.zip",
    "v": "v0.1.29"
-  },
-  {
-   "d": "2026-12-01T10:49:31Z",
-   "file": "Evolution-Windows.zip",
-   "notes": "",
-   "pre": false,
-   "size": 168949900,
-   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.28/Evolution-Windows.zip",
-   "v": "v0.1.28"
   }
  ],
  "faros": [
@@ -7620,6 +7620,15 @@
  ],
  "shapewalk": [
   {
+   "d": "2026-12-30T17:55:57Z",
+   "file": "ShapeWalk-Setup-1.1.0.exe",
+   "notes": "- Windows: \"From the phone\" now also shows where to get the Android app: a QR code for the phone's camera and a link to copy\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
+   "pre": false,
+   "size": 57939542,
+   "url": "https://github.com/polemarxos/ShapeWalk/releases/download/1.1.0/ShapeWalk-Setup-1.1.0.exe",
+   "v": "1.1.0"
+  },
+  {
    "d": "2026-12-30T10:52:59Z",
    "file": "ShapeWalk-Setup-1.0.0.exe",
    "notes": "- First release: photos or a video of an object become a 3D model\n- Two engines to choose from: COLMAP + OpenMVS, or Spirula Studio\n- Removes the background, cuts, closes holes, sets the real size, saves for 3D printing and games\n- The Android app shows the way around the object, takes the photos and sends them to the PC over Wi-Fi\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
@@ -7630,6 +7639,15 @@
   }
  ],
  "shapewalk-android": [
+  {
+   "d": "2026-12-30T17:55:57Z",
+   "file": "ShapeWalk.apk",
+   "notes": "- Windows: \"From the phone\" now also shows where to get the Android app: a QR code for the phone's camera and a link to copy\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
+   "pre": false,
+   "size": 3801923,
+   "url": "https://github.com/polemarxos/ShapeWalk/releases/download/1.1.0/ShapeWalk.apk",
+   "v": "1.1.0"
+  },
   {
    "d": "2026-12-30T10:52:59Z",
    "file": "ShapeWalk.apk",
