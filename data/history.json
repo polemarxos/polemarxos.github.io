@@ -3977,6 +3977,15 @@
  ],
  "gyros": [
   {
+   "d": "2026-12-30T11:42:30Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Κάθε συγγενής των μαγαζιών βοηθάει πια όλο το παιχνίδι: ο Γιαννάκης και ο Τάκης κάνουν όλα τα μαγαζιά πιο γρήγορα, η γιαγιά Τασούλα και η Ρίτσα τους δίνουν περισσότερα κέρδη. Από +5% με την πρόσληψη έως +25% στο επίπεδο 10. Όσα έδιναν στο δικό τους μαγαζί μένουν όπως ήταν. Οι κάρτες των συγγενών γράφουν καθαρά τι ισχύει για όλα τα μαγαζιά και τι μόνο για το δικό τους.\n\n**English:** Every relative in a shop now helps the whole game: Yannakis and Takis make all shops faster, Grandma Tasoula and Ritsa make them earn more. From +5% when hired up to +25% at level 10. What they gave to their own shop stays as it was. The relatives’ cards say clearly what counts for all shops and what only for their own.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 77889528,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.17.0/GyrosOfTheWorld.apk",
+   "v": "v1.17.0"
+  },
+  {
    "d": "2026-12-30T10:07:24Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "**Ελληνικά:** Η οθόνη μένει ανοιχτή όσο το παιχνίδι είναι ανοιχτό.\n\n**English:** The screen stays on while the game is open.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
