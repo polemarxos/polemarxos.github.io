@@ -2487,6 +2487,7 @@
       "seo": {
         "en": "Free Android app that guides you around an object and takes the photos for a 3D model, built on your Windows PC"
       },
+      "self_update": true,
       "video": {
         "el": {
           "src": "videos/shapewalk-el.mp4",
