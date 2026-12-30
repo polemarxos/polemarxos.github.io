@@ -1790,10 +1790,10 @@
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
   "date": "2026-12-30T17:56:54Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.88/Evolution-Windows.zip",
-  "downloads": 177,
-  "downloadsLatest": 0,
-  "file": "Evolution-Windows.zip",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.88/Evolution-Setup-0.1.88.exe",
+  "downloads": 180,
+  "downloadsLatest": 3,
+  "file": "Evolution-Setup-0.1.88.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
@@ -1809,13 +1809,13 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 173715585,
+  "size": 138856074,
   "stars": 0,
   "version": "v0.1.88",
   "versions": [
    {
     "d": "2026-12-30T17:56:54Z",
-    "n": 0,
+    "n": 3,
     "v": "v0.1.88"
    },
    {
@@ -4801,31 +4801,36 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2026-12-30T12:30:29Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.15.15/SandBarons-Windows.zip",
+  "date": "2026-12-30T18:30:02Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.16.16/SandBarons-Windows.zip",
   "downloads": 26,
-  "downloadsLatest": 2,
+  "downloadsLatest": 0,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: an underground funnel, a big machine that sends its head under the dunes and sucks the sand in from below. A desert fox that you can befriend: it follows you, smells buried treasure, digs it out and waits for you. When the host leaves, the game goes on at the next player's computer and the others find it by themselves. Written chat (Enter), numbers for every player, a control panel (K) that lists every machine and says what stopped and why, and keys you can change in the settings. Everyone needs this version; saves from 0.14 open.\n\nUnzip and run SandBarons.exe. Steam is not needed any more. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: υπόγεια χοάνη, μια μεγάλη μηχανή που στέλνει την κεφαλή της κάτω από τους αμμόλοφους και ρουφάει την άμμο από κάτω. Αλεπού της ερήμου που γίνεται φίλη σου: σε ακολουθεί, μυρίζει θαμμένους θησαυρούς, τους ξεθάβει και σε περιμένει. Όταν φεύγει ο host, το παιχνίδι συνεχίζει στον υπολογιστή του επόμενου παίκτη και οι άλλοι το βρίσκουν μόνοι τους. Γραπτό chat (Enter), στατιστικά για κάθε παίκτη, πίνακας ελέγχου (K) με όλα τα μηχανήματα που λέει τι σταμάτησε και γιατί, και πλήκτρα που αλλάζουν στις ρυθμίσεις. Χρειάζεστε όλοι αυτή την έκδοση· ανοίγουν τα παιχνίδια της 0.14.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Δεν χρειάζεται πια το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: a sweeper, a truck with brooms that cleans the last thin sand off the rock, with you at the wheel or all by itself. Worm eggs hatch in the tent into a small worm of your own that eats sand, sells it and grows. Four roles for the crew: digger, mechanic, driver, explorer. Backgammon and dice at the table in the tent, against friends or the old man of the city. A small moving demonstration of every machine before you build it. A real feast when the last grain is gone. Big bases run faster. Everyone needs this version; saves from 0.15 open.\n\nUnzip and run SandBarons.exe. Steam is not needed any more. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: όχημα σκούπα, ένα φορτηγό με βούρτσες που καθαρίζει τη λεπτή άμμο πάνω από τον βράχο, με εσένα στο τιμόνι ή μόνο του. Τα αυγά σκουληκιών ανοίγουν στη σκηνή και βγαίνει ένα μικρό σκουλήκι δικό σου, που τρώει άμμο, την πουλάει και μεγαλώνει. Τέσσερις ειδικότητες για την παρέα: σκαφτιάς, μηχανικός, οδηγός, εξερευνητής. Τάβλι και ζάρια στο τραπέζι της σκηνής, με φίλους ή με τον γέρο της πόλης. Μικρή κινούμενη επίδειξη για κάθε μηχανή πριν τη χτίσεις. Κανονική γιορτή όταν φύγει ο τελευταίος κόκκος. Οι μεγάλες βάσεις τρέχουν πιο γρήγορα. Όλοι χρειάζονται αυτή την έκδοση· τα παιχνίδια της 0.15 ανοίγουν.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Δεν χρειάζεται πια το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.15.15",
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.16.16",
   "screenshots": [
    "docs/screenshots/01-train.jpg",
-   "docs/screenshots/02-fox.jpg",
+   "docs/screenshots/02-sweeper.jpg",
    "docs/screenshots/03-funnel.jpg",
-   "docs/screenshots/04-mother.jpg",
+   "docs/screenshots/04-small-worm.jpg",
    "docs/screenshots/05-giant-storm.jpg",
    "docs/screenshots/06-airship.jpg",
    "docs/screenshots/07-lost-ship.jpg",
-   "docs/screenshots/08-oasis.jpg"
+   "docs/screenshots/08-backgammon.jpg"
   ],
-  "size": 107068703,
+  "size": 107821967,
   "stars": 0,
-  "version": "v0.15.15",
+  "version": "v0.16.16",
   "versions": [
+   {
+    "d": "2026-12-30T18:30:02Z",
+    "n": 0,
+    "v": "v0.16.16"
+   },
    {
     "d": "2026-12-30T12:30:29Z",
     "n": 2,
@@ -5079,8 +5084,8 @@
   "created": "2026-12-30T08:30:17Z",
   "date": "2026-12-30T17:55:57Z",
   "download": "https://github.com/polemarxos/ShapeWalk/releases/download/1.1.0/ShapeWalk-Setup-1.1.0.exe",
-  "downloads": 19,
-  "downloadsLatest": 0,
+  "downloads": 23,
+  "downloadsLatest": 4,
   "file": "ShapeWalk-Setup-1.1.0.exe",
   "first": "2026-12-30T10:52:59Z",
   "forks": 0,
@@ -5095,7 +5100,7 @@
   "versions": [
    {
     "d": "2026-12-30T17:55:57Z",
-    "n": 0,
+    "n": 4,
     "v": "1.1.0"
    },
    {
@@ -5109,8 +5114,8 @@
   "created": "2026-12-30T08:30:17Z",
   "date": "2026-12-30T17:55:57Z",
   "download": "https://github.com/polemarxos/ShapeWalk/releases/download/1.1.0/ShapeWalk.apk",
-  "downloads": 19,
-  "downloadsLatest": 0,
+  "downloads": 23,
+  "downloadsLatest": 4,
   "file": "ShapeWalk.apk",
   "first": "2026-12-30T10:52:59Z",
   "forks": 0,
@@ -5125,7 +5130,7 @@
   "versions": [
    {
     "d": "2026-12-30T17:55:57Z",
-    "n": 0,
+    "n": 4,
     "v": "1.1.0"
    },
    {
@@ -5139,8 +5144,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-23T23:31:16Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.5/SimpleFirewall-Setup-2.14.5.exe",
-  "downloads": 309,
-  "downloadsLatest": 29,
+  "downloads": 311,
+  "downloadsLatest": 31,
   "file": "SimpleFirewall-Setup-2.14.5.exe",
   "first": "2026-12-09T12:30:42Z",
   "forks": 0,
@@ -5160,7 +5165,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:31:16Z",
-    "n": 29,
+    "n": 31,
     "v": "2.14.5"
    },
    {
@@ -5438,8 +5443,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-30T12:05:42Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.61/Spellgrave-Setup-1.0.61.exe",
-  "downloads": 191,
-  "downloadsLatest": 11,
+  "downloads": 192,
+  "downloadsLatest": 12,
   "file": "Spellgrave-Setup-1.0.61.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -5463,7 +5468,7 @@
   "versions": [
    {
     "d": "2026-12-30T12:05:42Z",
-    "n": 11,
+    "n": 12,
     "v": "v1.0.61"
    },
    {
@@ -5597,8 +5602,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-30T12:05:42Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.61/Spellgrave.apk",
-  "downloads": 191,
-  "downloadsLatest": 11,
+  "downloads": 192,
+  "downloadsLatest": 12,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5622,7 +5627,7 @@
   "versions": [
    {
     "d": "2026-12-30T12:05:42Z",
-    "n": 11,
+    "n": 12,
     "v": "v1.0.61"
    },
    {
