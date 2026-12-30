@@ -7582,6 +7582,28 @@
    "v": "v2.3.0"
   }
  ],
+ "shapewalk": [
+  {
+   "d": "2026-12-30T10:52:59Z",
+   "file": "ShapeWalk-Setup-1.0.0.exe",
+   "notes": "- First release: photos or a video of an object become a 3D model\n- Two engines to choose from: COLMAP + OpenMVS, or Spirula Studio\n- Removes the background, cuts, closes holes, sets the real size, saves for 3D printing and games\n- The Android app shows the way around the object, takes the photos and sends them to the PC over Wi-Fi\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
+   "pre": false,
+   "size": 57937818,
+   "url": "https://github.com/polemarxos/ShapeWalk/releases/download/1.0.0/ShapeWalk-Setup-1.0.0.exe",
+   "v": "1.0.0"
+  }
+ ],
+ "shapewalk-android": [
+  {
+   "d": "2026-12-30T10:52:59Z",
+   "file": "ShapeWalk.apk",
+   "notes": "- First release: photos or a video of an object become a 3D model\n- Two engines to choose from: COLMAP + OpenMVS, or Spirula Studio\n- Removes the background, cuts, closes holes, sets the real size, saves for 3D printing and games\n- The Android app shows the way around the object, takes the photos and sends them to the PC over Wi-Fi\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
+   "pre": false,
+   "size": 3801923,
+   "url": "https://github.com/polemarxos/ShapeWalk/releases/download/1.0.0/ShapeWalk.apk",
+   "v": "1.0.0"
+  }
+ ],
  "simple-firewall": [
   {
    "d": "2026-12-23T23:31:16Z",

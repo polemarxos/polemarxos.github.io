@@ -2499,7 +2499,7 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-30T10:07:24Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.16.1/GyrosOfTheWorld.apk",
-  "downloads": 223,
+  "downloads": 224,
   "downloadsLatest": 4,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
@@ -2530,7 +2530,7 @@
    },
    {
     "d": "2026-12-29T17:56:11Z",
-    "n": 7,
+    "n": 8,
     "v": "v1.16.0"
    },
    {
@@ -5065,6 +5065,56 @@
    }
   ]
  },
+ "shapewalk": {
+  "created": "2026-12-30T08:30:17Z",
+  "date": "2026-12-30T10:52:59Z",
+  "download": "https://github.com/polemarxos/ShapeWalk/releases/download/1.0.0/ShapeWalk-Setup-1.0.0.exe",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "ShapeWalk-Setup-1.0.0.exe",
+  "first": "2026-12-30T10:52:59Z",
+  "forks": 0,
+  "issues": 0,
+  "notes": "- First release: photos or a video of an object become a 3D model\n- Two engines to choose from: COLMAP + OpenMVS, or Spirula Studio\n- Removes the background, cuts, closes holes, sets the real size, saves for 3D printing and games\n- The Android app shows the way around the object, takes the photos and sends them to the PC over Wi-Fi\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/ShapeWalk/releases/tag/1.0.0",
+  "screenshots": [],
+  "size": 57937818,
+  "stars": 0,
+  "version": "1.0.0",
+  "versions": [
+   {
+    "d": "2026-12-30T10:52:59Z",
+    "n": 0,
+    "v": "1.0.0"
+   }
+  ]
+ },
+ "shapewalk-android": {
+  "created": "2026-12-30T08:30:17Z",
+  "date": "2026-12-30T10:52:59Z",
+  "download": "https://github.com/polemarxos/ShapeWalk/releases/download/1.0.0/ShapeWalk.apk",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "ShapeWalk.apk",
+  "first": "2026-12-30T10:52:59Z",
+  "forks": 0,
+  "issues": 0,
+  "notes": "- First release: photos or a video of an object become a 3D model\n- Two engines to choose from: COLMAP + OpenMVS, or Spirula Studio\n- Removes the background, cuts, closes holes, sets the real size, saves for 3D printing and games\n- The Android app shows the way around the object, takes the photos and sends them to the PC over Wi-Fi\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/ShapeWalk/releases/tag/1.0.0",
+  "screenshots": [],
+  "size": 3801923,
+  "stars": 0,
+  "version": "1.0.0",
+  "versions": [
+   {
+    "d": "2026-12-30T10:52:59Z",
+    "n": 0,
+    "v": "1.0.0"
+   }
+  ]
+ },
  "simple-firewall": {
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-23T23:31:16Z",
@@ -5368,8 +5418,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-30T10:16:56Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.59/Spellgrave-Setup-1.0.59.exe",
-  "downloads": 172,
-  "downloadsLatest": 0,
+  "downloads": 180,
+  "downloadsLatest": 8,
   "file": "Spellgrave-Setup-1.0.59.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -5393,7 +5443,7 @@
   "versions": [
    {
     "d": "2026-12-30T10:16:56Z",
-    "n": 0,
+    "n": 8,
     "v": "v1.0.59"
    },
    {
@@ -5522,8 +5572,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-30T10:16:56Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.59/Spellgrave.apk",
-  "downloads": 172,
-  "downloadsLatest": 0,
+  "downloads": 180,
+  "downloadsLatest": 8,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5547,7 +5597,7 @@
   "versions": [
    {
     "d": "2026-12-30T10:16:56Z",
-    "n": 0,
+    "n": 8,
     "v": "v1.0.59"
    },
    {
