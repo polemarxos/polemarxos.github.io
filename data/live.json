@@ -1223,8 +1223,8 @@
   "created": "2026-12-24T02:28:08Z",
   "date": "2026-12-24T15:16:45Z",
   "download": "https://github.com/polemarxos/DeskReach/releases/download/1.3.0/DeskReach-Setup-1.3.0.exe",
-  "downloads": 53,
-  "downloadsLatest": 15,
+  "downloads": 54,
+  "downloadsLatest": 16,
   "file": "DeskReach-Setup-1.3.0.exe",
   "first": "2026-12-24T11:12:19Z",
   "forks": 0,
@@ -1239,7 +1239,7 @@
   "versions": [
    {
     "d": "2026-12-24T15:16:45Z",
-    "n": 15,
+    "n": 16,
     "v": "1.3.0"
    },
    {
@@ -1263,8 +1263,8 @@
   "created": "2026-12-24T02:28:08Z",
   "date": "2026-12-24T15:16:45Z",
   "download": "https://github.com/polemarxos/DeskReach/releases/download/1.3.0/DeskReach.apk",
-  "downloads": 53,
-  "downloadsLatest": 15,
+  "downloads": 54,
+  "downloadsLatest": 16,
   "file": "DeskReach.apk",
   "first": "2026-12-24T11:12:19Z",
   "forks": 0,
@@ -1279,7 +1279,7 @@
   "versions": [
    {
     "d": "2026-12-24T15:16:45Z",
-    "n": 15,
+    "n": 16,
     "v": "1.3.0"
    },
    {
@@ -1789,16 +1789,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-29T18:16:52Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.86/Evolution-Setup-0.1.86.exe",
-  "downloads": 172,
-  "downloadsLatest": 5,
-  "file": "Evolution-Setup-0.1.86.exe",
+  "date": "2026-12-30T00:56:04Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.87/Evolution-Setup-0.1.87.exe",
+  "downloads": 175,
+  "downloadsLatest": 3,
+  "file": "Evolution-Setup-0.1.87.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.86",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.87",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1809,10 +1809,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138838861,
+  "size": 138881049,
   "stars": 0,
-  "version": "v0.1.86",
+  "version": "v0.1.87",
   "versions": [
+   {
+    "d": "2026-12-30T00:56:04Z",
+    "n": 3,
+    "v": "v0.1.87"
+   },
    {
     "d": "2026-12-29T18:16:52Z",
     "n": 5,
@@ -2007,11 +2012,6 @@
     "d": "2026-12-15T01:08:18Z",
     "n": 1,
     "v": "v0.1.48"
-   },
-   {
-    "d": "2026-12-12T16:16:30Z",
-    "n": 2,
-    "v": "v0.1.47"
    }
   ]
  },
@@ -2249,8 +2249,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap-Setup-1.0.3.exe",
-  "downloads": 136,
-  "downloadsLatest": 97,
+  "downloads": 137,
+  "downloadsLatest": 98,
   "file": "FileLeap-Setup-1.0.3.exe",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2265,7 +2265,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 97,
+    "n": 98,
     "v": "1.0.3"
    },
    {
@@ -2284,8 +2284,8 @@
   "created": "2026-12-26T02:47:55Z",
   "date": "2026-12-26T16:58:30Z",
   "download": "https://github.com/polemarxos/FileLeap/releases/download/1.0.3/FileLeap.apk",
-  "downloads": 136,
-  "downloadsLatest": 97,
+  "downloads": 137,
+  "downloadsLatest": 98,
   "file": "FileLeap.apk",
   "first": "2026-12-26T15:13:54Z",
   "forks": 0,
@@ -2300,7 +2300,7 @@
   "versions": [
    {
     "d": "2026-12-26T16:58:30Z",
-    "n": 97,
+    "n": 98,
     "v": "1.0.3"
    },
    {
@@ -2499,8 +2499,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-29T17:56:11Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.16.0/GyrosOfTheWorld.apk",
-  "downloads": 218,
-  "downloadsLatest": 6,
+  "downloads": 219,
+  "downloadsLatest": 7,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2525,7 +2525,7 @@
   "versions": [
    {
     "d": "2026-12-29T17:56:11Z",
-    "n": 6,
+    "n": 7,
     "v": "v1.16.0"
    },
    {
@@ -4763,17 +4763,17 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2026-12-29T19:01:22Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.13.13/SandBarons-Windows.zip",
+  "date": "2026-12-30T07:46:37Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.14.14/SandBarons-Windows.zip",
   "downloads": 23,
-  "downloadsLatest": 2,
+  "downloadsLatest": 0,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: no Steam any more. Make your own server: it stands in a list for everybody, or friends come in with its five-letter code, without opening ports. A cableway (two stations, buckets of sand both ways over dunes, pits and machines). Dig at the foot of a big dune and its whole side comes down. The film of the desert: watch how the map emptied, in fast motion (Esc menu or at the end). Machines grow new parts with every level, get dusty and rusty with time and can be swept clean. A new, more lifelike traveller whose coat and scarf move in the wind. New camels, scorpions and birds; wild camels run from engines and runners. The sides of pits show their layers. Every machine sounds different, and better ones sound different again. The game measures its speed and picks the graphics itself (Settings). Saves from 0.12 open.\n\nUnzip and run SandBarons.exe. Steam is not needed any more. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: χωρίς Steam πια. Φτιάχνεις δικό σου server: φαίνεται σε λίστα για όλους, ή μπαίνουν οι φίλοι σου με τον κωδικό του (πέντε γράμματα), χωρίς να ανοίγεις πόρτες στο router. Τελεφερίκ (δύο σταθμοί, κουβάδες με άμμο και προς τις δύο μεριές, πάνω από λόφους, λάκκους και μηχανές). Σκάψε στους πρόποδες μεγάλου λόφου και κατεβαίνει όλη η πλευρά. Η ταινία της ερήμου: δες πώς άδειασε ο χάρτης σε γρήγορη κίνηση (μενού Esc ή στο τέλος). Τα μηχανήματα βγάζουν νέα κομμάτια σε κάθε επίπεδο, σκονίζονται και σκουριάζουν με τον καιρό και καθαρίζονται. Νέος, πιο αληθινός ταξιδιώτης, με παλτό και κασκόλ που κινούνται στον αέρα. Νέες καμήλες, σκορπιοί και πουλιά· οι άγριες καμήλες φεύγουν από οχήματα και όποιον τρέχει. Οι πλευρές των λάκκων δείχνουν τα στρώματά τους. Κάθε μηχάνημα έχει δικό του ήχο, και άλλον όταν αναβαθμιστεί. Το παιχνίδι μετράει την ταχύτητά του και διαλέγει μόνο του τα γραφικά (Ρυθμίσεις). Τα παιχνίδια της 0.12 ανοίγουν.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Δεν χρειάζεται πια το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: the desert looks better. Pit walls are packed sand in layers, slopes have no more squares, the sunset is warmer, shadows are softer, and at night lamps light up the dust in the air. A new graphics level, Ultra, for strong cards. The people of the city and your workers have faces of their own and do things: they sweep, carry jars, beat copper, repair. The camera of the main menu travels through a working base. The film of the desert has a sky and a horizon. Better camels. Long automatic tests (whole games, four players for an hour, very big bases, Windows) and fixes for what they found. Everyone needs this version; saves from 0.13 open.\n\nUnzip and run SandBarons.exe. Steam is not needed any more. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: η έρημος δείχνει καλύτερη. Οι τοίχοι στους λάκκους είναι πατημένη άμμος με στρώματα, οι πλαγιές δεν έχουν πια τετραγωνάκια, το ηλιοβασίλεμα είναι πιο ζεστό, οι σκιές πιο απαλές και τη νύχτα οι λάμπες φωτίζουν τη σκόνη στον αέρα. Νέο επίπεδο γραφικών Ultra για δυνατές κάρτες. Οι κάτοικοι της πόλης και οι εργάτες σου έχουν δικά τους πρόσωπα και κάνουν δουλειές: σκουπίζουν, κουβαλάνε στάμνες, χτυπάνε χαλκό, επισκευάζουν. Η κάμερα στο αρχικό μενού ταξιδεύει μέσα σε βάση που δουλεύει. Η ταινία της ερήμου έχει ουρανό και ορίζοντα. Καλύτερες καμήλες. Μεγάλες αυτόματες δοκιμές (ολόκληρα παιχνίδια, τέσσερις παίκτες για μία ώρα, πολύ μεγάλες βάσεις, Windows) και διορθώσεις για όσα βρήκαν. Όλοι χρειάζονται αυτή την έκδοση· τα παιχνίδια της 0.13 ανοίγουν.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Δεν χρειάζεται πια το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.13.13",
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.14.14",
   "screenshots": [
    "docs/screenshots/01-train.jpg",
    "docs/screenshots/02-mother.jpg",
@@ -4784,10 +4784,15 @@
    "docs/screenshots/07-cave.jpg",
    "docs/screenshots/08-map.jpg"
   ],
-  "size": 104128660,
+  "size": 106156494,
   "stars": 0,
-  "version": "v0.13.13",
+  "version": "v0.14.14",
   "versions": [
+   {
+    "d": "2026-12-30T07:46:37Z",
+    "n": 0,
+    "v": "v0.14.14"
+   },
    {
     "d": "2026-12-29T19:01:22Z",
     "n": 2,
@@ -5325,8 +5330,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-29T19:38:10Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.57/Spellgrave-Setup-1.0.57.exe",
-  "downloads": 170,
-  "downloadsLatest": 7,
+  "downloads": 171,
+  "downloadsLatest": 8,
   "file": "Spellgrave-Setup-1.0.57.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -5350,7 +5355,7 @@
   "versions": [
    {
     "d": "2026-12-29T19:38:10Z",
-    "n": 7,
+    "n": 8,
     "v": "v1.0.57"
    },
    {
@@ -5474,8 +5479,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-29T19:38:10Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.57/Spellgrave.apk",
-  "downloads": 170,
-  "downloadsLatest": 7,
+  "downloads": 171,
+  "downloadsLatest": 8,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5499,7 +5504,7 @@
   "versions": [
    {
     "d": "2026-12-29T19:38:10Z",
-    "n": 7,
+    "n": 8,
     "v": "v1.0.57"
    },
    {
