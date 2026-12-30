@@ -4765,8 +4765,8 @@
   "created": "2026-12-30T08:22:55Z",
   "date": "2026-12-30T09:24:45Z",
   "download": "https://github.com/polemarxos/RouterCaptain/releases/download/v1.6.0/RouterCaptain.apk",
-  "downloads": 5,
-  "downloadsLatest": 1,
+  "downloads": 6,
+  "downloadsLatest": 2,
   "file": "RouterCaptain.apk",
   "first": "2026-12-30T08:51:29Z",
   "forks": 0,
@@ -4789,7 +4789,7 @@
   "versions": [
    {
     "d": "2026-12-30T09:24:45Z",
-    "n": 1,
+    "n": 2,
     "v": "v1.6.0"
    },
    {
