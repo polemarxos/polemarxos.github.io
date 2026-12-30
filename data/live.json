@@ -972,8 +972,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-28T04:03:16Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.7/CineScout-Setup-1.14.7.exe",
-  "downloads": 340,
-  "downloadsLatest": 20,
+  "downloads": 344,
+  "downloadsLatest": 24,
   "file": "CineScout-Setup-1.14.7.exe",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -988,7 +988,7 @@
   "versions": [
    {
     "d": "2026-12-28T04:03:16Z",
-    "n": 20,
+    "n": 24,
     "v": "v1.14.7"
    },
    {
@@ -1067,8 +1067,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-28T04:03:16Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.7/CineScout.apk",
-  "downloads": 340,
-  "downloadsLatest": 20,
+  "downloads": 344,
+  "downloadsLatest": 24,
   "file": "CineScout.apk",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -1083,7 +1083,7 @@
   "versions": [
    {
     "d": "2026-12-28T04:03:16Z",
-    "n": 20,
+    "n": 24,
     "v": "v1.14.7"
    },
    {
@@ -3750,8 +3750,8 @@
   "created": "2026-12-12T23:01:20Z",
   "date": "2026-12-14T23:59:11Z",
   "download": "https://github.com/polemarxos/Android-Media-Downloader/releases/download/v1.8.0/MediaDownloader.apk",
-  "downloads": 254,
-  "downloadsLatest": 20,
+  "downloads": 256,
+  "downloadsLatest": 22,
   "file": "MediaDownloader.apk",
   "first": "2026-12-12T23:28:25Z",
   "forks": 0,
@@ -3773,7 +3773,7 @@
   "versions": [
    {
     "d": "2026-12-14T23:59:11Z",
-    "n": 20,
+    "n": 22,
     "v": "v1.8.0"
    },
    {
@@ -4763,18 +4763,18 @@
  },
  "routercaptain": {
   "created": "2026-12-30T08:22:55Z",
-  "date": "2026-12-30T09:24:45Z",
-  "download": "https://github.com/polemarxos/RouterCaptain/releases/download/v1.6.0/RouterCaptain.apk",
-  "downloads": 8,
-  "downloadsLatest": 4,
+  "date": "2026-12-30T18:55:14Z",
+  "download": "https://github.com/polemarxos/RouterCaptain/releases/download/v1.7.1/RouterCaptain.apk",
+  "downloads": 10,
+  "downloadsLatest": 0,
   "file": "RouterCaptain.apk",
   "first": "2026-12-30T08:51:29Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n- Alerts: choose the server key in the app as well, and it copies one finished command that installs the server program and sends a test. The key is not saved on the phone\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- The app looks for a new FRITZ!OS only when you press the button on the Router screen, no longer by itself once a day\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/RouterCaptain/releases/tag/v1.6.0",
+  "releaseUrl": "https://github.com/polemarxos/RouterCaptain/releases/tag/v1.7.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -4783,10 +4783,20 @@
    "store/screenshots/5.png",
    "store/screenshots/6.png"
   ],
-  "size": 4307133,
+  "size": 4327229,
   "stars": 0,
-  "version": "v1.6.0",
+  "version": "v1.7.1",
   "versions": [
+   {
+    "d": "2026-12-30T18:55:14Z",
+    "n": 0,
+    "v": "v1.7.1"
+   },
+   {
+    "d": "2026-12-30T18:43:34Z",
+    "n": 2,
+    "v": "v1.7.0"
+   },
    {
     "d": "2026-12-30T09:24:45Z",
     "n": 4,
@@ -4803,8 +4813,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-30T18:30:02Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.16.16/SandBarons-Windows.zip",
-  "downloads": 26,
-  "downloadsLatest": 0,
+  "downloads": 28,
+  "downloadsLatest": 2,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4828,7 +4838,7 @@
   "versions": [
    {
     "d": "2026-12-30T18:30:02Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.16.16"
    },
    {
@@ -5082,25 +5092,30 @@
  },
  "shapewalk": {
   "created": "2026-12-30T08:30:17Z",
-  "date": "2026-12-30T17:55:57Z",
-  "download": "https://github.com/polemarxos/ShapeWalk/releases/download/1.1.0/ShapeWalk-Setup-1.1.0.exe",
-  "downloads": 23,
-  "downloadsLatest": 4,
-  "file": "ShapeWalk-Setup-1.1.0.exe",
+  "date": "2026-12-30T18:56:28Z",
+  "download": "https://github.com/polemarxos/ShapeWalk/releases/download/1.2.0/ShapeWalk-Setup-1.2.0.exe",
+  "downloads": 29,
+  "downloadsLatest": 0,
+  "file": "ShapeWalk-Setup-1.2.0.exe",
   "first": "2026-12-30T10:52:59Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Windows: \"From the phone\" now also shows where to get the Android app: a QR code for the phone's camera and a link to copy\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
+  "notes": "- Android: the app now updates itself, with one button on its first screen\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/ShapeWalk/releases/tag/1.1.0",
+  "releaseUrl": "https://github.com/polemarxos/ShapeWalk/releases/tag/1.2.0",
   "screenshots": [],
-  "size": 57939542,
+  "size": 57939720,
   "stars": 0,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "versions": [
    {
+    "d": "2026-12-30T18:56:28Z",
+    "n": 0,
+    "v": "1.2.0"
+   },
+   {
     "d": "2026-12-30T17:55:57Z",
-    "n": 4,
+    "n": 10,
     "v": "1.1.0"
    },
    {
@@ -5112,25 +5127,30 @@
  },
  "shapewalk-android": {
   "created": "2026-12-30T08:30:17Z",
-  "date": "2026-12-30T17:55:57Z",
-  "download": "https://github.com/polemarxos/ShapeWalk/releases/download/1.1.0/ShapeWalk.apk",
-  "downloads": 23,
-  "downloadsLatest": 4,
+  "date": "2026-12-30T18:56:28Z",
+  "download": "https://github.com/polemarxos/ShapeWalk/releases/download/1.2.0/ShapeWalk.apk",
+  "downloads": 29,
+  "downloadsLatest": 0,
   "file": "ShapeWalk.apk",
   "first": "2026-12-30T10:52:59Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Windows: \"From the phone\" now also shows where to get the Android app: a QR code for the phone's camera and a link to copy\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
+  "notes": "- Android: the app now updates itself, with one button on its first screen\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/ShapeWalk/releases/tag/1.1.0",
+  "releaseUrl": "https://github.com/polemarxos/ShapeWalk/releases/tag/1.2.0",
   "screenshots": [],
-  "size": 3801923,
+  "size": 3818779,
   "stars": 0,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "versions": [
    {
+    "d": "2026-12-30T18:56:28Z",
+    "n": 0,
+    "v": "1.2.0"
+   },
+   {
     "d": "2026-12-30T17:55:57Z",
-    "n": 4,
+    "n": 10,
     "v": "1.1.0"
    },
    {

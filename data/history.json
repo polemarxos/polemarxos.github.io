@@ -7338,6 +7338,24 @@
  ],
  "routercaptain": [
   {
+   "d": "2026-12-30T18:55:14Z",
+   "file": "RouterCaptain.apk",
+   "notes": "## What's new\n- The app looks for a new FRITZ!OS only when you press the button on the Router screen, no longer by itself once a day\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4327229,
+   "url": "https://github.com/polemarxos/RouterCaptain/releases/download/v1.7.1/RouterCaptain.apk",
+   "v": "v1.7.1"
+  },
+  {
+   "d": "2026-12-30T18:43:34Z",
+   "file": "RouterCaptain.apk",
+   "notes": "## What's new\n- FRITZ!OS updates: the app asks the FRITZ!Box to look for a new version, once a day when you open the app or with the button on the Router screen. A dot on the Router tab shows when there is one\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4327229,
+   "url": "https://github.com/polemarxos/RouterCaptain/releases/download/v1.7.0/RouterCaptain.apk",
+   "v": "v1.7.0"
+  },
+  {
    "d": "2026-12-30T09:24:45Z",
    "file": "RouterCaptain.apk",
    "notes": "## What's new\n- Alerts: choose the server key in the app as well, and it copies one finished command that installs the server program and sends a test. The key is not saved on the phone\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
@@ -7629,6 +7647,15 @@
  ],
  "shapewalk": [
   {
+   "d": "2026-12-30T18:56:28Z",
+   "file": "ShapeWalk-Setup-1.2.0.exe",
+   "notes": "- Android: the app now updates itself, with one button on its first screen\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
+   "pre": false,
+   "size": 57939720,
+   "url": "https://github.com/polemarxos/ShapeWalk/releases/download/1.2.0/ShapeWalk-Setup-1.2.0.exe",
+   "v": "1.2.0"
+  },
+  {
    "d": "2026-12-30T17:55:57Z",
    "file": "ShapeWalk-Setup-1.1.0.exe",
    "notes": "- Windows: \"From the phone\" now also shows where to get the Android app: a QR code for the phone's camera and a link to copy\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
@@ -7648,6 +7675,15 @@
   }
  ],
  "shapewalk-android": [
+  {
+   "d": "2026-12-30T18:56:28Z",
+   "file": "ShapeWalk.apk",
+   "notes": "- Android: the app now updates itself, with one button on its first screen\n\n---\n\n**Windows:** `ShapeWalk-Setup-<version>.exe` (installer, recommended), or unzip `ShapeWalk-win-x64.zip` in a folder of your own with Latin letters in its path. **Android:** `ShapeWalk.apk`.",
+   "pre": false,
+   "size": 3818779,
+   "url": "https://github.com/polemarxos/ShapeWalk/releases/download/1.2.0/ShapeWalk.apk",
+   "v": "1.2.0"
+  },
   {
    "d": "2026-12-30T17:55:57Z",
    "file": "ShapeWalk.apk",
