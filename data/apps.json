@@ -928,12 +928,10 @@
       ],
       "requires": {
         "el": [
-          "Windows 10 ή 11 (64-bit)",
           "Κάρτα NVIDIA για γρήγορο αποτέλεσμα. Χωρίς αυτήν δουλεύει, αλλά αργεί",
           "Internet την πρώτη φορά, για να κατέβουν οι μηχανές"
         ],
         "en": [
-          "Windows 10 or 11 (64-bit)",
           "An NVIDIA card for quick results. It works without one, but slowly",
           "Internet the first time, to download the engines"
         ]
