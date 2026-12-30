@@ -1889,6 +1889,70 @@
       "self_update": true
     },
     {
+      "id": "routercaptain",
+      "repo": "RouterCaptain",
+      "name": "RouterCaptain",
+      "platform": "android",
+      "category": "system",
+      "icon": "icons/routercaptain.png",
+      "tagline": {
+        "el": "Ό,τι κάνεις συχνά στο FRITZ!Box, με ένα πάτημα.",
+        "en": "The everyday things of your FRITZ!Box, with one tap."
+      },
+      "description": {
+        "el": "Ξυπνάς τον υπολογιστή σου με ένα μεγάλο κουμπί, είτε είσαι στο σπίτι είτε έξω. Βλέπεις ποιες συσκευές είναι συνδεδεμένες, κόβεις για λίγο το internet σε όποια θέλεις και ανοίγεις το Wi-Fi επισκεπτών για μερικές ώρες. Όλα χωρίς να ψάχνεις στα μενού του router. Ανεξάρτητη εφαρμογή, δεν είναι της FRITZ!.",
+        "en": "Wake your computer with one big button, at home or away. See which devices are connected, pause the internet of any of them for a while and open the guest Wi-Fi for a few hours, all without searching through the router's menus. Independent app, not made by FRITZ!."
+      },
+      "features": {
+        "el": [
+          "Wake on LAN από την εφαρμογή, από widget ή από τις γρήγορες ρυθμίσεις, και σου λέει αν η συσκευή ξύπνησε",
+          "Δουλεύει και εκτός σπιτιού με τη διεύθυνση MyFRITZ! σου, χωρίς VPN",
+          "Παύση internet ανά συσκευή για 30 λεπτά, 1 ή 3 ώρες",
+          "Wi-Fi επισκεπτών με QR και αυτόματο κλείσιμο",
+          "Πότε έπεσε το internet, για πόση ώρα και γιατί, και αντιγραφή για τον πάροχό σου",
+          "Ειδοποίηση τη στιγμή που πέφτει, αν έχεις δικό σου server",
+          "Χωρίς FRITZ!Box γίνεται απλό Wake on LAN για κάθε router"
+        ],
+        "en": [
+          "Wake on LAN from the app, a widget or Quick Settings, and it tells you whether the device woke up",
+          "Works away from home too with your MyFRITZ! address, without a VPN",
+          "Pause the internet of a device for 30 minutes, 1 or 3 hours",
+          "Guest Wi-Fi with a QR code and automatic switch-off",
+          "When the internet was down, for how long and why, with a copy for your provider",
+          "A notification the moment it goes down, if you have your own server",
+          "Without a FRITZ!Box it is a plain Wake on LAN app for any router"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png",
+        "store/screenshots/4.png",
+        "store/screenshots/5.png",
+        "store/screenshots/6.png"
+      ],
+      "screenshots_el": [
+        "store/screenshots/el/1.png",
+        "store/screenshots/el/2.png",
+        "store/screenshots/el/3.png",
+        "store/screenshots/el/4.png",
+        "store/screenshots/el/5.png",
+        "store/screenshots/el/6.png"
+      ],
+      "requires": {
+        "el": [
+          "FRITZ!Box για όλες τις λειτουργίες. Για την ειδοποίηση διακοπής, δικό σου Linux server και δωρεάν project στο Firebase"
+        ],
+        "en": [
+          "A FRITZ!Box for all features. For the outage alert, your own Linux server and a free Firebase project"
+        ]
+      },
+      "seo": {
+        "en": "FRITZ!Box app for Android: Wake on LAN, device pause, guest Wi-Fi and outage alerts"
+      },
+      "self_update": true
+    },
+    {
       "id": "adbait",
       "name": "AdBait",
       "platform": "android",
