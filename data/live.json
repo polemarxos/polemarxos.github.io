@@ -4803,8 +4803,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-30T12:30:29Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.15.15/SandBarons-Windows.zip",
-  "downloads": 24,
-  "downloadsLatest": 0,
+  "downloads": 25,
+  "downloadsLatest": 1,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4828,7 +4828,7 @@
   "versions": [
    {
     "d": "2026-12-30T12:30:29Z",
-    "n": 0,
+    "n": 1,
     "v": "v0.15.15"
    },
    {
