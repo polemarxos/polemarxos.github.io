@@ -1386,15 +1386,15 @@
       "repo": "Scorched-Mandate",
       "name": "Scorched Mandate",
       "category": "games",
-      "badge": "alpha",
+      "badge": "beta",
       "icon": "icons/scorched-mandate.png",
       "tagline": {
         "el": "Χτίσε βάση, πάρε τα πετρέλαια, ισοπέδωσε τον αντίπαλο.",
         "en": "Build a base, take the oil, flatten the enemy."
       },
       "description": {
-        "el": "Στρατηγική σε πραγματικό χρόνο, σαν τα κλασικά παιχνίδια με στρατηγούς. Διαλέγεις μία από επτά χώρες, χτίζεις τη βάση σου, μαζεύεις εφόδια και στέλνεις στρατό. Όσο καταστρέφεις τον εχθρό ανεβαίνεις βαθμό και ανοίγεις νέες δυνάμεις, μέχρι το υπερόχημα της χώρας σου. Είναι έκδοση alpha: αλλάζει συχνά και μπορεί να έχει λάθη.",
-        "en": "A real-time strategy game in the spirit of the classic general games. Choose one of seven countries, build your base, gather supplies and send your army. Destroying the enemy raises your rank and opens new powers, up to the super vehicle of your country. This is an alpha: it changes often and may have bugs."
+        "el": "Στρατηγική σε πραγματικό χρόνο, σαν τα κλασικά παιχνίδια με στρατηγούς. Διαλέγεις μία από επτά χώρες, χτίζεις τη βάση σου, μαζεύεις εφόδια και στέλνεις στρατό. Όσο καταστρέφεις τον εχθρό ανεβαίνεις βαθμό και ανοίγεις νέες δυνάμεις, μέχρι το υπερόχημα της χώρας σου. Είναι έκδοση beta: αλλάζει συχνά και μπορεί να έχει λάθη.",
+        "en": "A real-time strategy game in the spirit of the classic general games. Choose one of seven countries, build your base, gather supplies and send your army. Destroying the enemy raises your rank and opens new powers, up to the super vehicle of your country. This is a beta: it changes often and may have bugs."
       },
       "features": {
         "el": [
