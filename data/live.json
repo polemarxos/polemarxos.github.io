@@ -4934,14 +4934,14 @@
   "prerelease": false,
   "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.17.17",
   "screenshots": [
-   "docs/screenshots/01-train.jpg",
-   "docs/screenshots/02-tunnel.jpg",
-   "docs/screenshots/03-lake.jpg",
-   "docs/screenshots/04-funnel.jpg",
-   "docs/screenshots/05-giant-storm.jpg",
-   "docs/screenshots/06-campfire.jpg",
-   "docs/screenshots/07-airship.jpg",
-   "docs/screenshots/08-tent.jpg"
+   "docs/screenshots/01-tracks.jpg",
+   "docs/screenshots/02-factory.jpg",
+   "docs/screenshots/03-piano.jpg",
+   "docs/screenshots/04-robot.jpg",
+   "docs/screenshots/05-build-menu.jpg",
+   "docs/screenshots/06-evening.jpg",
+   "docs/screenshots/07-train.jpg",
+   "docs/screenshots/08-funnel.jpg"
   ],
   "size": 107313135,
   "stars": 0,
@@ -5549,8 +5549,8 @@
   "created": "2026-12-14T23:19:02Z",
   "date": "2026-12-15T00:23:41Z",
   "download": "https://github.com/polemarxos/Android-Spectrogram/releases/download/v1.1.0/Spectrogram.apk",
-  "downloads": 14,
-  "downloadsLatest": 6,
+  "downloads": 15,
+  "downloadsLatest": 7,
   "file": "Spectrogram.apk",
   "first": "2026-12-14T23:49:11Z",
   "forks": 0,
@@ -5570,7 +5570,7 @@
   "versions": [
    {
     "d": "2026-12-15T00:23:41Z",
-    "n": 6,
+    "n": 7,
     "v": "v1.1.0"
    },
    {
