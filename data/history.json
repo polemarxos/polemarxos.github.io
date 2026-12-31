@@ -8183,6 +8183,15 @@
  ],
  "spectrogram-android": [
   {
+   "d": "2026-12-31T12:17:46Z",
+   "file": "Spectrogram.apk",
+   "notes": "## What's new\n- New: everything the Windows version has.\n- Live: choose Microphone or Phone sound (what other apps are playing). Save the live picture. Touching the picture now shows the level and how many seconds ago, not only the frequency.\n- Image → Sound: Hide in song. The picture is mixed into a song you choose, at the loudness you choose, stretched over the whole song or with the song looped or cut to fit. Choice of sample rate (22.05, 44.1 or 48 kHz).\n- Text → Sound: choice of font, size, bold and italic.\n- Sound → Image: save or share with frequency and time axes and a colour legend, as PNG or JPEG. Edit opens the spectrogram in the editor.\n- New Editor tab: paint and erase on a spectrogram or any picture, with undo, then send it to Image → Sound to hear it.\n- New Batch tab: turn a whole folder of pictures into WAV sounds, or of sounds into spectrogram pictures (axes optional).\n- Updates are checked with SHA-256 before they install.\n\n### Install\nDownload **Spectrogram.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 2539613,
+   "url": "https://github.com/polemarxos/Android-Spectrogram/releases/download/v1.2.0/Spectrogram.apk",
+   "v": "v1.2.0"
+  },
+  {
    "d": "2026-12-15T00:23:41Z",
    "file": "Spectrogram.apk",
    "notes": "## What's new\n- Everything the app saves (recordings, sounds and spectrogram pictures) now goes to Download/Spectrogram instead of Music and Pictures. Files saved before stay where they are.\n\n### Install\nDownload **Spectrogram.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
