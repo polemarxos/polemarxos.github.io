@@ -2315,7 +2315,7 @@
       "repo": "Android-SpookLens",
       "name": "SpookLens",
       "platform": "android",
-      "category": "ai",
+      "category": "tools",
       "badge": "beta",
       "icon": "icons/spooklens.png",
       "tagline": {
