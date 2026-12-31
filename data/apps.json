@@ -3756,6 +3756,56 @@
       }
     },
     {
+      "id": "locked-in",
+      "repo": "Android-Locked-In",
+      "name": "Locked In",
+      "platform": "android",
+      "category": "games",
+      "icon": "icons/locked-in.png",
+      "badge": "beta",
+      "tagline": {
+        "el": "Δωμάτια απόδρασης για δύο, κάθε φορά καινούρια.",
+        "en": "Escape rooms for two, new every time."
+      },
+      "description": {
+        "el": "Escape room για δύο παίκτες. Ο ένας φτιάχνει παιχνίδι, ο άλλος γράφει τον εξαψήφιο κωδικό, και κάθε κινητό δείχνει το μισό δωμάτιο: εσύ έχεις την κλειδαριά, ο άλλος το στοιχείο. Χωρίς να δείχνετε οθόνες, πρέπει να περιγράψετε τι βλέπετε. Με ένα κινητό παίζετε μαζί στην ίδια οθόνη. Τα δωμάτια, οι γρίφοι και η ιστορία βγαίνουν τυχαία. Είναι δοκιμαστική έκδοση, οπότε κάτι μπορεί να μη δουλεύει ακόμα σωστά.",
+        "en": "An escape room for two players. One makes a game, the other types its six-character code, and each phone shows half of the room: you have the lock, your partner has the clue. No peeking, you have to describe what you see. With one phone you play together on the same screen. Rooms, puzzles and story are random. The game is in Greek only. It is a beta, so something may not work right yet."
+      },
+      "features": {
+        "el": [
+          "Για δύο παίκτες, με δύο κινητά ή με ένα",
+          "12 σκηνικά, από μπουντρούμι και υποβρύχιο ως διαστημικό σταθμό",
+          "15 είδη γρίφων: καλώδια, αόρατος λαβύρινθος, Μορς, σύμβολα, ύποπτοι",
+          "Ρεαλιστικά δωμάτια και αληθινές ηχογραφήσεις για ό,τι αγγίζεις",
+          "2, 3 ή 5 δωμάτια και τρεις δυσκολίες",
+          "Υποδείξεις όταν κολλήσετε",
+          "Χωρίς ίντερνετ, λογαριασμό ή διαφημίσεις"
+        ],
+        "en": [
+          "For two players, on two phones or one",
+          "12 places, from a dungeon and a submarine to a space station",
+          "15 kinds of puzzles: wires, an invisible maze, Morse code, runes, suspects",
+          "Realistic rooms and recorded sounds for everything you touch",
+          "2, 3 or 5 rooms and three levels of difficulty",
+          "Hints when you are stuck",
+          "No internet, no account, no ads",
+          "The game is in Greek only"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.jpg",
+        "store/screenshots/2.jpg",
+        "store/screenshots/3.jpg",
+        "store/screenshots/4.jpg",
+        "store/screenshots/5.jpg",
+        "store/screenshots/6.jpg",
+        "store/screenshots/7.jpg"
+      ],
+      "seo": {
+        "en": "Free two-player escape room game for Android, on one or two phones"
+      }
+    },
+    {
       "id": "adbait-web",
       "name": "AdBait Web",
       "platform": "web",
