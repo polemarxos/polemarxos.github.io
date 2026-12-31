@@ -2713,11 +2713,11 @@
  "evolution": [
   {
    "d": "2026-12-31T20:26:42Z",
-   "file": "Evolution-Windows.zip",
+   "file": "Evolution-Setup-0.1.91.exe",
    "notes": "",
    "pre": false,
-   "size": 173751956,
-   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.91/Evolution-Windows.zip",
+   "size": 138890716,
+   "url": "https://github.com/polemarxos/Evolution/releases/download/v0.1.91/Evolution-Setup-0.1.91.exe",
    "v": "v0.1.91"
   },
   {
