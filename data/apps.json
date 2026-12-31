@@ -893,7 +893,6 @@
       "name": "PackTwin",
       "platform": "windows",
       "category": "tools",
-      "badge": "beta",
       "icon": "icons/packtwin.png",
       "tagline": {
         "el": "Κρατάει έναν φάκελο και ένα RAR, ZIP ή 7z ίδια μεταξύ τους.",
