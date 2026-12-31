@@ -630,8 +630,8 @@
   "created": "2026-12-24T00:24:27Z",
   "date": "2026-12-31T16:21:34Z",
   "download": "https://github.com/polemarxos/BandApart/releases/download/1.2.0/BandApart-Setup-1.2.0.exe",
-  "downloads": 23,
-  "downloadsLatest": 0,
+  "downloads": 32,
+  "downloadsLatest": 9,
   "file": "BandApart-Setup-1.2.0.exe",
   "first": "2026-12-25T12:27:47Z",
   "forks": 0,
@@ -654,7 +654,7 @@
   "versions": [
    {
     "d": "2026-12-31T16:21:34Z",
-    "n": 0,
+    "n": 9,
     "v": "1.2.0"
    },
    {
@@ -933,8 +933,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-28T04:03:16Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.7/CineScout-Setup-1.14.7.exe",
-  "downloads": 345,
-  "downloadsLatest": 25,
+  "downloads": 347,
+  "downloadsLatest": 27,
   "file": "CineScout-Setup-1.14.7.exe",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -949,7 +949,7 @@
   "versions": [
    {
     "d": "2026-12-28T04:03:16Z",
-    "n": 25,
+    "n": 27,
     "v": "v1.14.7"
    },
    {
@@ -4519,22 +4519,27 @@
  },
  "packtwin": {
   "created": "2026-12-31T07:27:31Z",
-  "date": "2026-12-31T14:40:16Z",
-  "download": "https://github.com/polemarxos/PackTwin/releases/download/1.2.0/PackTwin-Setup-1.2.0.exe",
+  "date": "2026-12-31T16:34:38Z",
+  "download": "https://github.com/polemarxos/PackTwin/releases/download/1.2.1/PackTwin-Setup-1.2.1.exe",
   "downloads": 32,
-  "downloadsLatest": 11,
-  "file": "PackTwin-Setup-1.2.0.exe",
+  "downloadsLatest": 0,
+  "file": "PackTwin-Setup-1.2.1.exe",
   "first": "2026-12-31T07:39:51Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- One window with one list: every folder and its archive is a line of the list, also when there is only one.\n- Compare always comes first. Below the list you see every file that will be added, updated or deleted, for one line or for several together, and can untick what you don't want. \"Synchronize\" stays off until every ticked line has been compared.\n- Only changes that were shown are made. If something else changes in the meantime, it is left alone and you are told to compare again.\n- New button \"Test\": reads every file inside the ticked archives and tells you if one is damaged. It changes nothing.\n- New lines are compared as soon as you add or change them.\n- Compression and the place inside the archive are now chosen for each line with \"Edit…\". \"Compare the contents too\" is in Settings.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- Much faster for \"solid\" archives (most 7z files, and RAR files made with the solid option). They were compressed again twice, once for the files that go in and once for those that go out. Now it happens once.\n- After synchronizing, only what was compressed now is tested, not the parts that were carried over unchanged. The button \"Test\" or a new setting still tests everything.\n- With \"Compare the contents too\", files are no longer read a second time just before synchronizing.\n- The time shown beforehand now takes solid archives into account, and you are told before synchronizing when an archive is solid.\n\n**About solid archives:** in a solid archive all files are compressed as one piece. It is smaller, but when one file is changed or deleted, everything has to be compressed again, so synchronizing takes about as long as making the archive anew. Only adding new files is quick. For big folders that change often, use a RAR without the solid option or a ZIP: there only the changes are written.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/PackTwin/releases/tag/1.2.0",
+  "releaseUrl": "https://github.com/polemarxos/PackTwin/releases/tag/1.2.1",
   "screenshots": [],
-  "size": 44251757,
+  "size": 44254571,
   "stars": 0,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "versions": [
+   {
+    "d": "2026-12-31T16:34:38Z",
+    "n": 0,
+    "v": "1.2.1"
+   },
    {
     "d": "2026-12-31T14:40:16Z",
     "n": 11,
@@ -4898,8 +4903,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-31T12:21:11Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.18.18/SandBarons-Windows.zip",
-  "downloads": 34,
-  "downloadsLatest": 3,
+  "downloads": 35,
+  "downloadsLatest": 4,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4923,7 +4928,7 @@
   "versions": [
    {
     "d": "2026-12-31T12:21:11Z",
-    "n": 3,
+    "n": 4,
     "v": "v0.18.18"
    },
    {
@@ -5051,8 +5056,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2026-12-31T16:18:34Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.14.34/ScorchedMandate-Windows.zip",
-  "downloads": 29,
-  "downloadsLatest": 0,
+  "downloads": 31,
+  "downloadsLatest": 2,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -5076,7 +5081,7 @@
   "versions": [
    {
     "d": "2026-12-31T16:18:34Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.14.34"
    },
    {

@@ -6965,6 +6965,15 @@
  ],
  "packtwin": [
   {
+   "d": "2026-12-31T16:34:38Z",
+   "file": "PackTwin-Setup-1.2.1.exe",
+   "notes": "- Much faster for \"solid\" archives (most 7z files, and RAR files made with the solid option). They were compressed again twice, once for the files that go in and once for those that go out. Now it happens once.\n- After synchronizing, only what was compressed now is tested, not the parts that were carried over unchanged. The button \"Test\" or a new setting still tests everything.\n- With \"Compare the contents too\", files are no longer read a second time just before synchronizing.\n- The time shown beforehand now takes solid archives into account, and you are told before synchronizing when an archive is solid.\n\n**About solid archives:** in a solid archive all files are compressed as one piece. It is smaller, but when one file is changed or deleted, everything has to be compressed again, so synchronizing takes about as long as making the archive anew. Only adding new files is quick. For big folders that change often, use a RAR without the solid option or a ZIP: there only the changes are written.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 44254571,
+   "url": "https://github.com/polemarxos/PackTwin/releases/download/1.2.1/PackTwin-Setup-1.2.1.exe",
+   "v": "1.2.1"
+  },
+  {
    "d": "2026-12-31T14:40:16Z",
    "file": "PackTwin-Setup-1.2.0.exe",
    "notes": "- One window with one list: every folder and its archive is a line of the list, also when there is only one.\n- Compare always comes first. Below the list you see every file that will be added, updated or deleted, for one line or for several together, and can untick what you don't want. \"Synchronize\" stays off until every ticked line has been compared.\n- Only changes that were shown are made. If something else changes in the meantime, it is left alone and you are told to compare again.\n- New button \"Test\": reads every file inside the ticked archives and tells you if one is damaged. It changes nothing.\n- New lines are compared as soon as you add or change them.\n- Compression and the place inside the archive are now chosen for each line with \"Edit…\". \"Compare the contents too\" is in Settings.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
