@@ -65,7 +65,7 @@
   ]
  },
  "aigialos": {
-  "screenshots": []
+  "gone": true
  },
  "android-wifiwatch": {
   "created": "2026-12-20T15:50:07Z",
@@ -3517,7 +3517,7 @@
   ]
  },
  "locked-in": {
-  "screenshots": []
+  "gone": true
  },
  "meadow-snake": {
   "created": "2026-11-29T05:45:07Z",
@@ -5898,7 +5898,7 @@
   ]
  },
  "spooklens": {
-  "screenshots": []
+  "gone": true
  },
  "subtitle-machine": {
   "created": "2026-05-29T15:14:53Z",
