@@ -3559,8 +3559,8 @@
   "created": "2026-12-31T13:16:38Z",
   "date": "2026-12-31T14:31:34Z",
   "download": "https://github.com/polemarxos/Android-Locked-In/releases/download/v0.5.0-beta/LockedIn.apk",
-  "downloads": 3,
-  "downloadsLatest": 3,
+  "downloads": 4,
+  "downloadsLatest": 4,
   "file": "LockedIn.apk",
   "first": "2026-12-31T14:31:34Z",
   "forks": 0,
@@ -3584,7 +3584,7 @@
   "versions": [
    {
     "d": "2026-12-31T14:31:34Z",
-    "n": 3,
+    "n": 4,
     "v": "v0.5.0-beta"
    }
   ]
@@ -4591,8 +4591,8 @@
   "created": "2026-12-31T07:27:31Z",
   "date": "2026-12-31T14:40:16Z",
   "download": "https://github.com/polemarxos/PackTwin/releases/download/1.2.0/PackTwin-Setup-1.2.0.exe",
-  "downloads": 21,
-  "downloadsLatest": 0,
+  "downloads": 29,
+  "downloadsLatest": 8,
   "file": "PackTwin-Setup-1.2.0.exe",
   "first": "2026-12-31T07:39:51Z",
   "forks": 0,
@@ -4607,7 +4607,7 @@
   "versions": [
    {
     "d": "2026-12-31T14:40:16Z",
-    "n": 0,
+    "n": 8,
     "v": "1.2.0"
    },
    {
@@ -4968,8 +4968,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-31T12:21:11Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.18.18/SandBarons-Windows.zip",
-  "downloads": 33,
-  "downloadsLatest": 2,
+  "downloads": 34,
+  "downloadsLatest": 3,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4993,7 +4993,7 @@
   "versions": [
    {
     "d": "2026-12-31T12:21:11Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.18.18"
    },
    {
@@ -5959,18 +5959,18 @@
  },
  "spooklens": {
   "created": "2026-12-31T06:18:56Z",
-  "date": "2026-12-31T10:06:06Z",
-  "download": "https://github.com/polemarxos/Android-SpookLens/releases/download/v1.2.0/SpookLens.apk",
+  "date": "2026-12-31T15:18:17Z",
+  "download": "https://github.com/polemarxos/Android-SpookLens/releases/download/v1.3.0/SpookLens.apk",
   "downloads": 9,
-  "downloadsLatest": 4,
+  "downloadsLatest": 0,
   "file": "SpookLens.apk",
   "first": "2026-12-31T07:33:21Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n\n- Videos: record as usual, and the ghost shows up for a few seconds in the finished video. It stays in its place while the camera moves, and people hide it\n- Real look: skin, cloth, hair and eyes in colour, lit by the light of the place, as sharp and as grainy as what stands around them, with a shadow on the floor\n- See-through ghosts are still there: choose it under “What it looks like”\n- Haunts videos from the gallery too, and shows them with and without the ghost\n\nThis is a beta: the app is still being tested, so some things may not work right.\n\nNeeds Android 10 or newer.",
+  "notes": "## What's new\n\n- All sixteen ghosts are new and look like photos of real people and things. They were made with an AI image model; nobody in them exists\n- Softer contrast and better light, so that they fit into bright photos too\n- A face no longer floats in an empty room: it hides behind somebody or looks in from the lower edge of the photo\n\nThis is a beta: the app is still being tested, so some things may not work right.\n\nNeeds Android 10 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/Android-SpookLens/releases/tag/v1.2.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-SpookLens/releases/tag/v1.3.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -5978,10 +5978,15 @@
    "store/screenshots/4.png",
    "store/screenshots/5.png"
   ],
-  "size": 39999226,
+  "size": 40810942,
   "stars": 0,
-  "version": "v1.2.0",
+  "version": "v1.3.0",
   "versions": [
+   {
+    "d": "2026-12-31T15:18:17Z",
+    "n": 0,
+    "v": "v1.3.0"
+   },
    {
     "d": "2026-12-31T10:06:06Z",
     "n": 4,

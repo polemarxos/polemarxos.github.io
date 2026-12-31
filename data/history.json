@@ -8713,6 +8713,15 @@
  ],
  "spooklens": [
   {
+   "d": "2026-12-31T15:18:17Z",
+   "file": "SpookLens.apk",
+   "notes": "## What's new\n\n- All sixteen ghosts are new and look like photos of real people and things. They were made with an AI image model; nobody in them exists\n- Softer contrast and better light, so that they fit into bright photos too\n- A face no longer floats in an empty room: it hides behind somebody or looks in from the lower edge of the photo\n\nThis is a beta: the app is still being tested, so some things may not work right.\n\nNeeds Android 10 or newer.",
+   "pre": true,
+   "size": 40810942,
+   "url": "https://github.com/polemarxos/Android-SpookLens/releases/download/v1.3.0/SpookLens.apk",
+   "v": "v1.3.0"
+  },
+  {
    "d": "2026-12-31T10:06:06Z",
    "file": "SpookLens.apk",
    "notes": "## What's new\n\n- Videos: record as usual, and the ghost shows up for a few seconds in the finished video. It stays in its place while the camera moves, and people hide it\n- Real look: skin, cloth, hair and eyes in colour, lit by the light of the place, as sharp and as grainy as what stands around them, with a shadow on the floor\n- See-through ghosts are still there: choose it under “What it looks like”\n- Haunts videos from the gallery too, and shows them with and without the ghost\n\nThis is a beta: the app is still being tested, so some things may not work right.\n\nNeeds Android 10 or newer.",
