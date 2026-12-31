@@ -6934,6 +6934,26 @@
    "v": "1.1.0"
   }
  ],
+ "oracle-server-dashboard-android": [
+  {
+   "d": "2026-12-31T07:23:05Z",
+   "file": "OracleServerDashboard.apk",
+   "notes": "## What's new\n\n- With the notifications switched off, nothing at all runs once you leave the app: the connection of the terminal and the add-ons closes at once too. It stays only while you pick a file for them.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4417380,
+   "url": "https://github.com/polemarxos/Android-Oracle-Dashboard/releases/download/v1.2.2/OracleServerDashboard.apk",
+   "v": "v1.2.2"
+  },
+  {
+   "d": "2026-12-31T07:19:59Z",
+   "file": "OracleServerDashboard.apk",
+   "notes": "## What's new\n\n- New versions come from the app's own repository.\n- Add-ons look for new versions by themselves when the app opens; a dot on the Add-ons tab shows when there is one.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 4401000,
+   "url": "https://github.com/polemarxos/Android-Oracle-Dashboard/releases/download/v1.2.1/OracleServerDashboard.apk",
+   "v": "v1.2.1"
+  }
+ ],
  "parkpin": [
   {
    "d": "2026-12-19T13:00:08Z",

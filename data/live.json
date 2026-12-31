@@ -4467,6 +4467,44 @@
    }
   ]
  },
+ "oracle-server-dashboard-android": {
+  "created": "2026-12-31T06:42:55Z",
+  "date": "2026-12-31T07:23:05Z",
+  "download": "https://github.com/polemarxos/Android-Oracle-Dashboard/releases/download/v1.2.2/OracleServerDashboard.apk",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "OracleServerDashboard.apk",
+  "first": "2026-12-31T07:19:59Z",
+  "forks": 0,
+  "issues": 0,
+  "minSdk": 29,
+  "notes": "## What's new\n\n- With the notifications switched off, nothing at all runs once you leave the app: the connection of the terminal and the add-ons closes at once too. It stays only while you pick a file for them.\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-Oracle-Dashboard/releases/tag/v1.2.2",
+  "screenshots": [
+   "docs/screenshots/1.png",
+   "docs/screenshots/2.png",
+   "docs/screenshots/3.png",
+   "docs/screenshots/4.png",
+   "docs/screenshots/5.png",
+   "docs/screenshots/6.png"
+  ],
+  "size": 4417380,
+  "stars": 0,
+  "version": "v1.2.2",
+  "versions": [
+   {
+    "d": "2026-12-31T07:23:05Z",
+    "n": 0,
+    "v": "v1.2.2"
+   },
+   {
+    "d": "2026-12-31T07:19:59Z",
+    "n": 0,
+    "v": "v1.2.1"
+   }
+  ]
+ },
  "parkpin": {
   "created": "2026-12-15T19:32:53Z",
   "date": "2026-12-19T13:00:08Z",
@@ -4813,8 +4851,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-31T05:44:27Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.17.17/SandBarons-Windows.zip",
-  "downloads": 30,
-  "downloadsLatest": 0,
+  "downloads": 31,
+  "downloadsLatest": 1,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4838,7 +4876,7 @@
   "versions": [
    {
     "d": "2026-12-31T05:44:27Z",
-    "n": 0,
+    "n": 1,
     "v": "v0.17.17"
    },
    {
@@ -4961,8 +4999,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2026-12-31T05:48:17Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.12.24/ScorchedMandate-Windows.zip",
-  "downloads": 23,
-  "downloadsLatest": 0,
+  "downloads": 25,
+  "downloadsLatest": 2,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -4986,7 +5024,7 @@
   "versions": [
    {
     "d": "2026-12-31T05:48:17Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.12.24"
    },
    {
@@ -5433,8 +5471,8 @@
   "created": "2026-12-14T23:19:02Z",
   "date": "2026-12-15T00:23:41Z",
   "download": "https://github.com/polemarxos/Android-Spectrogram/releases/download/v1.1.0/Spectrogram.apk",
-  "downloads": 13,
-  "downloadsLatest": 5,
+  "downloads": 14,
+  "downloadsLatest": 6,
   "file": "Spectrogram.apk",
   "first": "2026-12-14T23:49:11Z",
   "forks": 0,
@@ -5454,7 +5492,7 @@
   "versions": [
    {
     "d": "2026-12-15T00:23:41Z",
-    "n": 5,
+    "n": 6,
     "v": "v1.1.0"
    },
    {
