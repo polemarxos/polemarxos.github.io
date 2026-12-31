@@ -630,8 +630,8 @@
   "created": "2026-12-24T00:24:27Z",
   "date": "2026-12-31T16:21:34Z",
   "download": "https://github.com/polemarxos/BandApart/releases/download/1.2.0/BandApart-Setup-1.2.0.exe",
-  "downloads": 32,
-  "downloadsLatest": 9,
+  "downloads": 35,
+  "downloadsLatest": 12,
   "file": "BandApart-Setup-1.2.0.exe",
   "first": "2026-12-25T12:27:47Z",
   "forks": 0,
@@ -654,7 +654,7 @@
   "versions": [
    {
     "d": "2026-12-31T16:21:34Z",
-    "n": 9,
+    "n": 12,
     "v": "1.2.0"
    },
    {
@@ -2460,8 +2460,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2026-12-30T16:55:29Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.17.1/GyrosOfTheWorld.apk",
-  "downloads": 234,
-  "downloadsLatest": 4,
+  "downloads": 235,
+  "downloadsLatest": 5,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2486,7 +2486,7 @@
   "versions": [
    {
     "d": "2026-12-30T16:55:29Z",
-    "n": 4,
+    "n": 5,
     "v": "v1.17.1"
    },
    {
@@ -4521,8 +4521,8 @@
   "created": "2026-12-31T07:27:31Z",
   "date": "2026-12-31T16:34:38Z",
   "download": "https://github.com/polemarxos/PackTwin/releases/download/1.2.1/PackTwin-Setup-1.2.1.exe",
-  "downloads": 40,
-  "downloadsLatest": 8,
+  "downloads": 43,
+  "downloadsLatest": 11,
   "file": "PackTwin-Setup-1.2.1.exe",
   "first": "2026-12-31T07:39:51Z",
   "forks": 0,
@@ -4537,7 +4537,7 @@
   "versions": [
    {
     "d": "2026-12-31T16:34:38Z",
-    "n": 8,
+    "n": 11,
     "v": "1.2.1"
    },
    {
@@ -5056,8 +5056,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2026-12-31T16:18:34Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.14.34/ScorchedMandate-Windows.zip",
-  "downloads": 31,
-  "downloadsLatest": 2,
+  "downloads": 33,
+  "downloadsLatest": 4,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -5081,7 +5081,7 @@
   "versions": [
    {
     "d": "2026-12-31T16:18:34Z",
-    "n": 2,
+    "n": 4,
     "v": "v0.14.34"
    },
    {
@@ -6042,8 +6042,8 @@
   "created": "2026-12-31T16:36:07Z",
   "date": "2026-12-31T17:29:54Z",
   "download": "https://github.com/polemarxos/Android-Talk-or-Boom/releases/download/v0.4.0-beta/Talk-or-Boom.apk",
-  "downloads": 0,
-  "downloadsLatest": 0,
+  "downloads": 4,
+  "downloadsLatest": 4,
   "file": "Talk-or-Boom.apk",
   "first": "2026-12-31T17:29:54Z",
   "forks": 0,
@@ -6066,7 +6066,7 @@
   "versions": [
    {
     "d": "2026-12-31T17:29:54Z",
-    "n": 0,
+    "n": 4,
     "v": "v0.4.0-beta"
    }
   ]
