@@ -4762,6 +4762,17 @@
    "v": "v0.1.0-build1"
   }
  ],
+ "horizontag": [
+  {
+   "d": "2026-12-31T07:36:14Z",
+   "file": "HorizonTag.apk",
+   "notes": "## What's new\n\n- Hold up the phone and see the names of mountains, islands and villages, with their distance and height\n- Only what is really in sight: it knows the terrain and the curve of the Earth\n- Greece and Cyprus are inside and work without internet\n- 41 downloads for the rest of Europe, each needed only once\n- See the view from any other spot, on a drawn landscape\n- Search a place and turn until you see it, photos with the names on them, zoom\n- The app updates itself\n\n### Install\nDownload **HorizonTag.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 16266375,
+   "url": "https://github.com/polemarxos/Android-HorizonTag/releases/download/v1.0.0/HorizonTag.apk",
+   "v": "v1.0.0"
+  }
+ ],
  "i-am-the-monster": [
   {
    "d": "2026-12-29T11:59:38Z",
