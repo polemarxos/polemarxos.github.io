@@ -5907,8 +5907,8 @@
   "created": "2026-12-31T06:18:56Z",
   "date": "2026-12-31T10:06:06Z",
   "download": "https://github.com/polemarxos/Android-SpookLens/releases/download/v1.2.0/SpookLens.apk",
-  "downloads": 5,
-  "downloadsLatest": 0,
+  "downloads": 9,
+  "downloadsLatest": 4,
   "file": "SpookLens.apk",
   "first": "2026-12-31T07:33:21Z",
   "forks": 0,
@@ -5930,7 +5930,7 @@
   "versions": [
    {
     "d": "2026-12-31T10:06:06Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.2.0"
    },
    {
