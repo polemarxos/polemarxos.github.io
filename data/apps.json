@@ -3781,7 +3781,8 @@
           "Ρεαλιστικά δωμάτια και αληθινές ηχογραφήσεις για ό,τι αγγίζεις",
           "2, 3 ή 5 δωμάτια και τρεις δυσκολίες",
           "Υποδείξεις όταν κολλήσετε",
-          "Χωρίς ίντερνετ, λογαριασμό ή διαφημίσεις"
+          "Παίζεται χωρίς ίντερνετ και ενημερώνεται μόνο του",
+          "Χωρίς λογαριασμό και χωρίς διαφημίσεις"
         ],
         "en": [
           "For two players, on two phones or one",
@@ -3790,7 +3791,8 @@
           "Realistic rooms and recorded sounds for everything you touch",
           "2, 3 or 5 rooms and three levels of difficulty",
           "Hints when you are stuck",
-          "No internet, no account, no ads",
+          "Plays offline and updates itself",
+          "No account, no ads",
           "The game is in Greek only"
         ]
       },
@@ -3805,7 +3807,8 @@
       ],
       "seo": {
         "en": "Free two-player escape room game for Android, on one or two phones"
-      }
+      },
+      "self_update": true
     },
     {
       "id": "adbait-web",
