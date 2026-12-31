@@ -1091,6 +1091,15 @@
  ],
  "bandapart": [
   {
+   "d": "2026-12-31T18:41:32Z",
+   "file": "BandApart-Setup-1.2.1.exe",
+   "notes": "- Fixed: wrong separation on graphics cards. DirectML calculated one step of the networks wrongly, in every version so far. The loudest sign was \"Strings\" and \"Other\" full of distortion, but vocals, guitar, piano and the rest were affected too. Splitting with the processor was always right.\n  - Songs that you split on a graphics card stay as they are. To get the better result: open the song, **Tools**, **Split this song again**. It comes in as a new song, and the old one stays until you delete it.\n\n---\n\n**Download:** `BandApart-Setup-<version>.exe` (installer, recommended) or `BandApart-win-x64.zip` - unzip and run `BandApart.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 45846526,
+   "url": "https://github.com/polemarxos/BandApart/releases/download/1.2.1/BandApart-Setup-1.2.1.exe",
+   "v": "1.2.1"
+  },
+  {
    "d": "2026-12-31T16:21:34Z",
    "file": "BandApart-Setup-1.2.0.exe",
    "notes": "- \"Other instruments\" is split too, by itself. After the separation BandApart listens to what is left, finds out which instruments play there and gives each its own track: strings, saxophone, trumpet, brass, flute, clarinet, accordion, harmonica, banjo, harp and synthesizer, up to four in a song. What it does not know stays in \"Other\".\n  - It happens with every new song on a computer with a graphics card (6 GB or more). For a song in the library: **Tools**, **Split the other instruments**. You can turn it off in the settings, and undo it for a song.\n  - The first time it downloads a small model for each instrument, about 850 MB together.\n\n---\n\n**Download:** `BandApart-Setup-<version>.exe` (installer, recommended) or `BandApart-win-x64.zip` - unzip and run `BandApart.exe` (standalone, no .NET needed, Windows 10/11 x64).",
