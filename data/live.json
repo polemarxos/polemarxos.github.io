@@ -3557,9 +3557,18 @@
  },
  "locked-in": {
   "created": "2026-12-31T13:16:38Z",
+  "date": "2026-12-31T14:31:34Z",
+  "download": "https://github.com/polemarxos/Android-Locked-In/releases/download/v0.5.0-beta/LockedIn.apk",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "LockedIn.apk",
+  "first": "2026-12-31T14:31:34Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
+  "notes": "A beta of Locked In, an escape room for two on Android.\n\n**New in 0.5.0**\n\n- The game updates itself: it checks at the start and shows what is new\n- If the two phones would make different rooms, the code is refused, with a message that both need the same version\n\nThe game is in Greek. It is a beta, so something may not work right yet.\n\nInstall `LockedIn.apk` on Android 10 or newer. Both phones need the same version.",
+  "prerelease": true,
+  "releaseUrl": "https://github.com/polemarxos/Android-Locked-In/releases/tag/v0.5.0-beta",
   "screenshots": [
    "store/screenshots/1.jpg",
    "store/screenshots/2.jpg",
@@ -3569,7 +3578,16 @@
    "store/screenshots/6.jpg",
    "store/screenshots/7.jpg"
   ],
-  "stars": 0
+  "size": 16288491,
+  "stars": 0,
+  "version": "v0.5.0-beta",
+  "versions": [
+   {
+    "d": "2026-12-31T14:31:34Z",
+    "n": 0,
+    "v": "v0.5.0-beta"
+   }
+  ]
  },
  "meadow-snake": {
   "created": "2026-11-29T05:45:07Z",
@@ -4573,8 +4591,8 @@
   "created": "2026-12-31T07:27:31Z",
   "date": "2026-12-31T13:52:01Z",
   "download": "https://github.com/polemarxos/PackTwin/releases/download/1.1.0/PackTwin-Setup-1.1.0.exe",
-  "downloads": 19,
-  "downloadsLatest": 6,
+  "downloads": 21,
+  "downloadsLatest": 8,
   "file": "PackTwin-Setup-1.1.0.exe",
   "first": "2026-12-31T07:39:51Z",
   "forks": 0,
@@ -4589,7 +4607,7 @@
   "versions": [
    {
     "d": "2026-12-31T13:52:01Z",
-    "n": 6,
+    "n": 8,
     "v": "1.1.0"
    },
    {

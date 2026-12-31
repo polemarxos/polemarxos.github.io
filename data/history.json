@@ -5638,6 +5638,17 @@
    "v": "engines-cuda13"
   }
  ],
+ "locked-in": [
+  {
+   "d": "2026-12-31T14:31:34Z",
+   "file": "LockedIn.apk",
+   "notes": "A beta of Locked In, an escape room for two on Android.\n\n**New in 0.5.0**\n\n- The game updates itself: it checks at the start and shows what is new\n- If the two phones would make different rooms, the code is refused, with a message that both need the same version\n\nThe game is in Greek. It is a beta, so something may not work right yet.\n\nInstall `LockedIn.apk` on Android 10 or newer. Both phones need the same version.",
+   "pre": true,
+   "size": 16288491,
+   "url": "https://github.com/polemarxos/Android-Locked-In/releases/download/v0.5.0-beta/LockedIn.apk",
+   "v": "v0.5.0-beta"
+  }
+ ],
  "meadow-snake": [
   {
    "d": "2026-12-21T00:54:39Z",
