@@ -1007,6 +1007,8 @@ def main():
     global CFG_OWNER
     global HISTORY
     cfg, live = load()
+    # apps whose repo was deleted or made private are left out everywhere
+    cfg["apps"] = [a for a in cfg["apps"] if not (live.get(a["id"]) or {}).get("gone")]
     CFG_OWNER = cfg["owner"]
     try:
         with open(os.path.join(ROOT, "data", "history.json"), encoding="utf-8") as f:

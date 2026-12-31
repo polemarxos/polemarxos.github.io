@@ -234,7 +234,10 @@ def main():
             continue
         repo = app["repo"]
         info = {}
-        meta = api(f"/repos/{owner}/{repo}") or {}
+        meta = api(f"/repos/{owner}/{repo}")
+        if meta is None:  # the repo was deleted (or made private): the site drops the app
+            out[app["id"]] = {"gone": True}
+            continue
         for k_api, k_out in (("stargazers_count", "stars"), ("forks_count", "forks"), ("open_issues_count", "issues")):
             if k_api in meta:
                 info[k_out] = meta[k_api]
