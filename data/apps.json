@@ -1630,18 +1630,18 @@
         ]
       },
       "screenshots": [
+        "docs/screenshots/01-buggy.jpg",
         "docs/screenshots/02-factory.jpg",
-        "docs/screenshots/16-buggy.jpg",
-        "docs/screenshots/17-worm.jpg",
-        "docs/screenshots/01-tracks.jpg",
-        "docs/screenshots/18-behind.jpg",
+        "docs/screenshots/03-worm.jpg",
+        "docs/screenshots/04-tracks.jpg",
+        "docs/screenshots/05-behind.jpg",
         "docs/screenshots/06-evening.jpg",
+        "docs/screenshots/07-bulldozer.jpg",
+        "docs/screenshots/08-fresco.jpg",
         "docs/screenshots/09-giant-storm.jpg",
-        "docs/screenshots/19-bulldozer.jpg",
-        "docs/screenshots/07-train.jpg",
-        "docs/screenshots/20-fresco.jpg",
+        "docs/screenshots/10-train.jpg",
         "docs/screenshots/11-lost-ship.jpg",
-        "docs/screenshots/15-oasis.jpg"
+        "docs/screenshots/12-oasis.jpg"
       ],
       "platform": "windows",
       "requires": {
