@@ -1789,16 +1789,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-30T17:56:54Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.88/Evolution-Setup-0.1.88.exe",
-  "downloads": 182,
-  "downloadsLatest": 5,
-  "file": "Evolution-Setup-0.1.88.exe",
+  "date": "2026-12-31T02:26:31Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.89/Evolution-Setup-0.1.89.exe",
+  "downloads": 183,
+  "downloadsLatest": 1,
+  "file": "Evolution-Setup-0.1.89.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.88",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.89",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1809,10 +1809,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138856074,
+  "size": 138875556,
   "stars": 0,
-  "version": "v0.1.88",
+  "version": "v0.1.89",
   "versions": [
+   {
+    "d": "2026-12-31T02:26:31Z",
+    "n": 1,
+    "v": "v0.1.89"
+   },
    {
     "d": "2026-12-30T17:56:54Z",
     "n": 5,
@@ -2007,11 +2012,6 @@
     "d": "2026-12-15T13:44:43Z",
     "n": 1,
     "v": "v0.1.50"
-   },
-   {
-    "d": "2026-12-15T08:34:01Z",
-    "n": 1,
-    "v": "v0.1.49"
    }
   ]
  },
