@@ -6994,6 +6994,15 @@
  ],
  "packtwin": [
   {
+   "d": "2026-12-31T13:52:01Z",
+   "file": "PackTwin-Setup-1.1.0.exe",
+   "notes": "- New: a list of archives. Add as many folders with their archives as you like, compare them all and synchronize them all in one go. Each line has its own direction, and one that fails doesn't stop the rest.\n- Faster with big archives: the copy at the start is gone on normal Windows (NTFS) drives, and less free space is needed. Your archive still stays untouched until the new one is ready and tested. USB sticks with FAT or exFAT and some network drives still need the copy.\n- After \"Stop\", no temporary file of WinRAR is left behind.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 44254383,
+   "url": "https://github.com/polemarxos/PackTwin/releases/download/1.1.0/PackTwin-Setup-1.1.0.exe",
+   "v": "1.1.0"
+  },
+  {
    "d": "2026-12-31T07:39:51Z",
    "file": "PackTwin-Setup-1.0.0.exe",
    "notes": "- First version: compares a folder with a RAR, ZIP or 7z file and brings one side up to date with the other, in either direction.\n- Makes the archive if it does not exist yet.\n- Works on a copy, tests it, and only then replaces the old one, which goes to the Recycle Bin.\n- Portable: 7-Zip, and WinRAR's Rar.exe if you have no WinRAR, are downloaded to the `tools` folder when they are needed.\n- Keeps the compression level of the archive, or uses the one you choose. In a ZIP the level is written in its comment.\n- \"Compress everything again\" packs the whole archive from the start with another level.\n- One progress bar for the whole job, with the time left.\n- Password-protected archives, Greek and English, updates itself.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",

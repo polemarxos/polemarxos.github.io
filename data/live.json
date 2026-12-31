@@ -1791,8 +1791,8 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2026-12-31T12:30:37Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.90/Evolution-Setup-0.1.90.exe",
-  "downloads": 187,
-  "downloadsLatest": 2,
+  "downloads": 190,
+  "downloadsLatest": 5,
   "file": "Evolution-Setup-0.1.90.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
@@ -1815,7 +1815,7 @@
   "versions": [
    {
     "d": "2026-12-31T12:30:37Z",
-    "n": 2,
+    "n": 5,
     "v": "v0.1.90"
    },
    {
@@ -2913,8 +2913,8 @@
   "created": "2026-12-31T06:13:31Z",
   "date": "2026-12-31T09:13:35Z",
   "download": "https://github.com/polemarxos/Android-HorizonTag/releases/download/v1.1.0/HorizonTag.apk",
-  "downloads": 15,
-  "downloadsLatest": 7,
+  "downloads": 20,
+  "downloadsLatest": 12,
   "file": "HorizonTag.apk",
   "first": "2026-12-31T07:36:14Z",
   "forks": 0,
@@ -2937,7 +2937,7 @@
   "versions": [
    {
     "d": "2026-12-31T09:13:35Z",
-    "n": 7,
+    "n": 12,
     "v": "v1.1.0"
    },
    {
@@ -3555,6 +3555,22 @@
    }
   ]
  },
+ "locked-in": {
+  "created": "2026-12-31T13:16:38Z",
+  "forks": 0,
+  "issues": 0,
+  "minSdk": 29,
+  "screenshots": [
+   "store/screenshots/1.jpg",
+   "store/screenshots/2.jpg",
+   "store/screenshots/3.jpg",
+   "store/screenshots/4.jpg",
+   "store/screenshots/5.jpg",
+   "store/screenshots/6.jpg",
+   "store/screenshots/7.jpg"
+  ],
+  "stars": 0
+ },
  "meadow-snake": {
   "created": "2026-11-29T05:45:07Z",
   "date": "2026-12-21T00:54:39Z",
@@ -3788,8 +3804,8 @@
   "created": "2026-12-12T23:01:20Z",
   "date": "2026-12-31T09:47:41Z",
   "download": "https://github.com/polemarxos/Android-Media-Downloader/releases/download/v1.9.0/MediaDownloader.apk",
-  "downloads": 272,
-  "downloadsLatest": 7,
+  "downloads": 277,
+  "downloadsLatest": 12,
   "file": "MediaDownloader.apk",
   "first": "2026-12-12T23:28:25Z",
   "forks": 0,
@@ -3811,7 +3827,7 @@
   "versions": [
    {
     "d": "2026-12-31T09:47:41Z",
-    "n": 7,
+    "n": 12,
     "v": "v1.9.0"
    },
    {
@@ -4519,8 +4535,8 @@
   "created": "2026-12-31T06:42:55Z",
   "date": "2026-12-31T07:23:05Z",
   "download": "https://github.com/polemarxos/Android-Oracle-Dashboard/releases/download/v1.2.2/OracleServerDashboard.apk",
-  "downloads": 6,
-  "downloadsLatest": 4,
+  "downloads": 8,
+  "downloadsLatest": 6,
   "file": "OracleServerDashboard.apk",
   "first": "2026-12-31T07:19:59Z",
   "forks": 0,
@@ -4543,7 +4559,7 @@
   "versions": [
    {
     "d": "2026-12-31T07:23:05Z",
-    "n": 4,
+    "n": 6,
     "v": "v1.2.2"
    },
    {
@@ -4555,25 +4571,30 @@
  },
  "packtwin": {
   "created": "2026-12-31T07:27:31Z",
-  "date": "2026-12-31T07:39:51Z",
-  "download": "https://github.com/polemarxos/PackTwin/releases/download/1.0.0/PackTwin-Setup-1.0.0.exe",
-  "downloads": 6,
-  "downloadsLatest": 6,
-  "file": "PackTwin-Setup-1.0.0.exe",
+  "date": "2026-12-31T13:52:01Z",
+  "download": "https://github.com/polemarxos/PackTwin/releases/download/1.1.0/PackTwin-Setup-1.1.0.exe",
+  "downloads": 13,
+  "downloadsLatest": 0,
+  "file": "PackTwin-Setup-1.1.0.exe",
   "first": "2026-12-31T07:39:51Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- First version: compares a folder with a RAR, ZIP or 7z file and brings one side up to date with the other, in either direction.\n- Makes the archive if it does not exist yet.\n- Works on a copy, tests it, and only then replaces the old one, which goes to the Recycle Bin.\n- Portable: 7-Zip, and WinRAR's Rar.exe if you have no WinRAR, are downloaded to the `tools` folder when they are needed.\n- Keeps the compression level of the archive, or uses the one you choose. In a ZIP the level is written in its comment.\n- \"Compress everything again\" packs the whole archive from the start with another level.\n- One progress bar for the whole job, with the time left.\n- Password-protected archives, Greek and English, updates itself.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- New: a list of archives. Add as many folders with their archives as you like, compare them all and synchronize them all in one go. Each line has its own direction, and one that fails doesn't stop the rest.\n- Faster with big archives: the copy at the start is gone on normal Windows (NTFS) drives, and less free space is needed. Your archive still stays untouched until the new one is ready and tested. USB sticks with FAT or exFAT and some network drives still need the copy.\n- After \"Stop\", no temporary file of WinRAR is left behind.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/PackTwin/releases/tag/1.0.0",
+  "releaseUrl": "https://github.com/polemarxos/PackTwin/releases/tag/1.1.0",
   "screenshots": [],
-  "size": 44238038,
+  "size": 44254383,
   "stars": 0,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "versions": [
    {
+    "d": "2026-12-31T13:52:01Z",
+    "n": 0,
+    "v": "1.1.0"
+   },
+   {
     "d": "2026-12-31T07:39:51Z",
-    "n": 6,
+    "n": 13,
     "v": "1.0.0"
    }
   ]
@@ -4924,8 +4945,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-31T12:21:11Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.18.18/SandBarons-Windows.zip",
-  "downloads": 32,
-  "downloadsLatest": 1,
+  "downloads": 33,
+  "downloadsLatest": 2,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4949,7 +4970,7 @@
   "versions": [
    {
     "d": "2026-12-31T12:21:11Z",
-    "n": 1,
+    "n": 2,
     "v": "v0.18.18"
    },
    {
@@ -5077,8 +5098,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2026-12-31T09:36:00Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.13.29/ScorchedMandate-Windows.zip",
-  "downloads": 27,
-  "downloadsLatest": 2,
+  "downloads": 29,
+  "downloadsLatest": 4,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -5102,7 +5123,7 @@
   "versions": [
    {
     "d": "2026-12-31T09:36:00Z",
-    "n": 2,
+    "n": 4,
     "v": "v0.13.29"
    },
    {
@@ -5295,8 +5316,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-23T23:31:16Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.5/SimpleFirewall-Setup-2.14.5.exe",
-  "downloads": 311,
-  "downloadsLatest": 31,
+  "downloads": 313,
+  "downloadsLatest": 33,
   "file": "SimpleFirewall-Setup-2.14.5.exe",
   "first": "2026-12-09T12:30:42Z",
   "forks": 0,
@@ -5316,7 +5337,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:31:16Z",
-    "n": 31,
+    "n": 33,
     "v": "2.14.5"
    },
    {
@@ -5554,8 +5575,8 @@
   "created": "2026-12-14T23:19:02Z",
   "date": "2026-12-31T12:17:46Z",
   "download": "https://github.com/polemarxos/Android-Spectrogram/releases/download/v1.2.0/Spectrogram.apk",
-  "downloads": 19,
-  "downloadsLatest": 4,
+  "downloads": 21,
+  "downloadsLatest": 6,
   "file": "Spectrogram.apk",
   "first": "2026-12-14T23:49:11Z",
   "forks": 0,
@@ -5575,7 +5596,7 @@
   "versions": [
    {
     "d": "2026-12-31T12:17:46Z",
-    "n": 4,
+    "n": 6,
     "v": "v1.2.0"
    },
    {
