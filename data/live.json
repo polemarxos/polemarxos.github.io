@@ -2913,8 +2913,8 @@
   "created": "2026-12-31T06:13:31Z",
   "date": "2026-12-31T07:36:14Z",
   "download": "https://github.com/polemarxos/Android-HorizonTag/releases/download/v1.0.0/HorizonTag.apk",
-  "downloads": 0,
-  "downloadsLatest": 0,
+  "downloads": 2,
+  "downloadsLatest": 2,
   "file": "HorizonTag.apk",
   "first": "2026-12-31T07:36:14Z",
   "forks": 0,
@@ -2937,7 +2937,7 @@
   "versions": [
    {
     "d": "2026-12-31T07:36:14Z",
-    "n": 0,
+    "n": 2,
     "v": "v1.0.0"
    }
   ]
@@ -4538,6 +4538,31 @@
    }
   ]
  },
+ "packtwin": {
+  "created": "2026-12-31T07:27:31Z",
+  "date": "2026-12-31T07:39:51Z",
+  "download": "https://github.com/polemarxos/PackTwin/releases/download/1.0.0/PackTwin-Setup-1.0.0.exe",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "PackTwin-Setup-1.0.0.exe",
+  "first": "2026-12-31T07:39:51Z",
+  "forks": 0,
+  "issues": 0,
+  "notes": "- First version: compares a folder with a RAR, ZIP or 7z file and brings one side up to date with the other, in either direction.\n- Makes the archive if it does not exist yet.\n- Works on a copy, tests it, and only then replaces the old one, which goes to the Recycle Bin.\n- Portable: 7-Zip, and WinRAR's Rar.exe if you have no WinRAR, are downloaded to the `tools` folder when they are needed.\n- Keeps the compression level of the archive, or uses the one you choose. In a ZIP the level is written in its comment.\n- \"Compress everything again\" packs the whole archive from the start with another level.\n- One progress bar for the whole job, with the time left.\n- Password-protected archives, Greek and English, updates itself.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/PackTwin/releases/tag/1.0.0",
+  "screenshots": [],
+  "size": 44238038,
+  "stars": 0,
+  "version": "1.0.0",
+  "versions": [
+   {
+    "d": "2026-12-31T07:39:51Z",
+    "n": 0,
+    "v": "1.0.0"
+   }
+  ]
+ },
  "parkpin": {
   "created": "2026-12-15T19:32:53Z",
   "date": "2026-12-19T13:00:08Z",
@@ -5862,8 +5887,8 @@
   "created": "2026-12-31T06:18:56Z",
   "date": "2026-12-31T07:33:21Z",
   "download": "https://github.com/polemarxos/Android-SpookLens/releases/download/v1.1.0/SpookLens.apk",
-  "downloads": 0,
-  "downloadsLatest": 0,
+  "downloads": 4,
+  "downloadsLatest": 4,
   "file": "SpookLens.apk",
   "first": "2026-12-31T07:33:21Z",
   "forks": 0,
@@ -5885,7 +5910,7 @@
   "versions": [
    {
     "d": "2026-12-31T07:33:21Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.1.0"
    }
   ]

@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "id": "packtwin",
+  "repo": "PackTwin",
+  "name": "PackTwin",
+  "platform": "windows",
+  "category": "tools",
+  "icon": "https://raw.githubusercontent.com/polemarxos/PackTwin/HEAD/docs/icon.png",
+  "tagline": {
+   "el": "Portable Windows app (VB.NET, .NET 10) that compares a folder with a RAR, ZIP or 7z file and brings one side up to date with the other.",
+   "en": "Portable Windows app (VB.NET, .NET 10) that compares a folder with a RAR, ZIP or 7z file and brings one side up to date with the other."
+  },
+  "description": {
+   "el": "Portable Windows app (VB.NET, .NET 10) that compares a folder with a RAR, ZIP or 7z file and brings one side up to date with the other.",
+   "en": "Portable Windows app (VB.NET, .NET 10) that compares a folder with a RAR, ZIP or 7z file and brings one side up to date with the other."
+  },
+  "features": {
+   "el": [],
+   "en": []
+  },
+  "screenshots": [],
+  "auto": true
+ }
+]
