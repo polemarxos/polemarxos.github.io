@@ -4471,8 +4471,8 @@
   "created": "2026-12-31T06:42:55Z",
   "date": "2026-12-31T07:23:05Z",
   "download": "https://github.com/polemarxos/Android-Oracle-Dashboard/releases/download/v1.2.2/OracleServerDashboard.apk",
-  "downloads": 0,
-  "downloadsLatest": 0,
+  "downloads": 6,
+  "downloadsLatest": 4,
   "file": "OracleServerDashboard.apk",
   "first": "2026-12-31T07:19:59Z",
   "forks": 0,
@@ -4495,12 +4495,12 @@
   "versions": [
    {
     "d": "2026-12-31T07:23:05Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.2.2"
    },
    {
     "d": "2026-12-31T07:19:59Z",
-    "n": 0,
+    "n": 2,
     "v": "v1.2.1"
    }
   ]
@@ -5822,6 +5822,38 @@
     "d": "2026-12-24T19:32:50Z",
     "n": 2,
     "v": "v0.2.8"
+   }
+  ]
+ },
+ "spooklens": {
+  "created": "2026-12-31T06:18:56Z",
+  "date": "2026-12-31T07:33:21Z",
+  "download": "https://github.com/polemarxos/Android-SpookLens/releases/download/v1.1.0/SpookLens.apk",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "SpookLens.apk",
+  "first": "2026-12-31T07:33:21Z",
+  "forks": 0,
+  "issues": 0,
+  "minSdk": 29,
+  "notes": "## What's new\n\n- First public version: an ordinary-looking camera that puts a ghost only in the finished photo\n- Sixteen ghosts, from the woman in white to the crawler and one that hangs from the ceiling\n- They take the light, colour and grain of the photo and hide behind the people in it\n- Haunts every photo, one in three, after some normal ones, or only with the volume button\n- The ghost can come closer with every photo\n- Haunts photos from the gallery too, and shows how every photo really was\n- Greek and English, no internet access\n\nThis is a beta: the app is still being tested, so some things may not work right.\n\nNeeds Android 10 or newer.",
+  "prerelease": true,
+  "releaseUrl": "https://github.com/polemarxos/Android-SpookLens/releases/tag/v1.1.0",
+  "screenshots": [
+   "store/screenshots/1.png",
+   "store/screenshots/2.png",
+   "store/screenshots/3.png",
+   "store/screenshots/4.png",
+   "store/screenshots/5.png"
+  ],
+  "size": 39614748,
+  "stars": 0,
+  "version": "v1.1.0",
+  "versions": [
+   {
+    "d": "2026-12-31T07:33:21Z",
+    "n": 0,
+    "v": "v1.1.0"
    }
   ]
  },
