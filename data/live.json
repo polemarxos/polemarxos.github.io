@@ -4521,8 +4521,8 @@
   "created": "2026-12-31T07:27:31Z",
   "date": "2026-12-31T16:34:38Z",
   "download": "https://github.com/polemarxos/PackTwin/releases/download/1.2.1/PackTwin-Setup-1.2.1.exe",
-  "downloads": 32,
-  "downloadsLatest": 0,
+  "downloads": 40,
+  "downloadsLatest": 8,
   "file": "PackTwin-Setup-1.2.1.exe",
   "first": "2026-12-31T07:39:51Z",
   "forks": 0,
@@ -4537,7 +4537,7 @@
   "versions": [
    {
     "d": "2026-12-31T16:34:38Z",
-    "n": 0,
+    "n": 8,
     "v": "1.2.1"
    },
    {
@@ -6035,6 +6035,39 @@
     "d": "2026-11-22T18:21:17Z",
     "n": 2,
     "v": "v1.3.0"
+   }
+  ]
+ },
+ "talk-or-boom": {
+  "created": "2026-12-31T16:36:07Z",
+  "date": "2026-12-31T17:29:54Z",
+  "download": "https://github.com/polemarxos/Android-Talk-or-Boom/releases/download/v0.4.0-beta/Talk-or-Boom.apk",
+  "downloads": 0,
+  "downloadsLatest": 0,
+  "file": "Talk-or-Boom.apk",
+  "first": "2026-12-31T17:29:54Z",
+  "forks": 0,
+  "issues": 0,
+  "notes": "First beta of Talk or Boom, a bomb game for two phones.\n\n- 8 puzzles, 4 difficulty levels and a radio that calls at the worst moment\n- The manual changes with every bomb\n- No internet needed to play, the two phones share a 6-digit code\n- The game updates itself\n\nInstall the same version on both phones. Android 8 or newer. The game is in Greek.",
+  "prerelease": true,
+  "releaseUrl": "https://github.com/polemarxos/Android-Talk-or-Boom/releases/tag/v0.4.0-beta",
+  "screenshots": [
+   "store/screenshots/1.jpg",
+   "store/screenshots/2.jpg",
+   "store/screenshots/3.jpg",
+   "store/screenshots/4.jpg",
+   "store/screenshots/5.jpg",
+   "store/screenshots/6.jpg",
+   "store/screenshots/7.jpg"
+  ],
+  "size": 1748078,
+  "stars": 0,
+  "version": "v0.4.0-beta",
+  "versions": [
+   {
+    "d": "2026-12-31T17:29:54Z",
+    "n": 0,
+    "v": "v0.4.0-beta"
    }
   ]
  },

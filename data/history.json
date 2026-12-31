@@ -8898,6 +8898,17 @@
    "v": "v1.3.0"
   }
  ],
+ "talk-or-boom": [
+  {
+   "d": "2026-12-31T17:29:54Z",
+   "file": "Talk-or-Boom.apk",
+   "notes": "First beta of Talk or Boom, a bomb game for two phones.\n\n- 8 puzzles, 4 difficulty levels and a radio that calls at the worst moment\n- The manual changes with every bomb\n- No internet needed to play, the two phones share a 6-digit code\n- The game updates itself\n\nInstall the same version on both phones. Android 8 or newer. The game is in Greek.",
+   "pre": true,
+   "size": 1748078,
+   "url": "https://github.com/polemarxos/Android-Talk-or-Boom/releases/download/v0.4.0-beta/Talk-or-Boom.apk",
+   "v": "v0.4.0-beta"
+  }
+ ],
  "taploop": [
   {
    "d": "2026-12-29T17:52:10Z",
