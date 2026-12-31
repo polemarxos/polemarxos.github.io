@@ -1791,8 +1791,8 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2026-12-31T02:26:31Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.89/Evolution-Setup-0.1.89.exe",
-  "downloads": 183,
-  "downloadsLatest": 1,
+  "downloads": 185,
+  "downloadsLatest": 3,
   "file": "Evolution-Setup-0.1.89.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
@@ -1815,7 +1815,7 @@
   "versions": [
    {
     "d": "2026-12-31T02:26:31Z",
-    "n": 1,
+    "n": 3,
     "v": "v0.1.89"
    },
    {
@@ -4811,31 +4811,36 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2026-12-30T18:30:02Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.16.16/SandBarons-Windows.zip",
+  "date": "2026-12-31T05:44:27Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.17.17/SandBarons-Windows.zip",
   "downloads": 30,
-  "downloadsLatest": 4,
+  "downloadsLatest": 0,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: a sweeper, a truck with brooms that cleans the last thin sand off the rock, with you at the wheel or all by itself. Worm eggs hatch in the tent into a small worm of your own that eats sand, sells it and grows. Four roles for the crew: digger, mechanic, driver, explorer. Backgammon and dice at the table in the tent, against friends or the old man of the city. A small moving demonstration of every machine before you build it. A real feast when the last grain is gone. Big bases run faster. Everyone needs this version; saves from 0.15 open.\n\nUnzip and run SandBarons.exe. Steam is not needed any more. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: όχημα σκούπα, ένα φορτηγό με βούρτσες που καθαρίζει τη λεπτή άμμο πάνω από τον βράχο, με εσένα στο τιμόνι ή μόνο του. Τα αυγά σκουληκιών ανοίγουν στη σκηνή και βγαίνει ένα μικρό σκουλήκι δικό σου, που τρώει άμμο, την πουλάει και μεγαλώνει. Τέσσερις ειδικότητες για την παρέα: σκαφτιάς, μηχανικός, οδηγός, εξερευνητής. Τάβλι και ζάρια στο τραπέζι της σκηνής, με φίλους ή με τον γέρο της πόλης. Μικρή κινούμενη επίδειξη για κάθε μηχανή πριν τη χτίσεις. Κανονική γιορτή όταν φύγει ο τελευταίος κόκκος. Οι μεγάλες βάσεις τρέχουν πιο γρήγορα. Όλοι χρειάζονται αυτή την έκδοση· τα παιχνίδια της 0.15 ανοίγουν.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Δεν χρειάζεται πια το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: a big worm of yours digs tunnels under the dunes, for belts and for you. A lake deep in the rock with a rowing boat, islands and a pearl. Cold nights and hot noons: warm up at a campfire, cool down beside a machine or by water (you can turn this off in the settings). Twelve things to make the tent nice (L). Lyra, flute, frame drum and lute (I): play notes yourself or let everybody's parts of one tune fit together. A moving demonstration for the vehicles too. Fewer buildings: hopper, sand wall, drone port, crane, sand intake, mass driver, sonic tower, sand cannon and the great drum with the mother of the worms are gone, and an old game gets all the money for them back. Everyone needs this version; saves from 0.16 open.\n\nUnzip and run SandBarons.exe. Steam is not needed any more. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: ένα μεγάλο σκουλήκι σου σκάβει σήραγγες κάτω από τους αμμόλοφους, για ιμάντες και για σένα. Μια λίμνη βαθιά στον βράχο με βάρκα, νησάκια και ένα μαργαριτάρι. Κρύες νύχτες και καυτά μεσημέρια: ζεσταίνεσαι σε φωτιά, δροσίζεσαι δίπλα σε μηχανή ή σε νερό (κλείνει από τις ρυθμίσεις). Δώδεκα πράγματα για να στολίσεις τη σκηνή (L). Λύρα, φλογέρα, ντέφι και λαούτο (I): παίζεις εσύ νότες ή ταιριάζουν όλων τα κομμάτια σε έναν σκοπό. Κινούμενη επίδειξη και για τα οχήματα. Λιγότερα κτίρια: χοάνη, τοίχος άμμου, βάση drone, γερανός, υποδοχή άμμου, εκτοξευτής, ηχητικός πύργος, κανόνι και το μεγάλο τύμπανο με τη μάνα των σκουληκιών έφυγαν, και τα παλιά παιχνίδια παίρνουν πίσω όλα τα λεφτά τους. Όλοι χρειάζονται αυτή την έκδοση· τα παιχνίδια της 0.16 ανοίγουν.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Δεν χρειάζεται πια το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.16.16",
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.17.17",
   "screenshots": [
    "docs/screenshots/01-train.jpg",
-   "docs/screenshots/02-sweeper.jpg",
-   "docs/screenshots/03-funnel.jpg",
-   "docs/screenshots/04-small-worm.jpg",
+   "docs/screenshots/02-tunnel.jpg",
+   "docs/screenshots/03-lake.jpg",
+   "docs/screenshots/04-funnel.jpg",
    "docs/screenshots/05-giant-storm.jpg",
-   "docs/screenshots/06-airship.jpg",
-   "docs/screenshots/07-lost-ship.jpg",
-   "docs/screenshots/08-backgammon.jpg"
+   "docs/screenshots/06-campfire.jpg",
+   "docs/screenshots/07-airship.jpg",
+   "docs/screenshots/08-tent.jpg"
   ],
-  "size": 107821967,
+  "size": 107313135,
   "stars": 0,
-  "version": "v0.16.16",
+  "version": "v0.17.17",
   "versions": [
+   {
+    "d": "2026-12-31T05:44:27Z",
+    "n": 0,
+    "v": "v0.17.17"
+   },
    {
     "d": "2026-12-30T18:30:02Z",
     "n": 4,
