@@ -2380,29 +2380,29 @@
       "badge": "beta",
       "icon": "icons/spooklens.png",
       "tagline": {
-        "el": "Η κάμερα που στοιχειώνει τις φωτογραφίες των φίλων σου.",
-        "en": "The camera that haunts your friends' photos."
+        "el": "Η κάμερα που στοιχειώνει τις φωτογραφίες και τα βίντεο των φίλων σου.",
+        "en": "The camera that haunts your friends' photos and videos."
       },
       "description": {
-        "el": "Δίνεις το κινητό σε κάποιον να βγάλει φωτογραφίες. Στην οθόνη βλέπει μια συνηθισμένη κάμερα, αλλά στην έτοιμη φωτογραφία κάποιος στέκεται πίσω από την παρέα. Μπορεί να εμφανίζεται πάντα, πού και πού ή μόνο όταν πατάς το κουμπί της έντασης, και να πλησιάζει σε κάθε φωτογραφία. Όταν τελειώσει η πλάκα, σέρνεις μια γραμμή και δείχνεις πώς ήταν στ’ αλήθεια.",
-        "en": "Hand someone your phone to take photos. The screen shows an ordinary camera, but in the finished photo somebody is standing behind your friends. It can show up every time, now and then, or only when you press the volume button, and come closer with every photo. When the joke is over, drag a line to show how the photo really was."
+        "el": "Δίνεις το κινητό σε κάποιον να βγάλει φωτογραφίες ή βίντεο. Στην οθόνη βλέπει μια συνηθισμένη κάμερα, αλλά στην έτοιμη φωτογραφία κάποιος στέκεται πίσω από την παρέα. Στο βίντεο εμφανίζεται για λίγα δευτερόλεπτα. Μπορεί να βγαίνει πάντα, πού και πού ή μόνο όταν πατάς το κουμπί της έντασης, και να πλησιάζει κάθε φορά. Όταν τελειώσει η πλάκα, δείχνεις πώς ήταν στ’ αλήθεια.",
+        "en": "Hand someone your phone to take photos or videos. The screen shows an ordinary camera, but in the finished photo somebody is standing behind your friends. In a video they show up for a few seconds. It can happen every time, now and then, or only when you press the volume button, and they can come closer each time. When the joke is over, show how it really was."
       },
       "features": {
         "el": [
           "Δεκαέξι φαντάσματα: η γυναίκα στα λευκά, ο κλόουν, αυτό που έρπει, ένα που κρέμεται από το ταβάνι και άλλα",
-          "Παίρνουν το φως του χώρου και κρύβονται πίσω από τους ανθρώπους",
-          "Διαλέγεις πόσο καθαρά φαίνονται",
-          "Στοιχειώνει και φωτογραφίες που έχεις ήδη, χωρίς να αλλάζει τις αρχικές",
-          "Κρατάει και την κανονική φωτογραφία",
-          "Χωρίς πρόσβαση στο ίντερνετ: οι φωτογραφίες μένουν στο κινητό"
+          "Δείχνουν αληθινά, με το φως του χώρου πάνω τους, ή διάφανα αν το προτιμάς",
+          "Κρύβονται πίσω από τους ανθρώπους",
+          "Στα βίντεο μένουν στη θέση τους όσο κουνιέται η κάμερα",
+          "Στοιχειώνει και φωτογραφίες και βίντεο που έχεις ήδη, χωρίς να αλλάζει τα αρχικά",
+          "Χωρίς πρόσβαση στο ίντερνετ: όλα μένουν στο κινητό"
         ],
         "en": [
           "Sixteen ghosts: the woman in white, the clown, the crawler, one that hangs from the ceiling and more",
-          "They take the light of the place and hide behind the people",
-          "You choose how clearly they show",
-          "Haunts photos you already have too, and leaves the originals as they are",
-          "Keeps the normal photo as well",
-          "No internet access: the photos stay on the phone"
+          "They look real, with the light of the place on them, or see-through if you prefer",
+          "They hide behind the people",
+          "In videos they stay in their place while the camera moves",
+          "Haunts photos and videos you already have too, and leaves the originals as they are",
+          "No internet access: everything stays on the phone"
         ]
       },
       "screenshots": [
@@ -2430,7 +2430,7 @@
         ]
       },
       "seo": {
-        "en": "Free ghost camera prank for Android: an ordinary camera that puts ghosts in the finished photo, no ads"
+        "en": "Free ghost camera prank for Android: an ordinary camera that puts ghosts in the finished photos and videos, no ads"
       }
     },
     {
