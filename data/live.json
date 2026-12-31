@@ -2913,8 +2913,8 @@
   "created": "2026-12-31T06:13:31Z",
   "date": "2026-12-31T09:13:35Z",
   "download": "https://github.com/polemarxos/Android-HorizonTag/releases/download/v1.1.0/HorizonTag.apk",
-  "downloads": 8,
-  "downloadsLatest": 0,
+  "downloads": 15,
+  "downloadsLatest": 7,
   "file": "HorizonTag.apk",
   "first": "2026-12-31T07:36:14Z",
   "forks": 0,
@@ -2937,7 +2937,7 @@
   "versions": [
    {
     "d": "2026-12-31T09:13:35Z",
-    "n": 0,
+    "n": 7,
     "v": "v1.1.0"
    },
    {
@@ -3786,18 +3786,18 @@
  },
  "media-downloader": {
   "created": "2026-12-12T23:01:20Z",
-  "date": "2026-12-14T23:59:11Z",
-  "download": "https://github.com/polemarxos/Android-Media-Downloader/releases/download/v1.8.0/MediaDownloader.apk",
-  "downloads": 257,
-  "downloadsLatest": 23,
+  "date": "2026-12-31T09:24:27Z",
+  "download": "https://github.com/polemarxos/Android-Media-Downloader/releases/download/v1.8.1/MediaDownloader.apk",
+  "downloads": 261,
+  "downloadsLatest": 4,
   "file": "MediaDownloader.apk",
   "first": "2026-12-12T23:28:25Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 24,
-  "notes": "## What's new\n- Lyrics that follow the music: downloaded songs now get timed lyrics in the file (when they exist), so the current line is highlighted while the song plays – in this app and in most other music players. Tap a line to jump there.\n- Songs you downloaded before get their timed lyrics the first time they play; they are saved into the song after it finishes (nothing extra on your phone).\n- \"Earlier\" and \"Later\" buttons in the lyrics move them by half a second, remembered for each song – for music videos with an intro.\n\n### Which file?\n- **MediaDownloader-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **MediaDownloader-armeabi-v7a.apk** – older 32-bit phones\n- **MediaDownloader.apk** – works on every phone (bigger download)\n- MediaDownloader-x86_64.apk – emulators / Chromebooks\n\nThe MusicDownloader-*.apk files are only for phones with a version before 1.6.0 (they move to the new app by themselves).\nOnce installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- Fixed: downloads could fail where playing worked. Downloads now ask YouTube the same quick way as playing (no player code), and only use the slower way if YouTube says no.\n- Download results and errors (with YouTube's reason) are shown in Settings → About → Debug log.\n\n### Which file?\n- **MediaDownloader-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **MediaDownloader-armeabi-v7a.apk** – older 32-bit phones\n- **MediaDownloader.apk** – works on every phone (bigger download)\n- MediaDownloader-x86_64.apk – emulators / Chromebooks\n\nOnce installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Media-Downloader/releases/tag/v1.8.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-Media-Downloader/releases/tag/v1.8.1",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -3805,10 +3805,15 @@
    "store/screenshots/home.png",
    "store/screenshots/settings.png"
   ],
-  "size": 168005869,
+  "size": 168006737,
   "stars": 0,
-  "version": "v1.8.0",
+  "version": "v1.8.1",
   "versions": [
+   {
+    "d": "2026-12-31T09:24:27Z",
+    "n": 4,
+    "v": "v1.8.1"
+   },
    {
     "d": "2026-12-14T23:59:11Z",
     "n": 23,
@@ -5060,17 +5065,17 @@
  },
  "scorched-mandate": {
   "created": "2026-12-27T12:28:47Z",
-  "date": "2026-12-31T05:48:17Z",
-  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.12.24/ScorchedMandate-Windows.zip",
+  "date": "2026-12-31T09:36:00Z",
+  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.13.29/ScorchedMandate-Windows.zip",
   "downloads": 25,
-  "downloadsLatest": 2,
+  "downloadsLatest": 0,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Scorched Mandate 0.12 (beta)\nThe computer plays fair. It no longer knows where you are: it sends scouts and drones, and it remembers only what it has seen.\nIts superweapon and its powers hit only places it has explored, and it builds weapons against radar only after it has heard one.\nThe menu shows how much money each difficulty gets: Easy 30 % less, Normal the same as you, Hard 35 % more.\nThe countries have been balanced again.\nEverybody who plays online together needs the same version of the game. Battles saved with an older version cannot be loaded.",
+  "notes": "# Scorched Mandate 0.13 (beta)\nDoctrines: every country has three, such as armour, air force, missiles, drones or special forces. Each one has its own prices and its own unit, and gives one unit up. You can also play without one.\nSurvival: you and your friends defend bases that stand side by side against 20 waves. Also alone or with the computer as a friend.\nReplays: every battle is kept, the last twenty. Watch it from any side or see everything, up to 8 times as fast, and jump to any moment.\nTraining: a first battle that shows one thing after another.\nEvery shortcut can be changed in the settings.\n24 new models: radar vehicles, dozers, transport helicopters and ships now differ from country to country.\nDLSS for GeForce RTX cards, off by default. On other cards the battle can be drawn at a smaller inner resolution, which makes it faster.\nEverybody who plays online together needs the same version of the game. Battles saved with an older version cannot be loaded.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Scorched-Mandate/releases/tag/v0.12.24",
+  "releaseUrl": "https://github.com/polemarxos/Scorched-Mandate/releases/tag/v0.13.29",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -5081,10 +5086,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 195164010,
+  "size": 234469277,
   "stars": 0,
-  "version": "v0.12.24",
+  "version": "v0.13.29",
   "versions": [
+   {
+    "d": "2026-12-31T09:36:00Z",
+    "n": 0,
+    "v": "v0.13.29"
+   },
    {
     "d": "2026-12-31T05:48:17Z",
     "n": 2,
