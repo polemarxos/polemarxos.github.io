@@ -4764,6 +4764,15 @@
  ],
  "horizontag": [
   {
+   "d": "2026-12-31T09:13:35Z",
+   "file": "HorizonTag.apk",
+   "notes": "## What's new\n\n- Only the names of the mountains: \"Mount Olympus\" and not each of its summits. The new button \"Summits\" brings those back\n- Every mountain and island has its own colour, the same on its outline and on its name\n- 27 more Greek mountains with the name people use, such as Lakmos, Voio, Kirfi and Pastra\n\n### Install\nDownload **HorizonTag.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 16271347,
+   "url": "https://github.com/polemarxos/Android-HorizonTag/releases/download/v1.1.0/HorizonTag.apk",
+   "v": "v1.1.0"
+  },
+  {
    "d": "2026-12-31T07:36:14Z",
    "file": "HorizonTag.apk",
    "notes": "## What's new\n\n- Hold up the phone and see the names of mountains, islands and villages, with their distance and height\n- Only what is really in sight: it knows the terrain and the curve of the Earth\n- Greece and Cyprus are inside and work without internet\n- 41 downloads for the rest of Europe, each needed only once\n- See the view from any other spot, on a drawn landscape\n- Search a place and turn until you see it, photos with the names on them, zoom\n- The app updates itself\n\n### Install\nDownload **HorizonTag.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",

@@ -2911,18 +2911,18 @@
  },
  "horizontag": {
   "created": "2026-12-31T06:13:31Z",
-  "date": "2026-12-31T07:36:14Z",
-  "download": "https://github.com/polemarxos/Android-HorizonTag/releases/download/v1.0.0/HorizonTag.apk",
-  "downloads": 2,
-  "downloadsLatest": 2,
+  "date": "2026-12-31T09:13:35Z",
+  "download": "https://github.com/polemarxos/Android-HorizonTag/releases/download/v1.1.0/HorizonTag.apk",
+  "downloads": 8,
+  "downloadsLatest": 0,
   "file": "HorizonTag.apk",
   "first": "2026-12-31T07:36:14Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n\n- Hold up the phone and see the names of mountains, islands and villages, with their distance and height\n- Only what is really in sight: it knows the terrain and the curve of the Earth\n- Greece and Cyprus are inside and work without internet\n- 41 downloads for the rest of Europe, each needed only once\n- See the view from any other spot, on a drawn landscape\n- Search a place and turn until you see it, photos with the names on them, zoom\n- The app updates itself\n\n### Install\nDownload **HorizonTag.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n\n- Only the names of the mountains: \"Mount Olympus\" and not each of its summits. The new button \"Summits\" brings those back\n- Every mountain and island has its own colour, the same on its outline and on its name\n- 27 more Greek mountains with the name people use, such as Lakmos, Voio, Kirfi and Pastra\n\n### Install\nDownload **HorizonTag.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-HorizonTag/releases/tag/v1.0.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-HorizonTag/releases/tag/v1.1.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -2931,13 +2931,18 @@
    "store/screenshots/5.png",
    "store/screenshots/6.png"
   ],
-  "size": 16266375,
+  "size": 16271347,
   "stars": 0,
-  "version": "v1.0.0",
+  "version": "v1.1.0",
   "versions": [
    {
+    "d": "2026-12-31T09:13:35Z",
+    "n": 0,
+    "v": "v1.1.0"
+   },
+   {
     "d": "2026-12-31T07:36:14Z",
-    "n": 2,
+    "n": 8,
     "v": "v1.0.0"
    }
   ]
@@ -4542,8 +4547,8 @@
   "created": "2026-12-31T07:27:31Z",
   "date": "2026-12-31T07:39:51Z",
   "download": "https://github.com/polemarxos/PackTwin/releases/download/1.0.0/PackTwin-Setup-1.0.0.exe",
-  "downloads": 0,
-  "downloadsLatest": 0,
+  "downloads": 6,
+  "downloadsLatest": 6,
   "file": "PackTwin-Setup-1.0.0.exe",
   "first": "2026-12-31T07:39:51Z",
   "forks": 0,
@@ -4558,7 +4563,7 @@
   "versions": [
    {
     "d": "2026-12-31T07:39:51Z",
-    "n": 0,
+    "n": 6,
     "v": "1.0.0"
    }
   ]
@@ -5887,8 +5892,8 @@
   "created": "2026-12-31T06:18:56Z",
   "date": "2026-12-31T07:33:21Z",
   "download": "https://github.com/polemarxos/Android-SpookLens/releases/download/v1.1.0/SpookLens.apk",
-  "downloads": 4,
-  "downloadsLatest": 4,
+  "downloads": 5,
+  "downloadsLatest": 5,
   "file": "SpookLens.apk",
   "first": "2026-12-31T07:33:21Z",
   "forks": 0,
@@ -5910,7 +5915,7 @@
   "versions": [
    {
     "d": "2026-12-31T07:33:21Z",
-    "n": 4,
+    "n": 5,
     "v": "v1.1.0"
    }
   ]
