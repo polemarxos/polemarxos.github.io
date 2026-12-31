@@ -65,51 +65,7 @@
   ]
  },
  "aigialos": {
-  "archived": true,
-  "created": "2026-12-20T16:33:07Z",
-  "date": "2026-12-21T13:04:07Z",
-  "download": "https://github.com/polemarxos/Android-Aigialos/releases/download/v1.3.0/Aigialos.apk",
-  "downloads": 16,
-  "downloadsLatest": 5,
-  "file": "Aigialos.apk",
-  "first": "2026-12-20T17:24:40Z",
-  "forks": 0,
-  "issues": 0,
-  "minSdk": 29,
-  "notes": "## What's new\n- Last version: Aigialos is now part of Φάρος (Faros). The app shows only a page that explains this, with buttons to get Faros (its page on polemarxos.github.io) or open it, and to uninstall Aigialos\n- No more update checks, location or weather requests\n\nNeeds Android 10 or newer. Once installed, the app finds and installs new versions by itself.",
-  "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Aigialos/releases/tag/v1.3.0",
-  "screenshots": [
-   "store/screenshots/1.png",
-   "store/screenshots/2.png",
-   "store/screenshots/3.png",
-   "store/screenshots/4.png"
-  ],
-  "size": 2404062,
-  "stars": 0,
-  "version": "v1.3.0",
-  "versions": [
-   {
-    "d": "2026-12-21T13:04:07Z",
-    "n": 5,
-    "v": "v1.3.0"
-   },
-   {
-    "d": "2026-12-20T21:30:01Z",
-    "n": 5,
-    "v": "v1.2.0"
-   },
-   {
-    "d": "2026-12-20T21:07:55Z",
-    "n": 3,
-    "v": "v1.1.0"
-   },
-   {
-    "d": "2026-12-20T17:24:40Z",
-    "n": 3,
-    "v": "v1.0.0"
-   }
-  ]
+  "screenshots": []
  },
  "android-wifiwatch": {
   "created": "2026-12-20T15:50:07Z",
@@ -672,17 +628,17 @@
  },
  "bandapart": {
   "created": "2026-12-24T00:24:27Z",
-  "date": "2026-12-26T21:59:53Z",
-  "download": "https://github.com/polemarxos/BandApart/releases/download/1.1.0/BandApart-Setup-1.1.0.exe",
+  "date": "2026-12-31T16:21:34Z",
+  "download": "https://github.com/polemarxos/BandApart/releases/download/1.2.0/BandApart-Setup-1.2.0.exe",
   "downloads": 23,
-  "downloadsLatest": 12,
-  "file": "BandApart-Setup-1.1.0.exe",
+  "downloadsLatest": 0,
+  "file": "BandApart-Setup-1.2.0.exe",
   "first": "2026-12-25T12:27:47Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Notes: BandApart writes down what an instrument plays or a singer sings, as sheet music and as MIDI. Open the **Play** tab and press **Notes**.\n  - Sheet music with key, bars, chord names and, for the vocals, the lyrics under the notes. Piano gets two staves, drums their own signs.\n  - Print it, save it as PDF, or as MusicXML to correct it in MuseScore.\n  - MIDI for one instrument, or for all of them in one file.\n  - Listen to the notes to check them, and choose between only the clear notes and the faint ones too.\n- Auto-tune, from natural to robot. For your karaoke recording it follows the notes of the song's own singer, in your octave; for any voice it can go to the nearest note that fits the song. Listen before and after, change it again or take it away: the voice as you sang it is kept, and your score still counts that one.\n\n---\n\n**Download:** `BandApart-Setup-<version>.exe` (installer, recommended) or `BandApart-win-x64.zip` - unzip and run `BandApart.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- \"Other instruments\" is split too, by itself. After the separation BandApart listens to what is left, finds out which instruments play there and gives each its own track: strings, saxophone, trumpet, brass, flute, clarinet, accordion, harmonica, banjo, harp and synthesizer, up to four in a song. What it does not know stays in \"Other\".\n  - It happens with every new song on a computer with a graphics card (6 GB or more). For a song in the library: **Tools**, **Split the other instruments**. You can turn it off in the settings, and undo it for a song.\n  - The first time it downloads a small model for each instrument, about 850 MB together.\n\n---\n\n**Download:** `BandApart-Setup-<version>.exe` (installer, recommended) or `BandApart-win-x64.zip` - unzip and run `BandApart.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/BandApart/releases/tag/1.1.0",
+  "releaseUrl": "https://github.com/polemarxos/BandApart/releases/tag/1.2.0",
   "screenshots": [
    "docs/screenshots/1-mixer.png",
    "docs/screenshots/2-karaoke.png",
@@ -692,10 +648,15 @@
    "docs/screenshots/6-light.png",
    "docs/screenshots/7-notes.png"
   ],
-  "size": 45587974,
+  "size": 45843878,
   "stars": 0,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "versions": [
+   {
+    "d": "2026-12-31T16:21:34Z",
+    "n": 0,
+    "v": "1.2.0"
+   },
    {
     "d": "2026-12-26T21:59:53Z",
     "n": 12,
@@ -972,8 +933,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-28T04:03:16Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.7/CineScout-Setup-1.14.7.exe",
-  "downloads": 344,
-  "downloadsLatest": 24,
+  "downloads": 345,
+  "downloadsLatest": 25,
   "file": "CineScout-Setup-1.14.7.exe",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -988,7 +949,7 @@
   "versions": [
    {
     "d": "2026-12-28T04:03:16Z",
-    "n": 24,
+    "n": 25,
     "v": "v1.14.7"
    },
    {
@@ -1067,8 +1028,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2026-12-28T04:03:16Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.7/CineScout.apk",
-  "downloads": 344,
-  "downloadsLatest": 24,
+  "downloads": 347,
+  "downloadsLatest": 27,
   "file": "CineScout.apk",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -1083,7 +1044,7 @@
   "versions": [
    {
     "d": "2026-12-28T04:03:16Z",
-    "n": 24,
+    "n": 27,
     "v": "v1.14.7"
    },
    {
@@ -3556,38 +3517,7 @@
   ]
  },
  "locked-in": {
-  "created": "2026-12-31T13:16:38Z",
-  "date": "2026-12-31T14:31:34Z",
-  "download": "https://github.com/polemarxos/Android-Locked-In/releases/download/v0.5.0-beta/LockedIn.apk",
-  "downloads": 4,
-  "downloadsLatest": 4,
-  "file": "LockedIn.apk",
-  "first": "2026-12-31T14:31:34Z",
-  "forks": 0,
-  "issues": 0,
-  "minSdk": 29,
-  "notes": "A beta of Locked In, an escape room for two on Android.\n\n**New in 0.5.0**\n\n- The game updates itself: it checks at the start and shows what is new\n- If the two phones would make different rooms, the code is refused, with a message that both need the same version\n\nThe game is in Greek. It is a beta, so something may not work right yet.\n\nInstall `LockedIn.apk` on Android 10 or newer. Both phones need the same version.",
-  "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/Android-Locked-In/releases/tag/v0.5.0-beta",
-  "screenshots": [
-   "store/screenshots/1.jpg",
-   "store/screenshots/2.jpg",
-   "store/screenshots/3.jpg",
-   "store/screenshots/4.jpg",
-   "store/screenshots/5.jpg",
-   "store/screenshots/6.jpg",
-   "store/screenshots/7.jpg"
-  ],
-  "size": 16288491,
-  "stars": 0,
-  "version": "v0.5.0-beta",
-  "versions": [
-   {
-    "d": "2026-12-31T14:31:34Z",
-    "n": 4,
-    "v": "v0.5.0-beta"
-   }
-  ]
+  "screenshots": []
  },
  "meadow-snake": {
   "created": "2026-11-29T05:45:07Z",
@@ -4591,8 +4521,8 @@
   "created": "2026-12-31T07:27:31Z",
   "date": "2026-12-31T14:40:16Z",
   "download": "https://github.com/polemarxos/PackTwin/releases/download/1.2.0/PackTwin-Setup-1.2.0.exe",
-  "downloads": 29,
-  "downloadsLatest": 8,
+  "downloads": 32,
+  "downloadsLatest": 11,
   "file": "PackTwin-Setup-1.2.0.exe",
   "first": "2026-12-31T07:39:51Z",
   "forks": 0,
@@ -4607,7 +4537,7 @@
   "versions": [
    {
     "d": "2026-12-31T14:40:16Z",
-    "n": 8,
+    "n": 11,
     "v": "1.2.0"
    },
    {
@@ -5119,17 +5049,17 @@
  },
  "scorched-mandate": {
   "created": "2026-12-27T12:28:47Z",
-  "date": "2026-12-31T09:36:00Z",
-  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.13.29/ScorchedMandate-Windows.zip",
+  "date": "2026-12-31T16:18:34Z",
+  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.14.34/ScorchedMandate-Windows.zip",
   "downloads": 29,
-  "downloadsLatest": 4,
+  "downloadsLatest": 0,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Scorched Mandate 0.13 (beta)\nDoctrines: every country has three, such as armour, air force, missiles, drones or special forces. Each one has its own prices and its own unit, and gives one unit up. You can also play without one.\nSurvival: you and your friends defend bases that stand side by side against 20 waves. Also alone or with the computer as a friend.\nReplays: every battle is kept, the last twenty. Watch it from any side or see everything, up to 8 times as fast, and jump to any moment.\nTraining: a first battle that shows one thing after another.\nEvery shortcut can be changed in the settings.\n24 new models: radar vehicles, dozers, transport helicopters and ships now differ from country to country.\nDLSS for GeForce RTX cards, off by default. On other cards the battle can be drawn at a smaller inner resolution, which makes it faster.\nEverybody who plays online together needs the same version of the game. Battles saved with an older version cannot be loaded.",
+  "notes": "# Scorched Mandate 0.14 (beta)\nEverything moves better now.\nSoldiers run, look around, kneel, feel the recoil of their weapon and load a new rocket. They fall in different ways, and explosions throw them through the air. Their helmets are new too.\nWheels turn and steer, tracks run, the body leans on its springs, and the barrel of a tank slides back with every shot.\nA tank that blows up can lose its turret. It turns over in the air and stays where it lands.\nMissiles leave real bands of smoke. Large guns have a longer flame and throw up dust.\nBuildings go up inside scaffolding, brick by brick, with workers around them. The dish on the headquarters, the fans and the crane of the factory move.\nNew palms, trees, bushes and grass, cleaner roads, darker rivers.\nEverybody who plays online together needs the same version of the game.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Scorched-Mandate/releases/tag/v0.13.29",
+  "releaseUrl": "https://github.com/polemarxos/Scorched-Mandate/releases/tag/v0.14.34",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -5140,10 +5070,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 234469277,
+  "size": 230517732,
   "stars": 0,
-  "version": "v0.13.29",
+  "version": "v0.14.34",
   "versions": [
+   {
+    "d": "2026-12-31T16:18:34Z",
+    "n": 0,
+    "v": "v0.14.34"
+   },
    {
     "d": "2026-12-31T09:36:00Z",
     "n": 4,
@@ -5958,46 +5893,7 @@
   ]
  },
  "spooklens": {
-  "created": "2026-12-31T06:18:56Z",
-  "date": "2026-12-31T15:18:17Z",
-  "download": "https://github.com/polemarxos/Android-SpookLens/releases/download/v1.3.0/SpookLens.apk",
-  "downloads": 9,
-  "downloadsLatest": 0,
-  "file": "SpookLens.apk",
-  "first": "2026-12-31T07:33:21Z",
-  "forks": 0,
-  "issues": 0,
-  "minSdk": 29,
-  "notes": "## What's new\n\n- All sixteen ghosts are new and look like photos of real people and things. They were made with an AI image model; nobody in them exists\n- Softer contrast and better light, so that they fit into bright photos too\n- A face no longer floats in an empty room: it hides behind somebody or looks in from the lower edge of the photo\n\nThis is a beta: the app is still being tested, so some things may not work right.\n\nNeeds Android 10 or newer.",
-  "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/Android-SpookLens/releases/tag/v1.3.0",
-  "screenshots": [
-   "store/screenshots/1.png",
-   "store/screenshots/2.png",
-   "store/screenshots/3.png",
-   "store/screenshots/4.png",
-   "store/screenshots/5.png"
-  ],
-  "size": 40810942,
-  "stars": 0,
-  "version": "v1.3.0",
-  "versions": [
-   {
-    "d": "2026-12-31T15:18:17Z",
-    "n": 0,
-    "v": "v1.3.0"
-   },
-   {
-    "d": "2026-12-31T10:06:06Z",
-    "n": 4,
-    "v": "v1.2.0"
-   },
-   {
-    "d": "2026-12-31T07:33:21Z",
-    "n": 5,
-    "v": "v1.1.0"
-   }
-  ]
+  "screenshots": []
  },
  "subtitle-machine": {
   "created": "2026-05-29T15:14:53Z",
