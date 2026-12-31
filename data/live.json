@@ -1789,16 +1789,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2026-12-31T02:26:31Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.89/Evolution-Setup-0.1.89.exe",
-  "downloads": 185,
-  "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.89.exe",
+  "date": "2026-12-31T12:30:37Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.90/Evolution-Setup-0.1.90.exe",
+  "downloads": 187,
+  "downloadsLatest": 2,
+  "file": "Evolution-Setup-0.1.90.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.89",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.90",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1809,10 +1809,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138875556,
+  "size": 138874304,
   "stars": 0,
-  "version": "v0.1.89",
+  "version": "v0.1.90",
   "versions": [
+   {
+    "d": "2026-12-31T12:30:37Z",
+    "n": 2,
+    "v": "v0.1.90"
+   },
    {
     "d": "2026-12-31T02:26:31Z",
     "n": 3,
@@ -2007,11 +2012,6 @@
     "d": "2026-12-15T17:55:03Z",
     "n": 1,
     "v": "v0.1.51"
-   },
-   {
-    "d": "2026-12-15T13:44:43Z",
-    "n": 1,
-    "v": "v0.1.50"
    }
   ]
  },
@@ -4924,8 +4924,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2026-12-31T12:21:11Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.18.18/SandBarons-Windows.zip",
-  "downloads": 31,
-  "downloadsLatest": 0,
+  "downloads": 32,
+  "downloadsLatest": 1,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4949,7 +4949,7 @@
   "versions": [
    {
     "d": "2026-12-31T12:21:11Z",
-    "n": 0,
+    "n": 1,
     "v": "v0.18.18"
    },
    {
@@ -5554,8 +5554,8 @@
   "created": "2026-12-14T23:19:02Z",
   "date": "2026-12-31T12:17:46Z",
   "download": "https://github.com/polemarxos/Android-Spectrogram/releases/download/v1.2.0/Spectrogram.apk",
-  "downloads": 15,
-  "downloadsLatest": 0,
+  "downloads": 19,
+  "downloadsLatest": 4,
   "file": "Spectrogram.apk",
   "first": "2026-12-14T23:49:11Z",
   "forks": 0,
@@ -5575,7 +5575,7 @@
   "versions": [
    {
     "d": "2026-12-31T12:17:46Z",
-    "n": 0,
+    "n": 4,
     "v": "v1.2.0"
    },
    {
