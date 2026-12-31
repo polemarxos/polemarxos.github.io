@@ -900,8 +900,8 @@
         "en": "Keeps a folder and a RAR, ZIP or 7z file the same."
       },
       "description": {
-        "el": "Φτιάχνεις μια λίστα με φακέλους και τα συμπιεσμένα τους. Η σύγκριση γίνεται πάντα πρώτα και δείχνει ποια αρχεία θα προστεθούν, θα ενημερωθούν ή θα διαγραφούν. Μετά φέρνεις τη μία πλευρά στα ίδια με την άλλη, προς όποια κατεύθυνση θέλεις, χωρίς να συμπιέζεις πάλι τα πάντα. Το αρχείο σου αλλάζει μόνο αφού ετοιμαστεί και ελεγχθεί το καινούριο, και το παλιό πάει στον Κάδο Ανακύκλωσης.",
-        "en": "Make a list of folders with their archives. Comparing always comes first and shows which files will be added, updated or deleted. Then bring one side up to date with the other, in either direction, without compressing everything again. Your archive changes only after the new one is ready and checked, and the old one goes to the Recycle Bin."
+        "el": "Φτιάχνεις μια λίστα με φακέλους και τα συμπιεσμένα τους. Η σύγκριση γίνεται πάντα πρώτα και δείχνει ποια αρχεία θα προστεθούν, θα ενημερωθούν ή θα διαγραφούν. Μετά φέρνεις τη μία πλευρά στα ίδια με την άλλη, προς όποια κατεύθυνση θέλεις και με όποιον τρόπο είναι πιο γρήγορος. Το αρχείο σου αλλάζει μόνο αφού ετοιμαστεί και ελεγχθεί το καινούριο, και το παλιό πάει στον Κάδο Ανακύκλωσης. Σε κανονικό RAR και σε ZIP γράφονται μόνο οι αλλαγές, οπότε είναι γρήγορο. Σε solid αρχείο (τα περισσότερα 7z και τα RAR με την επιλογή solid) κάθε αλλαγή ή διαγραφή θέλει να συμπιεστούν πάλι όλα.",
+        "en": "Make a list of folders with their archives. Comparing always comes first and shows which files will be added, updated or deleted. Then bring one side up to date with the other, in either direction, in whichever way is quicker. Your archive changes only after the new one is ready and checked, and the old one goes to the Recycle Bin. In a normal RAR or a ZIP only the changes are written, so it is quick. In a solid archive (most 7z files, and RAR files made with the solid option) every change or deletion means compressing everything again."
       },
       "features": {
         "el": [
