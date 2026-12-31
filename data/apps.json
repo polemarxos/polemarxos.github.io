@@ -898,14 +898,15 @@
         "en": "Keeps a folder and a RAR, ZIP or 7z file the same."
       },
       "description": {
-        "el": "Διαλέγεις έναν φάκελο και ένα συμπιεσμένο αρχείο και βλέπεις τι λείπει, τι διαφέρει και ποιο είναι νεότερο. Μετά φέρνεις τη μία πλευρά στα ίδια με την άλλη, προς όποια κατεύθυνση θέλεις, χωρίς να συμπιέζεις πάλι τα πάντα. Όλα γίνονται πρώτα σε αντίγραφο: το αρχείο σου αλλάζει μόνο αφού ελεγχθεί το καινούριο, και το παλιό πάει στον Κάδο Ανακύκλωσης.",
-        "en": "Choose a folder and an archive and see what is missing, what differs and which one is newer. Then bring one side up to date with the other, in either direction, without compressing everything again. All the work is done on a copy first: your archive changes only after the new one has been checked, and the old one goes to the Recycle Bin."
+        "el": "Φτιάχνεις μια λίστα με φακέλους και τα συμπιεσμένα τους. Η σύγκριση γίνεται πάντα πρώτα και δείχνει ποια αρχεία θα προστεθούν, θα ενημερωθούν ή θα διαγραφούν. Μετά φέρνεις τη μία πλευρά στα ίδια με την άλλη, προς όποια κατεύθυνση θέλεις, χωρίς να συμπιέζεις πάλι τα πάντα. Το αρχείο σου αλλάζει μόνο αφού ετοιμαστεί και ελεγχθεί το καινούριο, και το παλιό πάει στον Κάδο Ανακύκλωσης.",
+        "en": "Make a list of folders with their archives. Comparing always comes first and shows which files will be added, updated or deleted. Then bring one side up to date with the other, in either direction, without compressing everything again. Your archive changes only after the new one is ready and checked, and the old one goes to the Recycle Bin."
       },
       "features": {
         "el": [
           "RAR, ZIP και 7z, και με κωδικό",
-          "Λίστα με πολλά αρχεία, που συγχρονίζονται όλα μαζί",
-          "Διαλέγεις ένα ένα ποια αρχεία θα αλλάξουν",
+          "Λίστα με όσα αρχεία θέλεις, που συγχρονίζονται όλα μαζί",
+          "Βλέπεις πρώτα τι θα αλλάξει και διαλέγεις ένα ένα τα αρχεία",
+          "Κουμπί δοκιμής που βρίσκει χαλασμένα συμπιεσμένα αρχεία",
           "Φτιάχνει το συμπιεσμένο αρχείο αν δεν υπάρχει",
           "Κρατάει το επίπεδο συμπίεσης όταν το αρχείο το γράφει, ή βάζει αυτό που θέλεις",
           "Συμπίεση όλων από την αρχή με άλλο επίπεδο",
@@ -914,8 +915,9 @@
         ],
         "en": [
           "RAR, ZIP and 7z, with passwords too",
-          "A list for many archives, all synchronized in one go",
-          "Choose file by file what will change",
+          "A list of as many archives as you like, all synchronized in one go",
+          "See first what will change and choose file by file",
+          "A test button that finds damaged archives",
           "Makes the archive if it doesn't exist yet",
           "Keeps the compression level when the archive says it, or uses the one you want",
           "Compresses everything again with another level",
@@ -924,10 +926,10 @@
         ]
       },
       "screenshots": [
-        "docs/window.png", "docs/list.png"
+        "docs/window.png"
       ],
       "screenshots_el": [
-        "docs/window-el.png", "docs/list-el.png"
+        "docs/window-el.png"
       ],
       "requires": {
         "el": [
