@@ -2674,6 +2674,70 @@
       "self_update": true
     },
     {
+      "id": "horizontag",
+      "repo": "Android-HorizonTag",
+      "name": "HorizonTag",
+      "platform": "android",
+      "category": "tools",
+      "icon": "icons/horizontag.png",
+      "tagline": {
+        "el": "Σηκώνεις το κινητό και βλέπεις πώς λένε τα βουνά γύρω σου.",
+        "en": "Hold up your phone and see what the mountains around you are called."
+      },
+      "description": {
+        "el": "Κοιτάς το τοπίο μέσα από την κάμερα και πάνω του γράφονται τα ονόματα: βουνά, νησιά, πόλεις και χωριά, με απόσταση και υψόμετρο. Δείχνει μόνο όσα φαίνονται από εκεί που στέκεσαι, γιατί ξέρει ποιο βουνό κρύβει ποιο. Η Ελλάδα και η Κύπρος είναι μέσα και δουλεύουν χωρίς ίντερνετ.",
+        "en": "Look at the view through the camera and the names appear on it: mountains, islands, towns and villages, with distance and height. It shows only what can be seen from where you stand, because it knows which mountain hides which. Greece and Cyprus are inside and work without internet."
+      },
+      "features": {
+        "el": [
+          "Ονόματα πάνω στην κάμερα ή σε σχεδιασμένο τοπίο",
+          "Πάνω από 3.600 κορυφές και 630 νησιά μόνο στην Ελλάδα",
+          "41 πακέτα για την υπόλοιπη Ευρώπη, τα κατεβάζεις μία φορά",
+          "Η θέα από όποιο σημείο θέλεις, με παρατεταμένο πάτημα στον χάρτη",
+          "Ψάχνεις ένα μέρος και σου λέει προς τα πού να στρίψεις",
+          "Φωτογραφία με τα ονόματα πάνω",
+          "Ευθυγράμμιση με το χέρι όταν η πυξίδα του κινητού πέφτει έξω"
+        ],
+        "en": [
+          "Names over the camera or over a drawn landscape",
+          "More than 3,600 peaks and 630 islands in Greece alone",
+          "41 downloads for the rest of Europe, each needed only once",
+          "The view from any spot: hold your finger on the map",
+          "Search a place and it tells you which way to turn",
+          "Photos with the names on them",
+          "Align by hand when the phone's compass is off"
+        ]
+      },
+      "screenshots": [
+        "store/screenshots/1.png",
+        "store/screenshots/2.png",
+        "store/screenshots/3.png",
+        "store/screenshots/4.png",
+        "store/screenshots/5.png",
+        "store/screenshots/6.png"
+      ],
+      "screenshots_el": [
+        "store/screenshots/el/1.png",
+        "store/screenshots/el/2.png",
+        "store/screenshots/el/3.png",
+        "store/screenshots/el/4.png",
+        "store/screenshots/el/5.png",
+        "store/screenshots/el/6.png"
+      ],
+      "requires": {
+        "el": [
+          "Κινητό με πυξίδα για τα ονόματα πάνω στην κάμερα"
+        ],
+        "en": [
+          "A phone with a compass for the names over the camera"
+        ]
+      },
+      "seo": {
+        "en": "AR mountain, island and village names for Android, offline"
+      },
+      "self_update": true
+    },
+    {
       "id": "nightframe",
       "repo": "Android-NightFrame",
       "name": "NightFrame",
