@@ -1520,48 +1520,50 @@
         "en": "Start with a spoon and empty a whole desert."
       },
       "description": {
-        "el": "Σκάβεις άμμο, την πουλάς και με τα λεφτά χτίζεις μηχανές, ώσπου να αδειάσει όλος ο χάρτης: εκσκαφείς, ιμάντες, τρένα, τελεφερίκ, αερόπλοιο, σκούπες και υπόγειες χοάνες. Κάτω από τους αμμόλοφους περιμένουν τεράστια σκουλήκια, τάφοι, μια θαμμένη πόλη και ένα χαμένο πλοίο. Παίζεις μόνος ή με έως τρεις φίλους, και αν φύγει ο ένας, οι άλλοι συνεχίζουν. Είναι έκδοση beta: αλλάζει συχνά και μπορεί να έχει λάθη.",
-        "en": "Dig sand, sell it and use the money for machines until the whole map is empty: diggers, belts, trains, cableways, an airship, sweepers and underground funnels. Under the dunes wait giant worms, tombs, a buried city and a lost ship. Play alone or with up to three friends, and if one leaves, the others go on. This is a beta: it changes often and may have bugs."
+        "el": "Σκάβεις άμμο, την πουλάς και με τα λεφτά χτίζεις μηχανές, ώσπου να αδειάσει όλος ο χάρτης: εκσκαφείς, ιμάντες, τρένα, τελεφερίκ, αερόπλοιο, σκούπες, υπόγειες χοάνες και σήραγγες. Κάτω από τους αμμόλοφους περιμένουν τεράστια σκουλήκια, τάφοι, μια θαμμένη πόλη, ένα χαμένο πλοίο και μια υπόγεια λίμνη. Παίζεις μόνος ή με έως τρεις φίλους, και αν φύγει ο ένας, οι άλλοι συνεχίζουν. Είναι έκδοση beta: αλλάζει συχνά και μπορεί να έχει λάθη.",
+        "en": "Dig sand, sell it and use the money for machines until the whole map is empty: diggers, belts, trains, cableways, an airship, sweepers, underground funnels and tunnels. Under the dunes wait giant worms, tombs, a buried city, a lost ship and an underground lake. Play alone or with up to three friends, and if one leaves, the others go on. This is a beta: it changes often and may have bugs."
       },
       "features": {
         "el": [
           "Άμμος που σκάβεται παντού, κυλάει και έχει στρώματα",
-          "33 κτίσματα και 6 οχήματα, με κινούμενη επίδειξη για κάθε μηχανή",
-          "Σκουλήκια που ημερεύεις και καβαλάς, και η μάνα τους για μεγάλη μάχη",
+          "26 κτίσματα και 6 οχήματα, με κινούμενη επίδειξη για το καθένα",
+          "Σκουλήκια που ημερεύεις, καβαλάς και τα βάζεις να σκάβουν σήραγγες",
           "Μικρό σκουλήκι δικό σου, καμήλα που κουβαλάει, αλεπού που βρίσκει θησαυρούς",
-          "Αμμοθύελλες, ανεμοστρόβιλοι, κινούμενη άμμος, μέρα και νύχτα",
-          "Σπηλιές, τάφοι με παγίδες και ένα θαμμένο πλοίο",
+          "Αμμοθύελλες, ανεμοστρόβιλοι, κινούμενη άμμος, κρύες νύχτες και καυτά μεσημέρια",
+          "Σπηλιές, τάφοι με παγίδες, ένα θαμμένο πλοίο και μια λίμνη με βάρκα",
           "Co-op με λίστα από servers, τέσσερις ειδικότητες, φωνή και γραπτό chat",
-    "Τάβλι και ζάρια στη σκηνή",
-          "45 επιτεύγματα που ανοίγουν καπέλα και στολές",
+          "Σκηνή που στολίζεις, τάβλι, ζάρια και μουσική με όργανα γύρω από τη φωτιά",
+          "48 επιτεύγματα που ανοίγουν καπέλα και στολές",
           "Μάθημα χτισίματος για αρχή",
           "Ενημερώνεται μόνο του"
         ],
         "en": [
           "Sand you can dig anywhere: it slides and lies in layers",
-          "33 buildings and 6 vehicles, with a moving demonstration of every machine",
-          "Worms to tame and ride, and their mother for a big fight",
+          "26 buildings and 6 vehicles, with a moving demonstration of each",
+          "Worms to tame, ride and set to digging tunnels",
           "A small worm of your own, a camel that carries, a fox that finds treasure",
-          "Sandstorms, whirlwinds, quicksand, day and night",
-          "Caves, tombs with traps and a buried ship",
+          "Sandstorms, whirlwinds, quicksand, cold nights and hot noons",
+          "Caves, tombs with traps, a buried ship and a lake with a boat",
           "Co-op with a server list, four roles, voice and text chat",
-    "Backgammon and dice in the tent",
-          "45 achievements that open hats and suits",
+          "A tent to decorate, backgammon, dice and music round the campfire",
+          "48 achievements that open hats and suits",
           "A building lesson to start with",
           "Updates itself"
         ]
       },
       "screenshots": [
         "docs/screenshots/01-train.jpg",
-        "docs/screenshots/02-sweeper.jpg",
-        "docs/screenshots/03-funnel.jpg",
-        "docs/screenshots/04-small-worm.jpg",
+        "docs/screenshots/02-tunnel.jpg",
+        "docs/screenshots/03-lake.jpg",
+        "docs/screenshots/04-funnel.jpg",
         "docs/screenshots/05-giant-storm.jpg",
-        "docs/screenshots/06-airship.jpg",
-        "docs/screenshots/07-lost-ship.jpg",
-        "docs/screenshots/08-backgammon.jpg",
-        "docs/screenshots/09-tomb.jpg",
-        "docs/screenshots/10-night.jpg"
+        "docs/screenshots/06-campfire.jpg",
+        "docs/screenshots/07-airship.jpg",
+        "docs/screenshots/08-tent.jpg",
+        "docs/screenshots/09-lost-ship.jpg",
+        "docs/screenshots/10-sweeper.jpg",
+        "docs/screenshots/11-small-worm.jpg",
+        "docs/screenshots/12-tomb.jpg"
       ],
       "platform": "windows",
       "requires": {
