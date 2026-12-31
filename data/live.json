@@ -3559,8 +3559,8 @@
   "created": "2026-12-31T13:16:38Z",
   "date": "2026-12-31T14:31:34Z",
   "download": "https://github.com/polemarxos/Android-Locked-In/releases/download/v0.5.0-beta/LockedIn.apk",
-  "downloads": 0,
-  "downloadsLatest": 0,
+  "downloads": 3,
+  "downloadsLatest": 3,
   "file": "LockedIn.apk",
   "first": "2026-12-31T14:31:34Z",
   "forks": 0,
@@ -3584,7 +3584,7 @@
   "versions": [
    {
     "d": "2026-12-31T14:31:34Z",
-    "n": 0,
+    "n": 3,
     "v": "v0.5.0-beta"
    }
   ]
@@ -4589,22 +4589,27 @@
  },
  "packtwin": {
   "created": "2026-12-31T07:27:31Z",
-  "date": "2026-12-31T13:52:01Z",
-  "download": "https://github.com/polemarxos/PackTwin/releases/download/1.1.0/PackTwin-Setup-1.1.0.exe",
+  "date": "2026-12-31T14:40:16Z",
+  "download": "https://github.com/polemarxos/PackTwin/releases/download/1.2.0/PackTwin-Setup-1.2.0.exe",
   "downloads": 21,
-  "downloadsLatest": 8,
-  "file": "PackTwin-Setup-1.1.0.exe",
+  "downloadsLatest": 0,
+  "file": "PackTwin-Setup-1.2.0.exe",
   "first": "2026-12-31T07:39:51Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- New: a list of archives. Add as many folders with their archives as you like, compare them all and synchronize them all in one go. Each line has its own direction, and one that fails doesn't stop the rest.\n- Faster with big archives: the copy at the start is gone on normal Windows (NTFS) drives, and less free space is needed. Your archive still stays untouched until the new one is ready and tested. USB sticks with FAT or exFAT and some network drives still need the copy.\n- After \"Stop\", no temporary file of WinRAR is left behind.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- One window with one list: every folder and its archive is a line of the list, also when there is only one.\n- Compare always comes first. Below the list you see every file that will be added, updated or deleted, for one line or for several together, and can untick what you don't want. \"Synchronize\" stays off until every ticked line has been compared.\n- Only changes that were shown are made. If something else changes in the meantime, it is left alone and you are told to compare again.\n- New button \"Test\": reads every file inside the ticked archives and tells you if one is damaged. It changes nothing.\n- New lines are compared as soon as you add or change them.\n- Compression and the place inside the archive are now chosen for each line with \"Edit…\". \"Compare the contents too\" is in Settings.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/PackTwin/releases/tag/1.1.0",
+  "releaseUrl": "https://github.com/polemarxos/PackTwin/releases/tag/1.2.0",
   "screenshots": [],
-  "size": 44254383,
+  "size": 44251757,
   "stars": 0,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "versions": [
+   {
+    "d": "2026-12-31T14:40:16Z",
+    "n": 0,
+    "v": "1.2.0"
+   },
    {
     "d": "2026-12-31T13:52:01Z",
     "n": 8,
