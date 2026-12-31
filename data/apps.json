@@ -2691,6 +2691,8 @@
       "features": {
         "el": [
           "Ονόματα πάνω στην κάμερα ή σε σχεδιασμένο τοπίο",
+          "Κάθε βουνό και νησί με δικό του χρώμα, ίδιο στο περίγραμμα και στο όνομά του",
+          "Γράφει το όνομα του βουνού και, αν θέλεις, κάθε κορυφή του",
           "Πάνω από 3.600 κορυφές και 630 νησιά μόνο στην Ελλάδα",
           "41 πακέτα για την υπόλοιπη Ευρώπη, τα κατεβάζεις μία φορά",
           "Η θέα από όποιο σημείο θέλεις, με παρατεταμένο πάτημα στον χάρτη",
@@ -2700,6 +2702,8 @@
         ],
         "en": [
           "Names over the camera or over a drawn landscape",
+          "Every mountain and island in its own colour, the same on its outline and its name",
+          "Shows the name of the mountain and, if you like, each of its summits",
           "More than 3,600 peaks and 630 islands in Greece alone",
           "41 downloads for the rest of Europe, each needed only once",
           "The view from any spot: hold your finger on the map",
