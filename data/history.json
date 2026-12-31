@@ -6056,6 +6056,15 @@
  ],
  "media-downloader": [
   {
+   "d": "2026-12-31T09:47:41Z",
+   "file": "MediaDownloader.apk",
+   "notes": "## What's new\n- New: Settings → Downloads → Sign in to YouTube. When YouTube asks to \"confirm you're not a bot\", downloads (and playing, if needed) can use your sign-in. It is kept only inside the app and used only when YouTube asks. A spare Google account is best – YouTube may flag accounts used for downloading.\n- If Google doesn't allow signing in inside the app, you can import a cookies.txt file from a browser instead.\n- A download that fails because of the bot check now says so plainly and tells you how to fix it.\n\n### Which file?\n- **MediaDownloader-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **MediaDownloader-armeabi-v7a.apk** – older 32-bit phones\n- **MediaDownloader.apk** – works on every phone (bigger download)\n- MediaDownloader-x86_64.apk – emulators / Chromebooks\n\nOnce installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 168017725,
+   "url": "https://github.com/polemarxos/Android-Media-Downloader/releases/download/v1.9.0/MediaDownloader.apk",
+   "v": "v1.9.0"
+  },
+  {
    "d": "2026-12-31T09:24:27Z",
    "file": "MediaDownloader.apk",
    "notes": "## What's new\n- Fixed: downloads could fail where playing worked. Downloads now ask YouTube the same quick way as playing (no player code), and only use the slower way if YouTube says no.\n- Download results and errors (with YouTube's reason) are shown in Settings → About → Debug log.\n\n### Which file?\n- **MediaDownloader-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **MediaDownloader-armeabi-v7a.apk** – older 32-bit phones\n- **MediaDownloader.apk** – works on every phone (bigger download)\n- MediaDownloader-x86_64.apk – emulators / Chromebooks\n\nOnce installed, the app finds and installs new versions by itself.",
@@ -8656,6 +8665,15 @@
   }
  ],
  "spooklens": [
+  {
+   "d": "2026-12-31T10:06:06Z",
+   "file": "SpookLens.apk",
+   "notes": "## What's new\n\n- Videos: record as usual, and the ghost shows up for a few seconds in the finished video. It stays in its place while the camera moves, and people hide it\n- Real look: skin, cloth, hair and eyes in colour, lit by the light of the place, as sharp and as grainy as what stands around them, with a shadow on the floor\n- See-through ghosts are still there: choose it under “What it looks like”\n- Haunts videos from the gallery too, and shows them with and without the ghost\n\nThis is a beta: the app is still being tested, so some things may not work right.\n\nNeeds Android 10 or newer.",
+   "pre": true,
+   "size": 39999226,
+   "url": "https://github.com/polemarxos/Android-SpookLens/releases/download/v1.2.0/SpookLens.apk",
+   "v": "v1.2.0"
+  },
   {
    "d": "2026-12-31T07:33:21Z",
    "file": "SpookLens.apk",

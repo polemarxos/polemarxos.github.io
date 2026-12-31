@@ -3786,18 +3786,18 @@
  },
  "media-downloader": {
   "created": "2026-12-12T23:01:20Z",
-  "date": "2026-12-31T09:24:27Z",
-  "download": "https://github.com/polemarxos/Android-Media-Downloader/releases/download/v1.8.1/MediaDownloader.apk",
-  "downloads": 261,
-  "downloadsLatest": 4,
+  "date": "2026-12-31T09:47:41Z",
+  "download": "https://github.com/polemarxos/Android-Media-Downloader/releases/download/v1.9.0/MediaDownloader.apk",
+  "downloads": 272,
+  "downloadsLatest": 7,
   "file": "MediaDownloader.apk",
   "first": "2026-12-12T23:28:25Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 24,
-  "notes": "## What's new\n- Fixed: downloads could fail where playing worked. Downloads now ask YouTube the same quick way as playing (no player code), and only use the slower way if YouTube says no.\n- Download results and errors (with YouTube's reason) are shown in Settings → About → Debug log.\n\n### Which file?\n- **MediaDownloader-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **MediaDownloader-armeabi-v7a.apk** – older 32-bit phones\n- **MediaDownloader.apk** – works on every phone (bigger download)\n- MediaDownloader-x86_64.apk – emulators / Chromebooks\n\nOnce installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n- New: Settings → Downloads → Sign in to YouTube. When YouTube asks to \"confirm you're not a bot\", downloads (and playing, if needed) can use your sign-in. It is kept only inside the app and used only when YouTube asks. A spare Google account is best – YouTube may flag accounts used for downloading.\n- If Google doesn't allow signing in inside the app, you can import a cookies.txt file from a browser instead.\n- A download that fails because of the bot check now says so plainly and tells you how to fix it.\n\n### Which file?\n- **MediaDownloader-arm64-v8a.apk** – almost every phone from the last years (try this first)\n- **MediaDownloader-armeabi-v7a.apk** – older 32-bit phones\n- **MediaDownloader.apk** – works on every phone (bigger download)\n- MediaDownloader-x86_64.apk – emulators / Chromebooks\n\nOnce installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-Media-Downloader/releases/tag/v1.8.1",
+  "releaseUrl": "https://github.com/polemarxos/Android-Media-Downloader/releases/tag/v1.9.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -3805,13 +3805,18 @@
    "store/screenshots/home.png",
    "store/screenshots/settings.png"
   ],
-  "size": 168006737,
+  "size": 168017725,
   "stars": 0,
-  "version": "v1.8.1",
+  "version": "v1.9.0",
   "versions": [
    {
+    "d": "2026-12-31T09:47:41Z",
+    "n": 7,
+    "v": "v1.9.0"
+   },
+   {
     "d": "2026-12-31T09:24:27Z",
-    "n": 4,
+    "n": 8,
     "v": "v1.8.1"
    },
    {
@@ -5067,8 +5072,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2026-12-31T09:36:00Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.13.29/ScorchedMandate-Windows.zip",
-  "downloads": 25,
-  "downloadsLatest": 0,
+  "downloads": 27,
+  "downloadsLatest": 2,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -5092,7 +5097,7 @@
   "versions": [
    {
     "d": "2026-12-31T09:36:00Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.13.29"
    },
    {
@@ -5900,18 +5905,18 @@
  },
  "spooklens": {
   "created": "2026-12-31T06:18:56Z",
-  "date": "2026-12-31T07:33:21Z",
-  "download": "https://github.com/polemarxos/Android-SpookLens/releases/download/v1.1.0/SpookLens.apk",
+  "date": "2026-12-31T10:06:06Z",
+  "download": "https://github.com/polemarxos/Android-SpookLens/releases/download/v1.2.0/SpookLens.apk",
   "downloads": 5,
-  "downloadsLatest": 5,
+  "downloadsLatest": 0,
   "file": "SpookLens.apk",
   "first": "2026-12-31T07:33:21Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n\n- First public version: an ordinary-looking camera that puts a ghost only in the finished photo\n- Sixteen ghosts, from the woman in white to the crawler and one that hangs from the ceiling\n- They take the light, colour and grain of the photo and hide behind the people in it\n- Haunts every photo, one in three, after some normal ones, or only with the volume button\n- The ghost can come closer with every photo\n- Haunts photos from the gallery too, and shows how every photo really was\n- Greek and English, no internet access\n\nThis is a beta: the app is still being tested, so some things may not work right.\n\nNeeds Android 10 or newer.",
+  "notes": "## What's new\n\n- Videos: record as usual, and the ghost shows up for a few seconds in the finished video. It stays in its place while the camera moves, and people hide it\n- Real look: skin, cloth, hair and eyes in colour, lit by the light of the place, as sharp and as grainy as what stands around them, with a shadow on the floor\n- See-through ghosts are still there: choose it under “What it looks like”\n- Haunts videos from the gallery too, and shows them with and without the ghost\n\nThis is a beta: the app is still being tested, so some things may not work right.\n\nNeeds Android 10 or newer.",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/Android-SpookLens/releases/tag/v1.1.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-SpookLens/releases/tag/v1.2.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -5919,10 +5924,15 @@
    "store/screenshots/4.png",
    "store/screenshots/5.png"
   ],
-  "size": 39614748,
+  "size": 39999226,
   "stars": 0,
-  "version": "v1.1.0",
+  "version": "v1.2.0",
   "versions": [
+   {
+    "d": "2026-12-31T10:06:06Z",
+    "n": 0,
+    "v": "v1.2.0"
+   },
    {
     "d": "2026-12-31T07:33:21Z",
     "n": 5,
