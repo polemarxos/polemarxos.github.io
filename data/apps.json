@@ -2029,6 +2029,70 @@
       "self_update": true
     },
     {
+      "id": "oracle-server-dashboard-android",
+      "repo": "Android-Oracle-Dashboard",
+      "name": "Oracle Server Dashboard",
+      "platform": "android",
+      "category": "system",
+      "icon": "icons/oracle-server-dashboard-android.png",
+      "tagline": {
+        "el": "Ο Linux server σου στο κινητό.",
+        "en": "Your Linux server on your phone."
+      },
+      "description": {
+        "el": "Ανοίγεις την εφαρμογή και βλέπεις αμέσως αν όλα είναι καλά ή τι έπεσε και από πότε. Από εκεί επανεκκινείς μια υπηρεσία, διαβάζεις τα logs της ή ανοίγεις τερματικό. Συνδέεται με SSH, οπότε δεν εγκαθιστάς τίποτα στον server. Την έφτιαξα για το Oracle Cloud, αλλά δουλεύει με κάθε Linux server που έχει systemd.",
+        "en": "Open the app and you see at once whether all is well, or what went down and when. From there you restart a service, read its logs or open a terminal. It connects over SSH, so there is nothing to install on the server. I made it for Oracle Cloud, but it works with any Linux server that has systemd."
+      },
+      "features": {
+        "el": [
+          "Επεξεργαστής, μνήμη, δίσκοι και δίκτυο",
+          "Εκκίνηση, διακοπή και επανεκκίνηση υπηρεσιών, με τα logs τους",
+          "Τερματικό για nano, htop και ό,τι άλλο, με πλήκτρα Ctrl, Tab και βέλη",
+          "Ειδοποίηση όταν πέσει ο server ή μια υπηρεσία, μόνο αν την ανοίξεις εσύ",
+          "Με κλειστές ειδοποιήσεις δεν τρέχει τίποτα στο παρασκήνιο",
+          "Πρόσθετα με δικές τους σελίδες",
+          "Το κλειδί SSH μένει κρυπτογραφημένο στο κινητό"
+        ],
+        "en": [
+          "CPU, memory, disks and network",
+          "Start, stop and restart services, and read their logs",
+          "A terminal for nano, htop and anything else, with Ctrl, Tab and arrow keys",
+          "A notification when the server or a service goes down, only if you switch it on",
+          "With notifications off, nothing runs in the background",
+          "Add-ons with pages of their own",
+          "The SSH key stays encrypted on the phone"
+        ]
+      },
+      "screenshots": [
+        "docs/screenshots/1.png",
+        "docs/screenshots/2.png",
+        "docs/screenshots/3.png",
+        "docs/screenshots/4.png",
+        "docs/screenshots/5.png",
+        "docs/screenshots/6.png"
+      ],
+      "screenshots_el": [
+        "docs/screenshots/el/1.png",
+        "docs/screenshots/el/2.png",
+        "docs/screenshots/el/3.png",
+        "docs/screenshots/el/4.png",
+        "docs/screenshots/el/5.png",
+        "docs/screenshots/el/6.png"
+      ],
+      "requires": {
+        "el": [
+          "Έναν Linux server με SSH και systemd"
+        ],
+        "en": [
+          "A Linux server with SSH and systemd"
+        ]
+      },
+      "seo": {
+        "en": "Free Linux server monitor for Android with SSH terminal, services and alerts"
+      },
+      "self_update": true
+    },
+    {
       "id": "adbait",
       "name": "AdBait",
       "platform": "android",
