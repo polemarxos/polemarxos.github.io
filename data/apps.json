@@ -904,6 +904,7 @@
       "features": {
         "el": [
           "RAR, ZIP και 7z, και με κωδικό",
+          "Λίστα με πολλά αρχεία, που συγχρονίζονται όλα μαζί",
           "Διαλέγεις ένα ένα ποια αρχεία θα αλλάξουν",
           "Φτιάχνει το συμπιεσμένο αρχείο αν δεν υπάρχει",
           "Κρατάει το επίπεδο συμπίεσης όταν το αρχείο το γράφει, ή βάζει αυτό που θέλεις",
@@ -913,6 +914,7 @@
         ],
         "en": [
           "RAR, ZIP and 7z, with passwords too",
+          "A list for many archives, all synchronized in one go",
           "Choose file by file what will change",
           "Makes the archive if it doesn't exist yet",
           "Keeps the compression level when the archive says it, or uses the one you want",
@@ -922,10 +924,10 @@
         ]
       },
       "screenshots": [
-        "docs/window.png"
+        "docs/window.png", "docs/list.png"
       ],
       "screenshots_el": [
-        "docs/window-el.png"
+        "docs/window-el.png", "docs/list-el.png"
       ],
       "requires": {
         "el": [
