@@ -5583,8 +5583,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-30T12:05:42Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.61/Spellgrave-Setup-1.0.61.exe",
-  "downloads": 193,
-  "downloadsLatest": 13,
+  "downloads": 194,
+  "downloadsLatest": 14,
   "file": "Spellgrave-Setup-1.0.61.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -5608,7 +5608,7 @@
   "versions": [
    {
     "d": "2026-12-30T12:05:42Z",
-    "n": 13,
+    "n": 14,
     "v": "v1.0.61"
    },
    {
@@ -5742,8 +5742,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-30T12:05:42Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.61/Spellgrave.apk",
-  "downloads": 193,
-  "downloadsLatest": 13,
+  "downloads": 194,
+  "downloadsLatest": 14,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5767,7 +5767,7 @@
   "versions": [
    {
     "d": "2026-12-30T12:05:42Z",
-    "n": 13,
+    "n": 14,
     "v": "v1.0.61"
    },
    {
