@@ -2846,7 +2846,7 @@
           "Η θέα από όποιο σημείο θέλεις, με παρατεταμένο πάτημα στον χάρτη",
           "Ψάχνεις ένα μέρος και σου λέει προς τα πού να στρίψεις",
           "Φωτογραφία με τα ονόματα πάνω",
-          "Ευθυγράμμιση με το χέρι όταν η πυξίδα του κινητού πέφτει έξω"
+          "Διορθώνει μόνη της την πυξίδα: βρίσκει τα βουνά στην εικόνα της κάμερας και βάζει τη γραμμή πάνω τους"
         ],
         "en": [
           "Names over the camera or over a drawn landscape",
@@ -2857,7 +2857,7 @@
           "The view from any spot: hold your finger on the map",
           "Search a place and it tells you which way to turn",
           "Photos with the names on them",
-          "Align by hand when the phone's compass is off"
+          "Corrects the compass by itself: finds the mountains in the camera picture and puts the line on them"
         ]
       },
       "screenshots": [
