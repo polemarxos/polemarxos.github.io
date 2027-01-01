@@ -6878,6 +6878,17 @@
    "v": "1.0.0"
   }
  ],
+ "omniarchiver": [
+  {
+   "d": "2027-01-01T05:12:08Z",
+   "file": "OmniArchiver-Setup-1.1.0.exe",
+   "notes": "Beta: still being tested, so expect bugs.\n\n- Right click on any file or folder: compress at once to the formats chosen in the settings (7z Ultra at first)\n- Right click on archives and programs (.exe): open, extract here, extract to…\n- Windows 11: one tick brings the commands into the first menu\n- New formats: ZPAQ, ARC (FreeArc), PEA, PAQ8O and LPAQ8, and opening of ACE\n\n---\n\n**Download:** `OmniArchiver-Setup-<version>.exe` (installer, recommended) or `OmniArchiver-win-x64.zip` - unzip and run `OmniArchiver.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": true,
+   "size": 48284294,
+   "url": "https://github.com/polemarxos/OmniArchiver/releases/download/1.1.0/OmniArchiver-Setup-1.1.0.exe",
+   "v": "1.1.0"
+  }
+ ],
  "oracle-server-dashboard": [
   {
    "d": "2026-12-22T10:16:31Z",
