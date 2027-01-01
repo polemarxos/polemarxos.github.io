@@ -6925,6 +6925,15 @@
  ],
  "omniarchiver": [
   {
+   "d": "2027-01-01T22:33:20Z",
+   "file": "OmniArchiver-Setup-1.4.1.exe",
+   "notes": "Beta: still being tested, so expect bugs.\n\n- The progress window shows the percent and the time left from the start, for every format. ZPAQ, ARC, PEA and PAQ show them too, and PAQ8O tells exactly how far it is\n- While a big folder is searched, it shows how many files have been found\n- The time left follows the speed of the last while instead of the average since the start\n- .omni: the percent goes up evenly with the time, and the engine itself tells the time left\n- .omni: much faster with many small files (7700 files of 170 MB: 78 s instead of 170 s)\n\n---\n\n**Download:** `OmniArchiver-Setup-<version>.exe` (installer, recommended) or `OmniArchiver-win-x64.zip` - unzip and run `OmniArchiver.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": true,
+   "size": 48756598,
+   "url": "https://github.com/polemarxos/OmniArchiver/releases/download/1.4.1/OmniArchiver-Setup-1.4.1.exe",
+   "v": "1.4.1"
+  },
+  {
    "d": "2027-01-01T17:13:59Z",
    "file": "OmniArchiver-Setup-1.4.0.exe",
    "notes": "Beta: still being tested, so expect bugs.\n\n- New format .omni, made by OmniArchiver's own engine. It is experimental: the format may still change, so don't keep files you need only in .omni\n- .omni: four levels, solid on or off, password that hides the names too, recovery record, number of cores\n- .omni archives open like the others: search, extract all or some, drag out, add, delete, rename, comment, test, convert\n- Files added to an .omni archive, and deleting from it, keep its own level, solid setting and recovery record\n- Tools: repair a damaged .omni that has a recovery record, with percent and pause\n- Right click: all the commands are now under one line, \"OmniArchiver\", and open to the right\n\n---\n\n**Download:** `OmniArchiver-Setup-<version>.exe` (installer, recommended) or `OmniArchiver-win-x64.zip` - unzip and run `OmniArchiver.exe` (standalone, no .NET needed, Windows 10/11 x64).",
