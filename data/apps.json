@@ -895,8 +895,8 @@
       "category": "tools",
       "icon": "icons/packtwin.png",
       "tagline": {
-        "el": "Κρατάει έναν φάκελο και ένα RAR, ZIP ή 7z ίδια μεταξύ τους.",
-        "en": "Keeps a folder and a RAR, ZIP or 7z file the same."
+        "el": "Κρατάει έναν φάκελο και ένα RAR, ZIP, 7z ή .omni ίδια μεταξύ τους.",
+        "en": "Keeps a folder and a RAR, ZIP, 7z or .omni file the same."
       },
       "description": {
         "el": "Φτιάχνεις μια λίστα με φακέλους και τα συμπιεσμένα τους. Η σύγκριση γίνεται πάντα πρώτα και δείχνει ποια αρχεία θα προστεθούν, θα ενημερωθούν ή θα διαγραφούν. Μετά φέρνεις τη μία πλευρά στα ίδια με την άλλη, προς όποια κατεύθυνση θέλεις και με όποιον τρόπο είναι πιο γρήγορος. Το αρχείο σου αλλάζει μόνο αφού ετοιμαστεί και ελεγχθεί το καινούριο, και το παλιό πάει στον Κάδο Ανακύκλωσης. Σε κανονικό RAR και σε ZIP γράφονται μόνο οι αλλαγές, οπότε είναι γρήγορο. Σε solid αρχείο (τα περισσότερα 7z και τα RAR με την επιλογή solid) κάθε αλλαγή ή διαγραφή θέλει να συμπιεστούν πάλι όλα.",
@@ -905,6 +905,7 @@
       "features": {
         "el": [
           "RAR, ZIP και 7z, και με κωδικό",
+          "Αρχεία .omni του OmniArchiver, χωρίς να το έχεις εγκατεστημένο (δοκιμαστική μορφή, κράτα και τα αρχικά)",
           "Λίστα με όσα αρχεία θέλεις, που συγχρονίζονται όλα μαζί",
           "Βλέπεις πρώτα τι θα αλλάξει και διαλέγεις ένα ένα τα αρχεία",
           "Κουμπί δοκιμής που βρίσκει χαλασμένα συμπιεσμένα αρχεία",
@@ -916,6 +917,7 @@
         ],
         "en": [
           "RAR, ZIP and 7z, with passwords too",
+          "OmniArchiver's .omni files, without having it installed (experimental format, keep the originals too)",
           "A list of as many archives as you like, all synchronized in one go",
           "See first what will change and choose file by file",
           "A test button that finds damaged archives",
@@ -934,11 +936,11 @@
       ],
       "requires": {
         "el": [
-          "Internet την πρώτη φορά, για το 7-Zip",
+          "Internet την πρώτη φορά, για το 7-Zip ή τη μηχανή του .omni",
           "Για RAR: το WinRAR σου, ή το δοκιμαστικό που κατεβαίνει (θέλει άδεια μετά από 40 ημέρες)"
         ],
         "en": [
-          "Internet the first time, for 7-Zip",
+          "Internet the first time, for 7-Zip or the .omni engine",
           "For RAR: your WinRAR, or the trial one it downloads (needs a licence after 40 days)"
         ]
       },
