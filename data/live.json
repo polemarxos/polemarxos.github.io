@@ -1762,7 +1762,7 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2027-01-01T17:10:14Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.93/Evolution-Setup-0.1.93.exe",
-  "downloads": 198,
+  "downloads": 200,
   "downloadsLatest": 0,
   "file": "Evolution-Setup-0.1.93.exe",
   "first": "2026-11-23T18:42:03Z",
@@ -1786,7 +1786,7 @@
   "versions": [
    {
     "d": "2027-01-01T17:10:14Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.1.93"
    },
    {
@@ -5114,17 +5114,17 @@
  },
  "scorched-mandate": {
   "created": "2026-12-27T12:28:47Z",
-  "date": "2027-01-01T13:32:31Z",
-  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.17.42/ScorchedMandate-Windows.zip",
+  "date": "2027-01-01T17:19:02Z",
+  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.18.45/ScorchedMandate-Windows.zip",
   "downloads": 38,
-  "downloadsLatest": 2,
+  "downloadsLatest": 0,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Scorched Mandate 0.17 (beta)\nPowers are ordered from the Command HQ. When it is destroyed you cannot use them until you have built a new one. The superweapon works as before, and the computer follows the same rule.\nWhile you aim a power or the superweapon, the circle is green where it is possible and red where it is not.\nA new button above the minimap takes the camera to your next vehicle that builds. Press it again for the one after that, or use the B key.\nDrones are always invisible. Radar vehicles are invisible while they stand still, and so are stealth planes (F-35, J-20) while they fly. You see your own half transparent; the enemy does not see them at all, until another radar finds them: a radar vehicle, an air defence battery or tower with a radar, or a reconnaissance drone.\nA radar that transmits can still be heard by missiles against radar.\nVehicles are stiff now: on a hill they tilt as one piece instead of bending with the ground.\nBetter maps: roads go round houses, rocks and water, meet at proper junctions, and villages stand along a street with their doors towards it. There are fields beside the villages.\nEvery power has its own photorealistic picture that shows what it really does.\nEverybody who plays online together needs the same version of the game. Saved battles and replays from older versions cannot be opened.",
+  "notes": "# Scorched Mandate 0.18 (beta)\nRadar coverage: the new button above the minimap, or the Tab key, shows on the ground and on the minimap how far your radars see. Outside the line invisible enemies pass without being seen.\nThe camera comes down to the battle: zoom in with the wheel until you stand next to the tanks. Turn it with Page Up and Page Down, or hold Alt and the wheel button and go round the place. Insert follows the selected unit, End or the compass puts everything straight again. It works in replays too.\nLiving villages: every land has its own houses, with yards, fences and stone walls, parked cars, wells, tractors in the fields, and poles with wires along the roads. Vehicles drive over them and explosions destroy them.\nEverybody who plays online together needs the same version of the game.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Scorched-Mandate/releases/tag/v0.17.42",
+  "releaseUrl": "https://github.com/polemarxos/Scorched-Mandate/releases/tag/v0.18.45",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -5135,10 +5135,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 278416435,
+  "size": 278681749,
   "stars": 0,
-  "version": "v0.17.42",
+  "version": "v0.18.45",
   "versions": [
+   {
+    "d": "2027-01-01T17:19:02Z",
+    "n": 0,
+    "v": "v0.18.45"
+   },
    {
     "d": "2027-01-01T13:32:31Z",
     "n": 2,
