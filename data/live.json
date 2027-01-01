@@ -1770,16 +1770,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2027-01-01T20:45:16Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.94/Evolution-Setup-0.1.94.exe",
-  "downloads": 204,
-  "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.94.exe",
+  "date": "2027-01-01T23:44:20Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.95/Evolution-Setup-0.1.95.exe",
+  "downloads": 206,
+  "downloadsLatest": 2,
+  "file": "Evolution-Setup-0.1.95.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.94",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.95",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1790,10 +1790,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138909492,
+  "size": 138922214,
   "stars": 0,
-  "version": "v0.1.94",
+  "version": "v0.1.95",
   "versions": [
+   {
+    "d": "2027-01-01T23:44:20Z",
+    "n": 2,
+    "v": "v0.1.95"
+   },
    {
     "d": "2027-01-01T20:45:16Z",
     "n": 3,
@@ -1988,11 +1993,6 @@
     "d": "2026-12-19T18:27:05Z",
     "n": 2,
     "v": "v0.1.56"
-   },
-   {
-    "d": "2026-12-17T05:09:44Z",
-    "n": 2,
-    "v": "v0.1.55"
    }
   ]
  },
@@ -4584,22 +4584,27 @@
  },
  "packtwin": {
   "created": "2026-12-31T07:27:31Z",
-  "date": "2026-12-31T16:34:38Z",
-  "download": "https://github.com/polemarxos/PackTwin/releases/download/1.2.1/PackTwin-Setup-1.2.1.exe",
+  "date": "2027-01-01T23:56:41Z",
+  "download": "https://github.com/polemarxos/PackTwin/releases/download/1.3.0/PackTwin-Setup-1.3.0.exe",
   "downloads": 43,
-  "downloadsLatest": 11,
-  "file": "PackTwin-Setup-1.2.1.exe",
+  "downloadsLatest": 0,
+  "file": "PackTwin-Setup-1.3.0.exe",
   "first": "2026-12-31T07:39:51Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- Much faster for \"solid\" archives (most 7z files, and RAR files made with the solid option). They were compressed again twice, once for the files that go in and once for those that go out. Now it happens once.\n- After synchronizing, only what was compressed now is tested, not the parts that were carried over unchanged. The button \"Test\" or a new setting still tests everything.\n- With \"Compare the contents too\", files are no longer read a second time just before synchronizing.\n- The time shown beforehand now takes solid archives into account, and you are told before synchronizing when an archive is solid.\n\n**About solid archives:** in a solid archive all files are compressed as one piece. It is smaller, but when one file is changed or deleted, everything has to be compressed again, so synchronizing takes about as long as making the archive anew. Only adding new files is quick. For big folders that change often, use a RAR without the solid option or a ZIP: there only the changes are written.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "- **OmniArchiver's .omni files:** compare, synchronize both ways, test and compress again, like RAR, ZIP and 7z. Password, recovery record, comment and level stay as they are.\n- OmniArchiver does not have to be installed. Its engine (1.3 MB) is downloaded to the `tools` folder the first time it is needed.\n- Files are added, replaced and deleted in one pass, and the engine checks every block while it writes it.\n- The .omni format is experimental and may still change: keep the original files too. The levels above Fast also take long to unpack, so a new .omni is made with Fast unless you choose another level.\n- An .omni holds no readable checksums. So a file whose date alone is different counts as changed, unless \"Compare the contents too\" is on in Settings.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/PackTwin/releases/tag/1.2.1",
+  "releaseUrl": "https://github.com/polemarxos/PackTwin/releases/tag/1.3.0",
   "screenshots": [],
-  "size": 44254571,
+  "size": 44263680,
   "stars": 0,
-  "version": "1.2.1",
+  "version": "1.3.0",
   "versions": [
+   {
+    "d": "2027-01-01T23:56:41Z",
+    "n": 0,
+    "v": "1.3.0"
+   },
    {
     "d": "2026-12-31T16:34:38Z",
     "n": 11,
@@ -5131,8 +5136,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2027-01-01T20:59:14Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.19.48/ScorchedMandate-Setup-0.19.48.exe",
-  "downloads": 43,
-  "downloadsLatest": 2,
+  "downloads": 44,
+  "downloadsLatest": 3,
   "file": "ScorchedMandate-Setup-0.19.48.exe",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -5156,7 +5161,7 @@
   "versions": [
    {
     "d": "2027-01-01T20:59:14Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.19.48"
    },
    {
