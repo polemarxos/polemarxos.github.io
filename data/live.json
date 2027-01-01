@@ -936,22 +936,27 @@
  },
  "cinescout": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-28T04:03:16Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.7/CineScout-Setup-1.14.7.exe",
+  "date": "2027-01-01T20:29:19Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.8/CineScout-Setup-1.14.8.exe",
   "downloads": 351,
-  "downloadsLatest": 31,
-  "file": "CineScout-Setup-1.14.7.exe",
+  "downloadsLatest": 0,
+  "file": "CineScout-Setup-1.14.8.exe",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- When CineScout opens for the first time after this update, it says once, on Windows and Android, that it is for lawful use only and that the user is responsible for what is searched for, watched or downloaded. The same text is in the README.",
+  "notes": "- CineScout warns about torrents that may not be the movie. It is a hint and not proof, so nothing is blocked.\n- In the list, ⚠ marks a copy of a film that is not out for home viewing yet (this needs your free TMDB key), and a file that is far too small for the quality in its name.\n- As soon as the file list of the torrent is here: a video whose name has nothing to do with the title, or a program among the files. When the video opens: a length far below the movie's. CineScout then asks: Choose another, or Play anyway.\n- Downloads show the same hint about the name and programs.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.7",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.8",
   "screenshots": [],
-  "size": 91530555,
+  "size": 91532531,
   "stars": 0,
-  "version": "v1.14.7",
+  "version": "v1.14.8",
   "versions": [
+   {
+    "d": "2027-01-01T20:29:19Z",
+    "n": 0,
+    "v": "v1.14.8"
+   },
    {
     "d": "2026-12-28T04:03:16Z",
     "n": 31,
@@ -1031,22 +1036,27 @@
  },
  "cinescout-android": {
   "created": "2026-12-22T09:26:58Z",
-  "date": "2026-12-28T04:03:16Z",
-  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.7/CineScout.apk",
+  "date": "2027-01-01T20:29:19Z",
+  "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.8/CineScout.apk",
   "downloads": 351,
-  "downloadsLatest": 31,
+  "downloadsLatest": 0,
   "file": "CineScout.apk",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
   "issues": 0,
-  "notes": "- When CineScout opens for the first time after this update, it says once, on Windows and Android, that it is for lawful use only and that the user is responsible for what is searched for, watched or downloaded. The same text is in the README.",
+  "notes": "- CineScout warns about torrents that may not be the movie. It is a hint and not proof, so nothing is blocked.\n- In the list, ⚠ marks a copy of a film that is not out for home viewing yet (this needs your free TMDB key), and a file that is far too small for the quality in its name.\n- As soon as the file list of the torrent is here: a video whose name has nothing to do with the title, or a program among the files. When the video opens: a length far below the movie's. CineScout then asks: Choose another, or Play anyway.\n- Downloads show the same hint about the name and programs.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.7",
+  "releaseUrl": "https://github.com/polemarxos/CineScout/releases/tag/v1.14.8",
   "screenshots": [],
-  "size": 63819556,
+  "size": 63838604,
   "stars": 0,
-  "version": "v1.14.7",
+  "version": "v1.14.8",
   "versions": [
+   {
+    "d": "2027-01-01T20:29:19Z",
+    "n": 0,
+    "v": "v1.14.8"
+   },
    {
     "d": "2026-12-28T04:03:16Z",
     "n": 31,
@@ -6117,8 +6127,8 @@
   "created": "2026-12-31T16:36:07Z",
   "date": "2027-01-01T20:14:28Z",
   "download": "https://github.com/polemarxos/Android-Talk-or-Boom/releases/download/v1.0.0/Talk-or-Boom.apk",
-  "downloads": 6,
-  "downloadsLatest": 0,
+  "downloads": 8,
+  "downloadsLatest": 2,
   "file": "Talk-or-Boom.apk",
   "first": "2026-12-31T17:29:54Z",
   "forks": 0,
@@ -6141,7 +6151,7 @@
   "versions": [
    {
     "d": "2027-01-01T20:14:28Z",
-    "n": 0,
+    "n": 2,
     "v": "v1.0.0"
    },
    {
