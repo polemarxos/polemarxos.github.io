@@ -1588,19 +1588,18 @@
       "repo": "Scorched-Mandate",
       "name": "Scorched Mandate",
       "category": "games",
-      "badge": "beta",
       "icon": "icons/scorched-mandate.png",
       "tagline": {
         "el": "Χτίσε βάση, πάρε τα πετρέλαια, ισοπέδωσε τον αντίπαλο.",
         "en": "Build a base, take the oil, flatten the enemy."
       },
       "description": {
-        "el": "Στρατηγική σε πραγματικό χρόνο, σαν τα κλασικά παιχνίδια με στρατηγούς. Διαλέγεις μία από επτά χώρες, χτίζεις τη βάση σου, μαζεύεις εφόδια και στέλνεις στρατό. Όσο καταστρέφεις τον εχθρό ανεβαίνεις βαθμό και ανοίγεις νέες δυνάμεις, μέχρι το υπερόχημα της χώρας σου. Είναι έκδοση beta: αλλάζει συχνά και μπορεί να έχει λάθη.",
-        "en": "A real-time strategy game in the spirit of the classic general games. Choose one of seven countries, build your base, gather supplies and send your army. Destroying the enemy raises your rank and opens new powers, up to the super vehicle of your country. This is a beta: it changes often and may have bugs."
+        "el": "Στρατηγική σε πραγματικό χρόνο, σαν τα κλασικά παιχνίδια με στρατηγούς. Διαλέγεις μία από επτά χώρες, χτίζεις τη βάση σου, μαζεύεις εφόδια και στέλνεις στρατό. Όσο καταστρέφεις τον εχθρό ανεβαίνεις βαθμό και ανοίγεις νέες δυνάμεις, μέχρι το υπερόχημα της χώρας σου.",
+        "en": "A real-time strategy game in the spirit of the classic general games. Choose one of seven countries, build your base, gather supplies and send your army. Destroying the enemy raises your rank and opens new powers, up to the super vehicle of your country."
       },
       "features": {
         "el": [
-          "USA, China, Russia, Turkey, Greece, Iran και Israel, η καθεμία με τρία δόγματα, δικές της δυνάμεις, υπερόπλο και υπερόχημα",
+          "USA, China, Russia, Turkey, Greece, Iran και Israel, η καθεμία με δικές της δυνάμεις, υπερόπλο και υπερόχημα",
           "Online με ως οκτώ φίλους, μαζί ή αντίπαλοι, με κωδικό τεσσάρων γραμμάτων. Παίζεις και μόνος με αντίπαλο τον υπολογιστή",
           "21 χάρτες σε δύο μεγέθη, από 1v1 ως 8v8: έρημος, χιόνι, πράσινο και νησιά με πλοία",
           "Επιβίωση: όλοι μαζί, με φίλους ή με τον υπολογιστή, απέναντι σε 20 κύματα",
@@ -1614,7 +1613,7 @@
           "Ενημερώνεται μόνο του"
         ],
         "en": [
-          "USA, China, Russia, Turkey, Greece, Iran and Israel, each with three doctrines, its own powers, superweapon and super vehicle",
+          "USA, China, Russia, Turkey, Greece, Iran and Israel, each with its own powers, superweapon and super vehicle",
           "Online with up to eight friends, together or against each other, with a code of four letters. Or alone against the computer",
           "21 maps in two sizes, from 1v1 to 8v8: desert, snow, green land and islands with ships",
           "Survival: everybody together, with friends or the computer, against 20 waves",
