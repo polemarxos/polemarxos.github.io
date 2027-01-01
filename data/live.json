@@ -2884,8 +2884,8 @@
   "created": "2026-12-31T06:13:31Z",
   "date": "2027-01-01T11:48:48Z",
   "download": "https://github.com/polemarxos/Android-HorizonTag/releases/download/v1.2.0/HorizonTag.apk",
-  "downloads": 20,
-  "downloadsLatest": 0,
+  "downloads": 27,
+  "downloadsLatest": 7,
   "file": "HorizonTag.apk",
   "first": "2026-12-31T07:36:14Z",
   "forks": 0,
@@ -2908,7 +2908,7 @@
   "versions": [
    {
     "d": "2027-01-01T11:48:48Z",
-    "n": 0,
+    "n": 7,
     "v": "v1.2.0"
    },
    {
@@ -5109,17 +5109,17 @@
  },
  "scorched-mandate": {
   "created": "2026-12-27T12:28:47Z",
-  "date": "2027-01-01T07:31:57Z",
-  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.16.39/ScorchedMandate-Windows.zip",
+  "date": "2027-01-01T13:32:31Z",
+  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.17.42/ScorchedMandate-Windows.zip",
   "downloads": 36,
-  "downloadsLatest": 3,
+  "downloadsLatest": 0,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
   "issues": 0,
-  "notes": "# Scorched Mandate 0.16 (beta)\nThe battlefield looks much closer to a photograph now.\nExplosions, smoke and thrown earth come from a real simulation of gas: fire rolls up, cools and turns into smoke that throws a shadow.\nRoads are cracked asphalt with crumbling edges and sand blown over them, and the ground is full of stones. Shadows are finer, paint is worn and dusty, and uniforms have a printed pattern.\nOil derricks and supplies are on the minimap from the first second, also where you have not been yet.\nPowers (Y U I O P) only work where you can see right now. The circle turns red where they are not allowed. Reconnaissance still goes into the dark, and so does the superweapon. The computer follows the same rule.\nThe infantry heroes are gone. The super vehicles stay.\nNew for all countries: the sniper team, a shooter and a spotter with the rifle their army really uses. They stop infantry from far away, but they are weak against vehicles.\nGroups keep together: everybody you selected moves at the speed of the slowest and arrives together. The new button, or the F key, switches it off when you are in a hurry.\nThe country page has new, photorealistic pictures.\nEverybody who plays online together needs the same version of the game. Saved battles and replays from older versions cannot be opened.",
+  "notes": "# Scorched Mandate 0.17 (beta)\nPowers are ordered from the Command HQ. When it is destroyed you cannot use them until you have built a new one. The superweapon works as before, and the computer follows the same rule.\nWhile you aim a power or the superweapon, the circle is green where it is possible and red where it is not.\nA new button above the minimap takes the camera to your next vehicle that builds. Press it again for the one after that, or use the B key.\nDrones are always invisible. Radar vehicles are invisible while they stand still, and so are stealth planes (F-35, J-20) while they fly. You see your own half transparent; the enemy does not see them at all, until another radar finds them: a radar vehicle, an air defence battery or tower with a radar, or a reconnaissance drone.\nA radar that transmits can still be heard by missiles against radar.\nVehicles are stiff now: on a hill they tilt as one piece instead of bending with the ground.\nBetter maps: roads go round houses, rocks and water, meet at proper junctions, and villages stand along a street with their doors towards it. There are fields beside the villages.\nEvery power has its own photorealistic picture that shows what it really does.\nEverybody who plays online together needs the same version of the game. Saved battles and replays from older versions cannot be opened.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Scorched-Mandate/releases/tag/v0.16.39",
+  "releaseUrl": "https://github.com/polemarxos/Scorched-Mandate/releases/tag/v0.17.42",
   "screenshots": [
    "hub/screens/1.jpg",
    "hub/screens/2.jpg",
@@ -5130,10 +5130,15 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 274909774,
+  "size": 278416435,
   "stars": 0,
-  "version": "v0.16.39",
+  "version": "v0.17.42",
   "versions": [
+   {
+    "d": "2027-01-01T13:32:31Z",
+    "n": 0,
+    "v": "v0.17.42"
+   },
    {
     "d": "2027-01-01T07:31:57Z",
     "n": 3,
@@ -5643,8 +5648,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-30T12:05:42Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.61/Spellgrave-Setup-1.0.61.exe",
-  "downloads": 196,
-  "downloadsLatest": 16,
+  "downloads": 197,
+  "downloadsLatest": 17,
   "file": "Spellgrave-Setup-1.0.61.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -5668,7 +5673,7 @@
   "versions": [
    {
     "d": "2026-12-30T12:05:42Z",
-    "n": 16,
+    "n": 17,
     "v": "v1.0.61"
    },
    {
@@ -5802,8 +5807,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-30T12:05:42Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.61/Spellgrave.apk",
-  "downloads": 196,
-  "downloadsLatest": 16,
+  "downloads": 197,
+  "downloadsLatest": 17,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5827,7 +5832,7 @@
   "versions": [
    {
     "d": "2026-12-30T12:05:42Z",
-    "n": 16,
+    "n": 17,
     "v": "v1.0.61"
    },
    {
