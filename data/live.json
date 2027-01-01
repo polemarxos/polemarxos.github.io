@@ -2882,18 +2882,18 @@
  },
  "horizontag": {
   "created": "2026-12-31T06:13:31Z",
-  "date": "2026-12-31T09:13:35Z",
-  "download": "https://github.com/polemarxos/Android-HorizonTag/releases/download/v1.1.0/HorizonTag.apk",
+  "date": "2027-01-01T11:48:48Z",
+  "download": "https://github.com/polemarxos/Android-HorizonTag/releases/download/v1.2.0/HorizonTag.apk",
   "downloads": 20,
-  "downloadsLatest": 12,
+  "downloadsLatest": 0,
   "file": "HorizonTag.apk",
   "first": "2026-12-31T07:36:14Z",
   "forks": 0,
   "issues": 0,
   "minSdk": 29,
-  "notes": "## What's new\n\n- Only the names of the mountains: \"Mount Olympus\" and not each of its summits. The new button \"Summits\" brings those back\n- Every mountain and island has its own colour, the same on its outline and on its name\n- 27 more Greek mountains with the name people use, such as Lakmos, Voio, Kirfi and Pastra\n\n### Install\nDownload **HorizonTag.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
+  "notes": "## What's new\n\n- The line finds the mountains by itself: the app compares its outline with the camera picture and corrects the compass\n- \"Automatic\" button in Align, and a switch in Settings\n\n### Install\nDownload **HorizonTag.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Android-HorizonTag/releases/tag/v1.1.0",
+  "releaseUrl": "https://github.com/polemarxos/Android-HorizonTag/releases/tag/v1.2.0",
   "screenshots": [
    "store/screenshots/1.png",
    "store/screenshots/2.png",
@@ -2902,10 +2902,15 @@
    "store/screenshots/5.png",
    "store/screenshots/6.png"
   ],
-  "size": 16271347,
+  "size": 16290855,
   "stars": 0,
-  "version": "v1.1.0",
+  "version": "v1.2.0",
   "versions": [
+   {
+    "d": "2027-01-01T11:48:48Z",
+    "n": 0,
+    "v": "v1.2.0"
+   },
    {
     "d": "2026-12-31T09:13:35Z",
     "n": 12,
@@ -4429,8 +4434,8 @@
   "created": "2027-01-01T03:58:30Z",
   "date": "2027-01-01T11:25:41Z",
   "download": "https://github.com/polemarxos/OmniArchiver/releases/download/1.2.0/OmniArchiver-Setup-1.2.0.exe",
-  "downloads": 4,
-  "downloadsLatest": 0,
+  "downloads": 10,
+  "downloadsLatest": 5,
   "file": "OmniArchiver-Setup-1.2.0.exe",
   "first": "2027-01-01T05:12:08Z",
   "forks": 0,
@@ -4445,12 +4450,12 @@
   "versions": [
    {
     "d": "2027-01-01T11:25:41Z",
-    "n": 0,
+    "n": 5,
     "v": "1.2.0"
    },
    {
     "d": "2027-01-01T05:12:08Z",
-    "n": 4,
+    "n": 5,
     "v": "1.1.0"
    }
   ]

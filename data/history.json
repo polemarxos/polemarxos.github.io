@@ -4762,6 +4762,15 @@
  ],
  "horizontag": [
   {
+   "d": "2027-01-01T11:48:48Z",
+   "file": "HorizonTag.apk",
+   "notes": "## What's new\n\n- The line finds the mountains by itself: the app compares its outline with the camera picture and corrects the compass\n- \"Automatic\" button in Align, and a switch in Settings\n\n### Install\nDownload **HorizonTag.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
+   "pre": false,
+   "size": 16290855,
+   "url": "https://github.com/polemarxos/Android-HorizonTag/releases/download/v1.2.0/HorizonTag.apk",
+   "v": "v1.2.0"
+  },
+  {
    "d": "2026-12-31T09:13:35Z",
    "file": "HorizonTag.apk",
    "notes": "## What's new\n\n- Only the names of the mountains: \"Mount Olympus\" and not each of its summits. The new button \"Summits\" brings those back\n- Every mountain and island has its own colour, the same on its outline and on its name\n- 27 more Greek mountains with the name people use, such as Lakmos, Voio, Kirfi and Pastra\n\n### Install\nDownload **HorizonTag.apk** (Android 10 or newer). Once installed, the app finds and installs new versions by itself.",
