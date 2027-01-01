@@ -5091,8 +5091,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2027-01-01T07:31:57Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.16.39/ScorchedMandate-Windows.zip",
-  "downloads": 33,
-  "downloadsLatest": 0,
+  "downloads": 35,
+  "downloadsLatest": 2,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -5116,7 +5116,7 @@
   "versions": [
    {
     "d": "2027-01-01T07:31:57Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.16.39"
    },
    {
