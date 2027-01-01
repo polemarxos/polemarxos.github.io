@@ -967,6 +967,7 @@
         "el": [
           "Ανοίγει ZIP, 7z, RAR, TAR, ISO, CAB και πολλά άλλα, και τα παλιά ACE, ARC, ZPAQ, PEA και PAQ",
           "Φτιάχνει ZIP, 7z, TAR, ZPAQ, ARC, PEA, PAQ και EXE που ανοίγει μόνο του",
+          "Δική του μορφή .omni (δοκιμαστική), με δική του μηχανή συμπίεσης: μικρότερα αρχεία και επισκευή αν χαλάσουν",
           "Δεξί κλικ με τις μορφές που διαλέγεις εσύ",
           "Βγάζει αρχεία και από προγράμματα exe που έχουν συμπιεσμένο αρχείο μέσα τους",
           "Κωδικοί AES-256, με κρυφά ονόματα αρχείων αν θέλεις",
@@ -978,6 +979,7 @@
         "en": [
           "Opens ZIP, 7z, RAR, TAR, ISO, CAB and many more, and the older ACE, ARC, ZPAQ, PEA and PAQ",
           "Makes ZIP, 7z, TAR, ZPAQ, ARC, PEA, PAQ and an EXE that opens by itself",
+          "Its own .omni format (experimental) with its own compression engine: smaller files, and repair if they get damaged",
           "Right-click menu with the formats you choose",
           "Gets files out of exe programs that carry an archive",
           "AES-256 passwords, with hidden file names if you want",
@@ -990,21 +992,21 @@
       "screenshots": [
         "docs/home.png",
         "docs/archive.png",
-        "docs/compress.png"
+        "docs/omni.png"
       ],
       "screenshots_el": [
         "docs/el/home.png",
         "docs/el/archive.png",
-        "docs/el/compress.png"
+        "docs/el/omni.png"
       ],
       "requires": {
         "el": [
           "Για να φτιάξεις RAR: το WinRAR σου",
-          "Τα ACE μόνο ανοίγουν, δεν φτιάχνονται"
+          "Τα ACE μόνο ανοίγουν, δεν φτιάχνονται", "Η μορφή .omni μπορεί ακόμη να αλλάξει: μην κρατάς μόνο εκεί αρχεία που χρειάζεσαι"
         ],
         "en": [
           "To make RAR files: your own WinRAR",
-          "ACE files can only be opened, not made"
+          "ACE files can only be opened, not made", "The .omni format may still change: don't keep files you need only there"
         ]
       },
       "seo": {
