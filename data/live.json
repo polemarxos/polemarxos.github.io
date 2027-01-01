@@ -591,8 +591,8 @@
   "created": "2026-12-16T13:54:32Z",
   "date": "2026-12-21T01:57:38Z",
   "download": "https://github.com/polemarxos/Android-Balloon-Siege/releases/download/v0.4.1-build17/BalloonSiege.apk",
-  "downloads": 8,
-  "downloadsLatest": 4,
+  "downloads": 9,
+  "downloadsLatest": 5,
   "file": "BalloonSiege.apk",
   "first": "2026-12-17T00:00:58Z",
   "forks": 0,
@@ -616,7 +616,7 @@
   "versions": [
    {
     "d": "2026-12-21T01:57:38Z",
-    "n": 4,
+    "n": 5,
     "v": "v0.4.1-build17"
    },
    {
@@ -1269,8 +1269,8 @@
   "created": "2026-12-20T01:01:32Z",
   "date": "2027-01-01T10:04:25Z",
   "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.3.2/DiskSentry-Setup-1.3.2.exe",
-  "downloads": 45,
-  "downloadsLatest": 3,
+  "downloads": 47,
+  "downloadsLatest": 5,
   "file": "DiskSentry-Setup-1.3.2.exe",
   "first": "2026-12-20T01:32:58Z",
   "forks": 0,
@@ -1292,7 +1292,7 @@
   "versions": [
    {
     "d": "2027-01-01T10:04:25Z",
-    "n": 3,
+    "n": 5,
     "v": "1.3.2"
    },
    {
@@ -1762,8 +1762,8 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2027-01-01T17:10:14Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.93/Evolution-Setup-0.1.93.exe",
-  "downloads": 200,
-  "downloadsLatest": 0,
+  "downloads": 201,
+  "downloadsLatest": 3,
   "file": "Evolution-Setup-0.1.93.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
@@ -1786,7 +1786,7 @@
   "versions": [
    {
     "d": "2027-01-01T17:10:14Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.1.93"
    },
    {
@@ -2470,8 +2470,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2027-01-01T05:53:52Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.17.2/GyrosOfTheWorld.apk",
-  "downloads": 239,
-  "downloadsLatest": 4,
+  "downloads": 240,
+  "downloadsLatest": 5,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2496,7 +2496,7 @@
   "versions": [
    {
     "d": "2027-01-01T05:53:52Z",
-    "n": 4,
+    "n": 5,
     "v": "v1.17.2"
    },
    {
@@ -4434,8 +4434,8 @@
   "created": "2027-01-01T03:58:30Z",
   "date": "2027-01-01T17:13:59Z",
   "download": "https://github.com/polemarxos/OmniArchiver/releases/download/1.4.0/OmniArchiver-Setup-1.4.0.exe",
-  "downloads": 10,
-  "downloadsLatest": 0,
+  "downloads": 17,
+  "downloadsLatest": 6,
   "file": "OmniArchiver-Setup-1.4.0.exe",
   "first": "2027-01-01T05:12:08Z",
   "forks": 0,
@@ -4450,12 +4450,12 @@
   "versions": [
    {
     "d": "2027-01-01T17:13:59Z",
-    "n": 0,
+    "n": 6,
     "v": "1.4.0"
    },
    {
     "d": "2027-01-01T11:25:41Z",
-    "n": 5,
+    "n": 6,
     "v": "1.2.0"
    },
    {
@@ -4953,8 +4953,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2027-01-01T10:58:17Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.20.20/SandBarons-Windows.zip",
-  "downloads": 40,
-  "downloadsLatest": 2,
+  "downloads": 41,
+  "downloadsLatest": 3,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4978,7 +4978,7 @@
   "versions": [
    {
     "d": "2027-01-01T10:58:17Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.20.20"
    },
    {
@@ -5116,8 +5116,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2027-01-01T17:19:02Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.18.45/ScorchedMandate-Windows.zip",
-  "downloads": 38,
-  "downloadsLatest": 0,
+  "downloads": 41,
+  "downloadsLatest": 3,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -5141,7 +5141,7 @@
   "versions": [
    {
     "d": "2027-01-01T17:19:02Z",
-    "n": 0,
+    "n": 3,
     "v": "v0.18.45"
    },
    {
@@ -5354,8 +5354,8 @@
   "created": "2026-12-09T12:03:02Z",
   "date": "2026-12-23T23:31:16Z",
   "download": "https://github.com/polemarxos/Simple-Firewall/releases/download/2.14.5/SimpleFirewall-Setup-2.14.5.exe",
-  "downloads": 315,
-  "downloadsLatest": 35,
+  "downloads": 317,
+  "downloadsLatest": 37,
   "file": "SimpleFirewall-Setup-2.14.5.exe",
   "first": "2026-12-09T12:30:42Z",
   "forks": 0,
@@ -5375,7 +5375,7 @@
   "versions": [
    {
     "d": "2026-12-23T23:31:16Z",
-    "n": 35,
+    "n": 37,
     "v": "2.14.5"
    },
    {
@@ -5658,8 +5658,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-30T12:05:42Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.61/Spellgrave-Setup-1.0.61.exe",
-  "downloads": 197,
-  "downloadsLatest": 17,
+  "downloads": 198,
+  "downloadsLatest": 18,
   "file": "Spellgrave-Setup-1.0.61.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -5683,7 +5683,7 @@
   "versions": [
    {
     "d": "2026-12-30T12:05:42Z",
-    "n": 17,
+    "n": 18,
     "v": "v1.0.61"
    },
    {
@@ -5817,8 +5817,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-30T12:05:42Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.61/Spellgrave.apk",
-  "downloads": 197,
-  "downloadsLatest": 17,
+  "downloads": 198,
+  "downloadsLatest": 18,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5842,7 +5842,7 @@
   "versions": [
    {
     "d": "2026-12-30T12:05:42Z",
-    "n": 17,
+    "n": 18,
     "v": "v1.0.61"
    },
    {
@@ -6115,17 +6115,17 @@
  },
  "talk-or-boom": {
   "created": "2026-12-31T16:36:07Z",
-  "date": "2026-12-31T17:29:54Z",
-  "download": "https://github.com/polemarxos/Android-Talk-or-Boom/releases/download/v0.4.0-beta/Talk-or-Boom.apk",
-  "downloads": 4,
-  "downloadsLatest": 4,
+  "date": "2027-01-01T20:14:28Z",
+  "download": "https://github.com/polemarxos/Android-Talk-or-Boom/releases/download/v1.0.0/Talk-or-Boom.apk",
+  "downloads": 6,
+  "downloadsLatest": 0,
   "file": "Talk-or-Boom.apk",
   "first": "2026-12-31T17:29:54Z",
   "forks": 0,
   "issues": 0,
-  "notes": "First beta of Talk or Boom, a bomb game for two phones.\n\n- 8 puzzles, 4 difficulty levels and a radio that calls at the worst moment\n- The manual changes with every bomb\n- No internet needed to play, the two phones share a 6-digit code\n- The game updates itself\n\nInstall the same version on both phones. Android 8 or newer. The game is in Greek.",
-  "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/Android-Talk-or-Boom/releases/tag/v0.4.0-beta",
+  "notes": "Talk or Boom is out of beta. The game is the same as in 0.4.0-beta: a bomb game for two phones.\n\n- 8 puzzles, 4 difficulty levels and a radio that calls at the worst moment\n- The manual changes with every bomb\n- No internet needed to play, the two phones share a 6-digit code\n- The game updates itself\n\nInstall the same version on both phones. Android 8 or newer. The game is in Greek.",
+  "prerelease": false,
+  "releaseUrl": "https://github.com/polemarxos/Android-Talk-or-Boom/releases/tag/v1.0.0",
   "screenshots": [
    "store/screenshots/1.jpg",
    "store/screenshots/2.jpg",
@@ -6137,11 +6137,16 @@
   ],
   "size": 1748078,
   "stars": 0,
-  "version": "v0.4.0-beta",
+  "version": "v1.0.0",
   "versions": [
    {
+    "d": "2027-01-01T20:14:28Z",
+    "n": 0,
+    "v": "v1.0.0"
+   },
+   {
     "d": "2026-12-31T17:29:54Z",
-    "n": 4,
+    "n": 6,
     "v": "v0.4.0-beta"
    }
   ]

@@ -9010,6 +9010,15 @@
  ],
  "talk-or-boom": [
   {
+   "d": "2027-01-01T20:14:28Z",
+   "file": "Talk-or-Boom.apk",
+   "notes": "Talk or Boom is out of beta. The game is the same as in 0.4.0-beta: a bomb game for two phones.\n\n- 8 puzzles, 4 difficulty levels and a radio that calls at the worst moment\n- The manual changes with every bomb\n- No internet needed to play, the two phones share a 6-digit code\n- The game updates itself\n\nInstall the same version on both phones. Android 8 or newer. The game is in Greek.",
+   "pre": false,
+   "size": 1748078,
+   "url": "https://github.com/polemarxos/Android-Talk-or-Boom/releases/download/v1.0.0/Talk-or-Boom.apk",
+   "v": "v1.0.0"
+  },
+  {
    "d": "2026-12-31T17:29:54Z",
    "file": "Talk-or-Boom.apk",
    "notes": "First beta of Talk or Boom, a bomb game for two phones.\n\n- 8 puzzles, 4 difficulty levels and a radio that calls at the worst moment\n- The manual changes with every bomb\n- No internet needed to play, the two phones share a 6-digit code\n- The game updates itself\n\nInstall the same version on both phones. Android 8 or newer. The game is in Greek.",
