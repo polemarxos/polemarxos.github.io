@@ -5130,10 +5130,10 @@
  "scorched-mandate": {
   "created": "2026-12-27T12:28:47Z",
   "date": "2027-01-01T20:59:14Z",
-  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.19.48/ScorchedMandate-Windows.zip",
+  "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.19.48/ScorchedMandate-Setup-0.19.48.exe",
   "downloads": 43,
   "downloadsLatest": 2,
-  "file": "ScorchedMandate-Windows.zip",
+  "file": "ScorchedMandate-Setup-0.19.48.exe",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
   "issues": 0,
@@ -5150,7 +5150,7 @@
    "hub/screens/7.jpg",
    "hub/screens/8.jpg"
   ],
-  "size": 278676637,
+  "size": 226904161,
   "stars": 0,
   "version": "v0.19.48",
   "versions": [

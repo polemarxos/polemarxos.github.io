@@ -7729,11 +7729,11 @@
  "scorched-mandate": [
   {
    "d": "2027-01-01T20:59:14Z",
-   "file": "ScorchedMandate-Windows.zip",
+   "file": "ScorchedMandate-Setup-0.19.48.exe",
    "notes": "# Scorched Mandate 0.19\nThe doctrines are gone. Every country has one army again, for players and for the computer, also in online rooms and in survival.\nThe page of the countries has more room for the photographs and for the powers.\nEverybody who plays online together needs the same version of the game. Saved battles and replays from older versions cannot be opened.",
    "pre": false,
-   "size": 278676637,
-   "url": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.19.48/ScorchedMandate-Windows.zip",
+   "size": 226904161,
+   "url": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.19.48/ScorchedMandate-Setup-0.19.48.exe",
    "v": "v0.19.48"
   },
   {
