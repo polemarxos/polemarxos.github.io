@@ -4427,22 +4427,27 @@
  },
  "omniarchiver": {
   "created": "2027-01-01T03:58:30Z",
-  "date": "2027-01-01T05:12:08Z",
-  "download": "https://github.com/polemarxos/OmniArchiver/releases/download/1.1.0/OmniArchiver-Setup-1.1.0.exe",
+  "date": "2027-01-01T11:25:41Z",
+  "download": "https://github.com/polemarxos/OmniArchiver/releases/download/1.2.0/OmniArchiver-Setup-1.2.0.exe",
   "downloads": 4,
-  "downloadsLatest": 4,
-  "file": "OmniArchiver-Setup-1.1.0.exe",
+  "downloadsLatest": 0,
+  "file": "OmniArchiver-Setup-1.2.0.exe",
   "first": "2027-01-01T05:12:08Z",
   "forks": 0,
   "issues": 0,
-  "notes": "Beta: still being tested, so expect bugs.\n\n- Right click on any file or folder: compress at once to the formats chosen in the settings (7z Ultra at first)\n- Right click on archives and programs (.exe): open, extract here, extract to…\n- Windows 11: one tick brings the commands into the first menu\n- New formats: ZPAQ, ARC (FreeArc), PEA, PAQ8O and LPAQ8, and opening of ACE\n\n---\n\n**Download:** `OmniArchiver-Setup-<version>.exe` (installer, recommended) or `OmniArchiver-win-x64.zip` - unzip and run `OmniArchiver.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "Beta: still being tested, so expect bugs.\n\n- Setup asks who it is for (only you or everyone on the computer) and in which folder to install\n- While it compresses, extracts or converts, only the progress window is on the screen. It can be minimized, and the main window comes back at the end\n- The progress window shows how much time has passed, next to the time that is left\n- X, Cancel and Esc ask before they stop the work\n\n---\n\n**Download:** `OmniArchiver-Setup-<version>.exe` (installer, recommended) or `OmniArchiver-win-x64.zip` - unzip and run `OmniArchiver.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/OmniArchiver/releases/tag/1.1.0",
+  "releaseUrl": "https://github.com/polemarxos/OmniArchiver/releases/tag/1.2.0",
   "screenshots": [],
-  "size": 48284294,
+  "size": 48287545,
   "stars": 0,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "versions": [
+   {
+    "d": "2027-01-01T11:25:41Z",
+    "n": 0,
+    "v": "1.2.0"
+   },
    {
     "d": "2027-01-01T05:12:08Z",
     "n": 4,
@@ -4938,8 +4943,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2027-01-01T10:58:17Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.20.20/SandBarons-Windows.zip",
-  "downloads": 38,
-  "downloadsLatest": 0,
+  "downloads": 39,
+  "downloadsLatest": 1,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4963,7 +4968,7 @@
   "versions": [
    {
     "d": "2027-01-01T10:58:17Z",
-    "n": 0,
+    "n": 1,
     "v": "v0.20.20"
    },
    {
