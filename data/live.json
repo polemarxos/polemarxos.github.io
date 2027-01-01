@@ -4444,8 +4444,8 @@
   "created": "2027-01-01T03:58:30Z",
   "date": "2027-01-01T22:33:20Z",
   "download": "https://github.com/polemarxos/OmniArchiver/releases/download/1.4.1/OmniArchiver-Setup-1.4.1.exe",
-  "downloads": 17,
-  "downloadsLatest": 0,
+  "downloads": 22,
+  "downloadsLatest": 4,
   "file": "OmniArchiver-Setup-1.4.1.exe",
   "first": "2027-01-01T05:12:08Z",
   "forks": 0,
@@ -4460,12 +4460,12 @@
   "versions": [
    {
     "d": "2027-01-01T22:33:20Z",
-    "n": 0,
+    "n": 4,
     "v": "1.4.1"
    },
    {
     "d": "2027-01-01T17:13:59Z",
-    "n": 6,
+    "n": 7,
     "v": "1.4.0"
    },
    {
