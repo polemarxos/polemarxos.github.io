@@ -1760,16 +1760,16 @@
  },
  "evolution": {
   "created": "2026-11-23T16:56:16Z",
-  "date": "2027-01-01T08:39:39Z",
-  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.92/Evolution-Setup-0.1.92.exe",
+  "date": "2027-01-01T17:10:14Z",
+  "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.93/Evolution-Setup-0.1.93.exe",
   "downloads": 198,
-  "downloadsLatest": 3,
-  "file": "Evolution-Setup-0.1.92.exe",
+  "downloadsLatest": 0,
+  "file": "Evolution-Setup-0.1.93.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
   "issues": 0,
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.92",
+  "releaseUrl": "https://github.com/polemarxos/Evolution/releases/tag/v0.1.93",
   "screenshots": [
    "docs/screenshots/01-copper.jpg",
    "docs/screenshots/02-stag.jpg",
@@ -1780,10 +1780,15 @@
    "docs/screenshots/07-tsunami.jpg",
    "docs/screenshots/08-moon-greenhouse.jpg"
   ],
-  "size": 138888038,
+  "size": 138908040,
   "stars": 0,
-  "version": "v0.1.92",
+  "version": "v0.1.93",
   "versions": [
+   {
+    "d": "2027-01-01T17:10:14Z",
+    "n": 0,
+    "v": "v0.1.93"
+   },
    {
     "d": "2027-01-01T08:39:39Z",
     "n": 3,
@@ -1978,11 +1983,6 @@
     "d": "2026-12-17T00:31:04Z",
     "n": 1,
     "v": "v0.1.54"
-   },
-   {
-    "d": "2026-12-16T12:14:12Z",
-    "n": 1,
-    "v": "v0.1.53"
    }
   ]
  },
@@ -4432,22 +4432,27 @@
  },
  "omniarchiver": {
   "created": "2027-01-01T03:58:30Z",
-  "date": "2027-01-01T11:25:41Z",
-  "download": "https://github.com/polemarxos/OmniArchiver/releases/download/1.2.0/OmniArchiver-Setup-1.2.0.exe",
+  "date": "2027-01-01T17:13:59Z",
+  "download": "https://github.com/polemarxos/OmniArchiver/releases/download/1.4.0/OmniArchiver-Setup-1.4.0.exe",
   "downloads": 10,
-  "downloadsLatest": 5,
-  "file": "OmniArchiver-Setup-1.2.0.exe",
+  "downloadsLatest": 0,
+  "file": "OmniArchiver-Setup-1.4.0.exe",
   "first": "2027-01-01T05:12:08Z",
   "forks": 0,
   "issues": 0,
-  "notes": "Beta: still being tested, so expect bugs.\n\n- Setup asks who it is for (only you or everyone on the computer) and in which folder to install\n- While it compresses, extracts or converts, only the progress window is on the screen. It can be minimized, and the main window comes back at the end\n- The progress window shows how much time has passed, next to the time that is left\n- X, Cancel and Esc ask before they stop the work\n\n---\n\n**Download:** `OmniArchiver-Setup-<version>.exe` (installer, recommended) or `OmniArchiver-win-x64.zip` - unzip and run `OmniArchiver.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+  "notes": "Beta: still being tested, so expect bugs.\n\n- New format .omni, made by OmniArchiver's own engine. It is experimental: the format may still change, so don't keep files you need only in .omni\n- .omni: four levels, solid on or off, password that hides the names too, recovery record, number of cores\n- .omni archives open like the others: search, extract all or some, drag out, add, delete, rename, comment, test, convert\n- Files added to an .omni archive, and deleting from it, keep its own level, solid setting and recovery record\n- Tools: repair a damaged .omni that has a recovery record, with percent and pause\n- Right click: all the commands are now under one line, \"OmniArchiver\", and open to the right\n\n---\n\n**Download:** `OmniArchiver-Setup-<version>.exe` (installer, recommended) or `OmniArchiver-win-x64.zip` - unzip and run `OmniArchiver.exe` (standalone, no .NET needed, Windows 10/11 x64).",
   "prerelease": true,
-  "releaseUrl": "https://github.com/polemarxos/OmniArchiver/releases/tag/1.2.0",
+  "releaseUrl": "https://github.com/polemarxos/OmniArchiver/releases/tag/1.4.0",
   "screenshots": [],
-  "size": 48287545,
+  "size": 48758856,
   "stars": 0,
-  "version": "1.2.0",
+  "version": "1.4.0",
   "versions": [
+   {
+    "d": "2027-01-01T17:13:59Z",
+    "n": 0,
+    "v": "1.4.0"
+   },
    {
     "d": "2027-01-01T11:25:41Z",
     "n": 5,
