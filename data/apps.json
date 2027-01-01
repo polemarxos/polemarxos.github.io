@@ -948,6 +948,71 @@
       "self_update": true
     },
     {
+      "id": "omniarchiver",
+      "repo": "OmniArchiver",
+      "name": "OmniArchiver",
+      "platform": "windows",
+      "category": "tools",
+      "badge": "beta",
+      "icon": "icons/omniarchiver.png",
+      "tagline": {
+        "el": "Ανοίγει και φτιάχνει συμπιεσμένα αρχεία, και με δεξί κλικ.",
+        "en": "Opens and makes archives, from the right-click menu too."
+      },
+      "description": {
+        "el": "Ρίχνεις ένα συμπιεσμένο αρχείο στο παράθυρο και το αποσυμπιέζει, ή ρίχνεις τα αρχεία σου και τα συμπιέζει. Με δεξί κλικ σε αρχείο ή φάκελο γίνεται αμέσως 7z στη μέγιστη συμπίεση, ή σε όποιες άλλες μορφές διαλέξεις στις ρυθμίσεις. Τα συμπιεσμένα ανοίγουν σαν φάκελοι: ψάχνεις, βλέπεις, προσθέτεις, σβήνεις και μετονομάζεις χωρίς να τα βγάλεις όλα. Στην αποσυμπίεση φτιάχνει ξεχωριστό φάκελο μόνο όταν χρειάζεται, για να μη γεμίζει ο τόπος αρχεία.",
+        "en": "Drop an archive on the window to extract it, or drop your files to compress them. Right-click a file or folder and it becomes a 7z at the highest compression, or any other format you pick in the settings. Archives open like folders: search, look inside, add, delete and rename without extracting everything. When extracting, it makes a separate folder only when one is needed, so files don't end up all over the place."
+      },
+      "features": {
+        "el": [
+          "Ανοίγει ZIP, 7z, RAR, TAR, ISO, CAB και πολλά άλλα, και τα παλιά ACE, ARC, ZPAQ, PEA και PAQ",
+          "Φτιάχνει ZIP, 7z, TAR, ZPAQ, ARC, PEA, PAQ και EXE που ανοίγει μόνο του",
+          "Δεξί κλικ με τις μορφές που διαλέγεις εσύ",
+          "Βγάζει αρχεία και από προγράμματα exe που έχουν συμπιεσμένο αρχείο μέσα τους",
+          "Κωδικοί AES-256, με κρυφά ονόματα αρχείων αν θέλεις",
+          "Μετατροπή από τη μία μορφή στην άλλη",
+          "Έλεγχος αρχείων, χωρισμός σε κομμάτια και εύρεση διπλών",
+          "Παύση και χρόνος που απομένει",
+          "Ελληνικά και αγγλικά, φωτεινή και σκούρα όψη"
+        ],
+        "en": [
+          "Opens ZIP, 7z, RAR, TAR, ISO, CAB and many more, and the older ACE, ARC, ZPAQ, PEA and PAQ",
+          "Makes ZIP, 7z, TAR, ZPAQ, ARC, PEA, PAQ and an EXE that opens by itself",
+          "Right-click menu with the formats you choose",
+          "Gets files out of exe programs that carry an archive",
+          "AES-256 passwords, with hidden file names if you want",
+          "Converts from one format to another",
+          "Tests archives, splits files and finds duplicates",
+          "Pause and time left",
+          "Greek and English, light and dark"
+        ]
+      },
+      "screenshots": [
+        "docs/home.png",
+        "docs/archive.png",
+        "docs/compress.png"
+      ],
+      "screenshots_el": [
+        "docs/el/home.png",
+        "docs/el/archive.png",
+        "docs/el/compress.png"
+      ],
+      "requires": {
+        "el": [
+          "Για να φτιάξεις RAR: το WinRAR σου",
+          "Τα ACE μόνο ανοίγουν, δεν φτιάχνονται"
+        ],
+        "en": [
+          "To make RAR files: your own WinRAR",
+          "ACE files can only be opened, not made"
+        ]
+      },
+      "seo": {
+        "en": "Free archive manager for Windows: opens and makes ZIP, 7z, TAR, ZPAQ and more, opens RAR and ACE, with a right-click menu"
+      },
+      "self_update": true
+    },
+    {
       "id": "shapewalk",
       "repo": "ShapeWalk",
       "name": "ShapeWalk",
