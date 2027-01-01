@@ -3904,14 +3904,13 @@
       "platform": "android",
       "category": "games",
       "icon": "icons/talk-or-boom.png",
-      "badge": "beta",
       "tagline": {
         "el": "Ο ένας βλέπει τη βόμβα, ο άλλος έχει τις οδηγίες.",
         "en": "One sees the bomb, the other has the manual."
       },
       "description": {
-        "el": "Παιχνίδι για δύο κινητά. Ο ένας βλέπει τη βόμβα πάνω στο τραπέζι του σαλονιού και ο άλλος έχει το εγχειρίδιο. Ο χρόνος τρέχει και συνεννοείστε μόνο με λόγια. Το κινητό με τη βόμβα δείχνει έναν εξαψήφιο κωδικό, τον γράφεις στο άλλο και ανοίγουν οι οδηγίες για αυτή τη βόμβα. Οι οδηγίες αλλάζουν κάθε φορά, οπότε δεν μαθαίνονται απ' έξω. Οι γρίφοι είναι φανταστικοί, όπως στις ταινίες. Είναι δοκιμαστική έκδοση, οπότε κάτι μπορεί να μη δουλεύει ακόμα σωστά.",
-        "en": "A game for two phones. One player sees the bomb on the living room table, the other has the manual. The clock is running and you can only talk. The bomb phone shows a 6-digit code; type it on the other phone and it opens the manual for that bomb. The manual changes every time, so you can't learn it by heart. The puzzles are made up, as in the movies. The game is in Greek only. It is a beta, so something may not work right yet."
+        "el": "Παιχνίδι για δύο κινητά. Ο ένας βλέπει τη βόμβα πάνω στο τραπέζι του σαλονιού και ο άλλος έχει το εγχειρίδιο. Ο χρόνος τρέχει και συνεννοείστε μόνο με λόγια. Το κινητό με τη βόμβα δείχνει έναν εξαψήφιο κωδικό, τον γράφεις στο άλλο και ανοίγουν οι οδηγίες για αυτή τη βόμβα. Οι οδηγίες αλλάζουν κάθε φορά, οπότε δεν μαθαίνονται απ' έξω. Οι γρίφοι είναι φανταστικοί, όπως στις ταινίες.",
+        "en": "A game for two phones. One player sees the bomb on the living room table, the other has the manual. The clock is running and you can only talk. The bomb phone shows a 6-digit code; type it on the other phone and it opens the manual for that bomb. The manual changes every time, so you can't learn it by heart. The puzzles are made up, as in the movies. The game is in Greek only."
       },
       "features": {
         "el": [
