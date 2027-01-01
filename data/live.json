@@ -4204,7 +4204,7 @@
   "created": "2026-12-15T16:17:39Z",
   "date": "2026-12-25T11:33:58Z",
   "download": "https://github.com/polemarxos/Android-NightFrame/releases/download/v1.9.1/NightFrame.apk",
-  "downloads": 100,
+  "downloads": 101,
   "downloadsLatest": 11,
   "file": "NightFrame.apk",
   "first": "2026-12-15T17:08:21Z",
@@ -4230,7 +4230,7 @@
    },
    {
     "d": "2026-12-19T10:32:21Z",
-    "n": 15,
+    "n": 16,
     "v": "v1.9.0"
    },
    {
@@ -4948,8 +4948,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2027-01-01T10:58:17Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.20.20/SandBarons-Windows.zip",
-  "downloads": 39,
-  "downloadsLatest": 1,
+  "downloads": 40,
+  "downloadsLatest": 2,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4973,7 +4973,7 @@
   "versions": [
    {
     "d": "2027-01-01T10:58:17Z",
-    "n": 1,
+    "n": 2,
     "v": "v0.20.20"
    },
    {
@@ -5111,8 +5111,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2027-01-01T13:32:31Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.17.42/ScorchedMandate-Windows.zip",
-  "downloads": 36,
-  "downloadsLatest": 0,
+  "downloads": 38,
+  "downloadsLatest": 2,
   "file": "ScorchedMandate-Windows.zip",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -5136,7 +5136,7 @@
   "versions": [
    {
     "d": "2027-01-01T13:32:31Z",
-    "n": 0,
+    "n": 2,
     "v": "v0.17.42"
    },
    {
