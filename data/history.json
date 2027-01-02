@@ -7066,6 +7066,15 @@
  ],
  "packtwin": [
   {
+   "d": "2027-01-02T09:35:34Z",
+   "file": "PackTwin-Setup-1.3.1.exe",
+   "notes": "- The time is worked out anew, before and during the work. It now depends on your processor, on how many files there are and on what they are: photos, videos and other packed files take another time than documents.\n- It learns from every job on your computer. Until it has done a job of that kind, it says that the time is a rough guess.\n- With several lines, the time of the lines still to come is corrected after each one, and the percent follows the time.\n- While a percent takes long, the time left no longer runs down to nothing.\n- For .omni the time left comes from OmniArchiver's engine itself.\n- Putting thousands of small files from a RAR into a folder starts much quicker.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
+   "pre": false,
+   "size": 44269900,
+   "url": "https://github.com/polemarxos/PackTwin/releases/download/1.3.1/PackTwin-Setup-1.3.1.exe",
+   "v": "1.3.1"
+  },
+  {
    "d": "2027-01-01T23:56:41Z",
    "file": "PackTwin-Setup-1.3.0.exe",
    "notes": "- **OmniArchiver's .omni files:** compare, synchronize both ways, test and compress again, like RAR, ZIP and 7z. Password, recovery record, comment and level stay as they are.\n- OmniArchiver does not have to be installed. Its engine (1.3 MB) is downloaded to the `tools` folder the first time it is needed.\n- Files are added, replaced and deleted in one pass, and the engine checks every block while it writes it.\n- The .omni format is experimental and may still change: keep the original files too. The levels above Fast also take long to unpack, so a new .omni is made with Fast unless you choose another level.\n- An .omni holds no readable checksums. So a file whose date alone is different counts as changed, unless \"Compare the contents too\" is on in Settings.\n\n---\n\n**Download:** `PackTwin-Setup-<version>.exe` (installer, recommended) or `PackTwin-win-x64.zip` - unzip and run `PackTwin.exe` (standalone, no .NET needed, Windows 10/11 x64).",
