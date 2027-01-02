@@ -1673,7 +1673,7 @@
       },
       "features": {
         "el": [
-          "Άμμος που σκάβεται παντού, κυλάει και έχει στρώματα",
+          "Άμμος που σκάβεται παντού, κυλάει και έχει στρώματα: ό,τι έχτισες πάνω από θαμμένα σπίτια μένει στις στέγες τους",
           "27 κτίσματα και 6 οχήματα, με κινούμενη επίδειξη για το καθένα",
           "Αληθοφανή σκουλήκια που ημερεύεις, καβαλάς και τα βάζεις να σκάβουν σήραγγες",
           "Ίχνη στην άμμο που οδηγούν σε δέκα κρυμμένα μέρη, πριν τα σβήσει η θύελλα",
@@ -1683,7 +1683,7 @@
           "Μικρό σκουλήκι δικό σου, καμήλα που κουβαλάει, αλεπού που βρίσκει θησαυρούς",
           "Αμμοθύελλες με βάθος, που έρχονται από τον ορίζοντα και σε καταπίνουν",
           "Ανεμοστρόβιλοι, κινούμενη άμμος, κρύες νύχτες και καυτά μεσημέρια",
-          "Θαμμένη πυραμίδα με αίθουσες, καταυλισμός ληστών, σπηλιές, τάφοι με παγίδες, ένα πλοίο και μια λίμνη με βάρκα",
+          "Θαμμένη πυραμίδα με αίθουσες, καταυλισμός ληστών, σπηλιές που κατεβαίνεις με σχοινί, τάφοι με παγίδες, ένα πλοίο και μια λίμνη με βάρκα",
           "Co-op με λίστα από servers, τέσσερις ειδικότητες, φωνή και γραπτό chat",
           "Σκηνή που στολίζεις, τάβλι, ζάρια και μουσική με όργανα γύρω από τη φωτιά",
           "52 επιτεύγματα που ανοίγουν καπέλα και στολές",
@@ -1691,7 +1691,7 @@
           "Ενημερώνεται μόνο του"
         ],
         "en": [
-          "Sand you can dig anywhere: it slides and lies in layers",
+          "Sand you can dig anywhere: it slides and lies in layers, and what you built over buried houses stays on their roofs",
           "27 buildings and 6 vehicles, with a moving demonstration of each",
           "Lifelike worms to tame, ride and set to digging tunnels",
           "Tracks in the sand that lead to ten hidden places, before a storm wipes them out",
@@ -1701,7 +1701,7 @@
           "A small worm of your own, a camel that carries, a fox that finds treasure",
           "Sandstorms with real depth that come from the horizon and swallow you",
           "Whirlwinds, quicksand, cold nights and hot noons",
-          "A buried pyramid with halls, a bandit camp, caves, tombs with traps, a ship and a lake with a boat",
+          "A buried pyramid with halls, a bandit camp, caves you climb down into by rope, tombs with traps, a ship and a lake with a boat",
           "Co-op with a server list, four roles, voice and text chat",
           "A tent to decorate, backgammon, dice and music round the campfire",
           "52 achievements that open hats and suits",
@@ -1712,7 +1712,7 @@
       "screenshots": [
         "docs/screenshots/01-storm.jpg",
         "docs/screenshots/02-pyramid.jpg",
-        "docs/screenshots/03-garden.jpg",
+        "docs/screenshots/03-cave.jpg",
         "docs/screenshots/04-inside-the-storm.jpg",
         "docs/screenshots/05-camel.jpg",
         "docs/screenshots/06-airship.jpg",
