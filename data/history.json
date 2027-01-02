@@ -6460,6 +6460,15 @@
  ],
  "music-downloader": [
   {
+   "d": "2027-01-02T07:53:35Z",
+   "file": "MusicDownloader-Setup-2.8.0.exe",
+   "notes": "## What's new\n\n- **Sign in here…** (new choice in Login): sign in to YouTube – and SoundCloud if you like – in a small\n  browser window inside the app, and downloads use that account. This fixes YouTube's \"Sign in to\n  confirm you're not a bot\" without needing Firefox. You stay signed in; choose it again to refresh the\n  sign-in or to sign out.\n- Choosing **Chrome** or **Edge** in Login now explains why they don't work any more (they lock their\n  cookies) and offers the sign-in window instead.\n- When YouTube says \"you're a bot\", the error now says exactly what to do.\n- README: step-by-step help for \"you're a bot\", including a cookies.txt file from Chrome or Edge.\n\n**Which file?** `MusicDownloader-Setup-2.8.0.exe` installs it in its own folder (recommended, no administrator needed). `MusicDownloader-standalone.exe` runs on any Windows 10/11 PC (x64), nothing to install. `MusicDownloader.exe` is smaller but needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Put the exe in a folder you can write to. Installed copies update themselves.",
+   "pre": false,
+   "size": 47583978,
+   "url": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.8.0/MusicDownloader-Setup-2.8.0.exe",
+   "v": "v2.8.0"
+  },
+  {
    "d": "2026-12-22T10:15:51Z",
    "file": "MusicDownloader-Setup-2.7.3.exe",
    "notes": "## What's new\n\n- **Installer**: `MusicDownloader-Setup-2.7.3.exe` puts the app in its own folder (only for you, no administrator needed), with a Start menu entry and an uninstaller. The single exe is still there; both update themselves.\n\n**Which file?** `MusicDownloader-Setup-2.7.3.exe` installs it in its own folder (recommended, no administrator needed). `MusicDownloader-standalone.exe` runs on any Windows 10/11 PC (x64), nothing to install. `MusicDownloader.exe` is smaller but needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Put the exe in a folder you can write to. Installed copies update themselves.",
@@ -7543,6 +7552,15 @@
   }
  ],
  "sand-barons": [
+  {
+   "d": "2027-01-02T08:39:22Z",
+   "file": "SandBarons-Windows.zip",
+   "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: machines, vehicles and upgrades cost ten times as much; only the first five diggers and solar panels and the first two batteries stay cheap, so the start does not drag. What was built over buried houses no longer sinks into them when the sand goes: belts and machines stay up there on legs. Sand left by a storm goes down with the ground. The ways into caves, tombs and the ship are real holes you can look into, with a rope instead of a ladder. The coat of camels and foxes, leaves and the sand on belts catch the light of lamps at night.\n\nUnzip and run SandBarons.exe. Steam is not needed any more. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: μηχανήματα, οχήματα και αναβαθμίσεις κοστίζουν δέκα φορές περισσότερο· μόνο οι πρώτοι πέντε εκσκαφείς και ηλιακά και οι πρώτες δύο μπαταρίες μένουν φτηνά, για να μη σέρνεται η αρχή. Ό,τι έχτισες πάνω από θαμμένα σπίτια δεν βυθίζεται πια μέσα τους όταν φεύγει η άμμος: ιμάντες και μηχανές μένουν εκεί πάνω, με πόδια. Η άμμος που αφήνει η θύελλα κατεβαίνει μαζί με το έδαφος. Οι είσοδοι σε σπηλιές, τάφους και πλοίο είναι αληθινές τρύπες που βλέπεις μέσα τους, με σχοινί αντί για σκάλα. Το τρίχωμα της καμήλας και της αλεπούς, τα φύλλα και η άμμος στους ιμάντες πιάνουν το φως από τις λάμπες τη νύχτα.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Δεν χρειάζεται πια το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+   "pre": false,
+   "size": 160057567,
+   "url": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.21.21/SandBarons-Windows.zip",
+   "v": "v0.21.21"
+  },
   {
    "d": "2027-01-01T10:58:17Z",
    "file": "SandBarons-Windows.zip",

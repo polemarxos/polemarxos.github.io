@@ -4114,25 +4114,30 @@
  },
  "music-downloader": {
   "created": "2026-12-01T21:50:38Z",
-  "date": "2026-12-22T10:15:51Z",
-  "download": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.7.3/MusicDownloader-Setup-2.7.3.exe",
-  "downloads": 61,
-  "downloadsLatest": 10,
-  "file": "MusicDownloader-Setup-2.7.3.exe",
+  "date": "2027-01-02T07:53:35Z",
+  "download": "https://github.com/polemarxos/Music-Downloader/releases/download/v2.8.0/MusicDownloader-Setup-2.8.0.exe",
+  "downloads": 64,
+  "downloadsLatest": 3,
+  "file": "MusicDownloader-Setup-2.8.0.exe",
   "first": "2026-12-01T22:19:45Z",
   "forks": 0,
   "issues": 0,
-  "notes": "## What's new\n\n- **Installer**: `MusicDownloader-Setup-2.7.3.exe` puts the app in its own folder (only for you, no administrator needed), with a Start menu entry and an uninstaller. The single exe is still there; both update themselves.\n\n**Which file?** `MusicDownloader-Setup-2.7.3.exe` installs it in its own folder (recommended, no administrator needed). `MusicDownloader-standalone.exe` runs on any Windows 10/11 PC (x64), nothing to install. `MusicDownloader.exe` is smaller but needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Put the exe in a folder you can write to. Installed copies update themselves.",
+  "notes": "## What's new\n\n- **Sign in here…** (new choice in Login): sign in to YouTube – and SoundCloud if you like – in a small\n  browser window inside the app, and downloads use that account. This fixes YouTube's \"Sign in to\n  confirm you're not a bot\" without needing Firefox. You stay signed in; choose it again to refresh the\n  sign-in or to sign out.\n- Choosing **Chrome** or **Edge** in Login now explains why they don't work any more (they lock their\n  cookies) and offers the sign-in window instead.\n- When YouTube says \"you're a bot\", the error now says exactly what to do.\n- README: step-by-step help for \"you're a bot\", including a cookies.txt file from Chrome or Edge.\n\n**Which file?** `MusicDownloader-Setup-2.8.0.exe` installs it in its own folder (recommended, no administrator needed). `MusicDownloader-standalone.exe` runs on any Windows 10/11 PC (x64), nothing to install. `MusicDownloader.exe` is smaller but needs the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). Put the exe in a folder you can write to. Installed copies update themselves.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Music-Downloader/releases/tag/v2.7.3",
+  "releaseUrl": "https://github.com/polemarxos/Music-Downloader/releases/tag/v2.8.0",
   "screenshots": [
    "docs/screenshots/main-window.png",
    "docs/screenshots/search.png"
   ],
-  "size": 47219107,
+  "size": 47583978,
   "stars": 0,
-  "version": "v2.7.3",
+  "version": "v2.8.0",
   "versions": [
+   {
+    "d": "2027-01-02T07:53:35Z",
+    "n": 3,
+    "v": "v2.8.0"
+   },
    {
     "d": "2026-12-22T10:15:51Z",
     "n": 10,
@@ -4971,31 +4976,36 @@
  },
  "sand-barons": {
   "created": "2026-12-27T15:22:30Z",
-  "date": "2027-01-01T10:58:17Z",
-  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.20.20/SandBarons-Windows.zip",
+  "date": "2027-01-02T08:39:22Z",
+  "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.21.21/SandBarons-Windows.zip",
   "downloads": 42,
-  "downloadsLatest": 4,
+  "downloadsLatest": 0,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
   "issues": 0,
-  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: a pyramid lies buried under the dunes, the biggest thing on the map. Only its golden tip shows; dig it free, go in through its gate, find three seals in its halls and open the door to the king. Bandits have a camp of their own: what they steal lies there, and whoever drives the guards off takes it back. A garage cleans and repairs vehicles, which then pull better, and brings home one you left far away. Truck, sweeper and airship are new from the ground up, with real cabs, instruments and moving parts: axles, a box that tips, a wheel on the airship that turns. Digger, pump, silo and turbine have many more parts that move. Engines sound like work: they growl under load, change gear, tracks clatter, springs creak, wind sings round the cab. The sandstorm is new from the ground up: a wall of dust with real depth rises on the horizon, rolls over the dunes and swallows the camp, and inside it the gusts stream past you, by day, in the evening and by night. It leaves real drifts on the machines. The whole desert looks more like a photograph: calmer colours, date palms and grass that the sun shines through and the wind moves, camels and foxes with a coat of hair, clear crystals, brighter stone. Camels walk on feet that stay where they are put, people turn their heads to you and lean against the storm. Everything costs much more and the climb is very slow: this desert is a long job. Five upgrades that changed little are gone; their money comes back. Saves of 0.19 go on; friends need the same version.\n\nUnzip and run SandBarons.exe. Steam is not needed any more. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: μια πυραμίδα είναι θαμμένη κάτω από τους αμμόλοφους, το μεγαλύτερο πράγμα στον χάρτη. Φαίνεται μόνο η χρυσή της κορυφή· ξέθαψέ την, μπες από την πύλη, βρες τρεις σφραγίδες στις αίθουσές της και άνοιξε την πόρτα του βασιλιά. Οι ληστές έχουν δικό τους λημέρι: εκεί πάνε τα κλεμμένα, και όποιος διώξει τους φρουρούς τα παίρνει πίσω. Ένα γκαράζ καθαρίζει και φτιάχνει τα οχήματα, που μετά τραβάνε καλύτερα, και φέρνει πίσω όποιο άφησες μακριά. Φορτηγό, σκούπα και αερόπλοιο είναι καινούργια από την αρχή, με αληθινές καμπίνες, όργανα και μέρη που κινούνται: άξονες, καρότσα που σηκώνεται, τιμόνι που γυρίζει στο αερόπλοιο. Εκσκαφέας, αντλία, σιλό και ανεμογεννήτρια έχουν πολλά περισσότερα μέρη που δουλεύουν. Οι μηχανές ακούγονται όπως πρέπει: μουγκρίζουν όταν ζορίζονται, αλλάζουν ταχύτητα, οι ερπύστριες κροταλίζουν, τα ελατήρια τρίζουν, ο αέρας σφυρίζει γύρω από την καμπίνα. Η αμμοθύελλα είναι καινούργια από την αρχή: ένας τοίχος σκόνης με αληθινό βάθος σηκώνεται στον ορίζοντα, κυλάει πάνω από τους αμμόλοφους και καταπίνει τον καταυλισμό, και μέσα της ο αέρας τρέχει δίπλα σου, μέρα, βράδυ και νύχτα. Αφήνει αληθινούς σωρούς πάνω στις μηχανές. Όλη η έρημος μοιάζει περισσότερο με φωτογραφία: πιο ήρεμα χρώματα, χουρμαδιές και χόρτα που τα περνάει ο ήλιος και τα κουνάει ο αέρας, καμήλες και αλεπούδες με τρίχωμα, διάφανοι κρύσταλλοι, πιο φωτεινή πέτρα. Οι καμήλες πατάνε αληθινά, οι άνθρωποι γυρίζουν να σε δουν και γέρνουν κόντρα στη θύελλα. Όλα κοστίζουν πολύ περισσότερο και η πρόοδος είναι πολύ αργή: αυτή η έρημος είναι μεγάλη δουλειά. Πέντε αναβαθμίσεις που άλλαζαν λίγα έφυγαν· τα λεφτά τους γυρίζουν πίσω. Τα παιχνίδια της 0.19 συνεχίζουν· οι φίλοι χρειάζονται την ίδια έκδοση.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Δεν χρειάζεται πια το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
+  "notes": "**This is a beta.** Expect bugs, and numbers may still change. Everyone in a co-op game needs the same version. Saves of the very first version open too, but keep the old small desert.\n\nNew: machines, vehicles and upgrades cost ten times as much; only the first five diggers and solar panels and the first two batteries stay cheap, so the start does not drag. What was built over buried houses no longer sinks into them when the sand goes: belts and machines stay up there on legs. Sand left by a storm goes down with the ground. The ways into caves, tombs and the ship are real holes you can look into, with a rope instead of a ladder. The coat of camels and foxes, leaves and the sand on belts catch the light of lamps at night.\n\nUnzip and run SandBarons.exe. Steam is not needed any more. Later versions install themselves from the main menu.\n\n**Αυτή είναι beta.** Περίμενε λάθη, και οι αριθμοί μπορεί να αλλάξουν. Στο co-op χρειάζεστε όλοι την ίδια έκδοση. Ανοίγουν και τα παιχνίδια της πρώτης έκδοσης, αλλά κρατούν την παλιά έρημο.\n\nΝέα: μηχανήματα, οχήματα και αναβαθμίσεις κοστίζουν δέκα φορές περισσότερο· μόνο οι πρώτοι πέντε εκσκαφείς και ηλιακά και οι πρώτες δύο μπαταρίες μένουν φτηνά, για να μη σέρνεται η αρχή. Ό,τι έχτισες πάνω από θαμμένα σπίτια δεν βυθίζεται πια μέσα τους όταν φεύγει η άμμος: ιμάντες και μηχανές μένουν εκεί πάνω, με πόδια. Η άμμος που αφήνει η θύελλα κατεβαίνει μαζί με το έδαφος. Οι είσοδοι σε σπηλιές, τάφους και πλοίο είναι αληθινές τρύπες που βλέπεις μέσα τους, με σχοινί αντί για σκάλα. Το τρίχωμα της καμήλας και της αλεπούς, τα φύλλα και η άμμος στους ιμάντες πιάνουν το φως από τις λάμπες τη νύχτα.\n\nΑποσυμπίεσε και τρέξε το SandBarons.exe. Δεν χρειάζεται πια το Steam. Οι επόμενες εκδόσεις εγκαθίστανται μόνες τους από το αρχικό μενού.",
   "prerelease": false,
-  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.20.20",
+  "releaseUrl": "https://github.com/polemarxos/Sand-Barons/releases/tag/v0.21.21",
   "screenshots": [
    "docs/screenshots/01-storm.jpg",
    "docs/screenshots/02-pyramid.jpg",
-   "docs/screenshots/03-garden.jpg",
+   "docs/screenshots/03-cave.jpg",
    "docs/screenshots/04-inside-the-storm.jpg",
    "docs/screenshots/05-camel.jpg",
    "docs/screenshots/06-airship.jpg",
    "docs/screenshots/07-truck.jpg",
    "docs/screenshots/08-king.jpg"
   ],
-  "size": 155860999,
+  "size": 160057567,
   "stars": 0,
-  "version": "v0.20.20",
+  "version": "v0.21.21",
   "versions": [
+   {
+    "d": "2027-01-02T08:39:22Z",
+    "n": 0,
+    "v": "v0.21.21"
+   },
    {
     "d": "2027-01-01T10:58:17Z",
     "n": 4,
@@ -5683,8 +5693,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-30T12:05:42Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.61/Spellgrave-Setup-1.0.61.exe",
-  "downloads": 198,
-  "downloadsLatest": 18,
+  "downloads": 201,
+  "downloadsLatest": 21,
   "file": "Spellgrave-Setup-1.0.61.exe",
   "first": "2026-12-24T19:32:50Z",
   "forks": 0,
@@ -5708,7 +5718,7 @@
   "versions": [
    {
     "d": "2026-12-30T12:05:42Z",
-    "n": 18,
+    "n": 21,
     "v": "v1.0.61"
    },
    {
@@ -5842,8 +5852,8 @@
   "created": "2026-12-24T11:01:56Z",
   "date": "2026-12-30T12:05:42Z",
   "download": "https://github.com/polemarxos/Spellgrave/releases/download/v1.0.61/Spellgrave.apk",
-  "downloads": 198,
-  "downloadsLatest": 18,
+  "downloads": 201,
+  "downloadsLatest": 21,
   "file": "Spellgrave.apk",
   "first": "2026-12-25T18:15:35Z",
   "forks": 0,
@@ -5867,7 +5877,7 @@
   "versions": [
    {
     "d": "2026-12-30T12:05:42Z",
-    "n": 18,
+    "n": 21,
     "v": "v1.0.61"
    },
    {
