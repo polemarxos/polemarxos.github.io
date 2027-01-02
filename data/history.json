@@ -3984,6 +3984,15 @@
  ],
  "gyros": [
   {
+   "d": "2027-01-02T12:35:59Z",
+   "file": "GyrosOfTheWorld.apk",
+   "notes": "**Ελληνικά:** Οι αριθμοί στις μπάρες των μαγαζιών δεν χάνονται πια. Ο δρόμος χρειάζεται τη μισή μνήμη γραφικών, για λιγότερα κολλήματα. Το ξεθωριασμένο τοπίο πίσω από τα μαγαζιά έφυγε.\n\n**English:** The numbers on the shops' bars no longer go missing. The street needs half the graphics memory, for less stutter. The faded landscape behind the shops is gone.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
+   "pre": false,
+   "size": 77895704,
+   "url": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.18.1/GyrosOfTheWorld.apk",
+   "v": "v1.18.1"
+  },
+  {
    "d": "2027-01-02T10:50:45Z",
    "file": "GyrosOfTheWorld.apk",
    "notes": "**Ελληνικά:** Το τοπίο κάθε περιοχής ζωντάνεψε: ο καταρράκτης πέφτει, οι ανεμόμυλοι γυρίζουν, οι βάρκες πλέουν, το καλάθι ανεβαίνει στα Μετέωρα. Το τοπίο δεν επαναλαμβάνεται πια πίσω από το πάνω μαγαζί.\n\n**English:** The landscape of every place is alive: the waterfall falls, the windmills turn, the boats sail, the basket goes up at Meteora. The landscape is no longer repeated behind the top shop.\n\nThe game updates itself from 0.9.2 on; older versions install this one by hand (or from Agora) once. Android 8 or newer.",
