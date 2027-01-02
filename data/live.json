@@ -938,8 +938,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2027-01-01T20:29:19Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.8/CineScout-Setup-1.14.8.exe",
-  "downloads": 373,
-  "downloadsLatest": 21,
+  "downloads": 378,
+  "downloadsLatest": 26,
   "file": "CineScout-Setup-1.14.8.exe",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -954,7 +954,7 @@
   "versions": [
    {
     "d": "2027-01-01T20:29:19Z",
-    "n": 21,
+    "n": 26,
     "v": "v1.14.8"
    },
    {
@@ -1038,8 +1038,8 @@
   "created": "2026-12-22T09:26:58Z",
   "date": "2027-01-01T20:29:19Z",
   "download": "https://github.com/polemarxos/CineScout/releases/download/v1.14.8/CineScout.apk",
-  "downloads": 373,
-  "downloadsLatest": 21,
+  "downloads": 378,
+  "downloadsLatest": 26,
   "file": "CineScout.apk",
   "first": "2026-12-22T20:56:10Z",
   "forks": 0,
@@ -1054,7 +1054,7 @@
   "versions": [
    {
     "d": "2027-01-01T20:29:19Z",
-    "n": 21,
+    "n": 26,
     "v": "v1.14.8"
    },
    {
@@ -1279,8 +1279,8 @@
   "created": "2026-12-20T01:01:32Z",
   "date": "2027-01-01T10:04:25Z",
   "download": "https://github.com/polemarxos/DiskSentry/releases/download/1.3.2/DiskSentry-Setup-1.3.2.exe",
-  "downloads": 47,
-  "downloadsLatest": 5,
+  "downloads": 50,
+  "downloadsLatest": 8,
   "file": "DiskSentry-Setup-1.3.2.exe",
   "first": "2026-12-20T01:32:58Z",
   "forks": 0,
@@ -1302,7 +1302,7 @@
   "versions": [
    {
     "d": "2027-01-01T10:04:25Z",
-    "n": 5,
+    "n": 8,
     "v": "1.3.2"
    },
    {
@@ -1772,8 +1772,8 @@
   "created": "2026-11-23T16:56:16Z",
   "date": "2027-01-01T23:44:20Z",
   "download": "https://github.com/polemarxos/Evolution/releases/download/v0.1.95/Evolution-Setup-0.1.95.exe",
-  "downloads": 206,
-  "downloadsLatest": 2,
+  "downloads": 209,
+  "downloadsLatest": 5,
   "file": "Evolution-Setup-0.1.95.exe",
   "first": "2026-11-23T18:42:03Z",
   "forks": 0,
@@ -1796,7 +1796,7 @@
   "versions": [
    {
     "d": "2027-01-01T23:44:20Z",
-    "n": 2,
+    "n": 5,
     "v": "v0.1.95"
    },
    {
@@ -2480,8 +2480,8 @@
   "created": "2026-12-22T19:40:12Z",
   "date": "2027-01-01T05:53:52Z",
   "download": "https://github.com/polemarxos/Android-Gyros-of-the-World/releases/download/v1.17.2/GyrosOfTheWorld.apk",
-  "downloads": 240,
-  "downloadsLatest": 5,
+  "downloads": 241,
+  "downloadsLatest": 6,
   "file": "GyrosOfTheWorld.apk",
   "first": "2026-12-22T20:14:13Z",
   "forks": 0,
@@ -2506,7 +2506,7 @@
   "versions": [
    {
     "d": "2027-01-01T05:53:52Z",
-    "n": 5,
+    "n": 6,
     "v": "v1.17.2"
    },
    {
@@ -2710,7 +2710,7 @@
   "created": "2026-12-14T21:49:57Z",
   "date": "2026-12-23T00:23:40Z",
   "download": "https://github.com/polemarxos/Endless-Highway-Dodge/releases/download/v0.8.8-build64/HighwayDodge.apk",
-  "downloads": 69,
+  "downloads": 70,
   "downloadsLatest": 3,
   "file": "HighwayDodge.apk",
   "first": "2026-12-14T22:11:42Z",
@@ -2875,7 +2875,7 @@
    },
    {
     "d": "2026-12-14T22:52:12Z",
-    "n": 2,
+    "n": 3,
     "v": "v0.2.0-build3"
    },
    {
@@ -2894,8 +2894,8 @@
   "created": "2026-12-31T06:13:31Z",
   "date": "2027-01-01T11:48:48Z",
   "download": "https://github.com/polemarxos/Android-HorizonTag/releases/download/v1.2.0/HorizonTag.apk",
-  "downloads": 27,
-  "downloadsLatest": 7,
+  "downloads": 32,
+  "downloadsLatest": 12,
   "file": "HorizonTag.apk",
   "first": "2026-12-31T07:36:14Z",
   "forks": 0,
@@ -2918,7 +2918,7 @@
   "versions": [
    {
     "d": "2027-01-01T11:48:48Z",
-    "n": 7,
+    "n": 12,
     "v": "v1.2.0"
    },
    {
@@ -4586,8 +4586,8 @@
   "created": "2026-12-31T07:27:31Z",
   "date": "2027-01-01T23:56:41Z",
   "download": "https://github.com/polemarxos/PackTwin/releases/download/1.3.0/PackTwin-Setup-1.3.0.exe",
-  "downloads": 43,
-  "downloadsLatest": 0,
+  "downloads": 54,
+  "downloadsLatest": 11,
   "file": "PackTwin-Setup-1.3.0.exe",
   "first": "2026-12-31T07:39:51Z",
   "forks": 0,
@@ -4602,7 +4602,7 @@
   "versions": [
    {
     "d": "2027-01-01T23:56:41Z",
-    "n": 0,
+    "n": 11,
     "v": "1.3.0"
    },
    {
@@ -4973,8 +4973,8 @@
   "created": "2026-12-27T15:22:30Z",
   "date": "2027-01-01T10:58:17Z",
   "download": "https://github.com/polemarxos/Sand-Barons/releases/download/v0.20.20/SandBarons-Windows.zip",
-  "downloads": 41,
-  "downloadsLatest": 3,
+  "downloads": 42,
+  "downloadsLatest": 4,
   "file": "SandBarons-Windows.zip",
   "first": "2026-12-27T17:16:11Z",
   "forks": 0,
@@ -4998,7 +4998,7 @@
   "versions": [
    {
     "d": "2027-01-01T10:58:17Z",
-    "n": 3,
+    "n": 4,
     "v": "v0.20.20"
    },
    {
@@ -5136,8 +5136,8 @@
   "created": "2026-12-27T12:28:47Z",
   "date": "2027-01-01T20:59:14Z",
   "download": "https://github.com/polemarxos/Scorched-Mandate/releases/download/v0.19.48/ScorchedMandate-Setup-0.19.48.exe",
-  "downloads": 44,
-  "downloadsLatest": 3,
+  "downloads": 46,
+  "downloadsLatest": 5,
   "file": "ScorchedMandate-Setup-0.19.48.exe",
   "first": "2026-12-28T03:40:33Z",
   "forks": 0,
@@ -5161,7 +5161,7 @@
   "versions": [
    {
     "d": "2027-01-01T20:59:14Z",
-    "n": 3,
+    "n": 5,
     "v": "v0.19.48"
    },
    {
@@ -6142,8 +6142,8 @@
   "created": "2026-12-31T16:36:07Z",
   "date": "2027-01-01T20:14:28Z",
   "download": "https://github.com/polemarxos/Android-Talk-or-Boom/releases/download/v1.0.0/Talk-or-Boom.apk",
-  "downloads": 11,
-  "downloadsLatest": 5,
+  "downloads": 12,
+  "downloadsLatest": 6,
   "file": "Talk-or-Boom.apk",
   "first": "2026-12-31T17:29:54Z",
   "forks": 0,
@@ -6166,7 +6166,7 @@
   "versions": [
    {
     "d": "2027-01-01T20:14:28Z",
-    "n": 5,
+    "n": 6,
     "v": "v1.0.0"
    },
    {
